@@ -1,4 +1,4 @@
-m03505	Resolve Steps
+m03505	Resolve Path
 m03506	Resolve Hall
 m03507	{16}Garvey{14}{n}Don't worry about me. Go make your long-held dream come true.{13}
 m03508	{16}Leisha{14}{n}Why are you all here?{13}{n}I get it. You used that Warp Wing thing again, didn't you?{13}
@@ -34,7 +34,7 @@ m03537	{10:0}{1C:0}{n}{10:3}I see{11:8}.{11:8}.{11:8}.{n}Everyone,{11:60} thank 
 m03538	{10:0}{1C:1}{n}{10:3}Come on, if we don't hurry{11:30}{n}the Emperor will get away.{11:10}
 m03539	{10:0}{1C:0}{n}{10:3}Right.{11:20}{n}Then{11:15} we all go together!{11:60}
 m03540	{1C:1}{n}Hey Atlas. Where do you think you're going?{13}{n}Don't tell me you're planning to run?{13}
-m03541	Waking Bridge
+m03541	Waking Span
 m03542	{10:0}{1C:0}{n}{10:4}Ah!{11:20} Cindy!{11:10}
 m03543	{10:0}{1C:2}{n}{10:4}Cindy!{11:20}
 m03544	{10:0}{1C:1}{n}{10:4}Damn!{11:20}{n}After coming this far...{n}How could this happen!{11:20}

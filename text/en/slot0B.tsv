@@ -18,7 +18,7 @@ m02946	{16}Woman{14}{n}That escaped prisoner's still over near Bern, I hear.{13}
 m02947	{16}Woman{14}{n}They say the Resistance rescued the folks who were held in Bern.{13}{n}And now they're storming the castle to bring down the Emperor. I can't wait for good news.{13}
 m02948	{16}Woman{14}{n}A prisoner escaped, so the town's north gate has to stay shut till he's caught.{13}
 m02949	{16}Woman{14}{n}Then surely we can live free again, just like the old days.{13}
-m02950	{16}Leisha{14}{n}Boza and I will go bring back the resistance over in Kubera, so you stay here, okay?{13}{n}{16}Boza{14}{n}Keep a sharp lookout, now.{13}{n}{16}Kelly{14}{n}Yes, understood. Take care out there.{13}
+m02950	{16}Leisha{14}{n}Boza and I will go bring back the Resistance over in Kubera, so you stay here, okay?{13}{n}{16}Boza{14}{n}Keep a sharp lookout, now.{13}{n}{16}Kelly{14}{n}Yes, understood. Take care out there.{13}
 m02951	Bern Camp
 m02952	{16}Boza{14}{n}Hey, just who is that captain?{13}
 m02953	{16}Boza{14}{n}Once we free our comrades we'll head to Pros too, so go on ahead, quick.{13}
@@ -26,8 +26,8 @@ m02954	{1C:0}{n}Where are the Masters?{13}{n}{16}Leisha{14}{n}That is just the t
 m02955	It said once it was done they were shut in here, and were to be disposed of with that weapon, then taken to Pros.{13}{n}{1C:0}{n}What?! We've got to help them fast, or there'll be trouble.{13}{n}Leisha, this Captain Naresa is on our side.{13}
 m02956	He wants to seize power from the emperor and welcome the masters as the new leaders.{13}{n}We're heading to Pros. You three, the captain included, free the other comrades.{13}{n}{16}Leisha{14}{n}Understood. I'll take it from here. I'm counting on you to save the masters.{13}
 m02957	{16}Leisha{14}{n}We'll be fine here. Hurry to Pros and get the masters out.{13}
-m02958	{16}Guard{14}{n}That resistance fighter we caught back there... that was a close one.{13}{n}{16}Guard{14}{n}Yeah. If you hadn't happened to be slacking off right there, they'd have slipped inside.{13}{n}{16}Guard{14}{n}Don't say I was slacking. Say I was on patrol, will you?{13}
-m02959	{16}Guard{14}{n}Well, we caught 'em before they got in, so I'll keep it a secret for ya.{13}{n}If they'd gotten in and freed the resistance, our lives wouldn't have been worth much right about now.{13}{n}{16}Guard{14}{n}Yeah, well, that didn't happen, so keep the slacking a secret, got it?{13}
+m02958	{16}Guard{14}{n}That Resistance fighter we caught back there... that was a close one.{13}{n}{16}Guard{14}{n}Yeah. If you hadn't happened to be slacking off right there, they'd have slipped inside.{13}{n}{16}Guard{14}{n}Don't say I was slacking. Say I was on patrol, will you?{13}
+m02959	{16}Guard{14}{n}Well, we caught 'em before they got in, so I'll keep it a secret for ya.{13}{n}If they'd gotten in and freed the Resistance, our lives wouldn't have been worth much right about now.{13}{n}{16}Guard{14}{n}Yeah, well, that didn't happen, so keep the slacking a secret, got it?{13}
 m02960	{16}Guard{14}{n}Hey, you hear about it? The guy who escaped while being brought here under guard.{13}{n}{16}Guard{14}{n}No, I don't know him. Friend of yours?{13}
 m02961	{16}Guard{14}{n}I only heard about it myself, but supposedly he was Captain Naresa, in charge of guarding the castle gate.{13}{n}He was plotting a rebellion, but the info leaked out somehow and they caught him before he could act.{13}
 m02962	{16}Guard{14}{n}Is that so. But where on earth could he be hiding?{13}{n}The Wil gate's still shut, so he's gotta be somewhere between here and Wil.{13}{n}{16}Guard{14}{n}Sure is hard to find him, though.{13}{n}But hey, it's only a matter of time. He'll get caught sooner or later.{13}
@@ -43,8 +43,8 @@ m02971	{10:0}{16}Captain Naresa{14}{n}{10:4}Quickly!{11:10} Get everyone out{n}b
 m02972	{16}Captain Naresa{14}{n}Quickly! Get everyone out before anyone comes.{13}
 m02973	{16}Captain Naresa{14}{n}Hurry, go help the masters. No one's better suited to lead than they are.{13}
 m02974	Wil - Kubera
-m02975	Wil Lifetower
-m02976	Nesa Frontier
+m02975	Wil Tower
+m02976	Nesa Border
 m02977	Wil - Bern
 m02978	{10:0}{16}Captain Naresa{14}{n}{10:3}Hm.{11:45} You are{11:20}{n}the ones{11:10} who were working{n}at Gale's place, are you not?{11:30}
 m02979	{10:0}{1C:0}{n}{10:3}Captain Naresa,{11:40} I hear{11:30} you tried{n}to raise a revolt, failed,{11:30}{n}and are on the run.{11:30}

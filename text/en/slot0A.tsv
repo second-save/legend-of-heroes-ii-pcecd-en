@@ -38,7 +38,7 @@ m02705	Forget about the plan. That's still far off for the likes of you.{13}
 m02706	What's wrong? You look to be deep in thought.{13}{n}{1C:0}{n}Is there no way into the Pros prison camp?{13}{n}{16}Old Man{14}{n}
 m02707	That camp is hard to get into.{13}{n}It has a double gate. Even if you open the first, you'll be caught while opening the second.{13}{n}Once, in a plan to save captured comrades, I sent ten young men there. Not one has come back since.{13}{n}Since then we've given up on going in the front way.{13}
 m02708	{16}Leisha{14}{n}Oh, Atlas. Good timing. There's something I need to say, so come along with me.{13}
-m02709	{16}Man{14}{n}Long ago we got a stubborn old geezer named Morgan to dig the resistance's secret passage for us.{13}{n}But ever since, he's sworn he won't dig another hole, no matter what.{13}{n}He used to live in Kubera, but he hated getting mixed up with us in the resistance. Now they say he lives near the entrance to Yuishis, just him and his apprentice.{13}{n}He really is one stubborn old man.{13}
+m02709	{16}Man{14}{n}Long ago we got a stubborn old geezer named Morgan to dig the Resistance's secret passage for us.{13}{n}But ever since, he's sworn he won't dig another hole, no matter what.{13}{n}He used to live in Kubera, but he hated getting mixed up with us in the Resistance. Now they say he lives near the entrance to Yuishis, just him and his apprentice.{13}{n}He really is one stubborn old man.{13}
 m02710	{16}Man{14}{n}Hey, I don't know your face. You come from the town of Wil?{13}{n}You came through the secret passage from this town to Wil, didn't you?{13}{n}Huh, you didn't? Then you must've come from Izu.{13}
 m02711	{16}Boza{14}{n}Seems they won't defy the Emperor anymore. What's wrong with them, honestly...{13}
 m02712	{16}Leisha{14}{n}The people you rescued have been captured again. I'm sorry...{13}{n}{1C:0}{n}What about the Master?{13}{n}{16}Leisha{14}{n}He was taken too...{13}{n}After that, they hunted the Resistance down all at once.{13}{n}When we were heading to Ishta to call the leader, they say Ishta had already been wiped out.{13}
@@ -131,16 +131,16 @@ m02798	{10:0}{16}Digens{14}{n}{10:3}Who{11:20} are you!?{11:60}{n}{10:2}Ah,{n}th
 m02799	{10:2}Very well.{11:60} Then{n}I shall{11:40} deal with you{n}first.{11:70}{n}Prepare yourselves!{11:30}
 m02800	Chapter 4: The Dark Ruler The End{12}
 m02801	Kubera - Wil
-m02802	Kubera-Castle
-m02803	Kubera - Pros
+m02802	Kubera Road
+m02803	Kubera-Pros
 m02804	Lake Sapia
 m02805	{16}Ralph{14}{n}I'm Ralph, an archaeologist.{13}{n}I heard there's an ancient tower on the far shore, so I'm trying to figure out a way across.{13}{n}If the current shifts a bit more, I could make it across...{13}
 m02806	{16}Pom{14}{n}
 m02807	I'm Pom, an adventurer. Professor Ralph's top pupil.{13}{n}Professor, I get almost all the way there, but no luck.{13}{n}{16}Ralph{14}{n}I see... Let's hang on a little longer. If it still won't work, we give up for now.{13}
 m02808	If only the current would change, I could reach the far shore.{13}
-m02809	Izu Lifetower
+m02809	Izu Tower
 m02810	Izu - Kubera
-m02811	Morgan's Home
+m02811	Morgan House
 m02812	{16}Morgan{14}{n}I ain't doin' nothin' no more.{13}{n}Whenever I dig a hole, nothin' good comes of it.{13}
 m02813	{16}Morgan{14}{n}Where in the world has that fool Sammy run off to?{13}{n}He went to Harvey's to fetch the booze and never came back.{13}{n}When that loose cannon gets back... he'll get what's coming to him.{13}
 m02814	{16}Sammy{14}{n}I reckon it's 'cause that old man dug the escape tunnel that the Resistance hunts started.{13}

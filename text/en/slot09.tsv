@@ -28,7 +28,7 @@ m02349	{1C:1}{n}Huh?
 m02350	 Where's that old geezer got to?{13}{n}I knew it. There's something fishy about him.{13}
 m02351	Ishta - Aful
 m02352	Aful Castle
-m02353	Ishta Village
+m02353	Ishta
 m02354	{16}Child{14}{n}When I grow up, I'm gonna beat up those Guards!{13}{n}I hate those stuck-up jerks so much!{13}
 m02355	{16}Child{14}{n}They say it's dangerous outside the village 'cause of the monsters.{13}{n}Boza and the others are keeping watch at the entrance.{13}
 m02356	{16}Man{14}{n}That rotten Guard... what did we ever do to him?{13}{n}Taking his frustration out on us for no reason at all.{13}
@@ -310,7 +310,7 @@ m02631	Warrior Cave
 m02632	Rock Cave
 m02633	{18}The rock won't budge at all.{14}{13}
 m02634	{1C:8} set the {16}Explosive{14} against the great rock.{13}
-m02635	Tower of Anes
+m02635	Anes Tower
 m02636	{16}Guard{14}{n}
 m02637	Who are you? By His Majesty the Emperor's order, this area is off-limits. Get lost, now.{13}
 m02638	{1C:1}{n}Aw come on, just let us in there for a bit, huh?{13}{n}{16}Guard{14}{n}Nngh! You... what are you trying to do?{13}

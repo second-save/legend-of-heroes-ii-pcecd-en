@@ -41,8 +41,12 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - The sheets are full size (`--div 1`), 16 frames each, and keep the dialogue pages: read the text on them.
 - The dialogue box holds four lines and the original fills all four too (`work/emu/jp_open/t_2.png`), so the
   continue arrow sitting on the bottom border of a full box is the game's own layout: `ok`.
-- The place panel holds 13 letters, so some places show a short name there (Grostos, Baznoon, Silica, Kubera,
-  Converter, Trial Cave...) while dialogue and the warp list keep the long one: `ok`.
+- The place panel holds 12 letters, so some places show a short name there (Grostos, Baznoon, Silica, Kubera,
+  Liesel, Converter, Technica, Trial Cave, Board Co., Morgan House, Izu Tower...) while dialogue and the warp
+  list keep the long one: `ok`. A panel name is an `issue` only if it touches or breaks the panel's border.
+- Ports are "Port X" everywhere (Port Yord, Port Rishell, Port Nasool).
+- A cell holds two letters and one colour. Where a coloured name ends on half a cell, the letter that follows
+  it (a "!" or an apostrophe) takes the name's colour: `ok`. A name with a letter in the wrong colour is an `issue`.
 - The build avoids a one-word last line where the line above can give up a word; one that remains because
   nothing fits, or because the text has a fixed line break, is `ok` with a note.
 

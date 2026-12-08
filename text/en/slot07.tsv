@@ -4,8 +4,8 @@ m01809	{10:0}Faeto Village{11:30}
 m01810	{10:0}Town of Corcus{11:30}
 m01811	{10:0}Wolf's Mouth{11:30}
 m01812	{10:0}Abyss Mouth{11:30}
-m01813	Rishell Port
-m01814	{16}Old Man{14}{n}This ship sails to Rudra Port. If you're boarding, do it quick.{13}
+m01813	Port Rishell
+m01814	{16}Old Man{14}{n}This ship sails to Port Rudra. If you're boarding, do it quick.{13}
 m01815	{16}Child{14}{n}My mom and dad both run shops.{13}{n}But they're right next door, so I don't get lonely.{13}
 m01816	{16}Old Man{14}{n}The town of Seris was attacked, so we fled here, to this town where our daughter lives.{13}{n}Most of the folk who fled are struggling, but we were lucky to have a place to take us in. We're truly grateful.{13}
 m01817	{16}Old Man{14}{n}The town of Seris was attacked, so we fled here, to this town where our daughter lives.{13}
@@ -35,7 +35,7 @@ m01840	{16}Old Man{14}{n}Your ticket, please.
 m01841	You don't seem to have a ticket.{13}
 m01842	We leave soon. Better hurry.{13}
 m01843	{13}{n}Have a safe trip.{13}
-m01844	Nasool Port
+m01844	Port Nasool
 m01845	{16}Man{14}{n}I've gotta head all the way to Soldis now. Wonder if I'll make it back safe.{13}
 m01846	{16}Man{14}{n}When I went to Soldis I heard that King Selios and the others set out to go slay monsters.{13}{n}And they say he rode off on a dragon's back. Pretty cool, huh?{13}
 m01847	{16}Man{14}{n}When I went to Soldis I heard that King Selios and the others set out to go slay monsters.{13}{n}And they say he rode off on a dragon's back. Pretty cool, huh?{13}
@@ -85,7 +85,7 @@ m01890	{10:0}{1C:0}{n}{10:3}Flora got the better of you there.{11:15}{n}You lose
 m01891	{10:3}Come on,{11:20}{n}enough of this.{11:10}{n}Let's go and look for my father and the others.{11:30}
 m01892	{16}Drake{1A}{n}Urgh, damn it... M-my men... my own men, I tell you...{13}
 m01893	{16}Drake{1A}{n}Ow, that hurts... I'm an injured man, so don't go bumping into me.{13}
-m01894	Faeto Village
+m01894	Faeto
 m01895	{16}Headman{14}{n}I'm the elder of Faeto village. My granddaughter Annie's off in Nasool, so it gets a mite lonely here.{13}
 m01896	{16}Headman{14}{n}You folks look like travelers. You didn't happen to see Cindy over in Nasool, did you?{13}{n}She went to visit my granddaughter, but she's late coming back, so I'm worried.{13}
 m01897	{16}Headman{14}{n}Cindy, it'll be lonely again once you're gone, but mind you take care of yourself.{13}

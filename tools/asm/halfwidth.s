@@ -68,6 +68,7 @@ pair:   lda $2C0B           ; font mode 2 (code 06: numbers) draws the game's ow
         sbc #$03
         sta $71
 @redo:  lda $F9
+        ora #$80            ; bit 7 tells glyph this cell is drawn a second time
         sta $F8
         stx $F9
         clc
@@ -120,63 +121,80 @@ pair_end:
         jsr glyph
 
 .ORGA $7966                 ; free (FF) to the end of the bank
-glyph:  lda $F9
+; Colour: $6241 = the current one, $6245 sets A as current (the body of the game's colour codes). A cell drawn
+; a second time keeps the colour of its first drawing (the last letter of a yellow name used to turn white
+; with the letter after it); the next cell puts the text's colour back, unless a colour code came first.
+swapped: .db 0             ; the hook's own variables (the program runs from RAM)
+last:   .db 0               ; colour of the last cell drawn for the first time
+back:   .db 0               ; colour to put back after a cell drawn a second time
+glyph:  lsr.w swapped       ; the flag into carry, and cleared
+        bcc +
+        lda $6241
+        cmp.w last
+        bne +
+        lda.w back
+        jsr $6245
++       lda $F9
         bpl +
         jmp CUSTOM
-+       sec
-        sbc #$20
-        stz.w @l+2          ; .w: these operands live in this (RAM) code, not in zero page
-        asl a               ; x16 into 16 bits (index <= 95: the first shift cannot carry)
-        asl a
-        rol.w @l+2
-        asl a
-        rol.w @l+2
-        asl a
-        rol.w @l+2
-        clc
-        adc #<font
-        sta.w @l+1
-        lda.w @l+2
-        adc #>font
++       ldx $6241
+        lda $F8
+        bpl @plain
+        lda $F9             ; a space on the left has no colour to keep (" A" of "to Atlas")
+        cmp #$20
+        bne @again
+@plain: stx.w last          ; (and falls through the test below, which then finds nothing to do)
+@again: cpx.w last
+        beq @go
+        stx.w back
+        lda.w last
+        jsr $6245
+        inc.w swapped
+@go:    lda $F9
+        jsr @addr
+        stx.w @l+1          ; .w: these operands live in this (RAM) code, not in zero page
         sta.w @l+2
         lda $F8
-        sec
-        sbc #$20
-        stz.w @r+2
-        asl a
-        asl a
-        rol.w @r+2
-        asl a
-        rol.w @r+2
-        asl a
-        rol.w @r+2
-        clc
-        adc #<font
-        sta.w @r+1
-        lda.w @r+2
-        adc #>font
+        jsr @addr
+        stx.w @r+1
         sta.w @r+2
         ldy #11
 @row:   tya
         asl a
         tax
 @r:     lda $FFFF,y         ; right glyph row: 6 pixels in bits 7..2
-        stz BUF+1,x
-        asl a               ; pixels 6-11 of the cell: two into the first byte, four into the second
-        rol BUF+1,x         ; (collect the two high bits)
-        asl a
-        rol BUF+1,x
-        pha
-        lda BUF+1,x
+        sta BUF+1,x         ; pixels 6-11 of the cell: four into the second byte,
+        asl BUF+1,x
+        asl BUF+1,x
+        asl a               ; two into the first: bits 7,6 round into bits 1,0
+        rol a
+        rol a
+        and #$03
         sta.w @t+1
-        pla
-        sta BUF+1,x
 @l:     lda $FFFF,y         ; left glyph row
 @t:     ora #$00
         sta BUF,x
         dey
         bpl @row
         clc
+        rts
+@addr:  and #$7F            ; letter in A (bit 7 = pair's mark) -> address of its 16 font bytes, low in X, high in A
+        pha
+        lsr a
+        lsr a
+        lsr a
+        lsr a
+        sta.w @h+1
+        pla
+        asl a
+        asl a
+        asl a
+        asl a
+        clc
+        adc #<(font-$200)   ; the font starts at the space, $20
+        tax
+@h:     lda #$00
+        adc #>(font-$200)
         rts
 font:
         .DSB 96*16, 0       ; filled by tools/patch_engine.py

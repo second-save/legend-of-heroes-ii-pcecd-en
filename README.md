@@ -30,7 +30,7 @@ warping around with the game's debug menu, not played from start to finish.
 - Name colours inside dialogue are missing in most lines.
 - Spell lines in battle read stiffly ("Atlas: Slime A targeted, cast Flam."): the game fixes the word order.
 - The save list marks chapters as `Pr`, `C1` to `C5`.
-- The place panel holds 13 letters, so a few places show a short name there ("Grostos" for Grostos Castle).
+- The place panel holds 12 letters, so some places show a short name there ("Grostos" for Grostos Castle).
 - Monster names longer than 12 letters may overflow a battle line (not seen on screen).
 - Some staff-roll name readings are unconfirmed (`docs/decisions.md`).
 
