@@ -449,3 +449,57 @@ m01474	{16}Soldier{14}{n}Mind you don't fall into the river.{13}
 m01475	{16}Soldier{14}{n}You look as though you want to know why we don't leave the bridge out.{13}{n}I will tell you.{13}{n}The current here is so fast that a bridge left out would wear away all the sooner.{13}
 m01476	Seris Castle
 m01477	{16}Soldier{14}{n}I don't know what brings you here, but everyone is busy preparing for the festival,{13}{n}so try not to get in the way.{13}
+m01478	{16}Soldier{14}{n}You are... Atlas, are you not?{13}{n}Please, come in, come in. Lord Elion is expecting you.{13}
+m01479	{16}Soldier{14}{n}The Dragon Festival is when we thank the goddess Freya for this year's harvest{13}{n}and pray for a good one next year.{13}
+m01480	{16}Soldier{14}{n}Welcome, Atlas. Let me tell you{13}{n}about the Dragon Festival, the pride of Ranula.{13}{n}It is when we thank the goddess Freya for this year's harvest and pray for a good one next year.{13}
+m01481	{16}Soldier{14}{n}On the day of the Dragon Festival there is no end of good food.{13}{n}Best of all is the whole roast chicken.{13}
+m01482	{16}Soldier{14}{n}Today and tomorrow there is no end of good food,{13}{n}and you may eat all the roast chicken you like.{13}
+m01483	{16}Soldier{14}{n}This is where the entry and exit records are kept.{13}{n}Every record from Yord and Sedal is gathered here.{13}{n}So even if someone comes straight into the country by Warp, a look at the records will tell us at once.{13}
+m01484	{16}Soldier{14}{n}This is the exit office, but for now the festival comes first,{13}{n}and the clerks are busy with the preparations.{12}{n}So no formalities until the festival is over.{13}
+m01485	{16}Soldier{14}{n}This is the exit office.{13}{n}But we are not doing formalities until the festival is over.{13}
+m01486	{16}Soldier{14}{n}This ship belongs to our Kingdom of Ranula.{13}{n}It takes convicts to Jagri, carries cargo,{13}{n}and serves all sorts of purposes.{13}
+m01487	{16}Soldier{14}{n}I am keeping watch so that nobody comes to spoil the festival.{13}{n}The whole country takes part in it, after all.{13}
+m01488	{16}Soldier{14}{n}I am keeping watch so that nobody comes to spoil the festival.{13}{n}The whole country takes part in it, you see.{13}
+m01489	{16}Priestess Barbara{14}{n}I am the priestess of the Dragon Festival. On the day of the festival I go inside the Dragon's Egg.{13}{n}The Egg is smooth all over, with no way in, yet I alone can enter it.{13}
+m01490	{16}Priestess Barbara{14}{n}I am the priestess of the Dragon Festival.{13}{n}Tomorrow I go inside the Dragon's Egg. No one but I can enter it.{13}
+m01491	{16}Maid{14}{n}We serve a great deal of food on the day of the Dragon Festival, so I am seeing to the supplies.{13}
+m01492	{16}Maid{14}{n}Tonight is the eve of the festival, so we have a great deal of cooking to do.{13}
+m01493	{16}Maid{14}{n}The festival preparations are wearing us out.{13}{n}We are so busy that even the Queen is lending a hand.{13}
+m01494	{16}Maid{14}{n}We are so busy that even the Queen is lending a hand.{13}
+m01495	{16}Queen Sonia{14}{n}I may be the Queen, but it is not in my nature to sit still.{13}{n}Everyone is busy with the festival, so I help with whatever I can.{13}
+m01496	{16}Queen Sonia{14}{n}You are Atlas, are you not? You are most welcome here.{13}{n}This is our son, Prince Charles.{13}{n}Eight years old already, and nothing but mischief. He is quite a handful.{13}
+m01497	{16}Prince Charles{14}{n}Everyone is getting ready for the festival and nobody will play with me.{12}{n}It's so boring.{13}
+m01498	{16}Prince Charles{14}{n}I wish I could go inside the Dragon's Egg with Barbara. I wonder what it is like in there.{13}
+m01499	{10:0}{16}Sonia{14}{n}{10:4}Elion!{11:40}
+m01500	{10:0}{16}Elion{14}{n}{10:4}Sonia,{11:30}{n}you did well to notice.{11:20}
+m01501	{10:0}{16}Sonia{14}{n}{10:4}Never mind that.{11:30} What{11:5}{n}on earth is this...{11:5}
+m01502	{10:0}{16}Elion{14}{n}{10:3}I do not know...{11:20}{n}In any case,{11:20} I am going to look at the Dragon's Egg.{11:50}
+m01503	{10:3}When Powell and the others come down,{11:10} make for Yord at once.{11:7}
+m01504	{10:0}{16}Sonia{14}{n}{10:3}I understand...{11:20}{n}Please do not take any risks.{11:43}
+m01505	{10:0}{16}Elion{14}{n}{10:4}Barbara,{11:30}{n}it is dangerous.{11:30} You too must go to Yord.{11:40}
+m01506	{10:0}{16}Priestess Barbara{14}{n}{10:2}Lord Elion,{11:5} you think too little of this old woman.{11:30}
+m01507	{10:2}Should the priestess of the Dragon Festival{11:40}{n}run away at such a time,{11:10} it would shame her line to the last generation.{11:70}
+m01508	{10:3}Lord Elion,{11:25}{n}{11:30}forgive me.{11:20}
+m01509	{10:0}{16}Elion{14}{n}{10:4}Barbara!{11:20}
+m01510	{10:0}{18}Barbara used a Warp Wing.{14}{11:15}
+m01511	{10:0}{16}Elion{14}{n}{10:3}Prince Atlas,{11:40}{n}what will you do?{11:30}
+m01512	{1C:0}{n}{10:3}Let me come with you.{11:40}
+m01513	{10:0}{16}Elion{14}{n}{10:3}I thought you would say that...{11:30}
+m01514	{10:3}It will be dangerous. Be on your guard.{11:30}
+m01515	{16}King Elion{14}{n}The day before the festival, we hold the eve-of-festival feast. Please be back by then.{13}
+m01516	{16}Powell{14}{n}My name is Powell. I am the younger brother of Pawel, who once served at the castle.{13}{n}My brother's stomach gave out, so I serve in his place.{13}
+m01517	{16}Powell{14}{n}Ah, Prince Atlas. We were just saying that you would be arriving about now.{13}
+m01518	{16}Soldier{14}{n}The room to the left is the King's private chamber. Keep out of it.{13}
+m01519	{16}Soldier{14}{n}We have been expecting you, Atlas.{13}{n}The King is waiting for you inside.{13}
+m01520	{16}Soldier{14}{n}The King is in here.{13}{n}He is in the middle of planning the festival, so do not take up too much of his time.{13}
+m01521	{16}Soldier{14}{n}You are Atlas, are you not?{13}{n}You are most welcome here.{13}
+m01522	{16}Soldier{14}{n}Busy as he is, he still listens properly to what his people have to say.{13}{n}A good king, don't you think?{13}
+m01523	{16}Soldier{14}{n}You are... Atlas, are you not?{13}{n}Well, well. Welcome to Seris Castle.{13}{n}The King is at the far end.{13}
+m01524	{16}King Elion{14}{n}Hm!? Is there something you want?{13}
+m01525	{1C:0}{n}How do you do? I am Atlas, prince of Farlayne.{13}{n}I have brought you a letter from my father.{13}
+m01526	{16}Letter for Lankea{18} handed over.{1A}
+m01527	{13}{n}{16}King Elion{14}{n}From Farlayne... and the prince himself has come all this way...{13}{n}What is the occasion?{13}{n}{1C:0}{n}I am visiting each country and delivering the letters as I go.{13}{n}After this I mean to go on to Soldis and Moreston.{13}{n}{16}King Elion{14}{n}I see. A fine idea of King Selios's. A tour of the world, then?{13}
+m01528	Now, Prince Atlas, do you know of the Dragon Festival?{13}{n}Since you have come all this way, you must stay and see it.{13}{n}{1C:0}{n}Gladly. I was hoping to see the Dragon Festival myself.{13}
+m01529	But please do not go to any trouble for me.{13}{n}I shall call again on the day of the festival. Until then, let me look around your country.{13}{n}{16}King Elion{14}{n}Very well. Until then we shall keep it quiet that you are a prince.{13}{n}Take your time and see all you wish.{13}
+m01530	{10:0}{16}King Elion{14}{n}{10:3}Prince Atlas,{11:40}{n}welcome to Seris Castle.{11:70}{n}Tomorrow, at last,{11:5} is the Dragon Festival.{11:65}
+m01531	{10:3}Tonight is the eve-of-festival feast,{11:50}{n}so both of you,{11:10} please make yourselves at home.{11:20}
