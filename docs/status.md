@@ -187,8 +187,8 @@ Updated 2026-12-08.
 
 ## Next, in order
 0. Check on screen: the runtime-joined lines listed above (spell guide m00754-m00763, Guard m03073, the
-   damage pair m02321/m02322), later towns by WARP, a battle won to the end (EP and Gold lines after the
-   wrap change), game over, the chapter title cards.
+   damage pair m02321/m02322), later towns by WARP, game over, the chapter title cards. (A battle won to
+   the end was seen after the wrap change: `work/emu/b3`, victory, EP and Gold lines.)
 1. Walk a town, a shop and a battle on the all-marker build: find boxes that are not the 28-column dialogue
    window (status panel names, shop lists, battle lines) and measure their widths. The chapter title (block 01
    of town modules) is one line across the top of the screen.
