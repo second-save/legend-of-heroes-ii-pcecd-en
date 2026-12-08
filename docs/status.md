@@ -61,8 +61,11 @@ Updated 2026-12-08.
   `text/en/slot08.tsv`. Not read in the emulator. Total so far: 2,315 of 8,697 messages (slots 03-08).
   m02321 + m02322 are joined at runtime, probably around a damage number: check in battle.
 
+- **Slot 09 (underground: Ishta, Aful, Izu) is fully translated**: 346 messages in `text/en/slot09.tsv`.
+  Not read in the emulator. Total so far: 2,661 of 8,697 messages (slots 03-09).
+
 ## Next, in order
-0. Next module, slot 09 (`awk -F'\t' '$3 ~ /^09:/' text/jp/messages.tsv > work/slot09.tsv`),
+0. Next module, slot 0A (`awk -F'\t' '$3 ~ /^0A:/' text/jp/messages.tsv > work/slot0A.tsv`),
    in batches of about 30 messages (read, translate, build, commit), glossary first.
    Then 05, 06... (messages first seen per slot are listed in docs/status history: 04=480, 05=541, 07=326,
    09=328, 16=898 name lists and battle text...).

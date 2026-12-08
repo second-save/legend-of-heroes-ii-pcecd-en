@@ -134,6 +134,12 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | 密造酒 / バクヤク / スライム男 | Moonshine / Explosive ("explosives") / slime man |
 | ギャノア / プルダーム / 皇帝陛下 | Ganoa / Puldarm (? bosses) / His Imperial Majesty |
 | Monsters, slot 08 (unchecked) | Rinko, Bijo |
+| Underground places (unchecked) | Ishta / Izu / Aful (villages of the Ishta region; banners "Ishta - Izu"), Aful Castle, Grostos Castle, Pros (the camp), Cubera / Wil (the other regions), Lake Sapia, Tower of Anes, Warrior's Cave, Rock Cave, Warriors' Graves |
+| Underground people (unchecked) | Boza, Leicia (Resistance; first seen disguised as an old man), Leader, Harvey (liquor maker, Aful), Elisa (housekeeper in Izu), Mayor (= Master Thief Gale in Izu) |
+| ファーゲスタ帝国 / 皇帝 / チジョウ | Fargesta Empire (?) / the Emperor / "Surface" (what the underground calls our world; Atlas says "the surface") |
+| ユイシス / マスター / 通行証 | Yuisis (? the barrier hub between regions, kept as a name) / the Masters / pass |
+| 戦士の笛 / キノコの王様 / ギルモアの星 | Warrior's Flute / King of Mushrooms / Star of Gilmore |
+| Monsters, slot 09 (unchecked) | Monster Fish, Guard, Zakon, Sound Weaver, High Doll, Dadarka, Actos |
 | Chapter card | "Chapter 1: The Abyss Opens" + "The End" (as m00017) |
 | イグナ | Igna (spell) |
 | ランケアの親書 | Letter for Lankea (handed to Elion) |

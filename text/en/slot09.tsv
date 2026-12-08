@@ -310,3 +310,37 @@ m02631	Warrior's Cave
 m02632	Rock Cave
 m02633	{18}The rock will not budge.{14}{13}
 m02634	{1C:8} set the {16}Explosive{14} against the great rock.{13}
+m02635	Tower of Anes
+m02636	{16}Guard{14}{n}
+m02637	Who are you? This place is closed by order of His Imperial Majesty.{13}{n}Be off with you.{13}
+m02638	{1C:1}{n}Whatever. Just let us in for a moment, will you?{13}{n}{16}Guard{14}{n}Hm? You there, what do you think you are doing?{13}
+m02639	This is what happens to those who defy me!{13}
+m02640	{1C:8} found {1D}.
+m02641	{1C:3}{n}Shut door.{13}{n}{1C:0}{n}What? What did you say?{13}{n}{1C:3}{n}Monsters come out.{13}{n}{1C:1}{n}Hey, Cindy. We're here for the King of Mushrooms.{13}{n}Forget the monsters.{13}{n}{1C:2}{n}Lando, it is unkind to speak to Cindy like that.{13}{n}{1C:1}{n}It's fine. Come on, let's go!{13}
+m02642	A Monster Fish appeared!{12}
+m02643	{n}{07}'s strange bubble burst.
+m02644	Monster Fish A
+m02645	Monster Fish B
+m02646	Monster Fish C
+m02647	A Guard appeared!{12}
+m02648	{07} dodged the attack and struck back!{n}
+m02649	Guard A
+m02650	Guard B
+m02651	A Zakon appeared!{12}
+m02652	Zakon A
+m02653	{1B} pounces!{n}
+m02654	Zakon B
+m02655	A Sound Weaver appeared!{12}
+m02656	Sound Weaver A
+m02657	Sound Weaver
+m02658	{1B} played an eerie melody.{n}
+m02659	Sound Weaver B
+m02660	A High Doll appeared!{12}
+m02661	High Doll A
+m02662	{07} threw itself at them with its last strength!{12}{n}
+m02663	High Doll B
+m02664	A Dadarka and an Actos appeared!{12}
+m02665	Acid sprayed from {1B}'s body!{12}{n}
+m02666	Dadarka
+m02667	Actos
+m02668	Seeing {07} in pain excited {1B}.{n}
