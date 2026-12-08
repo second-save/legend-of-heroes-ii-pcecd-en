@@ -1,0 +1,48 @@
+m03052	Town of Yuisis
+m03053	{16}Guard{14}{n}You are in the way. Move!{13}
+m03054	{16}Shady Dealer{1A}{n}What are you people after?
+m03055	{0C}Oh? Looks like you can't carry any more.{13}
+m03056	{n}What do you want to buy?
+m03057	{n}{1D}, eh? Don't let the Guards catch you with it.{13}
+m03058	{n}What will you sell me?
+m03059	{0C}I'll take {1D} for {1E} Gold. Will that do?
+m03060	{n}Can't be helped, then.{12}
+m03061	{0C}{n}I'm here a lot, so come again if you want anything.{13}
+m03062	{16}Man{14}{n}Heh heh heh. You people, care to take a look?{13}{n}The fellow next to me has some good things.{13}
+m03063	{16}Man{14}{n}Long ago this was the liveliest town in all Fargesta.{13}{n}People came in crowds from every region.{13}{n}But since travel between regions was forbidden, it has gone quiet like this.{13}
+m03064	{16}Man{14}{n}What a miserable world it has become.{13}{n}Make any noise here and the Guards are on you at once.{13}{n}Then they say you are too loud and throw you out, most likely. Ugh, I hate it.{13}
+m03065	{16}Woman{14}{n}I am meeting someone here, but they are taking forever.{13}{n}Stay here too long and the Guards make a fuss. I don't know what to do.{13}
+m03066	{16}Shady Dealer{14}{n}What are you people after?
+m03067	{0C}I bought in the {16}Smiting Sword{14} together with my brother, so they should have it in Izu too.{13}{n}If you like, buy from my brother in Izu as well.{13}
+m03068	{16}Guard{14}{n}As you know, going to another region is forbidden.{13}{n}You may leave only by the way you came in.{13}
+m03069	{16}Guard{14}{n}You want to go in?{13}
+m03070	If you want to go in, I will give you a pass, so go and lighten your load first.{13}
+m03071	Then take this with you.{13}
+m03072	{1D}{18} received.{14}
+m03073	{16}Guard{14}{n}This is the way out{n}to
+m03074	 Aful
+m03075	 Izu
+m03076	 Cubera
+m03077	 Wil
+m03078	.{13}
+m03079	Without a pass, I cannot let you out.{13}
+m03080	If you are going out, show your pass.{13}{n}Hand over the pass?
+m03081	Try anything odd and I will have you seized on the spot.{13}
+m03082	{1D}{18} handed over.{14}
+m03083	{16}Guard{14}{n}This is as far as you may go.{13}{n}Beyond here, no one may enter but a chosen few.{13}
+m03084	{16}Guard{14}{n}Beyond here lies the main gate of the castle.{12}{n}It is closed to the likes of you.{13}
+m03085	{16}Guard{14}{n}
+m03086	{16}Guard{14}{n}Beyond here lies the main gate of the castle.{12}{n}It is closed to the likes of you.{13}
+m03087	{1C:2}{n}We are here on an errand for the mayor of Izu, and would like to see Captain Naresa.{13}{n}{16}Guard{14}{n}The mayor of Izu? Ah, that gentleman.{13}{n}In that case, the captain has told me of it.{13}
+m03088	The captain should be somewhere near the main gate.{12}{n}You may go in.{13}
+m03089	You are the ones who work at Gale's place.{13}{n}It is the camp for you too.{12}{n}Come!{13}{n}{1C:1}{n}Hmph. As if the likes of you could catch us.{13}
+m03090	Catch us if you can, go on!{13}{n}{1C:2}{n}Lando, please wait.{13}{n}Let us go quietly and do as these people say.{13}{n}{1C:1}{n}What for!? I could flatten this lot with one hand!{13}{n}{1C:2}{n}Atlas, what do you think?{13}{n}{1C:0}{n}Hmm...{12}{n}Oh!? ...{13}{n}I see! All right, let's do that.{13}
+m03091	{1C:1}{n}What do you mean, "I see"?{12}{n}{1C:3}{n}Get in castle.{13}{n}{1C:1}{n}...!? I see!{13}{n}Hey, Cindy.{12}{n}You're actually pretty smart, aren't you?{13}{n}{16}Guard{14}{n}What are you dawdling for? Come along at once, unless you want to be hurt!{13}{n}{1C:1}{n}Yes, yes, we're coming.{13}
+m03092	Who are you? If you have no business here, be off.{13}{n}I have been stuck with a turn on the gate, and I am in a foul temper. Clear off, or I will send you to the camp.{13}
+m03093	Who are you? If you have no business here, be off.{13}{n}My watch is nearly over, and I want no trouble.{12}{n}If you understand, get going!{13}
+m03094	Aful - Castle
+m03095	Izu - Castle
+m03096	{16}Man{14}{n}Oh dear, I am lost again.{13}{n}You don't happen to know the way to Izu, do you?{13}
+m03097	{16}Man{14}{n}I found work in Izu at last, and now I can't get to the town. I don't know what to do.{13}
+m03098	{16}Man{14}{n}With roads like a maze, it is hard work getting anywhere you want to go.{13}
+m03099	{16}Woman{14}{n}What a hopeless lot they are! I have half a mind to go home.{13}
