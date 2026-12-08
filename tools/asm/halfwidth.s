@@ -197,10 +197,55 @@ glyph_end:
         jmp dict
         nop
 
+; ---- long messages ------------------------------------------------------------------------------------------
+; The print buffer is 256 bytes ($30E5-$31E4; $31E5 is a variable) and a Japanese message never passes 253.
+; English ones do. A dialogue message (caller $654C: copy, then print with $4F0F) is now copied and printed in
+; parts: past 155 bytes the copy stops before the next line break, the caller prints the buffer and calls
+; `resume`. Any other caller's text is cut at the buffer's end (the game printed a "too long!" warning there).
+.DEFINE PRINT    $4F0F
+
+.ORGA $655F                 ; was: JSR $481E / BIT $7DCA (far call of the copy)
+        .dw dlg1
+
+.ORGA $6561                 ; was: SMB3 $84 / JMP $4F0F
+        jmp dlg2
+        nop
+        nop
+
+.ORGA $7F20                 ; in "put a byte in the buffer", when the caller asked for the length check
+        lda $7E             ; was: at $31E5, print the warning
+        cmp #$E4
+        lda $7F
+        sbc #$31
+        bcc +
+        lda #$E4            ; stay on the last byte, so the 00 that ends the text lands inside the buffer
+        sta $7E
++       pla
+        rts
+put_end:
+
 .ORGA $7F3E                 ; free (FF) to the end of the bank
 dict:   cmp #$20
         bcs +
-        jmp $7DE9
+        cmp #$0D            ; a line break...
+        bne @ctl
+        ldx dlgf.w          ; ...of a dialogue message...
+        beq @ctl
+        ldx $7EFA           ; ...not inside a joined piece...
+        bne @ctl
+        ldx $7F             ; ...with the buffer 155 bytes full ($3180):
+        cpx #$31
+        bcc @ctl
+        ldx $7E
+        cpx #$80
+        bcc @ctl
+        cla                 ; end the buffer here and go back to the caller, as the end of a message does
+        sta ($7E)           ; ($7E3A) but keeping the saved $AF for `resume`
+        inc more.w
+        pla
+        sta keepaf.w
+        rts
+@ctl:   jmp $7DE9
 +       cmp #$F9
         bcs @word
         cmp #$80
@@ -231,6 +276,35 @@ dict:   cmp #$20
         inc.w @k+1
         bra @next
 @done:  jmp $7DDA
+
+dlg1:   ldx #$01
+        stx dlgf.w
+        jmp $7DCA
+dlg2:   sty keepy.w         ; the printer's Y parameter
+@again: stz dlgf.w          ; (another text copied while the printer waits must not stop early)
+        smb3 $84
+        ldy keepy.w
+        lda more.w
+        bne +
+        jmp PRINT
++       jsr PRINT
+        lda #$E5
+        sta $7E
+        lda #$30
+        sta $7F
+        lda #$01
+        sta dlgf.w
+        jsr resume
+        bra @again
+resume: lda keepaf.w        ; back into the copy loop, with the stack as $7DCA leaves it
+        pha
+        stz more.w
+        lda #$0D            ; the line break the copy stopped on
+        jmp $7DE9
+more:   .db 0               ; the program runs from RAM: these bytes are the hook's own variables
+dlgf:   .db 0
+keepaf: .db 0
+keepy:  .db 0
 dict_end:
 
 .BANK 3 SLOT 0              ; bank $6B

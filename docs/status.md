@@ -125,6 +125,18 @@ Updated 2026-12-08.
   pictures with voiced narration and no text on screen (`work/emu/v2`), so it stays untranslated unless
   subtitles are added (not planned). Not looked at: game over, chapter-end cards.
 
+- **Long messages** (2026-12-08): the game's print buffer is 256 bytes (`$30E5`-`$31E4`) and 116 English
+  messages are longer once the dictionary words are expanded (up to 423). The game answered with its own
+  "too long!" warning in Japanese in the middle of the box (seen at the Elasta gate, m00097). Fixed in
+  `tools/asm/halfwidth.s` ("long messages"): a dialogue message is copied and printed in parts, split at a
+  line break; text from any other caller is cut at the buffer's end. Seen working on m00097 from a cold boot
+  (`work/emu/y3`). Not seen: a long message printed by another caller (it would show cut short).
+- The build used to recompress nine slots that are not this game's modules (30 31 33 49 58 59 5D 60 64)
+  because a few message ids matched there. `modules.GAME_SLOTS` now limits it and `build.py` fails if any
+  slot outside the main program, the modules, the demos and slot 14 changes.
+- `tools/warp.sh N OUTDIR` warps to entry N of the debug list and walks around (states carry old code: make
+  a new menu state after an engine change, `work/emu/y3/ctl.mss` = Atlas in control, cold boot, frame 9150).
+
 ## Next, in order
 0. Check on screen: a shop, an item use in battle, a level-up, the load screen, a chapter-end card (i73676F
    writes the chapter digit at a fixed offset), the runtime-joined lines listed above, later towns by WARP.

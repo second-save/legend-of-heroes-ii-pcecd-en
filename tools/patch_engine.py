@@ -23,6 +23,8 @@ PATCHES = [
     (0x6C, 0x60D2, 0x60D5, bytes.fromhex("20ea60")),
     (0x6C, 0x7966, "glyph_end", None),
     (0x6E, 0x7DDD, 0x7DE1, bytes.fromhex("c9209008")),
+    (0x6E, 0x655F, 0x6566, bytes.fromhex("ca7db7844c0f4f")),
+    (0x6E, 0x7F20, "put_end", bytes.fromhex("a57ec9e5a57fe931900ada5a2036502c")),
     (0x6E, 0x7F3E, "dict_end", None),
     (0x6B, 0x70C6, "getbyte_end", None),
     (0x6B, 0x7100, "words_end", None),
