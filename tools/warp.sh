@@ -12,6 +12,7 @@ K="$K;$((f+20))-$((f+25)):i"; w=$((f+700))
 if [ -n "$WALK" ]; then  # WALK="down:120 left:80 i i ii": hold a direction n frames, or press a button and wait
   for t in $(echo $WALK); do
     case $t in
+      wait:*) w=$((w+${t#*:}));;   # wait:300 = press nothing for 300 frames (slow text)
       *:*) K="$K;$w-$((w+${t#*:})):${t%%:*}"; w=$((w+${t#*:}+10));;
       *) K="$K;$w-$((w+4)):$t"; w=$((w+110));;
     esac

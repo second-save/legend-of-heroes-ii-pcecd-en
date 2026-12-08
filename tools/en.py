@@ -5,7 +5,7 @@ character of tools/font.py (one byte each; the printer draws two per 12 px cell 
 
     pieces(s) -> [(is_code, bytes)]   control codes and runs of letters
     encode(s, sub=None) -> bytes (no 00); sub rewrites each run of letters (tools/dictionary.py)
-    wrap(s, width=COLS) -> s with {n} inserted at word boundaries (existing {n} kept; tags have no width)"""
+    wrap(s, width=COLS) -> s with {n} inserted at word boundaries (existing {n} kept; tags have no width, except INSERT)"""
 import re
 import sys
 from pathlib import Path
@@ -16,6 +16,9 @@ import textcodec
 
 COLS = 28   # 14 cells of 12 px in the dialogue window (measured: docs/re/README.md "English printer")
 TAG = re.compile(r"\{[^}]*\}")
+# Letters a code can print at runtime, for wrapping: a fighter's name, a party member's name (list D), an item
+# (list A, 16 letters), a number. Seen without it: "Explosive, then. Thank you v / ery much."
+INSERT = {"1B": 12, "1C": 5, "1D": 16, "1E": 5}
 
 
 def pieces(s):
@@ -58,7 +61,7 @@ def wrap(s, width=COLS):
     for para in s.split("{n}"):
         cur, n = "", 0
         for word in re.findall(r"(?:\{[^}]*\}|[^ {])+| +", para):
-            w = len(TAG.sub("", word))
+            w = len(TAG.sub("", word)) + sum(INSERT.get(t[:2], 0) for t in re.findall(r"\{(1[B-E])", word))
             if word.isspace():
                 # spaces that open a paragraph are deliberate (" Book" after a spell name); those left over
                 # from a wrap are not
