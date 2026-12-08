@@ -376,3 +376,39 @@ m00382	{16}Soldier{14}{n}Your Highness, have you ridden that dragon yet?{13}
 m00383	{16}Soldier{14}{n}In Soldis, the rumor is spreading{13}{n}that the priestess Barbara set the Dragon's Egg right.{13}
 m00384	{16}Soldier{14}{n}Master Rowel looks lonely.{13}{n}Your Highness, do study hard while you are away.{13}
 m00385	{16}Soldier{14}{n}For the moment, few monsters are seen near Ludia.{13}{n}Have no fear for the castle.{13}
+m00386	{16}Soldier{14}{n}Your Highness, where did King Selios and his companions come by such wounds?{13}
+m00387	{16}Soldier{14}{n}Your Highness.{13}{n}Why did King Selios and his companions set out again, wounded as they were?{13}
+m00388	{16}Soldier{14}{n}Your Highness, please begin by seeing how our own country fares.{13}{n}Outside the town of Ludia, no one should guess who you are.{13}
+m00389	{16}Soldier{14}{n}Until King Selios returns, we are not to fight the monsters unless they attack first.{13}{n}Those are our orders.{13}
+m00390	{16}Soldier{14}{n}In some places the Dragon's Egg is back to normal, and in others the monsters have multiplied.{13}{n}I can make no sense of it at all.{13}
+m00391	{16}Soldier{14}{n}Your Highness, what on earth was behind all that trouble?{13}{n}The rumor going around is that the goddess Freya was angered...{13}
+m00392	{16}Soldier{14}{n}Your Highness, free as you are, please do not push yourself too hard.{13}
+m00393	{16}Soldier{14}{n}Please do not push yourself too hard before you have joined King Selios.{13}
+m00394	{16}Soldier{14}{n}Your Highness, please do not push yourself too hard.{13}
+m00395	{16}Elion{14}{n}. . . . . . . . . .{13}
+m00396	{16}Elion{14}{n}You will... never... rule...{13}
+m00397	{16}Gale III{14}{n}. . . . . . . . . .{13}
+m00398	{16}Gale III{14}{n}You scum... I won't forget this...{13}
+m00399	{16}Tutor Rowel{14}{n}Prince, the world is full of curious and wonderful things.{13}{n}See and hear all you can, and come back a more cultured man.{13}
+m00400	{16}Tutor Rowel{14}{n}Ah, of course. That letter no longer serves much purpose, it seems.{13}{n}I shall keep it for you.{13}
+m00401	{16}Letter for Harpa{18} handed over.{1A}
+m00402	{12}{n}
+m00403	{16}Letter for Mariska{18} handed over.{1A}
+m00404	{16}Tutor Rowel{14}{n}Your Highness, join King Selios as quickly as you can and lend him your aid.{13}
+m00405	{16}Tutor Rowel{14}{n}Your Highness, find King Selios as quickly as you can.{13}
+m00406	{16}Tutor Rowel{14}{n}Your Highness, please do not push yourself, and come home safe and sound.{13}
+m00407	{16}Tutor Rowel{14}{n}King Selios and his companions have set out once more.{13}{n}Lord Gale arrived, they spoke of something, and at once all three armed themselves for battle and left.{13}{n}Their wounds have not fully healed. I am sick with worry.{13}
+m00408	{10:0}{16}Tutor Rowel{14}{n}{10:3}King Selios,{11:50} I have brought{11:20} the prince.
+m00409	{10:0}{16}Selios{14}{n}{10:3}Good.{11:10} Thank you.{n}{11:60}Atlas,{11:20} come here.
+m00410	{10:0}{16}Selios{14}{n}{10:3}Atlas,{11:20}{n}you too{11:5} will soon be sixteen.{11:30}
+m00411	{10:3}In our kingdom,{11:20} at sixteen{11:30} one gains the right{11:30} to succeed to the throne.
+m00412	{10:3}To become king,{11:20}{n}you must master the arts of war{11:25} and gain knowledge of many things.
+m00413	{10:3}It would do you good{11:15} to see other countries,{11:10} and not only this Kingdom of Farlayne.
+m00414	{10:3}The great earthquake{11:25} that struck all of Iselhasa{11:10} the other day{11:25} must have done damage{11:20} in every country.
+m00415	{10:3}So{11:30} I have decided to send letters of sympathy{11:40} to the leaders of each country,{11:30} who are also{11:20} old friends of mine.
+m00416	{10:3}You shall carry them,{11:20} pay your respects to the leaders,{11:30} and for your own education{11:20} see how other countries live.
+m00417	{10:3}But{11:20} if you go{11:20} as the prince of our kingdom,{11:20} you will never see those countries as they truly are.
+m00418	{10:3}Therefore{11:25} you will not reveal{11:25} that you are a prince.{11:25} You will travel{11:20} in secret.
+m00419	{10:3}There are{11:20} four letters in all.
+m00420	{10:3}The Duchy of Wonleek,{11:40}{n}the Kingdom of Ranula,{11:45}{n}the Kingdom of Soldis,{11:45}{n}the Republic of Moreston.{11:40}
+m00421	{10:3}Deliver{11:30} my letters{11:20} to the leaders{11:30}{n}of those{11:20} four countries.
