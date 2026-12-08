@@ -67,8 +67,12 @@ Updated 2026-12-08.
 - **Slot 0A (underground: Cubera, Pros camp, Morgan's house) is fully translated**: 261 messages in
   `text/en/slot0A.tsv`. Not read in the emulator. Total so far: 2,922 of 8,697 messages (slots 03-0A).
 
+- **Slot 0B (underground: Wil, Bern camp) is fully translated**: 122 messages in `text/en/slot0B.tsv`.
+  Not read in the emulator. Total so far: 3,044 of 8,697 messages (slots 03-0B).
+  m03003 + spell name + m03004 are joined at runtime: check in battle.
+
 ## Next, in order
-0. Next module, slot 0B (`awk -F'\t' '$3 ~ /^0B:/' text/jp/messages.tsv > work/slot0B.tsv`),
+0. Next module, slot 0C (`awk -F'\t' '$3 ~ /^0C:/' text/jp/messages.tsv > work/slot0C.tsv`),
    in batches of about 30 messages (read, translate, build, commit), glossary first.
    Then 05, 06... (messages first seen per slot are listed in docs/status history: 04=480, 05=541, 07=326,
    09=328, 16=898 name lists and battle text...).

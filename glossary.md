@@ -143,6 +143,8 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | Slot 0A names (unchecked) | Cubera Village, Bern (second camp), Pros Camp, Morgan (tunnel digger) / Sammy (his apprentice, calls him "old man"), Ralph (= Gale II) / Pom (his apprentice, says "Professor"), Flood (フラッド, apprentice of the Master of Freya, makes the monsters), Digens, Kazazoom (bosses) |
 | マスター titles | Master of Joshua / Histora / Freya / Biora / Technica; before they are named: "Nearer Old Man", "Farther Old Man", "Man in Blue Cloak". The Masters say plain "Freya" (a system, not a goddess to them); 人工衛星 = artificial satellite; シェルター = Shelter (their word for a Dragon's Egg) |
 | Monsters, slot 0A (unchecked) | De Octo, Branna, Red Rat, Morngar, Land Jellyfish, Long Arge, Danki, Gorikyu, Zoriard, Drast, Newt, Newt Honey, Dark Gas, Poison Guard, Drast Ghost; items Bis Mushroom, Healing Mushroom |
+| Slot 0B names (unchecked) | Town of Wil, Bern Camp, Nesa Borderland (ネサの辺土), Wil Tower of Life, Kelly (Resistance, Wil); 運のよさ = Luck |
+| Monsters, slot 0B (unchecked) | Gans, G-Head, Shellman (甲殻亜人), Drown, Ebyun, Hologna, Bramna Queen, Bodyguard, Puppet Warrior, Wabba, Hyuges, Grol |
 | Chapter card | "Chapter 1: The Abyss Opens" + "The End" (as m00017) |
 | イグナ | Igna (spell) |
 | ランケアの親書 | Letter for Lankea (handed to Elion) |
