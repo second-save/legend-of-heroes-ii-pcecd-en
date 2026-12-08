@@ -43,24 +43,39 @@ def text_table(d, n):
     return [(i, p) for i, p in enumerate(ptrs) if p]
 
 
+def resources(d, n):
+    """Module offsets of the header's resources 3.. (the table ends where the first resource's data begins)."""
+    b = slot_base(n)
+    offs, i, lowest = [], 3, SLOT
+    while i * 3 < lowest and i < 64:
+        o = d[b + i * 3] * 0x2000 + (d[b + i * 3 + 1] | d[b + i * 3 + 2] << 8)
+        if o > 9:
+            lowest = min(lowest, o)
+        offs.append(o)
+        i += 1
+    return offs
+
+
 def blocks(d, n):
-    """[(index, offset, end, messages)] for each distinct text block of slot n."""
+    """[(index, offset, end, messages)] for each distinct text block of slot n.
+
+    A block ends where the next block or the next resource starts. Bytes decoded after the last 00 are the
+    stream's padding bits, not a message, and are dropped."""
     tab = text_table(d, n)
     if not tab:
         return []
     b = slot_base(n)
-    starts = sorted(set(p for _, p in tab))
+    starts = sorted(set(p for _, p in tab) | set(resources(d, n)))
     out = []
     for i, p in tab:
         if any(o[1] == p for o in out):
             continue
         k = starts.index(p)
-        end = starts[k + 1] if k + 1 < len(starts) else None
-        if end is None:
-            raw, e = decode(d, b + p, n=0x4000)  # last block: no neighbour, trimmed by the caller if needed
+        if k + 1 < len(starts):
+            raw, e = decode(d, b + p, end=b + starts[k + 1])
         else:
-            raw, e = decode(d, b + p, end=b + end)
-        out.append((i, p, e - b, raw.split(b"\x00")))
+            raw, e = decode(d, b + p, n=0x4000)  # nothing after it: bounded by size only
+        out.append((i, p, e - b, raw.split(b"\x00")[:-1]))
     return out
 
 
