@@ -43,13 +43,12 @@ Updated 2026-12-08.
   emulator beyond the opening scene; battle and shop lines are wrapped at 28 letters without having
   measured those windows.
 
-- **Slot 04 (Wonleek) in progress**: `text/en/slot04.tsv` holds m00547-m00858 (312 of 480); resume at
-  line 313 of `work/slot04.tsv` (m00859, block 19 index 05F, Lando joining). 23,741 bytes of 29,788.
-  The spell-guide lines m00754-m00763 are joined at runtime (sentence + town name + ending): check the
-  wrapping in the emulator.
+- **Slot 04 (Wonleek) is fully translated**: 480 messages in `text/en/slot04.tsv`, 24,193 bytes of 29,788.
+  Not read in the emulator. The spell-guide lines m00754-m00763 are joined at runtime (sentence + town
+  name + ending): check the wrapping there.
 
 ## Next, in order
-0. Finish slot 04 (`awk -F'\t' '$3 ~ /^04:/' text/jp/messages.tsv > work/slot04.tsv` rebuilds the work file),
+0. Next module, slot 05 (`awk -F'\t' '$3 ~ /^05:/' text/jp/messages.tsv > work/slot05.tsv`),
    in batches of about 30 messages (read, translate, build, commit), glossary first.
    Then 05, 06... (messages first seen per slot are listed in docs/status history: 04=480, 05=541, 07=326,
    09=328, 16=898 name lists and battle text...).

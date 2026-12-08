@@ -368,3 +368,113 @@ m00913	{16}Soldier{14}{n}Beyond here is the way down to the dungeon.{13}{n}I wor
 m00914	{16}Soldier{14}{n}Beyond here is the way down to the dungeon.{13}{n}We have sheltered the convicts from Jagri down there, and the noise is unbearable.{13}
 m00915	{16}Soldier{14}{n}Beyond here is the way down to the dungeon.{13}{n}Now that the convicts sheltered from Jagri have gone,{13}{n}it is empty once again.{13}
 m00916	{16}Soldier{14}{n}The gentlemen in these three rooms are the candidates to succeed Lord Jeston.{13}
+m00917	{16}Soldier{14}{n}The candidates to succeed Lord Jeston?{13}{n}Those gentlemen have gone home.{13}{n}It seems Lord Jeston has a better idea.{13}
+m00918	{16}Soldier{14}{n}The candidates to succeed Lord Jeston?{13}{n}Those gentlemen have gone home.{13}
+m00919	{16}Maid{14}{n}There are red slimes simply everywhere these days, aren't there?{13}{n}They are so horrid I can hardly bear it.{13}
+m00920	{16}Maid{14}{n}Those horrid red slimes, or those frightful monsters...{13}{n}No, I can't stand either.{13}
+m00921	{16}Maid{14}{n}Just between us,{13}{n}it is a relief that the candidates to succeed Lord Jeston have gone.{13}{n}Those men ate so much that we were run off our feet.{13}
+m00922	{16}Maid{14}{n}Red slimes and monsters both gone. What a weight off my mind.{13}
+m00923	{16}Maid{14}{n}I am baking an apple pie for tea.{13}{n}I wish it would hurry up. Then I could have a taste...{13}
+m00924	Listen to me, chattering away without a care. What shall we do if the monsters attack?{13}
+m00925	{16}Maid{14}{n}The candidates to succeed Lord Jeston are gone, and good riddance.{13}{n}There was something odd about those men. They gave me the shivers.{13}
+m00926	{16}Jeston{14}{n}Welcome, Prince Atlas.{13}{n}{1C:0}{n}Lord Jeston, it is an honor to meet you for the first time.{13}{n}{16}Jeston{14}{n}No, Prince, not the first time.{13}{n}The second, I think... though that was long ago. No wonder you do not remember.{13}
+m00927	{1C:0}{n}Is that so? Please forgive me.{13}{n}Lord Jeston, I have brought you a letter from my father.{13}
+m00928	{16}Letter for Canon{18} handed over.{1A}
+m00929	{16}Jeston{14}{1A}{n}You have my thanks. But where are your attendants, Prince?{13}{n}{1C:0}{n}I have none.{13}{n}My father ordered me to go alone, without an escort.{13}{n}{16}Jeston{14}{n}What, alone!? I see. Then you have done well to come so far.{13}
+m00930	And how will you return?{13}{n}{1C:0}{n}I am not going back just yet.{13}{n}I have letters for three other countries, and I cannot go home until I have delivered them all myself.{13}{n}I am also to visit many towns, so that the Warp Wing can take me to them.{13}
+m00931	{16}Jeston{14}{n}What, around the whole world alone!? That is no small task.{13}{n}But you, Prince Atlas, will surely see it through.{13}{n}So next is the Kingdom of Ranula...{13}{n}Do you know that Ranula controls who may enter and leave?{13}
+m00932	{1C:0}{n}Yes, I have heard as much.{13}{n}Lord Jeston, I have a favor to ask.{13}{n}Could you have it recorded that I am not a prince, but an ordinary boy?{13}{n}{16}Jeston{14}{n}True, under their rules you must declare who you are.{13}
+m00933	So you would rather they did not know you are a prince.{13}{n}Very well. I shall send word to the soldiers at Ralfa.{13}{n}Atlas, of the town of Ludia. Will that do?{13}{n}I must say, that rascal Selios has raised a fine son...{13}{n}I have no children of my own, and the matter of my successor is a great trouble to me.{13}{n}I have no fewer than three candidates, and yet...{13}
+m00934	{16}Jeston{14}{n}I have no children of my own, and the matter of my successor is a great trouble to me.{13}{n}I have no fewer than three candidates, and yet...{13}
+m00935	{16}Jeston{14}{n}Why, if it isn't Prince Atlas.{13}{n}Whatever is the matter?{13}
+m00936	{1C:0}{n}I heard that my father was on his way here...{13}
+m00937	{16}Jeston{14}{n}Ah, King Selios did indeed come to speak with me about these monsters.{13}{n}He believes monsters may be appearing all across Iselhasa.{13}{n}And he said he would go round the Dragon's Eggs throughout Iselhasa in search of a clue.{13}
+m00938	He left only a short while ago to see Lord Elion in Ranula. Did you need him for something?{13}{n}{1C:0}{n}Yes. I mean to join my father and act alongside him.{13}
+m00939	Lord Jeston, I shall follow my father to Ranula, then.{13}{n}{16}Jeston{14}{n}I see. To Ranula, is it?{13}{n}Be very wary of the monsters, and do not overreach yourself.{13}
+m00940	{16}Jeston{14}{n}Be very wary of the monsters, and do not overreach yourself.{13}
+m00941	{16}Jeston{14}{n}Ah, Prince Atlas. I have heard about King Selios.{13}{n}Prince Atlas, from now on it is you who must act.{13}{n}One might well say the world now rests on your shoulders. Set about it with care.{13}
+m00942	{16}Jeston{14}{n}Prince Atlas, thanks to you the monsters are gone.{13}{n}You have my heartfelt thanks.{12}{n}By the way, Prince, when is your coronation?{13}
+m00943	{1C:0}{n}Once my father's condition has improved.{13}{n}{16}Jeston{14}{n}I see...{13}{n}When the time comes, I should like you to send me word in good time.{13}{n}{1C:0}{n}Of course. I will be sure to let you know.{13}
+m00944	{16}Jeston{14}{n}Good. I am counting on you.{13}{n}There is something I must discuss with you and King Selios, the three of us alone,{13}{n}and it must be said before you are crowned.{13}
+m00945	{1C:0}{n}There is no need to worry. I will send word.{13}{n}{16}Jeston{14}{n}I see... I am counting on you.{13}
+m00946	{16}Owen{14}{n}I am Owen, His Lordship's aide. Prince Atlas, we are honored by your visit.{13}
+m00947	{16}Owen{14}{n}Phew... Perhaps I ought to tell Lord Jeston of the plan for union after all...{13}{n}Oh, no, I was only talking to myself.{13}
+m00948	Please take care on your journey.{13}
+m00949	{16}Owen{14}{n}Phew... Perhaps I ought to tell Lord Jeston of the plan for union after all...{13}{n}Oh, no, I was only talking to myself.{13}{n}Please be very careful of the monsters.{13}
+m00950	{16}Owen{14}{n}Phew... I am glad I plucked up the courage to speak of the plan for union.{13}{n}Oh, no, I was only talking to myself. Please be very careful of the monsters.{13}
+m00951	{16}Owen{14}{n}Your Highness, King Selios too did great deeds long ago, when he was about your age.{13}{n}The age to come will surely be yours. We all expect great things of you.{13}
+m00952	{16}Owen{14}{n}The age to come is yours, Your Highness.{13}{n}I shall be cheering you on from the shadows.{13}
+m00953	{16}Soldier{14}{n}Lord Jeston never married, so he has no heir.{13}
+m00954	{16}Soldier{14}{n}This is only my hunch,{13}{n}but I think Lord Jeston means to unite us with the Kingdom of Farlayne.{13}{n}Ever since his sister, Lady Felicia, married into Farlayne, the two countries have been very close.{13}{n}And now that he has thrown out his would-be successors, union is only a matter of time.{13}
+m00955	{16}Soldier{14}{n}The successor is to be chosen from the candidates on the first floor,{13}{n}but the choice never seems to get made.{13}
+m00956	{16}Soldier{14}{n}In the end, those candidates were not up to it, so he threw them out.{13}{n}Quite right too, but he shows no sign of looking for another successor.{13}{n}What on earth does he intend to do?{13}
+m00957	{16}Soldier{14}{n}We have been expecting you. Prince Atlas, is it not? Lord Jeston is just ahead.{13}
+m00958	{16}Soldier{14}{n}Ah, if only our country had a fine successor like you...{13}
+m00959	{16}Soldier{14}{n}Your Highness, the gatekeeper has told me. Please, go in.{13}
+m00960	{16}Soldier{14}{n}Sigh...{13}{n}Just between us, those candidates are not fit to rule.{13}
+m00961	{16}Soldier{14}{n}Ah, Your Highness. I have seen one for the first time. A dragon, I mean.{13}{n}My, how fine it must feel to ride a thing like that through the sky.{13}
+m00962	{16}Soldier{14}{n}Oh! Prince Atlas.{13}{n}I am glad to see you looking so well.{13}
+m00963	{16}Soldier{14}{n}They are a strange lot. They said they were getting out of shape and asked for a rope.{13}{n}I wondered what they wanted it for, and this is all they do, all day long.{13}
+m00964	{16}Soldier{14}{n}These really are peculiar prisoners.{13}{n}I am told they have always settled their turf by tug-of-war.{13}{n}What wholesome prisoners they are.{13}
+m00965	Cave of Trials
+m00966	A Yolk Slime appeared!{12}
+m00967	Yolk Slime A
+m00968	{1B} fixed {07} with an icy stare!{12}{n}
+m00969	Yolk Slime B
+m00970	Yolk Slime C
+m00971	A Red Slime appeared!{12}{n}
+m00972	Red Slime
+m00973	{16}Red Slime{1A} split into{n}{17}Red Slime A{1A} and{n}{17}Red Slime B{1A}!{12}{n}
+m00974	Red Slime A
+m00975	{16}Red Slime A{1A} split into{n}{17}Red Slime A'{1A} and{n}{17}Red Slime A"{1A}!{12}
+m00976	Red Slime B
+m00977	{16}Red Slime B{1A} split into{n}{17}Red Slime B'{1A} and{n}{17}Red Slime B"{1A}!{12}
+m00978	Red Slime A'
+m00979	Red Slime A"
+m00980	Red Slime B'
+m00981	Red Slime B"
+m00982	A Kaiser and a Tonky appeared!{12}{n}
+m00983	Kaiser A
+m00984	{1B}'s arms are tangled.{12}{n}
+m00985	{1B}'s long arms got tangled and it can't move!{12}{n}
+m00986	Kaiser B
+m00987	Kaiser C
+m00988	Tonky
+m00989	{1B} untangled {07}'s arms.{12}{n}
+m00990	A Rumbat appeared!{12}
+m00991	Rumbat A
+m00992	{1B} bites!{n}
+m00993	{1B} let out an ultrasonic screech!{12}{n}
+m00994	Rumbat B
+m00995	Rumbat C
+m00996	Rumbat D
+m00997	A Sunleaf appeared!{12}{n}
+m00998	Sunleaf A
+m00999	Sunleaf B
+m01000	Sunleaf C
+m01001	A Reicho and a Power Angle appeared!{12}
+m01002	A Reicho appeared!{12}
+m01003	Reicho A
+m01004	{1B} gave off an eerie light!{12}{n}
+m01005	Power Angle A
+m01006	Power Angle
+m01007	{1B} pounces!{n}
+m01008	Power Angle B
+m01009	Reicho B
+m01010	A Steel Ant appeared!{12}
+m01011	Steel Ant A
+m01012	{1B} is angry.{n}
+m01013	{1B} called for help!{12}{n}
+m01014	But no help came.{n}
+m01015	{07} appeared!{12}
+m01016	Steel Ant B
+m01017	Steel Ant C
+m01018	Steel Ant D
+m01019	Steel Ant E
+m01020	Steel Ant F
+m01021	A Hobo and a Poison Vine appeared!{12}
+m01022	Hobo
+m01023	{1B} shook its wings!{n}
+m01024	Poison Vine A
+m01025	{1B} spat poison!{n}
+m01026	Poison Vine B

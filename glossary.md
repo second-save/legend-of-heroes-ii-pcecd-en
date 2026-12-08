@@ -42,6 +42,7 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | ジェストン | Jeston | ? ruler of Wonleek ("Lord Jeston") |
 | エリック | Eric | Maskoon |
 | ドラント / ローランス / マルセー | Drant / Laurence / Marcey | ? candidates to succeed Jeston |
+| オーエン | Owen | Jeston's aide |
 | ロエル | Roel | ? Jeston's adviser ("Master Roel") |
 | ボブ | Bob | repairman in Rondo ("Bob the Repairman") |
 | ダバール / ジバール / ゴバール | Dabar / Jibar / Gobar | ? thugs in Rondo; they call Lando "old man" |
@@ -91,6 +92,10 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | 聖なるシリーズ | the Holy set |
 | ヒュール / ヒュドナ / ブラムナ / ストール / エント / 変身 | Hyul / Hyudna / Bramna / Stol / Ent / Transform (spells, unchecked) |
 | ○○の書 | Book of X |
+| カノンの親書 | Letter for Canon (the one handed to Jeston; Harpa/Mariska likewise) |
+| 合併計画 | plan for union (Wonleek with Farlayne) |
+| Battle lines | "A X appeared!", "{1B} attacks!", enemy copies "X A", split slimes "Red Slime A'" / `A"` |
+| Monsters (unchecked) | Slime, Chantara, Death Bird, Whisker Whale, Darkria, Chi Rabbit, Nukatchi, Speed Beetle, Yolk Slime, Red Slime, Kaiser, Tonky, Rumbat, Sunleaf, Reicho, Power Angle, Steel Ant, Hobo, Poison Vine |
 | 賢さ | Intelligence |
 | 杖のかけら | Staff Fragment |
 | ラスタバン | Rastaban (land the sages came from) |
