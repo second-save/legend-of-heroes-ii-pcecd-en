@@ -44,6 +44,8 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | ドラント / ローランス / マルセー | Drant / Laurence / Marcey | ? candidates to succeed Jeston |
 | オーエン | Owen | Jeston's aide |
 | ソニア / チャールズ王子 / ポウエル | Sonia / Prince Charles / Powell | ? Elion's wife ("Queen Sonia" from soldiers), their son, their minister |
+| ヨシュア | Joshua | ? servant of Freya, reached through the Dragon's Eggs |
+| 司祭 バーバラ | Priestess Barbara | old woman's speech; humble before Atlas |
 | ギャリー | Garry | ? old man from Seris who lives for the festival |
 | ロエル | Roel | ? Jeston's adviser ("Master Roel") |
 | ボブ | Bob | repairman in Rondo ("Bob the Repairman") |
@@ -102,6 +104,9 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | Monsters (unchecked) | Slime, Chantara, Death Bird, Whisker Whale, Darkria, Chi Rabbit, Nukatchi, Speed Beetle, Yolk Slime, Red Slime, Kaiser, Tonky, Rumbat, Sunleaf, Reicho, Power Angle, Steel Ant, Hobo, Poison Vine |
 | 賢さ | Intelligence |
 | 杖のかけら | Staff Fragment |
+| 竜の涙 | Dragon's Tear |
+| おつげ / 祭壇 | oracle / altar |
+| エメ | Eme (oasis in Soldis) |
 | ラスタバン | Rastaban (land the sages came from) |
 | シンディ's speech | broken, third person: "Cindy not know." |
 | 聖なるつるぎ / ヨロイ / たて | Holy Sword / Holy Armor / Holy Shield |

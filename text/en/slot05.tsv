@@ -136,3 +136,55 @@ m01161	Yord Sanctuary
 m01162	{16}Old Woman{14}{n}Near an oasis called Eme, in the middle of the desert of Soldis,{13}{n}a Dragon's Egg came out of the ground.{13}{n}So we have come to thank Freya for making a Dragon's Egg in Soldis.{13}
 m01163	{16}Old Woman{14}{n}We have come from Soldis.{13}{n}We wanted to see this sanctuary, if only once.{13}{n}My, the power of the gods is a wonderful thing.{13}
 m01164	{16}Man{14}{n}Freya is really something.{13}{n}From now on, I have decided to believe in her.{13}
+m01165	{16}Woman{14}{n}From now on I mean to come here and pray once a week.{13}
+m01166	{16}Old Man{14}{n}I have always come here twice a month without fail.{13}
+m01167	{16}Priestess Barbara{14}{n}
+m01168	There is nothing an old woman like me can do...{13}
+m01169	{10:2}Ah,{11:60} Miss{11:25} Flora. How good of you to come.{11:80}
+m01170	{10:0}{16}Priestess Barbara{14}{n}{10:2}Ah,{11:40}{n}and you, if I am not mistaken...{11:10}{n}are Prince Atlas.{11:50}
+m01171	{10:0}{1C:0}{n}{10:3}Barbara,{11:30} forgive my haste,{11:30}{n}but I would like{11:30} to hear about the Dragon's Eggs.{11:40}
+m01172	{10:0}{16}Priestess Barbara{14}{n}{10:2}Hm.{11:60} Very well.{11:90}{n}But,{11:60} Your Highness.{11:110}
+m01173	{10:2}What I am about to tell you{11:80}{n}must never{11:30} be repeated to anyone.{11:170}
+m01174	{10:2}A Dragon's Egg{11:120}{n}is the one place where one may speak{11:20} with the goddess Freya.{11:40}{11:120}
+m01175	{10:2}That said,{11:80} one does not{11:90} speak with Freya herself,{11:45} but through Joshua.{11:105}
+m01176	{10:2}Joshua{11:60}{n}is the servant{11:60} of the goddess Freya.{11:70}{n}From beyond the heavens{11:60} he sends down the power of the cosmos,{11:100}
+m01177	{10:2}and that power{11:90} is received{11:60}{n}here, in this sanctuary.{11:130}
+m01178	{10:2}My line{11:60} has,{11:50} for generations,{11:40}{n}received the oracle{11:110} at each Dragon Festival.{11:130} But in truth{n}{11:70}there is no oracle.{11:130}
+m01179	{10:2}Whenever{11:70} I go inside,{11:70}{n}I do as I was taught of old:{11:70}{n}I press the buttons{11:50}{n}in a set order.{11:100}
+m01180	{10:2}After a while{11:80}{n}an answer comes from Joshua,{11:80}{n}and all I do{11:30}{n}is see that it is the same as ever.{11:140}
+m01181	{10:2}As for{11:80} how any of it works,{11:130}
+m01182	{10:2}I am sorry to say{11:40}{n}I do not know.{11:120}{n}I only{11:40} do{11:40} as it has been handed down.{11:170}
+m01183	{10:2}Your Highness,{11:80}{n}please{11:80} take this.{11:30}
+m01184	{10:0}{16}Dragon's Tear{18} received.{1A}
+m01185	{11:60}
+m01186	{10:2}This{11:120} is called a Dragon's Tear.{11:120}{n}With it{11:70} you can enter a Dragon's Egg.{11:140}
+m01187	{10:2}Go inside and see for yourself.{11:120}{n}You may find some clue.{11:120}
+m01188	{10:2}But{11:90} do not{11:80}{n}lay a hand on the altar.{11:140}
+m01189	{10:2}That{11:60} is for speaking with Joshua.{11:80}
+m01190	{10:2}The slightest touch in the wrong place,{11:60}{n}and the world may be destroyed.{11:200}
+m01191	{10:2}Even I{11:50}{n}find much{11:30}{n}in there{11:50} that I do not understand.{11:90}{n}Please,{11:60} be careful.{11:120}
+m01192	Go inside and see for yourself. You may find some clue.{13}{n}But do not lay a hand on the altar.{13}{n}That is for speaking with Joshua.{13}{n}The slightest touch in the wrong place, and the world may be destroyed.{13}{n}Even I find much in there that I do not understand. Please, be careful.{13}
+m01193	Your Highness, Ranula's Dragon's Egg may be back as it was,{13}{n}but I have not the faintest idea how or why.{13}{n}If this were known, it would shame my line to the last generation...{13}
+m01194	Town of Seris
+m01195	Business at the castle? With the Dragon Festival coming, we are not taking exit formalities.{13}
+m01196	Come as often as you like, it will do you no good.{13}
+m01197	It seems I was mistaken. I do apologize.{13}{n}With the Dragon Festival so near, we are keeping suspicious characters out of the castle.{13}{n}So I talked about exit formalities and played dumb.{13}
+m01198	The exit office is closed until the Dragon Festival is over. So you can't go into the castle.{13}
+m01199	I am sorry for you, but we really are not doing the formalities.{13}
+m01200	You were two men travelling together, so I thought that if I let you into the castle,{13}{n}you would run riot and get in the way of the preparations.{13}{n}But we really are not doing the exit formalities.{13}
+m01201	{16}Child{14}{n}On festival day I get lots of pocket money,{13}{n}and I get to eat lots of yummy things.{13}{n}I can't wait!{13}
+m01202	{16}Child{14}{n}I just got my pocket money.{13}{n}Now I'm going to eat lots of yummy things.{13}
+m01203	{16}Old Man{14}{n}Fo fo fo. Those two in front of me are my daughter and her husband.{13}{n}Long ago I did my daughter a terrible wrong,{13}{n}but that is how she came to marry such a kind man.{13}
+m01204	{16}Man{14}{n}Every year my sister and her family come{13}{n}all the way from Richelle to see the Dragon Festival.{13}
+m01205	{16}Man{14}{n}I keep an item shop and a spell shop at the Port of Richelle in Moreston.{13}{n}If you ever come to Richelle, do drop in.{13}
+m01206	{16}Man{14}{n}I keep an item shop and a spell shop at the Port of Richelle in Moreston.{13}{n}If you ever come to Richelle, do drop in.{13}
+m01207	{16}Woman{14}{n}A certain incident changed my life, and I have been very happy ever since.{13}{n}My child is growing up now, and I only wish to go on being this happy.{13}{n}If anything worries me, it is finding my brother a wife.{13}
+m01208	{16}Woman{14}{n}I come to see the Dragon Festival every year, but this year looks to be especially lively. I can't wait.{13}
+m01209	{16}Woman{14}{n}My grandfather loves the festival more than anything.{13}{n}If the earthquake had put a stop to it, he would surely have taken to his bed by now.{13}
+m01210	{16}Woman{14}{n}My grandfather loves the festival more than anything.{13}
+m01211	{16}Garry{14}{n}I thought that great earthquake would put a stop to the Dragon Festival,{13}{n}but it seems I worried for nothing.{12}{n}My, I am looking forward to it.{13}
+m01212	{16}Garry{14}{n}Another Dragon Festival! It was worth living this long.{13}{n}I love a festival more than anything.{12}{n}My, I really am looking forward to it.{13}
+m01213	{16}Man{14}{n}Whaaat, a birthday? So how old does that make you thish year?{13}{n}Eh? Go on, shay it.{13}
+m01214	{16}Man{14}{n}Heyyy, tonight'sh the eve of the feshtival.{13}{n}Only comes round onsh a year, y'know. Shomething to shelebrate.{13}
+m01215	{16}Man{14}{n}Have you come to see the festival?{13}{n}The Dragon Festival comes only once a year, so it is a bit like a birthday.{13}
+m01216	{16}Man{14}{n}This fellow has been drinking non-stop for a week.{13}{n}You are better off not paying him much mind.{13}
