@@ -28,3 +28,65 @@ m00573	{16}Man{14}{n}Welcome. The ship has been fixed.{13}
 m00574	{16}Man{14}{n}Welcome.{13}
 m00575	A ticket to Neria costs 100 Gold.{13}
 m00576	You don't have enough money.{13}
+m00577	Looks like you can't carry any more.{13}
+m00578	I thought as much. It makes no difference if you buy it once the repairs are done.{13}
+m00579	Thought so. I didn't think you would buy one.{13}
+m00580	The ship should sail as soon as the repairs are done, so don't be late.{12}
+m00581	Here you are. Don't lose it before you board.{13}
+m00582	{16}Man{14}{n}The weapon shop in this town has sold the same old weapons for ages,{13}{n}so nobody comes, and I hear they can barely make a living.{13}
+m00583	{16}Man{14}{n}The weapon shop in this town says it is closing for a while.{13}{n}Are they planning to start selling something new, I wonder?{13}
+m00584	{16}Man{14}{n}The weapon shop in this town has reopened as a spell shop,{13}{n}and this time it seems to be drawing plenty of customers.{13}
+m00585	{16}Man{14}{n}The monsters are gone, and yet the spell shop in this town{13}{n}was glad to tell me the customers keep coming.{13}
+m00586	{16}Weaponsmith{14}{n}Welcome. They are a little old, but{13}
+m00587	{n}which one will you buy?
+m00588	{16}Weaponsmith{14}{n}Welcome.{13}{n}This is a weapon shop, but nobody buys what I sell.{13}{n}So there is nothing for it. I am thinking of closing for a while.{13}
+m00589	{16}Spell Seller{14}{n}Welcome, welcome. Care for the very latest spells?{13}
+m00590	{16}Shopkeeper{14}{n}Some thugs stole my goods, so I have nothing left to sell.{13}
+m00591	{16}Bartender{14}{n}I can't serve drink to a minor. Sorry, you'll have to do without.{13}
+m00592	{16}Bartender{14}{n}Ah! If it isn't Lando.{13}{n}I can't serve you. All you ever do is run up your tab, and you have never once paid it.{13}
+m00593	{1C:1}{n}Don't be like that. From now on I'll pay cash for my drinks, no more tabs.{13}{n}{16}Bartender{14}{n}Hmm, do you mean that? Then I'll forget what's past.{13}
+m00594	{16}Captain{14}{n}Blast this rust bucket! It needs fixing again.{13}
+m00595	Hello there. Sorry, but there are no sailings for a while again. I have to mend this rust bucket.{13}
+m00596	{10:0}{16}Dabar{14}{n}{10:3}Hey, kid,{11:30} haven't seen you around.{11:40}
+m00597	{10:0}{16}Jibar{14}{n}{10:3}Say, sonny,{11:40} us big boys{11:10}{n}could use{11:10} a drink, see,{11:30}{n}but we're{11:5} a little short.{11:30}
+m00598	{10:0}{16}Gobar{14}{n}{10:3}Ooh,{11:20}{n}he's even{11:10} got a ticket.{11:20}
+m00599	{10:0}{16}Gobar{14}{n}{10:3}Heh heh,{11:10} don't you worry.{11:40}{n}We'll give it all back.{11:80}
+m00600	{10:0}{16}Gobar{14}{n}{10:3}Heh heh,{11:10} don't you worry.{11:20}{n}We'll give it all back.{11:80}
+m00601	{10:0}{1C:1}{n}{10:3}Hey,{11:20}{10:4} you lot!{11:35}{n}Quit{11:5} shaking down a kid.{11:35}
+m00602	{10:0}{16}Dabar{14}{n}{10:3}And who{11:15} are you?{11:25}{n}{10:0}{16}Jibar{14}{n}{10:4}Butt out, old man.{11:10}
+m00603	{10:0}{1C:1}{n}{10:3}O-{11:5}old man?{11:45}{n}...Who are you calling old?{11:15}
+m00604	{10:0}{16}Gobar{14}{n}{10:3}Wh-{11:30}what's with this guy?{11:10}{n}{10:4}Boss,{11:15}{n}let's get him.{11:25}
+m00605	{10:0}{18}Just then, Lando cast the Flam spell.{14}
+m00606	{10:0}{16}Gobar{14}{n}{10:0}Waah!{11:25}{n}{10:0}{1C:1}{n}{10:3}Hey,{11:20} over here!{11:30}
+m00607	{16}Bartender{14}{n}It's 10 Gold a glass, but
+m00608	{12}{n}you don't have enough.{13}
+m00609	Will you have a drink?
+m00610	Here you are.{13}
+m00611	{16}Captain{14}{n}She shouldn't break down again. Come aboard and rest easy.{13}
+m00612	{16}Captain{14}{n}The new ship is a comfortable ride. Do give her a try.{13}
+m00613	You have no ticket. Go and buy one over there.{13}
+m00614	Board the ship?
+m00615	Don't worry. I told you, she's fine.{13}
+m00616	Port of Ralfa
+m00617	{16}Soldier{14}{n}The Tower of Guen had stood since ages past,{13}{n}and a mere earthquake brought it down.{13}{n}I only hope nothing bad comes of it...{13}
+m00618	{16}Soldier{14}{n}I hear the Dragon Festival in Ranula has been called off.{13}{n}They say that has never happened since the festival began.{13}{n}Well, in times as strange as these, it can't be helped.{13}
+m00619	{16}Soldier{14}{n}There seem to be far more monsters this time than twenty years ago.{13}{n}The proof is that Seris Castle was attacked and wiped off the map.{13}{n}That is how dangerous things are this time.{13}
+m00620	{16}Soldier{14}{n}Wonleek seems to have come through the worst somehow,{13}{n}but why did those things vanish so suddenly?{13}
+m00621	{16}Soldier{14}{n}When the monsters appeared, I thought it was the old days all over again,{13}{n}and that the evil god Agnija had returned.{12}{n}But it seems I was wrong.{13}
+m00622	{16}Soldier{14}{n}Anyone entering Ranula for the first time{13}{n}must register in their own country beforehand.{13}
+m00623	People of Farlayne and Wonleek register at Riesel Castle.{13}{n}Word comes back quickly once you do, so you may as well go now.{13}
+m00624	{16}Soldier{14}{n}The Dragon Festival is almost here, so more and more people are heading for Ranula.{13}
+m00625	{16}Soldier{14}{n}You had better board soon. It must be quite crowded inside.{13}
+m00626	{16}Soldier{14}{n}I hear things are bad in Ranula.{13}{n}Seris Castle was attacked by monsters.{13}{n}So they are handling entry and exit in Yord, but it is not going smoothly.{13}{n}With things as they are, there is even talk of dropping the formalities.{13}
+m00627	{16}Soldier{14}{n}I hear Ranula has its hands full rebuilding Seris Castle.{13}
+m00628	{16}Soldier{14}{n}Rumor has it that Boad of Boad Shipping used to be a pirate.{13}{n}Come to think of it, the pirates did disappear once that company was founded.{13}{n}But no, it couldn't be.{13}
+m00629	{16}Soldier{14}{n}You are off to see the Dragon Festival? I envy you.{13}{n}My child wants to go, but I can't get away, so we have to miss it.{13}{n}Enjoy it for us.{13}
+m00630	{16}Soldier{14}{n}My child wanted to go to the Dragon Festival,{13}{n}but I couldn't get away, so we missed it.{13}{n}I am glad we did.{13}{n}Had we gone, I would have been running for it with a child in tow.{13}
+m00631	{16}Soldier{14}{n}Monsters are coming out of Dragon's Eggs all over the world,{13}{n}and I hear several towns and villages have been attacked.{13}
+m00632	{16}Soldier{14}{n}The monsters are more numerous and more savage than ever.{13}{n}Take care on the road.{13}
+m00633	{16}Soldier{14}{n}The monsters have suddenly vanished,{13}{n}but they may come back, so take care on the road.{13}
+m00634	{16}Woman{14}{n}In the old days, taxes in Ranula were high and the people lived wretchedly.{13}{n}They say young people were even sold as slaves.{13}{n}But since the new king came to the throne,{13}{n}everyone who enters or leaves Ranula is recorded, so no one can get away with such things.{13}{n}You never hear those ugly rumors anymore.{13}
+m00635	{16}Woman{14}{n}Did you know Maskoon was attacked by monsters?{13}{n}They say the Dragon's Egg suddenly turned red and monsters came out.{13}{n}What on earth is a Dragon's Egg, I wonder?{13}
+m00636	{16}Woman{14}{n}Maskoon was attacked by monsters.{13}{n}I hope they don't come to this town, but I am worried.{13}
+m00637	{16}Woman{14}{n}Why does one thing after another keep happening like this?{13}
+m00638	{16}Woman{14}{n}For a while I wondered what would become of us, but I am so glad peace is back.{13}{n}We have Barbara to thank for that.{13}

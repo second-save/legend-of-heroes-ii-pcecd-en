@@ -33,6 +33,9 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | エリオン | Elion | ? ruler of Ranula ("Lord Elion") |
 | ゲイル / ゲイル３世 | Gale / Gale III | "Master Thief Gale" (大盗賊); old man's speech, "Lord Gale" from Rowel |
 | ナレサ隊長 | Captain Naresa | ? |
+| ボブ | Bob | repairman in Rondo ("Bob the Repairman") |
+| ダバール / ジバール / ゴバール | Dabar / Jibar / Gobar | ? thugs in Rondo; they call Lando "old man" |
+| ボアード | Boad | ? owner of Boad Shipping (ボアード海運) |
 
 ## Places
 | Japanese | English | Note |
@@ -48,6 +51,9 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | ソルディス | Soldis | ? |
 | ウォンリーク | Wonleek | ? |
 | ラヌーラ | Ranula | ? kingdom |
+| ラルファ / ヨルド | Ralfa / Yord | ? ports (Wonleek / Ranula side) |
+| シリカ / マスクーン / リーゼル | Silica / Maskoon / Riesel | ? Wonleek village, town, castle town |
+| 試練の洞窟 / 流血の洞窟 / グエンの塔 | Cave of Trials / Cave of Bloodshed / Tower of Guen | |
 | セリス | Seris | ? town in Ranula |
 | イセルハーサ | Iselhasa | the world (Falcom spelling) |
 | ハルパ / マリスカ | Harpa / Mariska | ? addressees of two of the letters |
@@ -68,6 +74,8 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | 親書 | (royal) letter |
 | 宿屋 / ヤミ屋 / バーテン | Innkeeper / Shady Dealer / Bartender |
 | ＧＯＬＤ | Gold |
+| 船長 / 呪文屋 / チンピラ | Captain / Spell Seller / thugs |
+| フラム | Flam (spell) |
 | 聖なるつるぎ / ヨロイ / たて | Holy Sword / Holy Armor / Holy Shield |
 | 地底 / ガード / レジスタンス | underground / the Guards / the Resistance |
 | ○○をもらいました / 渡しました / 装備しました | "X received." / "X handed over." / "X equipped." |
