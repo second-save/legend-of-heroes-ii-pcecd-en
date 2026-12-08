@@ -38,9 +38,16 @@ Updated 2026-12-08.
   The place banner (top right panel) holds 14 letters: "Kingdom of Farlayne" is too long there.
   The hero's name label is still Japanese: it comes from main list D (`text/jp/main.tsv`, not translated).
 
+- **Slot 03 (Farlayne: Elasta, Ludia, Curs, Belga, Neria, Ludia Castle) is fully translated**: 539 messages
+  in `text/en/slot03.tsv`, 25,174 bytes of 30,362 with the dictionary full (404 words). Not yet read in the
+  emulator beyond the opening scene; battle and shop lines are wrapped at 28 letters without having
+  measured those windows.
+
 ## Next, in order
-0. Keep translating slot 03 (`work/slot03.tsv` = its messages in order; 539 distinct, blocks 14-1B are the
-   bulk), build, cold boot, read the opening dialogue in English.
+0. Next module: `awk -F'\t' '$3 ~ /^04:/' text/jp/messages.tsv > work/slot04.tsv`, translate into
+   `text/en/slot04.tsv` in batches of about 30 messages (read, translate, build, commit), glossary first.
+   Then 05, 06... (messages first seen per slot are listed in docs/status history: 04=480, 05=541, 07=326,
+   09=328, 16=898 name lists and battle text...).
 1. Walk a town, a shop and a battle on the all-marker build: find boxes that are not the 28-column dialogue
    window (status panel names, shop lists, battle lines) and measure their widths. The chapter title (block 01
    of town modules) is one line across the top of the screen.

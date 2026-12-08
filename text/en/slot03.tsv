@@ -452,3 +452,88 @@ m00458	{16}Master Thief Gale{14}{n}Monsters, you say?{12}{n}Since when have thos
 m00459	{1C:0}{n}Since you went underground, Gale, or so I'm told.{13}{n}{16}Master Thief Gale{14}{n}I see, so that was it. That explains what they were saying...{13}{n}{1C:0}{n}Do you know something?{13}
 m00460	{16}Master Thief Gale{14}{n}A while back the Guards were going on about sending out monsters and whatnot.{13}{n}But I was taking a quiet stroll through their castle at the time, and I had no leisure to listen...{13}{n}Well, slip Captain Naresa a little something again and he'll tell me that much.{12}{n}I'd best be off at once.{13}
 m00461	{1C:0}{n}Gale, I'm coming with you.{13}{n}{16}Master Thief Gale{14}{n}No, things go smoother when I work alone.{12}{n}I'm still in the trade, you know.{13}{n}{1C:0}{n}All right.{13}{n}But we'll go underground as well and see what the Resistance can tell us.{13}
+m00462	We'll come to Izu's mansion afterward.{13}{n}{16}Master Thief Gale{14}{n}Aye, that will do nicely. I'll have wormed the news out of Captain Naresa by then.{13}{n}{18}Master Thief Gale used a Warp Wing.{14}{13}
+m00463	{1C:0}{n}All right, everyone, let's go underground.{13}{n}{1C:2}{n}Um, Atlas.{13}
+m00464	I really must go and look for Freya...{13}{n}{1C:0}{n}That's right.{13}{n}Finding Freya was what you set out to do in the first place.{13}{n}Then you can stay here until Father is feeling better.{13}
+m00465	{1C:2}{n}But I can't just sit still.{13}{n}I want to speak with King Selios too, so I promise I'll come back.{13}{n}{1C:1}{n}Honestly, what a willful young lady.{13}{n}Atlas, leave her to me.{13}{n}I'll go along with her.{13}
+m00466	{1C:0}{n}Then I've nothing to worry about.{12}{n}What about you, Cindy?{13}{n}{1C:3}{n}Cindy stay here.{13}{n}{1C:0}{n}Huh!?{13}{n}{1C:3}{n}Know this man.{13}{n}{1C:2}{n}Then the person you knew, Cindy, the one who looks like Atlas...{13}{n}was King Selios?{13}
+m00467	{1C:3}{n}Cindy not know.{13}{n}{1C:1}{n}What a handful you are.{12}{n}Listen, Cindy. Maybe you do know the King,{13}{n}but it was the Guards who left him in this state.{13}{n}{1C:3}{n}Cindy hate Guards.{12}{n}Take revenge.{13}
+m00468	{1C:1}{n}That's right. Glad you get it.{13}{n}You're getting quicker on the uptake, aren't you?{13}
+m00469	So we split up from here. Don't overdo it, Atlas.{13}
+m00470	{1C:0}{n}Thanks, Lando. Keep Flora safe.{13}{n}{1C:1}{n}Sure, leave it to me. Now then, my lady, where shall we go first?{13}{n}{1C:2}{n}Lando, don't tease me.{13}{n}{1C:1}{n}Then how about Ranula?{13}{n}{18}Lando used a Warp Wing.{14}{13}
+m00471	{16}Queen Dina{14}{n}Atlas, Lord Gale has told me most of it.{13}{n}When they heard, His Majesty and the others went underground to help.{13}{n}{1C:0}{n}I see... But surely Father and the others haven't fully recovered?{13}
+m00472	{16}Queen Dina{14}{n}No...{13}{n}But those three will not listen to a word I say.{12}{n}They set out at once.{13}{n}Atlas, and all of you, his companions.{13}{n}Please save the people suffering underground as soon as you can.{13}
+m00473	{16}Soldier{14}{n}Oh, is something the matter, Your Highness?{13}{n}By order of King Selios, no one may touch the chests in the dungeon.{13}{n}They hold a great many weapons and the like, kept for a time of need.{13}
+m00474	{16}Soldier{14}{n}I never dreamed we would actually use the weapons in those chests.{13}{n}To think such a thing could happen...{13}
+m00475	{16}Soldier{14}{n}I never dreamed we would actually use the weapons in those chests.{13}
+m00476	To think such a thing could happen...{13}
+m00477	{16}Soldier{14}{n}I never dreamed we would actually use the weapons in those chests.{13}{n}But everything is all right now, isn't it?{12}
+m00478	{16}Soldier{14}{n}I never dreamed we would actually use the weapons in those chests.{13}
+m00479	{16}Soldier{14}{n}Whenever I make my rounds down here, I find myself thinking...{13}{n}we gather all these weapons, and I doubt we will ever use them.{13}{n}I mean no disrespect to King Selios, but I believe this peace of ours will go on and on.{13}{n}So what reason would we ever have to use weapons?{13}{n}What does Your Highness think?{13}
+m00480	{16}Soldier{14}{n}Ah, Your Highness. The time has come at last to use the weapons kept here.{13}{n}When I made my rounds down here, I thought we would never use them, however many we gathered.{13}{n}But King Selios knew better, as always.{13}
+m00481	{16}Soldier{14}{n}King Selios has ordered me not to let Your Highness take any treasure from this room.{13}{n}For my own part, I would like to help with your journey somehow...{13}
+m00482	{16}Soldier{14}{n}King Selios has ordered me not to let Your Highness take any treasure from this room.{13}
+m00483	{16}Soldier{14}{n}King Selios has ordered me not to let Your Highness take any treasure from this room.{13}{n}I hear it is to be presented to you at your coronation.{12}
+m00484	{16}Soldier{1A}{n}Ah, Your Highness. What brings you to the armory?{12}
+m00485	Cape Cave
+m00486	{16}Soldier{14}{n}Ah, Your Highness. What brings you to the armory?
+m00487	{01}{08}Deposit{n}{01}Withdraw
+m00488	{0C}Forgive me, Your Highness, but I cannot hold any more for you.{12}
+m00489	{n}What shall I keep for you?
+m00490	{0C}I am not holding anything of Your Highness's.{12}
+m00491	{0C}Your Highness, it seems you cannot carry any more...{12}
+m00492	{n}What shall I hand you?
+m00493	{0C}If there is anything else, please come by at any time.{12}
+m00494	{01}Buy{n}{01}Sell
+m00495	{1C:8} opened the chest.{13}{n}Inside was {1D}.
+m00496	{0C}It was carrying {1D}.
+m00497	{12}{n}But you can't carry any more. Throw which one away?
+m00498	{n}Gave up {1D}.{12}
+m00499	{n}Obtained {1D}.
+m00500	{01}{08}Yes{n}{01}No
+m00501	A Slime appeared!{12}
+m00502	Slime A
+m00503	{1B} attacks!{n}
+m00504	Slime B
+m00505	A Chantara appeared!{12}{n}
+m00506	Chantara A
+m00507	{1B} stretched out its tentacles!{12}{n}
+m00508	{1B}'s tentacles wrapped around {07}!{12}{n}
+m00509	{1B} peeled back its skin and let out a foul stench!{12}{n}
+m00510	Chantara B
+m00511	Chantara C
+m00512	Chantara D
+m00513	A Death Bird and a Chantara appeared!{12}
+m00514	{1B} woke up!{12}{n}
+m00515	Death Bird A
+m00516	{1B} attacks!{12}{n}
+m00517	{1B} is resting.{12}{n}
+m00518	Death Bird B
+m00519	A Whisker Whale appeared!{12}
+m00520	Whisker Whale A
+m00521	{1B}'s umbrella vanished!{12}{n}
+m00522	{1B} spouted, and a strange umbrella formed!{12}
+m00523	{1B} waved its whiskers eerily!{n}
+m00524	Whisker Whale B
+m00525	Whisker Whale C
+m00526	A Darkria appeared!{12}
+m00527	Darkria A
+m00528	{1B}'s pet pounced!{n}
+m00529	{1B} is out of spells and looking for a chance to run!{12}{n}
+m00530	{1B} gave up trying to run.{12}{n}
+m00531	{1B} ran away!{12}{n}
+m00532	Darkria B
+m00533	A Chi Rabbit appeared!{12}
+m00534	Chi Rabbit A
+m00535	{1B} released its chi!{n}
+m00536	Chi Rabbit B
+m00537	Chi Rabbit C
+m00538	Chi Rabbit D
+m00539	A Nukatchi and a Speed Beetle appeared!{12}
+m00540	Nukatchi A
+m00541	{1B} took off its Armor of Recovery!{12}{n}
+m00542	Attack rose by 36!{n}
+m00543	Speed rose by 12!{12}{n}
+m00544	{1B} took a defensive stance.{12}{n}
+m00545	Nukatchi B
+m00546	Speed Beetle
