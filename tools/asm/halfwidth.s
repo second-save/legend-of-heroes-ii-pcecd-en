@@ -40,7 +40,39 @@ pair:   lda $2C0B           ; font mode 2 (code 06: numbers) draws the game's ow
         sta $F8
         clc
         rts
-+       lda $F9
++       lda pend.w          ; the last cell ended on half a letter (a code came next: end of a name, a colour)
+        beq @first
+        tax
+        stz pend.w
+        bbs3 $84,@direct    ; bit 3 of $84: the pen is $71/$72 itself, else the window cursor $73/$74
+        lda $73             ; (x in 4 px units). If nothing moved since, draw that cell again with this
+        cmp px.w            ; letter as its right half ("Slime A!", "Atlas's", not "Slime A !")
+        bne @first
+        lda $74
+        cmp py.w
+        bne @first
+        sec
+        lda $73
+        sbc #$03
+        sta $73
+        bra @redo
+@direct:
+        lda $71
+        cmp px.w
+        bne @first
+        lda $72
+        cmp py.w
+        bne @first
+        sec
+        lda $71
+        sbc #$03
+        sta $71
+@redo:  lda $F9
+        sta $F8
+        stx $F9
+        clc
+        rts
+@first: lda $F9
         pha
         jsr NEXTBYTE
         cmp #$20
@@ -54,12 +86,32 @@ pair:   lda $2C0B           ; font mode 2 (code 06: numbers) draws the game's ow
         bne +
         dec $7D
 +       dec $7C
-        lda #$20
+        pla
+        pha
+        sta pend.w          ; remember the half cell and where the cursor will be after it
+        bbs3 $84,@dsave
+        clc
+        lda $73
+        adc #$03
+        sta px.w
+        lda $74
+        sta py.w
+        bra @pad
+@dsave: clc
+        lda $71
+        adc #$03
+        sta px.w
+        lda $72
+        sta py.w
+@pad:   lda #$20
 @ok:    sta $F8
         pla
         sta $F9
         clc
         rts
+pend:   .db 0               ; the program runs from RAM: these bytes are the hook's own variables
+px:     .db 0
+py:     .db 0
 pair_end:
 
 ; ---- bank $6C: 12x12 drawer -------------------------------------------------------------------------------
