@@ -60,7 +60,15 @@ All LBAs below are data-track LBAs = sector numbers in `work/t02.iso` (track 2 w
 - **English printer** (`tools/asm/halfwidth.s`): the one-byte path `$69C0` (bank `$71`) now pairs two bytes
   20-7F into `$F9`/`$F8`; the bitmap fetch `$60D2` (bank `$6C`) builds the 12x12 cell from two 6x12 glyphs when
   `$F9` < 80. Font and code sit in the `FF` filler at the end of banks `$6C` (`$7966`) and `$71` (`$73FB`).
-  Byte 60 is still the game's "one cell right". The dialogue window is 14 cells = 28 letters wide.
+  Byte 60 is still the game's "one cell right". The dialogue window is 14 cells = 28 letters wide, 4 lines
+  high, and scrolls up by itself when a message has more lines (tested with 7 lines): no page breaks needed.
+- **Main program strings** (bank `$71`): six lists of 00-terminated strings, picked by index; each base is
+  loaded as `LDY #hi / LDX #lo` in the code at `$6B6E`-`$6C60`: `$6C86` (105 strings, 880 bytes), `$6FF6` (32),
+  `$70B9` (82, 691 bytes), `$736C` (4), `$7388` (16), `$73CD` (9, ends `$73FB`). 248 strings, longest 14 bytes.
+  Same byte format as dialogue. A list can move (to the `FF` filler from `$741E`) by changing its two operands.
+  Other banks hold a few more strings (`$70` `$6A00`/`$7800`, `$6F` `$6000`, `$6A` `$6300`): not looked at.
+- Non-town modules have no filler after their text (`build.py --marker all`: room = old size), so English that
+  grows there needs blocks placed in other free runs of the module (pointers are 16-bit module offsets).
 - Module header: only resources 3, 4 (text table) and 5 are offsets. Later 3-byte entries are something else;
   reading them as block ends cut blocks short (fixed 2026-12-08). A text block runs to the next text pointer.
 - Printer control codes (buffer format, handlers `$6778`): `01` page/wait, `02 x` / `03 y` cursor, `04-07` font mode, `08-0B` cursor

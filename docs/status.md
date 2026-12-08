@@ -18,14 +18,24 @@ Updated 2026-12-08.
   With 28 columns the marker text of slot 03 compresses to 10.8 KB of 30.4 KB room, so the stock LZSS is
   probably enough: measure on real English before building anything denser.
 
+- `build.py --marker all` builds and boots through the opening (`work/emu/m2`). The dialogue window scrolls by
+  itself past 4 lines, so English needs no page breaks, only 28-column wrapping (`en.wrap`).
+- `build.py` (no arguments) inserts `text/en/*.tsv` (id, English) wherever `text/jp/where.tsv` uses the id.
+- Main program strings located (bank `$71`, six indexed lists, 248 strings; docs/re): not extracted to
+  `text/jp/` yet, no inserter yet.
+
 ## Next, in order
-1. Marker build for every module (`--marker` all slots), boot, walk a town and a battle: find boxes that are
-   not the 28-column dialogue window (names in the status panel, shop lists, battle lines) and measure widths.
-2. Main program strings (slot 01: menus, items, spells, names) and the plain Shift-JIS narration (slot 3B etc.):
-   not extracted yet. Name the `E3-E6 xx` pairs seen inside dialogue.
-3. Phase 2 debug tool (warp by program number looks feasible: `$3A6B` takes the program in A).
-4. Graphics-text survey (title already shows "New Game / Continue" in English).
-5. Translation (glossary first), insertion (`build.py` reading `text/en/`), QA, release.
+1. Walk a town, a shop and a battle on the all-marker build: find boxes that are not the 28-column dialogue
+   window (status panel names, shop lists, battle lines) and measure their widths. The chapter title (block 01
+   of town modules) is one line across the top of the screen.
+2. Inserter for the main program's string lists; the plain Shift-JIS narration (slot 3B etc.) is not extracted.
+   Name the `E3-E6 xx` pairs seen inside dialogue.
+3. Non-town modules have no filler after their text: `modules.rebuild` asserts when English grows there. Needs
+   blocks placed in other free runs (check at runtime that the run is really unused).
+4. Phase 2 debug tool: `$67B3` (bank `$69`) loads the program in A (`$26F3` = current program); position and
+   story flags not found yet.
+5. Graphics-text survey (title already shows "New Game / Continue" in English).
+6. Translation (glossary first), insertion (`build.py` reading `text/en/`), QA, release.
 
 ## Open questions for the user
 Credits in Japanese or English; which text drawn as graphics stays Japanese (ask when the survey is done).

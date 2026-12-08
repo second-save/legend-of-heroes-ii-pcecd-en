@@ -1,9 +1,11 @@
-"""build.py [--marker SLOT..]: original data track -> build/ (patched Track 02 + .cue; other tracks symlinked).
+"""build.py [--marker SLOT..|all]: original data track -> build/ (patched Track 02 + .cue; other tracks symlinked).
 
-Steps: check the dump, patch the engine (tools/patch_engine.py), rewrite module text, copy slots 00-5F onto
+Steps: check the dump, patch the engine (tools/patch_engine.py), rewrite module text from text/en/*.tsv
+(id <tab> English; untranslated messages stay Japanese; needs text/jp/ from tools/extract.py), copy slots 00-5F onto
 their second copy at +0x9000 sectors, write the track (EDC/ECC resealed for changed sectors).
 --marker: instead of the translation, every dialogue message of the given slots (hex) becomes
 "bb.nnn The quick brown fox..." with its leading and trailing control codes kept: the marker build."""
+import os
 import re
 import sys
 from pathlib import Path
@@ -18,12 +20,13 @@ import modules
 import patch_engine
 import textcodec
 
-FILLER = "The quick brown fox jumps over the lazy dog. 0123456789 Pack my box with five dozen liquor jugs!"
+FILLER = os.environ.get("FILLER") or (
+    "The quick brown fox jumps over the lazy dog. 0123456789 Pack my box with five dozen liquor jugs!")
 LEAD = re.compile(r"^(?:\{[^}]*\})*")
 TAIL = re.compile(r"(?:\{[^}]*\})*$")
 
 
-def marker_messages(iso, slot, tab):
+def marker_messages(iso, slot, tab, filler=FILLER):
     new = {}
     for idx, p, e, msgs in modules.blocks(iso, slot)[:-1]:
         texts = [textcodec.decode(m, tab) for m in msgs]
@@ -33,9 +36,25 @@ def marker_messages(iso, slot, tab):
             lead, tail = LEAD.match(t).group(), TAIL.search(t).group()
             if len(lead) >= len(t):
                 continue  # control codes only
-            body = en.wrap("%02X.%03d %s" % (idx, i, FILLER))
+            body = en.wrap(("%02X.%03d %s" % (idx, i, filler)).strip())
             new[(idx, i)] = en.encode(lead + body + tail)
     return new
+
+
+def english():
+    """{slot: {(block, index): bytes}} from text/en/*.tsv (id <tab> English) through text/jp/where.tsv."""
+    en_text = {}
+    for f in sorted((ROOT / "text" / "en").glob("*.tsv")):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            mid, _, text = line.partition("\t")
+            if text:
+                en_text[mid] = en.encode(en.wrap(text))
+    out = {}
+    for line in (ROOT / "text" / "jp" / "where.tsv").read_text().splitlines():
+        slot, block, index, mid = line.split("\t")
+        if mid in en_text:
+            out.setdefault(int(slot, 16), {})[(int(block, 16), int(index, 16))] = en_text[mid]
+    return out
 
 
 def build(marker=()):
@@ -44,9 +63,20 @@ def build(marker=()):
     iso = bytearray(orig)
     tab = textcodec.load_tables(orig)
     patch_engine.apply(iso)
+    if not marker:
+        for slot, new in sorted(english().items()):
+            old, size, room = modules.rebuild(iso, slot, new)
+            print("slot %02X text: %d -> %d bytes (room %d), %d messages" % (slot, old, size, room, len(new)))
     for slot in marker:
-        old, size, room = modules.rebuild(iso, slot, marker_messages(orig, slot, tab))
-        print("slot %02X text: %d -> %d bytes (room %d)" % (slot, old, size, room))
+        for filler in (FILLER, FILLER[:19], ""):     # a module with little room gets shorter markers
+            try:
+                old, size, room = modules.rebuild(iso, slot, marker_messages(orig, slot, tab, filler))
+            except AssertionError as e:
+                if not filler:
+                    print("NO ROOM:", e)
+                continue
+            print("slot %02X text: %d -> %d bytes (room %d, filler %d)" % (slot, old, size, room, len(filler)))
+            break
     for slot in range(0x60):  # second copy
         a = modules.slot_base(slot)
         b = a + patch_engine.MIRROR
@@ -58,4 +88,7 @@ def build(marker=()):
 
 if __name__ == "__main__":
     args = sys.argv[1:]
+    if args[:2] == ["--marker", "all"]:
+        d = modules.ISO.read_bytes()
+        args[1:] = ["%02X" % s for s in range(0x80) if modules.blocks(d, s)]
     build([int(a, 16) for a in args[1:]] if args[:1] == ["--marker"] else ())
