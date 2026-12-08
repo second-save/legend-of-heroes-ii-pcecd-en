@@ -50,6 +50,9 @@ def decode(b, tab):
             elif c == 0x0F:
                 kata = False
             args = b[i + 1:i + 1 + n]
+            if c == 0x13 and i == len(b) - 1:
+                out.append("{13}")  # 13 00 closes many messages: its argument is the terminator itself
+                break
             if len(args) < n:
                 out.append("{!%s}" % b[i:].hex())  # truncated: keep the raw bytes
                 break

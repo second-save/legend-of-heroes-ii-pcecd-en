@@ -46,6 +46,17 @@ All LBAs below are data-track LBAs = sector numbers in `work/t02.iso` (track 2 w
 - So a block can change size freely as long as the table is rewritten; message order inside a block is the id.
 - `tools/modules.py`: slots 02-1D parse this way: 626 blocks, 11,431 messages, 182 KB compressed -> 236 KB.
   First town = slot 03: 27 blocks, 804 messages; the first line of a new game is block 14, message 3B.
+- One-byte characters (`tools/textcodec.py` prints the tables, read from bank `$71` `$6A82`/`$6A02`):
+  `20-5F` = full-width ASCII (digits, **A-Z upper case only**, punctuation), `61-7E` = voiced kana,
+  `A1-DF` = kana in half-width-katakana order; `60` = one cell right (the space). Hiragana print as katakana
+  between `0E` and `0F`. English needs lower case and a narrower font: engine work, not just a table swap.
+- Control codes (handlers `$6778`): `01` page/wait, `02 x` / `03 y` cursor, `04-07` font mode, `08-0B` cursor
+  moves, `0C`, `0D` newline, `0E`/`0F` katakana on/off, `10 n`, `11 n` pause, `12`, `13` (ends most messages, its
+  argument is the `00`), `14`, `15 n`, `16 a b c d` and `18 a b c d` (four values, high bit set: window box),
+  `1A`/`1B` next name/number from a list, `1C n` tab, `1D n` name, `1E n` number. `tests/test_textcodec.py`
+  roundtrips all 15,461 messages.
+- In each module the last table entry (slot 03: block 2D, 27 KB) is not dialogue (bytes `FF`, `FB`, `F6`...):
+  probably the event script. Dialogue blocks are clean. Unknown: a few `E3-E6 xx` pairs inside dialogue.
 - Not yet covered: slots 1E-7F (most start with `JMP`s too but fail the table check: other layouts, battle,
   cutscenes), the main program's own strings (slot 01: menus, items, names), plain Shift-JIS narration.
 

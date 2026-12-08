@@ -13,10 +13,12 @@ Updated 2026-12-08.
   hold 626 text blocks, 11,431 messages, 236 KB decoded.
 - User rulings recorded in `docs/decisions.md` (Falcom official names, no honorifics, straight through).
 
+- Text codec (`tools/textcodec.py`): one-byte tables and control codes; all 15,461 block messages roundtrip.
+
 ## Next (phase 1, in order)
 1. Cover the slots `tools/modules.py` rejects (1E-7F): find their text tables (same decoder? `$7EFA` raw mode?).
-2. Decode the one-byte character table (`20-7F`, `A0-DF`, mode `$2C0B`, handlers `$67B9`) and the 32 control
-   codes (`$6778`, bank `$71`): needed before any message can be shown as text.
+2. Tell dialogue blocks from the non-text last block of each module (event script?) and name the `E3-E6 xx`
+   pairs seen inside dialogue; check which slots are chapter variants of the same town (duplicate messages).
 3. Main program strings (slot 01: menus, items, spells, names) and the plain Shift-JIS narration (slot 3B etc.).
 4. LZSS compressor + roundtrip test (decode -> encode -> decode equal; fits the slot).
 5. Extract everything to `text/`; count the script.
