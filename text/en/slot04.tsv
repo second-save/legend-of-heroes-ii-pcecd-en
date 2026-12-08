@@ -148,3 +148,59 @@ m00693	Please hurry aboard. We are about to leave.{13}
 m00694	{1C:1}{n}Come to think of it, we've got no money for tickets.{13}{n}Hey, Atlas, you're a prince. How come you're broke?{13}{n}{1C:0}{n}What? You know why, Lando.{13}{n}Those thugs at the Port of Rondo took it all...{13}{n}{1C:1}{n}Right, so they did. Then we'll have to scrape some money together somehow.{13}
 m00695	{1C:1}{n}We'll have to scrape together the money for tickets somehow.{13}
 m00696	Silica Village
+m00697	{16}Ose{14}{n}I am the headman of this village of Silica.{13}{n}In the old days I taught spells only to those who played a game with me.{13}{n}But nowadays, play me all you like, I teach you nothing.{12}{n}Wa ha ha...{13}
+m00698	{16}Seora{14}{n}My, my, how unusual.{13}{n}Visitors, in a village of nothing but old folk like this.{13}
+m00699	{16}Selim{14}{n}If I play here, that goes like so, so I play there,{13}{n}and then... mutter, mutter...{13}
+m00700	{16}Orem{14}{n}Grr, grr, grr. How long are you going to sit there thinking? Honestly. Grr, grr, grr, grr.{13}
+m00701	{16}Abel{14}{n}After all that... days and days of it... and I had got so far...{13}
+m00702	{16}Abel{14}{n}Ha ha ha! How do you like that?{13}
+m00703	{16}Tabal{14}{n}Wa ha ha ha! The earthquake tipped the game board right over.{13}{n}I was about to lose, so it came just in time. Wa ha ha ha!{13}
+m00704	{16}Tabal{14}{n}Hmmm, I am about to lose again...{13}{n}I don't suppose we could have another earthquake...{13}
+m00705	{16}Rizon{14}{n}I am thinking of making a new game.{13}{n}Making a game is hard work, you know.{13}
+m00706	{16}Rizon{14}{n}Once this new game is finished, it is sure to be the talk of the land.{13}{n}Perhaps I should start thinking of a name.{13}
+m00707	{16}Gank{14}{n}Hmph. Games, indeed.{12}{n}Ask me all you like, I will not play.{13}{n}If I stay on here, it is not because I want to play games.{13}{n}It is because there is no telling when that fool son of mine will come home.{13}
+m00708	{16}Gank{14}{n}Hmph. Games, indeed.{12}{n}Just as I thought, there was no fun in it at all.{13}
+m00709	{16}Gank{14}{n}I must say, games are great fun after all.{13}
+m00710	{16}Hanna{14}{n}Honestly, my husband never will admit what he feels.{13}{n}He is dying to play, and yet he goes on being stubborn.{13}{n}He should just ask them to let him join in.{13}
+m00711	{16}Hanna{14}{n}It seems my husband rather took to the game after all.{13}{n}But he played once and lost, so he flew into a temper and says he will never play again.{13}{n}He should just have another go.{13}
+m00712	{16}Hanna{14}{n}My husband happened to win a game,{13}{n}and now he is so pleased with himself there is no living with him.{13}
+m00713	{16}Roderick{14}{n}I am working on a new spell called Transform,{13}{n}but it will not come right.{13}
+m00714	{16}Roderick{14}{n}
+m00715	Oho, if it isn't my half-baked fool of a son.{13}{n}Where have you been gadding about?{13}
+m00716	{1C:1}{n}Shut it, you senile old coot.{13}{n}{16}Roderick{14}{n}Fine words, coming from you.{13}{n}There do seem to be a great many red slimes about lately, hm?{13}
+m00717	{1C:1}{n}A-all right. I was wrong.{13}{n}{16}Roderick{14}{n}As long as you know it.{n}
+m00718	Be more careful the next time you use Flam.{13}
+m00719	{16}Roderick{14}{n}Ah, my fool son.{13}{n}Lucky for you, the monsters have driven off the red slimes.{13}{n}Mark my words, spells are tricky things, and not so easily made. Understood?{13}
+m00720	{1C:1}{n}Yeah, I know.{13}{n}You're the one who'd better not botch that Transform spell and make something weird, old man.{13}{n}{16}Roderick{14}{n}Do not mock me.{13}{n}I have been at this far longer than you.{13}{n}I do not make blunders like yours.{13}
+m00721	{16}Roderick{14}{n}Now then, you there, the biggest one.{13}{n}Do you happen to know me?{13}{n}{1C:3}{n}Cindy not know.{13}
+m00722	{16}Roderick{14}{n}I see. That is just as well.{13}{n}{1C:0}{n}Is something the matter?{13}{n}{16}Roderick{14}{n}No, nothing at all.{13}
+m00723	{16}Roderick{14}{n}Lando, what became of the big one who was with you?{13}{n}The truth is... that one turned up while I was working on the Transform spell.{13}{n}I tried the spell on them, it went wrong, and that body was the result.{13}
+m00724	Tell them I will change them back once the spell is finished.{13}
+m00725	{1C:1}{n}Why, you senile old coot!{13}{n}You call me a fool, and then you go and botch a spell yourself!{13}
+m00726	{1C:1}{n}That one... isn't coming back. Poor thing...{13}
+m00727	{16}Roderick{14}{n}No, Lando, hear me out.{13}{n}It was after the monsters appeared and King Selios left this country on his dragon.{13}{n}One day that dragon came to me.{13}
+m00728	It seemed to want to tell me something, but it could not speak, and I was at a loss.{13}{n}In time I lost patience. I thought that if I turned it into a human, as an experiment too, I would learn what it wanted to say,{13}{n}so I tried the Transform spell on it.{13}
+m00729	Well, the result was not bad.{13}
+m00730	{1C:1}{n}What part of that is "not bad"?{13}{n}{16}Roderick{14}{n}Quite so... I had forgotten something important.{13}{n}The moment it transforms, it loses every memory it had.{13}
+m00731	In truth, it now thinks in human words, and so it simply cannot make sense of the memories from before.{13}{n}That is the problem I must solve next. Something must be done...{13}{n}{1C:1}{n}The old coot never learns.{13}
+m00732	{16}Orea{14}{n}Long ago we sages went out from a land called Rastaban to every corner of the world,{13}{n}and taught spells to the people.{13}{n}But then spellbooks came to be bought and sold, and there was nothing left for us to do.{13}{n}For want of anything better we took to playing games hereabouts, and little by little people gathered,{13}{n}until it grew into a village.{13}
+m00733	{16}Arnaud{14}{n}I mean to perfect a new spell{13}{n}and take everyone's breath away.{13}{n}The power of a spell depends on Intelligence, so if Intelligence could be raised,{13}{n}the effect should be all the greater.{13}
+m00734	{16}Arnaud{14}{n}My new spells are finished at last.{13}{n}They are called Stol and Ent, and they change Intelligence.{13}{n}The weaponsmith of Rondo came to me, saying he could not sell his old weapons or make a living, and wanted to open a spell shop,{13}{n}so I taught them to him.{12}{n}If you want them, go and see him.{13}
+m00735	{16}Arnaud{14}{n}The weaponsmith of Rondo is doing so well out of the spells{13}{n}that he says he will give me half of what he takes.{13}
+m00736	{16}Deem{14}{n}I am a specialist in Hyul,{13}{n}and I am working on an attack spell stronger than Hyul.{13}{n}Once it is finished, I shall be as sought after as I was in the old days.{13}
+m00737	{16}Deem{14}{n}I am a specialist in Hyul,{13}{n}and I am working on an attack spell stronger than Hyul.{13}
+m00738	I have managed to make it hit harder than Hyul, but I cannot get the arrows of ice to strike every enemy at once.{13}{n}If only I had something to give me a clue...{13}
+m00739	{1C:1}{n}That reminds me, old Deem.{13}{n}{16}Deem{14}{n}What is it, Lando?{13}{n}{1C:1}{n}Have a look at this staff. I bet it'll give you a clue.{13}
+m00740	{16}Staff Fragment{18} handed over.{1A}
+m00741	{16}Deem{14}{n}Hmmm!{13}{n}Wh-where did you get this?{13}{n}There is a spell on it stronger than Flam...{13}
+m00742	Why, this is Bramna!{13}{n}So Bramna was as simple a thing as this...{13}{n}Ah, of course. I must not dawdle.{12}{n}Wait a moment.{13}{n}{18}Deem is writing something down.{14}{13}{n}{16}Deem{14}{n}There, how is that? Bramna, complete.{13}
+m00743	And then, if I do this here...{13}{n}Hyudna, the spell I have dreamed of.{13}{n}Lando, you will test them for me, won't you?{13}{n}Never fear. Whatever goes wrong, no red slimes will come out.{13}{n}{1C:1}{n}Urk! How do you know about that?{13}
+m00744	{16}Deem{14}{n}Long ago, when I had only just begun my work on Hyudna,{13}{n}I made a mistake and brought out a great crowd of white slimes.{13}{n}One look at those red slimes, and I knew at once who was to blame.{13}
+m00745	Never mind that. You will test them, won't you?{13}{n}{1C:1}{n}All right, all right, I'll do it.{13}
+m00746	{16}Deem{14}{n}Which spellbook do you need?
+m00747	{13}{n}You cannot carry any more.{12}{n}Come back when you have fewer things.{13}
+m00748	{01}Book of Bramna{n}{01}Book of Hyudna
+m00749	{0C}You do not want one? Then come when you have need of it.{13}
+m00750	{0C}{16}Book of Bramna{14}, then?
+m00751	{0C}{16}Book of Hyudna{14}, then?
+m00752	{16}Mark{14}{n}I am something of a guide. I tell folk which towns sell which spells.{12}

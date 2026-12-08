@@ -36,6 +36,9 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | フローラ | Flora | ? second companion (`{1C:2}`), young lady from Ranula; polite speech |
 | ジェラルド | Gerald | ? has soldiers looking for Flora |
 | フォルス | Fols | ? mayor of Maskoon |
+| ロデリック | Roderick | sage of Silica, Lando's father; calls him "my fool son", Lando says "old coot" |
+| オセ / セオラ / セリム / オレム / アベル / タバル / リゾン / ガンク / ハンナ | Ose / Seora / Selim / Orem / Abel / Tabal / Rizon / Gank / Hanna | ? old folk of Silica (Ose = headman, Hanna = Gank's wife) |
+| オレア / アルノー / ディーム / マルク | Orea / Arnaud / Deem / Mark | ? sages of Silica |
 | ボブ | Bob | repairman in Rondo ("Bob the Repairman") |
 | ダバール / ジバール / ゴバール | Dabar / Jibar / Gobar | ? thugs in Rondo; they call Lando "old man" |
 | ボアード | Boad | ? owner of Boad Shipping (ボアード海運) |
@@ -80,6 +83,12 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | 船長 / 呪文屋 / チンピラ | Captain / Spell Seller / thugs |
 | フラム / サイレス | Flam / Silence (spells; Silence unchecked) |
 | 聖なるシリーズ | the Holy set |
+| ヒュール / ヒュドナ / ブラムナ / ストール / エント / 変身 | Hyul / Hyudna / Bramna / Stol / Ent / Transform (spells, unchecked) |
+| ○○の書 | Book of X |
+| 賢さ | Intelligence |
+| 杖のかけら | Staff Fragment |
+| ラスタバン | Rastaban (land the sages came from) |
+| シンディ's speech | broken, third person: "Cindy not know." |
 | 聖なるつるぎ / ヨロイ / たて | Holy Sword / Holy Armor / Holy Shield |
 | 地底 / ガード / レジスタンス | underground / the Guards / the Resistance |
 | ○○をもらいました / 渡しました / 装備しました | "X received." / "X handed over." / "X equipped." |
