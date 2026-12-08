@@ -50,7 +50,20 @@ All LBAs below are data-track LBAs = sector numbers in `work/t02.iso` (track 2 w
   `20-5F` = full-width ASCII (digits, **A-Z upper case only**, punctuation), `61-7E` = voiced kana,
   `A1-DF` = kana in half-width-katakana order; `60` = one cell right (the space). Hiragana print as katakana
   between `0E` and `0F`. English needs lower case and a narrower font: engine work, not just a table swap.
-- Control codes (handlers `$6778`): `01` page/wait, `02 x` / `03 y` cursor, `04-07` font mode, `08-0B` cursor
+- **Stored messages are not what the printer reads.** `$7DDA` (bank `$6E`, jump table `$7DEF`) copies a
+  message to the buffer `$30E5` and rewrites codes: a number is stored as ASCII digits after the code and read
+  greedily (`$7E9C`: codes `02 03 10 11 15`, and `1C` which becomes `13 n`); `1D`/`1E` take one optional digit;
+  `13` becomes `12` and turns the following newlines into `0C`; `16`-`1A` become `15 02/04/03/05/01`;
+  `07`/`1B` become `13` + (`$BB`/`$BA` | 80); `1F n` inserts message n-1 of block 01 (nested, bank saved at
+  `$EC24`). `tools/textcodec.py` follows this stored format (`{10:3}`, `{1F:hh}`). English: a digit right
+  after a number code would be read into the number, so `tools/en.py` puts `0F` between them.
+- **English printer** (`tools/asm/halfwidth.s`): the one-byte path `$69C0` (bank `$71`) now pairs two bytes
+  20-7F into `$F9`/`$F8`; the bitmap fetch `$60D2` (bank `$6C`) builds the 12x12 cell from two 6x12 glyphs when
+  `$F9` < 80. Font and code sit in the `FF` filler at the end of banks `$6C` (`$7966`) and `$71` (`$73FB`).
+  Byte 60 is still the game's "one cell right". The dialogue window is 14 cells = 28 letters wide.
+- Module header: only resources 3, 4 (text table) and 5 are offsets. Later 3-byte entries are something else;
+  reading them as block ends cut blocks short (fixed 2026-12-08). A text block runs to the next text pointer.
+- Printer control codes (buffer format, handlers `$6778`): `01` page/wait, `02 x` / `03 y` cursor, `04-07` font mode, `08-0B` cursor
   moves, `0C`, `0D` newline, `0E`/`0F` katakana on/off, `10 n`, `11 n` pause, `12`, `13` (ends most messages, its
   argument is the `00`), `14`, `15 n`, `16 a b c d` and `18 a b c d` (four values, high bit set: window box),
   `1A`/`1B` next name/number from a list, `1C n` tab, `1D n` name, `1E n` number. `tests/test_textcodec.py`

@@ -2,7 +2,7 @@
 
 Printer = bank $71 `$6709` (docs/re/README.md). Bytes:
   00            end of message (not part of a message here)
-  01-1F         control codes, written {XX} or {XX:aa,bb}; argument counts in ARGS (from the handlers at $6778)
+  01-1F         control codes, written {XX}, {XX:123} (decimal number, DIGITS) or {1F:hh} (raw byte, ARGS)
   20-7F, A0-DF  one-byte characters: Shift-JIS codes from the tables at $6A82 / $6A02 (bank $71). Hiragana in
                 the tables print as katakana while katakana mode is on ({0E} on, {0F} off); shown that way here
   80-9F, E0-FF  Shift-JIS lead byte + trail byte
@@ -15,8 +15,22 @@ from pathlib import Path
 
 ISO = Path(__file__).resolve().parents[1] / "work" / "t02.iso"
 BANK71 = 0x41000 + 9 * 0x2000  # slot 01, bank $71 mapped at $6000
-ARGS = {0x02: 1, 0x03: 1, 0x10: 1, 0x11: 1, 0x13: 1, 0x15: 1, 0x16: 4, 0x18: 4, 0x1C: 1, 0x1D: 1, 0x1E: 1}
+ARGS = {0x1F: 1}  # raw byte: message number of block 01 to insert here
+# Stored messages are not what the printer reads: $7DDA (bank $6E) copies them to the buffer and rewrites the
+# codes. A number is written in ASCII digits after the code and read greedily ($7E9C); 1D/1E take one digit.
+DIGITS = {0x02: 99, 0x03: 99, 0x10: 99, 0x11: 99, 0x15: 99, 0x1C: 99, 0x1D: 1, 0x1E: 1}
 NAMES = {0x0D: "{n}"}  # newline
+
+
+def tag_bytes(body):
+    """Bytes of a tag's inside: 'n', '=XXXX', '$XX', '!hex', 'XX', 'XX:digits' or '1F:hex'."""
+    if body == "n":
+        return b"\x0d"
+    if body[0] in "=$!":
+        return bytes.fromhex(body[1:])
+    code, _, arg = body.partition(":")
+    c = int(code, 16)
+    return bytes([c]) + (arg.encode("ascii") if c in DIGITS else bytes.fromhex(arg))
 
 
 def load_tables(iso=None):
@@ -50,9 +64,13 @@ def decode(b, tab):
             elif c == 0x0F:
                 kata = False
             args = b[i + 1:i + 1 + n]
-            if c == 0x13 and i == len(b) - 1:
-                out.append("{13}")  # 13 00 closes many messages: its argument is the terminator itself
-                break
+            if c in DIGITS:
+                j = i + 1
+                while j < len(b) and j - i <= DIGITS[c] and 0x30 <= b[j] <= 0x39:
+                    j += 1
+                out.append("{%02X:%s}" % (c, b[i + 1:j].decode()) if j > i + 1 else "{%02X}" % c)
+                i = j
+                continue
             if len(args) < n:
                 out.append("{!%s}" % b[i:].hex())  # truncated: keep the raw bytes
                 break
@@ -91,16 +109,7 @@ def encode(s, tab):
             j = s.index("}", i)
             body = s[i + 1:j]
             i = j + 1
-            if body == "n":
-                out.append(0x0D)
-            elif body[0] in "=$":
-                out += bytes.fromhex(body[1:])
-            elif body.startswith("!"):
-                out += bytes.fromhex(body[1:])
-            else:
-                code, _, args = body.partition(":")
-                out.append(int(code, 16))
-                out += bytes(int(a, 16) for a in args.split(",") if a)
+            out += tag_bytes(body)
             continue
         i += 1
         h = chr(ord(ch) - 0x60) if "ァ" <= ch <= "ン" else ch

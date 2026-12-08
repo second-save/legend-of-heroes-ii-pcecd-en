@@ -27,7 +27,11 @@ def is_text(texts, nbytes):
 def walk(d, tab):
     """(slot, block, [bytes], is_text) for every block of every module."""
     for slot in range(0x80):
-        for idx, p, e, msgs in modules.blocks(d, slot):
+        bl = modules.blocks(d, slot)
+        mark = max((b[1] for b in bl), default=0)  # the highest pointer is the end mark, not a block
+        for idx, p, e, msgs in bl:
+            if p == mark:
+                continue
             texts = [textcodec.decode(m, tab) for m in msgs]
             yield slot, idx, msgs, texts, is_text(texts, sum(len(m) for m in msgs))
 

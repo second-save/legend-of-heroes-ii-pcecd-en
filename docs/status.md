@@ -3,35 +3,29 @@
 Updated 2026-12-08.
 
 ## Done
-- Step 0: own git repo, disc in `rom/` pinned by `rom.sha1`, harness copied from gulliver-pcecd, guard hook live
-  (it blocked a heredoc), original disc boots headless to the first dialogue.
-- Phase 1 (recon), partly: disc layout, text engine, LZSS decoder algorithm. See `docs/re/README.md`.
+- Step 0: own git repo, disc in `rom/` pinned by `rom.sha1`, harness copied from gulliver-pcecd, guard hook live,
+  original disc boots headless to the first dialogue.
 - No existing PC Engine CD translation found (searched 2026-12-07). delacannon did not answer about reusing the
-  PC-98 script, so this is a new translation.
+  PC-98 script, so this is a new translation. User rulings in `docs/decisions.md`.
+- Recon (`docs/re/README.md`): disc layout, text engine, LZSS (`tools/lz.py`, decode + encode), module text
+  tables (`tools/modules.py`, 92 slots), text codec (`tools/textcodec.py`, stored-message format).
+- `tools/extract.py` -> `text/jp/` (ignored by git: it is the game's script): **8,697 distinct messages**,
+  ~587k characters with tags, in 146,832 places; 138 non-text blocks skipped. Dungeon-type modules share one
+  set that includes item/monster name lists (blocks 01-0B) joined by `{1F:hh}`.
+- **Engine spike works** (2026-12-08): `tools/asm/halfwidth.s` + `tools/patch_engine.py` put a 6x12 half-width
+  font with lower case into the printer (two letters per 12 px cell, 28 columns in the dialogue window);
+  `tools/build.py --marker 03` rebuilds slot 03's text and boots to the first dialogue (`work/emu/m1`).
+  With 28 columns the marker text of slot 03 compresses to 10.8 KB of 30.4 KB room, so the stock LZSS is
+  probably enough: measure on real English before building anything denser.
 
-- LZSS decoder (`tools/lz.py`, tested against the game) and module text tables (`tools/modules.py`): slots 02-1D
-  hold 626 text blocks, 11,431 messages, 236 KB decoded.
-- User rulings recorded in `docs/decisions.md` (Falcom official names, no honorifics, straight through).
-
-- Text codec (`tools/textcodec.py`): one-byte tables and control codes; all 15,461 block messages roundtrip.
-
-- All module types parse (92 slots; tables end at the first block or at the bytes `00 01 .. 0F`).
-- `tools/extract.py` -> `text/jp/` (ignored by git: it is the game's script): **8,584 distinct messages**,
-  ~590k characters with tags, used in 137,510 places (every dungeon-type module carries the same ~2,059 shared
-  messages). 284 non-dialogue blocks skipped (event scripts, block 06).
-- LZSS compressor (`lz.encode`): roundtrips, same size as the original, 33/51 blocks byte-identical.
-
-## Next (phase 1, in order)
-1. Space budget measured (docs/re "Space and memory"): English will not fit the town modules with the stock
-   compression. Engine spike must pick: larger LZ window (find 4 KB of free RAM for the ring: look at bank `$87`
-   and work RAM `$2000`-`$3FFF` use), printer dictionary codes, or both. Prototype on slot 03.
-2. Main program strings (slot 01: menus, items, spells, names) and the plain Shift-JIS narration (slot 3B etc.).
-3. Name the `E3-E6 xx` pairs seen inside dialogue; what blocks 01-13 of the shared set are (items? battle?).
+## Next, in order
+1. Marker build for every module (`--marker` all slots), boot, walk a town and a battle: find boxes that are
+   not the 28-column dialogue window (names in the status panel, shop lists, battle lines) and measure widths.
+2. Main program strings (slot 01: menus, items, spells, names) and the plain Shift-JIS narration (slot 3B etc.):
+   not extracted yet. Name the `E3-E6 xx` pairs seen inside dialogue.
+3. Phase 2 debug tool (warp by program number looks feasible: `$3A6B` takes the program in A).
 4. Graphics-text survey (title already shows "New Game / Continue" in English).
-5. Both disc copies get patched; the size table byte must grow with a program.
-
-## Then
-Phase 2 debug tool (warp by program number looks feasible: `$3A6B` takes the program in A), phase 3 identity build.
+5. Translation (glossary first), insertion (`build.py` reading `text/en/`), QA, release.
 
 ## Open questions for the user
-See `docs/decisions.md` (names/romanization, honorifics, approval mode): not asked yet.
+Credits in Japanese or English; which text drawn as graphics stays Japanese (ask when the survey is done).

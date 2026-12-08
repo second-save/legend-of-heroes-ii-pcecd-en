@@ -46,10 +46,13 @@ def text_table(d, n):
 
 
 def resources(d, n):
-    """Module offsets of the header's resources 3.. (the table ends where the first resource's data begins)."""
+    """Module offsets of the header's resources 3, 4 (the text table) and 5 (what follows the text).
+
+    Only these: the 3-byte entries after them are not offsets, and taking them as block ends cut text blocks
+    short (a text block runs to the next text pointer)."""
     b = slot_base(n)
     offs, i, lowest = [], 3, SLOT
-    while i * 3 < lowest and i < 64:
+    while i * 3 < lowest and i < 6:
         o = d[b + i * 3] * 0x2000 + (d[b + i * 3 + 1] | d[b + i * 3 + 2] << 8)
         if o > 9:
             lowest = min(lowest, o)
@@ -79,6 +82,40 @@ def blocks(d, n):
             raw, e = decode(d, b + p, n=0x4000)  # nothing after it: bounded by size only
         out.append((i, p, e - b, raw.split(b"\x00")[:-1]))
     return out
+
+
+def rebuild(iso, n, new):
+    """Rewrite slot n's text in place (iso: bytearray). new = {(block index, message index): bytes without 00}.
+
+    Blocks keep their order on disc; a block with a changed message is re-compressed, the others are copied as
+    they are; the table is rewritten. The text may grow into the filler (FF or 00) that follows it, up to the
+    next resource or the table. Returns (old size, new size, room)."""
+    from lz import encode
+    b = slot_base(n)
+    tab = text_table(iso, n)
+    t = iso[b + 12] * 0x2000 + (iso[b + 13] | iso[b + 14] << 8)
+    bl = sorted(blocks(iso, n), key=lambda x: x[1])
+    start, last = bl[0][1], bl[-1][1]          # the last pointer is the end mark: nothing to copy there
+    bounds = [x for x in resources(iso, n) + [t, SLOT] if x > last]
+    limit, fill = last, iso[b + last]
+    while fill in (0, 0xFF) and limit < min(bounds) and iso[b + limit] == fill:
+        limit += 1
+    moved, out = {}, bytearray()
+    for k, (idx, p, e, msgs) in enumerate(bl):
+        moved[p] = start + len(out)
+        if k == len(bl) - 1:
+            break
+        if any((idx, i) in new for i in range(len(msgs))):
+            raw = b"".join(new.get((idx, i), m) + b"\x00" for i, m in enumerate(msgs))
+            out += encode(raw)
+        else:
+            out += iso[b + p:b + bl[k + 1][1]]
+    assert start + len(out) <= limit, "slot %02X: text needs %d bytes, %d available" % (n, len(out), limit - start)
+    iso[b + start:b + limit] = bytes(out) + bytes([fill]) * (limit - start - len(out))
+    for i, p in tab:
+        o = b + t + 2 * i
+        iso[o:o + 2] = moved[p].to_bytes(2, "little")
+    return last - start, len(out), limit - start
 
 
 if __name__ == "__main__":
