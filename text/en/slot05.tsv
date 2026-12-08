@@ -54,3 +54,59 @@ m01079	{16}Garry{14}{n}Ahh, it is all over...{13}{n}After this, they will never 
 m01080	{16}Garry{14}{n}Ahh, it is all over...{13}
 m01081	Until Seris Castle is rebuilt, they will never hold the festival.{13}
 m01082	After this, they will never hold the festival.{13}{n}And I was so looking forward to it.{13}
+m01083	{16}Garry{14}{n}They say the Dragon Festival will be held once things have settled a little.{13}{n}I can hardly wait.{13}
+m01084	{16}Garry{14}{n}
+m01085	Phew... I seem to have got a little carried away. My head is spinning.{13}
+m01086	They say the Dragon Festival will be held once things have settled a little.{13}{n}I can hardly wait.{13}
+m01087	{16}Man{14}{n}Somebody must have done something wicked in the sanctuary.{13}{n}That is what angered Freya. I am sure of it.{13}
+m01088	The priestess Barbara is back,{13}{n}yet she stays in the sanctuary and will not go near the Dragon's Egg.{13}{n}She set right the Eggs in Moreston and Soldis, so I thought she would do something about Ranula's too.{13}
+m01089	Somebody must have done something wicked in the sanctuary.{13}{n}That is what angered Freya. I am sure of it.{13}
+m01090	{16}Woman{14}{n}Welcome. A ticket costs 100 Gold.{13}
+m01091	You don't have enough money.{13}
+m01092	You can't carry any more.{13}
+m01093	Buy a ticket?{n}
+m01094	{0C}Here you are. Please come again.{13}
+m01095	{16}Weaponsmith{14}{n}Welcome.{13}
+m01096	{16}Man{14}{n}Your ticket, please.{13}
+m01097	{13}{n}Thank you for travelling with Boad Shipping.{13}
+m01098	Yord Rest House
+m01099	{16}Man{14}{n}My pilgrimage is done, so all that is left is to see the Dragon Festival and go home.{13}
+m01100	{16}Man{14}{n}Care to buy this medal to remember your pilgrimage?{13}{n}At our special Dragon Festival price, it is yours for 2.5 million Gold.{13}{n}What!? You don't want it?{12}{n}Then how about a pilgrimage portrait? Those are marked down too, to 6 million Gold.{13}{n}What!? You really don't want one?{12}{n}Don't blame me if Freya punishes you.{13}
+m01101	{16}Man{14}{n}Welcome. This is a rest house
+m01102	{n}Stay and rest as long as you like.{13}
+m01103	, but{13}{n}for now I have lent it to the people from the castle. Try not to get in their way.{13}
+m01104	{16}Sonia{14}{n}If only Charles would grow into{13}{n}as fine a prince as Prince Atlas...{13}
+m01105	{16}Powell{14}{n}Seris and Nash have been crushed by the monsters.{13}{n}And the people are in great confusion besides.{12}{n}Something must be done, and soon...{13}
+m01106	{16}Powell{14}{n}
+m01107	And where can Lady Barbara have gone?{13}{n}I only hope she is safe...{13}
+m01108	King Selios and his companions are gravely wounded, and Lady Barbara can do nothing...{13}
+m01109	Your Highness, you and your companions may be all that is left.{13}{n}I beg you, save this world.{13}
+m01110	{16}Powell{14}{n}There is no use in our staying in a place like this for ever, so I have the castle being rebuilt.{13}{n}But the work goes slowly, and when Lord Elion returns,{13}{n}I fear we shall not be able to welcome him in his castle.{13}
+m01111	{16}Prince Charles{14}{n}Everyone says they are busy and nobody will play with me.{13}{n}If I were a little bigger, I could help Father and the others make their plans.{13}
+m01112	{16}Prince Charles{14}{n}Everyone says they are busy and nobody will play with me.{13}
+m01113	If I were a little bigger, I could go and fight the monsters with Father and the others.{13}
+m01114	{16}Prince Charles{14}{n}They won't let me go to the castle. They say I would be in the way.{13}{n}But there is nothing to do here, and it is no fun at all.{13}
+m01115	{16}Maid{14}{n}We got away safely, but what would we have done without a place as big as this?{13}
+m01116	{16}Maid{14}{n}I wish the castle would hurry up and be finished. I don't want to stay cooped up in here for ever.{13}
+m01117	{16}Maid{14}{n}This place is roomy enough, but next to the castle it is cramped,{13}{n}and the kitchen is none too clean...{13}
+m01118	{16}Soldier{14}{n}Where on earth has the priestess Barbara gone?{13}{n}Barbara is the only one who can speak with the goddess Freya...{13}
+m01119	{16}Soldier{14}{n}
+m01120	Where on earth has the priestess Barbara gone?{13}{n}Barbara is the only one who can speak with the goddess Freya...{13}
+m01121	To think that even the priestess Barbara cannot calm the goddess Freya's anger...{13}
+m01122	The priestess Barbara was in the sanctuary the whole time, and yet the Dragon's Egg is back as it was.{13}{n}Who on earth can have done it?{13}
+m01123	{16}Soldier{14}{n}Ah, Prince Atlas.{13}{n}We found this place and have borrowed it to carry on our work.{13}
+m01124	{16}Soldier{14}{n}Ah, Prince Atlas.{12}{n}Queen Sonia is inside.{13}
+m01125	{16}Soldier{14}{n}Ah, Prince Atlas.{12}{n}Lord Elion is inside.{13}
+m01126	{16}Elion{14}{n}
+m01127	Prince Atlas, I am glad to see you safe.{13}{n}Did King Selios have anything to say?{13}{n}{1C:0}{n}
+m01128	Then my father has not come here yet?{13}{n}{16}Elion{14}{n}No, we have not seen him here.{13}{n}{1C:0}{n}I see...{13}
+m01129	I am told my father said, just as you did, Lord Elion,{13}{n}that this must be happening all over the world.{13}{n}And now he is riding his dragon from country to country to see for himself.{13}{n}{16}Elion{14}{n}So it is as I thought...{13}{n}I had meant to go to King Selios and take counsel with him,{13}{n}but I shall wait for him here.{13}
+m01130	It seems best that I stay and wait for King Selios.{13}
+m01131	{16}Sonia{14}{n}Prince Atlas, I am glad to see you safe.{13}{n}Tell me, did King Selios say anything about these monsters?{13}{n}{1C:0}{n}
+m01132	Then my father has not come here yet?{13}{n}{16}Sonia{14}{n}No, we have not seen him here. Has something happened?{13}{n}{1C:0}{n}I see...{13}
+m01133	I am told my father said, just as Lord Elion did,{13}{n}that this must be happening all over the world.{13}{n}And now he is riding his dragon from country to country to see for himself.{13}{n}{16}Sonia{14}{n}So it is as we thought...{13}
+m01134	{16}Sonia{14}{n}We shall be carrying on the work of the castle here for some time.{13}{n}If anything else arises, please come to us here.{13}
+m01135	{16}Sonia{14}{n}
+m01136	Oh, Prince Atlas.{13}{n}Had you come a little sooner, you would have found King Selios here.{13}{n}Until a moment ago he was speaking with Lord Elion about the monsters,{13}{n}and then the two of them left to look into them.{13}{n}By now they must be on their way to the Kingdom of Soldis.{13}
+m01137	{1C:0}{n}I see. Lord Elion has gone with him...{13}{n}{16}Sonia{14}{n}Did you need King Selios for something?{13}{n}{1C:0}{n}Yes. I followed him here to help him.{13}{n}{16}Sonia{14}{n}My, there is no need for you to put yourself in danger as well, Prince Atlas.{13}
+m01138	But it does you credit. King Selios will surely be glad to hear of it.{13}{n}If you make for Soldis now, you should be able to catch up with them.{13}{n}{1C:0}{n}Soldis...{13}{n}I understand. I shall go at once.{12}{n}Thank you very much.{13}

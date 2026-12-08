@@ -43,6 +43,8 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | エリック | Eric | Maskoon |
 | ドラント / ローランス / マルセー | Drant / Laurence / Marcey | ? candidates to succeed Jeston |
 | オーエン | Owen | Jeston's aide |
+| ソニア / チャールズ王子 / ポウエル | Sonia / Prince Charles / Powell | ? Elion's wife ("Queen Sonia" from soldiers), their son, their minister |
+| ギャリー | Garry | ? old man from Seris who lives for the festival |
 | ロエル | Roel | ? Jeston's adviser ("Master Roel") |
 | ボブ | Bob | repairman in Rondo ("Bob the Repairman") |
 | ダバール / ジバール / ゴバール | Dabar / Jibar / Gobar | ? thugs in Rondo; they call Lando "old man" |
@@ -65,6 +67,8 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | ラルファ / ヨルド | Ralfa / Yord | ? ports (Wonleek / Ranula side) |
 | シリカ / マスクーン / リーゼル | Silica / Maskoon / Riesel | ? Wonleek village, town, castle town |
 | バズヌーン / スエル / コルクス / セダル / リシェール | Bazunoon / Suel / Corcus / Sedal (in Soldis) / Richelle | ? towns that sell spells |
+| ナッシュ / セレ / アムダ | Nash / Sele / Amda | ? Ranula town and villages |
+| 王家の墓 / 聖域 / ヨルド休憩所 | Royal Tomb / the sanctuary (Yord) / Yord Rest House | |
 | ジャグリ | Jagri | ? place of exile in northern Wonleek |
 | 試練の洞窟 / 流血の洞窟 / グエンの塔 | Cave of Trials / Cave of Bloodshed / Tower of Guen | |
 | セリス | Seris | ? town in Ranula |
