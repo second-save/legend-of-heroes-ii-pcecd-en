@@ -412,3 +412,43 @@ m00418	{10:3}Therefore{11:25} you will not reveal{11:25} that you are a prince.{
 m00419	{10:3}There are{11:20} four letters in all.
 m00420	{10:3}The Duchy of Wonleek,{11:40}{n}the Kingdom of Ranula,{11:45}{n}the Kingdom of Soldis,{11:45}{n}the Republic of Moreston.{11:40}
 m00421	{10:3}Deliver{11:30} my letters{11:20} to the leaders{11:30}{n}of those{11:20} four countries.
+m00422	{10:3}And your journey{n}has one more{11:20} purpose.
+m00423	{10:3}As you deliver the letters,{11:20} stop at as many towns as you can,{11:40} so that your Warp Wing{11:20} can take you to them.
+m00424	{10:3}As I am sure you know,{11:15}{n}a Warp Wing{11:30} carries you{11:5} in an instant to any town you have visited before.{11:25} It is a most useful thing.
+m00425	{10:3}Nowadays{11:20} each country{11:10} keeps a register,{11:30} and only people of good sense{11:25} are granted one,
+m00426	{10:3}but I have{11:23} registered one{11:3} for you.
+m00427	{10:3}Mind you,{11:60}{n}unlike in the old days,{11:30} a Warp Wing{11:30} can now be used any number of times.
+m00428	{10:3}Lose it,{11:18}{n}and you will be in serious trouble.
+m00429	{10:0}{1C:0}{n}{10:3}Yes,{11:30} I understand,{11:18} Father.
+m00430	{10:0}{16}Selios{14}{n}{10:3}Very good.{11:30}
+m00431	{10:3}For today,{11:5}{n}rest well,{11:25} and tomorrow morning{11:20}{n}you shall set out.{11:5}
+m00432	{10:0}{16}Selios{14}{n}{10:3}Atlas,{11:30} the time has come.{11:30}{n}Rowel,{11:25} if you would...
+m00433	{10:0}{16}Tutor Rowel{14}{n}{10:3}Yes, sire.
+m00434	{10:3}Prince,{11:28} please take these.{11:90}
+m00435	{10:0}{16}Holy Sword{18} equipped.{n}{16}Holy Armor{14} equipped.{n}{16}Holy Shield{14} equipped.{1A}
+m00436	{10:0}{16}Warp Wing{18} received.{n}Four letters received.{n}3000 Gold received.{1A}
+m00437	{10:0}{1C:0}{n}{10:3}Father,{11:60} nobody{11:10} walks around in old things like these anymore.
+m00438	{10:0}{16}Selios{14}{n}{10:3}What are you saying?{11:20}{n}I{11:5} kept those{11:5} for a time of need.
+m00439	{10:3}Peace or no peace,{11:12} it is the least{11:12} a hero should wear.
+m00440	{10:0}{16}Dina{14}{n}{10:3}Atlas,{11:30} look after yourself.{11:30}{n}And do not do anything dangerous.
+m00441	{10:0}{1C:0}{n}{10:3}Oh,{11:20}{n}Mother, you always worry so.{11:30}{n}Well then,{11:5} I'm off.{11:50}
+m00442	{16}Dina{14}{n}Atlas, thank goodness...{13}{n}With monsters coming out of the Dragon's Egg, I was so worried about you.{13}
+m00443	{16}Dina{14}{n}And who is this...?{13}{n}{1C:0}{n}Oh! I'm sorry, Mother.{12}{n}I didn't travel all on my own...{13}{n}{1C:1}{n}Pleased to meet you, Your Majesty. My name is Lando.{13}
+m00444	{16}Dina{14}{n}No, I am not angry at all.{13}{n}This journey has many aims, and finding companions you can trust was one of them.{13}{n}Lando, please take good care of Atlas.{13}
+m00445	{1C:0}{n}Mother, how are things here?{13}{n}{16}Dina{14}{n}Curs...{12}{n}has been attacked.{13}{n}{1C:0}{n}I knew it... Seris in Ranula was attacked too, so I hurried home.{13}
+m00446	Where is Father?{13}{n}{16}Dina{14}{n}His Majesty has flown to Wonleek on his dragon.{13}{n}This may be happening all over the world, so he means to learn how things stand and decide what to do.{13}
+m00447	{1C:0}{n}I see...{n}On the dragon...{13}{n}Mother, I'm going too.{13}{n}{16}Dina{14}{n}Atlas!? What are you saying?{13}{n}{1C:0}{n}I want to find out, together with Father, what is happening to this world.{13}
+m00448	{16}Dina{14}{n}You must not do anything so dangerous.{13}{n}Not when you have only just come home safe.{13}{n}{1C:0}{n}I understood something, watching Lord Elion...{13}{n}When the monsters appeared in Ranula, his first thought was for the safety of his people.{13}
+m00449	Father is the same. Right now he must be thinking of the safety not only of our people, but of everyone in the world.{13}{n}{16}Tutor Rowel{14}{n}Prince Atlas!{12}{n}What noble words! This old man is overjoyed.{13}{n}Lady Dina, I, Rowel, beg you as well. Please give the prince your leave.{13}
+m00450	{16}Dina{14}{n}...You too, Rowel...{13}{n}Very well.{12}{n}Though it is a rather dangerous lesson...{13}{n}{1C:0}{n}Mother... thank you.{13}{n}{1C:1}{n}Your Majesty, I may not look like much, but I'll go with him.{13}
+m00451	{16}Dina{14}{n}With a strong man like you beside him, I can rest easy.{13}{n}I am sorry to trouble you, but please take care of Atlas.{13}{n}{1C:0}{n}We'll join Father in no time, so don't worry.{13}
+m00452	{1C:1}{n}Hey, by "dragon" you mean one of those?{13}{n}{1C:0}{n}Yes, the kind they say live only in Soldis.{13}{n}{1C:1}{n}And we get to ride it?{13}{n}{1C:0}{n}Probably.{13}
+m00453	I've wanted to ride it for ages, but they never let me.{13}{n}{1C:1}{n}Seriously? This is going to be great!{13}{n}Let's get going. Wonleek, right?{13}
+m00454	{16}Soldier{14}{n}Terrible news, Your Highness!{13}
+m00455	{16}Soldier{14}{n}The monsters are suddenly multiplying.{13}
+m00456	{1C:0}{n}What!? What do you mean?{13}
+m00457	{16}Soldier{14}{n}There are more than twice as many as before.{13}
+m00458	{16}Master Thief Gale{14}{n}Monsters, you say?{12}{n}Since when have those been about?{13}
+m00459	{1C:0}{n}Since you went underground, Gale, or so I'm told.{13}{n}{16}Master Thief Gale{14}{n}I see, so that was it. That explains what they were saying...{13}{n}{1C:0}{n}Do you know something?{13}
+m00460	{16}Master Thief Gale{14}{n}A while back the Guards were going on about sending out monsters and whatnot.{13}{n}But I was taking a quiet stroll through their castle at the time, and I had no leisure to listen...{13}{n}Well, slip Captain Naresa a little something again and he'll tell me that much.{12}{n}I'd best be off at once.{13}
+m00461	{1C:0}{n}Gale, I'm coming with you.{13}{n}{16}Master Thief Gale{14}{n}No, things go smoother when I work alone.{12}{n}I'm still in the trade, you know.{13}{n}{1C:0}{n}All right.{13}{n}But we'll go underground as well and see what the Resistance can tell us.{13}

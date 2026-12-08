@@ -30,6 +30,9 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | フェリシア | Felicia | ? Selios's mother; soldiers say "Lady Felicia" |
 | バーバラ | Barbara | ? priestess of Ranula |
 | アグニージャ | Agnija | ? god of destruction of the first game |
+| エリオン | Elion | ? ruler of Ranula ("Lord Elion") |
+| ゲイル / ゲイル３世 | Gale / Gale III | "Master Thief Gale" (大盗賊); old man's speech, "Lord Gale" from Rowel |
+| ナレサ隊長 | Captain Naresa | ? |
 
 ## Places
 | Japanese | English | Note |
@@ -44,7 +47,10 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | モレストン | Moreston | ? |
 | ソルディス | Soldis | ? |
 | ウォンリーク | Wonleek | ? |
-| ラヌーラ | Ranula | ? |
+| ラヌーラ | Ranula | ? kingdom |
+| セリス | Seris | ? town in Ranula |
+| イセルハーサ | Iselhasa | the world (Falcom spelling) |
+| ハルパ / マリスカ | Harpa / Mariska | ? addressees of two of the letters |
 
 ## Terms
 | Japanese | English |
@@ -62,3 +68,6 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | 親書 | (royal) letter |
 | 宿屋 / ヤミ屋 / バーテン | Innkeeper / Shady Dealer / Bartender |
 | ＧＯＬＤ | Gold |
+| 聖なるつるぎ / ヨロイ / たて | Holy Sword / Holy Armor / Holy Shield |
+| 地底 / ガード / レジスタンス | underground / the Guards / the Resistance |
+| ○○をもらいました / 渡しました / 装備しました | "X received." / "X handed over." / "X equipped." |
