@@ -27,6 +27,9 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | ディーナ | Dina | ? queen, Atlas's mother |
 | ランドー | Lando | ? first companion (speaker code `{1C:1}`); casual speech |
 | ハンス大統領 | President Hans | ? |
+| フェリシア | Felicia | ? Selios's mother; soldiers say "Lady Felicia" |
+| バーバラ | Barbara | ? priestess of Ranula |
+| アグニージャ | Agnija | ? god of destruction of the first game |
 
 ## Places
 | Japanese | English | Note |
@@ -41,6 +44,7 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | モレストン | Moreston | ? |
 | ソルディス | Soldis | ? |
 | ウォンリーク | Wonleek | ? |
+| ラヌーラ | Ranula | ? |
 
 ## Terms
 | Japanese | English |

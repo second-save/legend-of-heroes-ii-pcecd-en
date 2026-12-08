@@ -334,3 +334,45 @@ m00340	{16}Dina{14}{n}Join His Majesty as quickly as you can.{13}{n}And take car
 m00341	{16}Dina{14}{n}Atlas, I expect you already know,{13}{n}but His Majesty and his companions have gone missing.{13}{n}{1C:0}{n}Yes, President Hans told me.{13}{n}But I have an idea where they might be.{13}
 m00342	I'm about to go and find out, so please keep what happened to Father and the others a secret.{13}{n}{16}Dina{14}{n}My! What do you mean?{13}{n}{1C:0}{n}Please wait a little longer. I can't say much just yet.{13}
 m00343	{16}Dina{14}{n}I see...{n}Atlas, you have grown into a fine young man.{13}{n}I will stop telling you what to do.{12}{n}Do as you think best.{13}{n}Only promise me you will value your life.{13}
+m00344	{16}Queen Dina{14}{n}You are our only hope now. Please find out quickly what has become of His Majesty and the others.{13}
+m00345	{16}Queen Dina{14}{n}
+m00346	As you surely know,{13}{n}the Dragon's Eggs in Moreston and Soldis are said to be back to normal.{13}{n}Yet here, far from returning to normal,{13}{n}the monsters only grow in number. I cannot understand it.{13}
+m00347	Atlas, there is no one left but you.{13}{n}For the sake of the people suffering from the monsters, find the cause as soon as you can and make the world as peaceful as it once was.{13}{n}I am sure His Majesty wishes the same.{13}
+m00348	Atlas, you have done well.{13}{n}I am told every Dragon's Egg is back as it was before.{13}{n}Now, as soon as His Majesty and the others have recovered, we shall hold your coronation.{13}{n}{1C:1}{n}Whoa, that's something, Atlas!{13}
+m00349	But there's one more job to do first, right?{13}{n}{1C:0}{n}That's right, Mother.{13}
+m00350	I can't tell you the details for a little while yet, but we still have to clear up what the trouble with the Dragon's Eggs left behind.{13}{n}{16}Queen Dina{14}{n}My, is there still more...{13}{n}But after everything you have accomplished, I have no need to worry now, have I?{13}
+m00351	I shall pray that you all return safely.{13}
+m00352	{16}Queen Dina{14}{n}Please save the people suffering underground as soon as you can.{13}
+m00353	{16}Felicia{14}{n}Oh, Atlas. Do you have any money?{13}{n}Don't tell your father and the others.{13}{n}{18}Received 5000 Gold.{14}
+m00354	{16}Felicia{14}{n}Try not to waste it.{13}
+m00355	{16}Felicia{14}{n}Atlas, have you added more towns to your Warp list?{13}
+m00356	{16}Felicia{14}{n}Atlas, try not to waste your money.{13}
+m00357	{16}Felicia{14}{n}Listen, Atlas. Courage and recklessness are not the same thing. Think well before you act.{13}
+m00358	{16}Felicia{14}{n}Is there still something you have to do?{13}{n}I am glad you are so quick to act, but do be careful not to do anything reckless.{13}
+m00359	{16}Felicia{14}{n}Why can neither you nor Selios ever sit still?{13}{n}Even so, I can well imagine that something very serious is happening.{13}{n}Be sure not to push yourself too hard.{13}
+m00360	{16}Soldier{14}{n}Ah, Your Highness. I hear you are setting out on a journey to see the world.{13}{n}Please look after yourself.{13}
+m00361	{16}Soldier{14}{n}I hear you are to go around with King Selios and see how the world fares. Please take care.{13}
+m00362	{16}Soldier{14}{n}Your Highness, have you still not joined King Selios?{13}
+m00363	{16}Soldier{14}{n}The monsters may have multiplied, but we are a long way from the Dragon's Egg here.{13}{n}Have no fear for the castle.{13}
+m00364	{16}Soldier{14}{n}Why did those monsters vanish, I wonder?{13}
+m00365	{16}Soldier{14}{n}Thanks to Your Highness, the Dragon's Egg is back as it was and the monsters are gone.{13}
+m00366	{16}Soldier{14}{n}Prince Atlas,{13}{n}why not pay your respects to Lady Felicia as well before you set out?{13}
+m00367	{16}Soldier{14}{n}I look forward to the day Your Highness returns.{13}
+m00368	{16}Soldier{14}{n}There are many monsters near the Dragon's Egg,{13}{n}so please keep away from it.{13}
+m00369	{16}Soldier{14}{n}There are more monsters than ever near the Dragon's Egg,{13}{n}so please be careful.{13}
+m00370	{16}Soldier{14}{n}Could it be a sign that their numbers are about to grow,{13}{n}the way the monsters vanished for a while?{13}
+m00371	{16}Soldier{14}{n}Your Highness, what on earth were those monsters?{13}{n}Did they have something to do with Agnija, that god of destruction who caused such an uproar years ago?{13}
+m00372	{16}Soldier{14}{n}Ah, Your Highness. Please take care on your journey.{13}
+m00373	{16}Soldier{14}{n}Far from the Dragon's Egg, one seldom sees a monster.{13}{n}It would be wise to avoid the Egg.{13}
+m00374	{16}Soldier{14}{n}Far from the Dragon's Egg, one seldom sees a monster.{13}{n}You would do well to avoid the Egg.{13}
+m00375	{16}Soldier{14}{n}To think King Selios and his companions could be so badly wounded...{13}{n}Please be careful too, Your Highness.{13}
+m00376	{16}Soldier{14}{n}Your Highness, how did you put the Dragon's Egg back as it was?{13}{n}I had heard that only Barbara, the priestess of Ranula, could enter a Dragon's Egg...{13}
+m00377	{16}Soldier{14}{n}Your Highness, have you ever tried slime bashing?{13}{n}It does more for your stamina than you would think.{13}
+m00378	{16}Soldier{14}{n}Since the monsters appeared, the slimes are nowhere to be seen.{13}{n}Now I can't keep up my training, and it is a real nuisance.{13}
+m00379	{16}Soldier{14}{n}King Selios and his companions have gone off somewhere again.{13}
+m00380	{16}Soldier{14}{n}Your Highness, you are free to travel as you please,{13}{n}so do enjoy it to the full.{13}
+m00381	{16}Soldier{14}{n}Your Highness, you may get to ride that dragon. I envy you.{13}
+m00382	{16}Soldier{14}{n}Your Highness, have you ridden that dragon yet?{13}
+m00383	{16}Soldier{14}{n}In Soldis, the rumor is spreading{13}{n}that the priestess Barbara set the Dragon's Egg right.{13}
+m00384	{16}Soldier{14}{n}Master Rowel looks lonely.{13}{n}Your Highness, do study hard while you are away.{13}
+m00385	{16}Soldier{14}{n}For the moment, few monsters are seen near Ludia.{13}{n}Have no fear for the castle.{13}
