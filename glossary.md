@@ -33,6 +33,9 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | エリオン | Elion | ? ruler of Ranula ("Lord Elion") |
 | ゲイル / ゲイル３世 | Gale / Gale III | "Master Thief Gale" (大盗賊); old man's speech, "Lord Gale" from Rowel |
 | ナレサ隊長 | Captain Naresa | ? |
+| フローラ | Flora | ? second companion (`{1C:2}`), young lady from Ranula; polite speech |
+| ジェラルド | Gerald | ? has soldiers looking for Flora |
+| フォルス | Fols | ? mayor of Maskoon |
 | ボブ | Bob | repairman in Rondo ("Bob the Repairman") |
 | ダバール / ジバール / ゴバール | Dabar / Jibar / Gobar | ? thugs in Rondo; they call Lando "old man" |
 | ボアード | Boad | ? owner of Boad Shipping (ボアード海運) |
@@ -75,7 +78,8 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | 宿屋 / ヤミ屋 / バーテン | Innkeeper / Shady Dealer / Bartender |
 | ＧＯＬＤ | Gold |
 | 船長 / 呪文屋 / チンピラ | Captain / Spell Seller / thugs |
-| フラム | Flam (spell) |
+| フラム / サイレス | Flam / Silence (spells; Silence unchecked) |
+| 聖なるシリーズ | the Holy set |
 | 聖なるつるぎ / ヨロイ / たて | Holy Sword / Holy Armor / Holy Shield |
 | 地底 / ガード / レジスタンス | underground / the Guards / the Resistance |
 | ○○をもらいました / 渡しました / 装備しました | "X received." / "X handed over." / "X equipped." |

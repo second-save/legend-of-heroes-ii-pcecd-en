@@ -90,3 +90,61 @@ m00635	{16}Woman{14}{n}Did you know Maskoon was attacked by monsters?{13}{n}They
 m00636	{16}Woman{14}{n}Maskoon was attacked by monsters.{13}{n}I hope they don't come to this town, but I am worried.{13}
 m00637	{16}Woman{14}{n}Why does one thing after another keep happening like this?{13}
 m00638	{16}Woman{14}{n}For a while I wondered what would become of us, but I am so glad peace is back.{13}{n}We have Barbara to thank for that.{13}
+m00639	{16}Woman{14}{n}I was on my way back from Ralfa to Maskoon{13}{n}when I saw the Dragon's Egg turn red and monsters come out of it.{13}{n}My children were at home, so I tried to hurry to them,{13}{n}but the monsters chased me, and I ran all the way here without thinking.{13}{n}A soldier told me later that they had fled to Riesel with Mayor Fols.{13}{n}I can't wait to see them safe and sound.{13}
+m00640	{16}Man{14}{n}The ship is packed with people going to see the Dragon Festival. It looks like another lively year.{13}
+m00641	{16}Man{14}{n}Yord is full of people who fled from Seris.{13}{n}There are monsters over there too.{13}
+m00642	{16}Man{14}{n}No sooner were the monsters gone than more people started going to pray at the sanctuary in Yord.{13}
+m00643	{16}Man{14}{n}The spell seller here collects antiques as a hobby.{13}{n}If you have anything unusual, show it to him.{12}{n}He is sure to want it.{13}
+m00644	{16}Man{14}{n}The Tower of Guen held the stone tablet of the Silence spell, but when it fell, the tablet was lost.{13}{n}Now the only way to get the Silence spell is to buy it from the spell seller here.{13}{n}And what did the fellow do? He doubled the price.{13}
+m00645	It hardly sold for a while at that price,{13}{n}but since the monsters appeared it seems to be selling well.{13}
+m00646	{16}Man{14}{n}With the monsters gone, nobody comes to buy the Silence spell anymore.{13}{n}I expect that spell seller will start selling antiques before long.{13}
+m00647	{16}Woman{14}{n}Welcome. This is the ticket office. A ticket costs 100 Gold.{13}
+m00648	You don't have enough money, I'm afraid.{13}
+m00649	It seems you can't carry any more.{13}
+m00650	Oh, I see...{13}
+m00651	Here you are. Thank you very much.{13}
+m00652	{16}Spell Seller{14}{n}Oh, welcome. Care for the Silence spell?{13}{n}It is 200 Gold apiece, but you don't seem to have enough.{13}{n}By the way, those weapons of yours look awfully old.{13}{n}What!? ...Th-that is the Holy set!{13}
+m00653	What do you say? I love collecting antiques. Would you part with them?{13}{n}{1C:0}{n}Sorry, but these mean a lot to me. I couldn't sell them.{13}{n}{16}Spell Seller{14}{n}Come now, I will pay you a good price...{13}{n}{1C:0}{n}Sorry, but I really can't sell them.{13}
+m00654	{16}Spell Seller{14}{n}I see... What a pity.{13}{n}Well, if you change your mind, come by at any time.{13}
+m00655	{16}Spell Seller{14}{n}Oh, welcome. Have you decided to part with the Holy set?{13}{n}{1C:0}{n}Sorry, but I really can't sell it.{13}{n}{16}Spell Seller{14}{n}I see... What a pity.{13}{n}Well, if you change your mind, come by at any time.{13}
+m00656	{16}Spell Seller{14}{n}Oh, welcome. Have you decided to part with the Holy set?{13}
+m00657	{1C:0}{n}I think I'd like you to buy it after all...{13}{n}{16}Spell Seller{14}{n}Is that so? You have come round at last.{13}{n}Now, as for the price,{13}{n}those weapons once went for something like 60000 to 100000 Gold.{13}{n}{1C:0}{n}I don't need that much. Enough for a ticket for the ship will do.{13}
+m00658	{16}Spell Seller{14}{n}I see. Then shall we say 150 Gold for the lot?{13}{n}{1C:0}{n}That's a relief. That will buy the ticket.{13}
+m00659	{16}Spell Seller{14}{n}And I am delighted to get my hands on something so rare.{13}{n}Well then, have a good journey.{13}
+m00660	{1C:1}{n}Atlas, how can you be such a soft touch?{13}{n}If you were selling anyway, you should've asked for more.{13}{n}{1C:0}{n}I thought, as long as we can get on the ship...{13}{n}{1C:1}{n}You really don't know the world...{12}{n}Ah, never mind. Let's go buy those tickets.{13}
+m00661	{1C:0}{n}Sorry, but I really can't sell it.{13}{n}{16}Spell Seller{14}{n}I see... What a pity.{13}{n}Well, if you change your mind, come by at any time.{13}
+m00662	{16}Spell Seller{14}{n}Oh, welcome. Care for the Silence spell?{13}{n}{1C:0}{n}Actually, I have a favor to ask...{13}{n}{16}Spell Seller{14}{n}No use haggling. I sell it for 200 Gold and not a coin less.{13}{n}{1C:1}{n}That's not it. Here, take a look at this. You don't see one of these every day.{13}
+m00663	{16}Spell Seller{14}{n}Hmm . . . . . . .{13}{n}This is very old indeed. Would you care to sell it?{13}{n}{1C:0}{n}That's a relief. How much will you give us?{13}{n}{16}Spell Seller{14}{n}10 Gold.{13}{n}{1C:1}{n}Don't talk rubbish.{13}{n}These used to go for 60000 to 100000 Gold.{13}
+m00664	{16}Spell Seller{14}{n}A-all right. F-fifty Gold apiece. That will do, won't it?{13}{n}{1C:1}{n}I guess it'll have to. All right, Atlas?{13}{n}{1C:0}{n}Sure.{13}
+m00665	If you find anything else of interest, let me pay you well for it.{13}
+m00666	{16}Spell Seller{14}{n}Oh, welcome. I now sell weapons as well as the Silence spell.{13}{n}Antiques they may be, but they are weapons all the same, so I can't lower the price.{13}
+m00667	{n}Please come again.{13}
+m00668	{16}Spell Seller{14}{n}Oh, welcome. Care for the Silence spell?{13}{n}It is 200 Gold apiece.{12}{n}
+m00669	You don't seem to have enough money.{13}
+m00670	You don't seem able to carry any more.{13}
+m00671	Buy Silence?
+m00672	I see...{n}
+m00673	And there is nothing handier...{13}
+m00674	Please come again.{13}
+m00675	Why, thank you very much.{13}
+m00676	{16}Holy Sword{18} handed over.
+m00677	{12}{n}{16}Holy Armor{18} handed over.
+m00678	{12}{n}{16}Holy Shield{18} handed over.{1A}
+m00679	{16}Spell Seller{14}{n}Yes, yes, thank you kindly.{13}{n}Here you are, then: 150 Gold.{13}
+m00680	{18}Received 150 Gold.{14}
+m00681	{16}Soldier{14}{n}Hold on. Have you registered to travel to Ranula?{13}
+m00682	{1C:0}{n}I'm Atlas. I just registered at Riesel Castle.{13}
+m00683	{16}Soldier{14}{n}Atlas, is it? One moment.{13}{n}Let me see, Atlas, Atlas...{13}{n}It doesn't seem to have come through yet. Why not go back to Riesel and check?{13}
+m00684	{1C:1}{n}Sure, of course we have.{13}{n}{16}Soldier{14}{n}Then write your names there.{13}{n}Lando and Atlas? Word came about Atlas a little while ago.{13}{n}Now, Lando...{13}{n}Here it is. Good, you may pass. Enjoy the Dragon Festival.{13}
+m00685	{1C:0}{n}Atlas and Lando.{13}{n}{16}Soldier{14}{n}Hm, here you are. Good, you may pass.{13}
+m00686	{16}Soldier{14}{n}Hold on.{12}{n}Have you registered to travel to Ranula?{13}{n}Anyone entering Ranula for the first time must register in their own country beforehand.{13}
+m00687	{16}Soldier{14}{n}Hold on. If you are going to Ranula, write your names in this.{13}
+m00688	{16}Soldier{14}{n}Also, do you happen to know a young lady named Flora? She is from Ranula.{13}{n}{1C:0}{n}So word has reached even here... It's no use. Let's give up.{13}{n}{1C:2}{n}I'm sorry. I've put you to all this trouble.{13}{n}{1C:1}{n}You sure have.{13}{n}{1C:0}{n}Lando, don't be so hard on her. It isn't fair.{13}
+m00689	{16}Soldier{14}{n}Good, you may pass.{13}
+m00690	{16}Soldier{14}{n}Hold on. If you are going to Ranula, write your names in this.{13}{n}Also, do you happen to know a young lady named Flora? She is from Ranula.{13}{n}{1C:1}{n}That dirty old man! He just won't give up.{13}{n}{1C:0}{n}Shall we try to talk Gerald round?{13}{n}{1C:1}{n}Forget him. He's not worth it.{13}
+m00691	{16}Man{14}{n}Your ticket, please.
+m00692	You don't seem to have a ticket.{13}
+m00693	Please hurry aboard. We are about to leave.{13}
+m00694	{1C:1}{n}Come to think of it, we've got no money for tickets.{13}{n}Hey, Atlas, you're a prince. How come you're broke?{13}{n}{1C:0}{n}What? You know why, Lando.{13}{n}Those thugs at the Port of Rondo took it all...{13}{n}{1C:1}{n}Right, so they did. Then we'll have to scrape some money together somehow.{13}
+m00695	{1C:1}{n}We'll have to scrape together the money for tickets somehow.{13}
+m00696	Silica Village
