@@ -28,11 +28,13 @@ Updated 2026-12-08.
   Seen: command menu box = 8 letters, item list = 16 letters; code `06` switches to a larger font (drop it).
 
 - **Translation started** (2026-12-08): `glossary.md` (names marked "?" are unchecked spellings) and
-  `text/en/slot03.tsv` (first 45 messages of slot 03: place banners and block 14 up to index 024). The mixed
-  build boots (`work/emu/e1`). Measured: those 48 places grew slot 03's text from 24,694 to 25,150 bytes
-  (room 30,362), so a fully English town will be near or over its room: re-measure after block 14 is done,
-  and if it does not fit add dictionary codes (bytes 80-FF are free in English) before translating further.
+  `text/en/slot03.tsv` (slot 03's place banners and all of block 14, ids m00008-m00099). The mixed build
+  boots and the opening scene reads in English (`work/emu/e1`). Measured: block 14 in English is 32% bigger
+  compressed than the Japanese (slot 03 text 24,694 -> 25,816 bytes with one block done; room 30,362). At
+  that rate the whole town needs about 32.6 KB: 2 KB too much. Before translating much further, gain 10%:
+  optimal LZ parsing in `lz.encode` (it is greedy), or dictionary codes (bytes 80-FF are free in English).
   The place banner (top right panel) holds 14 letters: "Kingdom of Farlayne" is too long there.
+  The hero's name label is still Japanese: it comes from main list D (`text/jp/main.tsv`, not translated).
 
 ## Next, in order
 0. Keep translating slot 03 (`work/slot03.tsv` = its messages in order; 539 distinct, blocks 14-1B are the

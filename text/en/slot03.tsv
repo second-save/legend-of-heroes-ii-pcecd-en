@@ -43,3 +43,50 @@ m00049	{16}Rowel{14}{n}You shall not escape this time!{13}{n}Now, come back with
 m00050	{16}Man{14}{n}Ah, welcome, Your Highness. Don't tell old Rowel, but...{13}{n}they say slime bashing is actually very good for building stamina.{13}{n}Old Rowel insists it's a waste of time, though...{13}
 m00051	{16}Man{14}{n}Ah, welcome, Your Highness.{12}{n}I hear you'll be studying at Ludia Castle for a while?{13}
 m00052	{16}Man{14}{n}Ah, welcome, Your Highness.{13}{n}It looks like the slimes disappeared once the monsters showed up.{13}
+m00053	{16}Man{14}{n}Ah, welcome, Your Highness.{13}{n}It looks like the slimes disappeared once the monsters showed up.{13}
+m00054	{16}Man{14}{n}With Your Highness gone, it has grown lonely around here.{13}
+m00055	{16}Man{14}{n}Ah, welcome, Your Highness.{13}{n}With Your Highness gone, it has grown lonely around here.{13}
+m00056	{16}Man{14}{n}The earthquake threw everything in my house about. Cleaning it all up is hard work.{13}
+m00057	{16}Man{14}{n}Oh, Your Highness. Have you come from the castle for a visit?{13}
+m00058	{16}Man{14}{n}Oh, Your Highness.{13}{n}These are dangerous times. Why would monsters...{13}
+m00059	{16}Man{14}{n}Oh, Your Highness. These are dangerous times.{13}{n}Why would monsters...{13}
+m00060	{16}Man{14}{n}The monsters may be gone, but we can't relax just yet.{13}{n}There's no telling when they might come back.{13}
+m00061	{16}Man{14}{n}I hope the monsters never show up again. Peace is best, after all.{13}
+m00062	{16}Child{14}{n}Oh, Your Highness! Take me slime bashing again, okay?{13}
+m00063	{16}Child{14}{n}Your Highness, when are you going to take me slime bashing?{13}
+m00064	{16}Child{14}{n}They say there are scary monsters outside, so we can't leave town.{13}{n}Aww, that's no fun.{13}
+m00065	{16}Child{14}{n}They say the monsters might come back, so we still can't go outside the town.{13}
+m00066	{16}Woman{14}{n}My, Your Highness. I trust you are in good spirits.{13}
+m00067	{16}Woman{14}{n}My, Your Highness. It has been a long time.{13}
+m00068	{16}Woman{14}{n}My, Your Highness, your clothes are rather dirty.{13}{n}Have you been exploring a cave?{13}
+m00069	{10:0}{1C:0}{n}{10:3}Hey, Rowel.{11:10} Good morning.
+m00070	{10:0}{16}Tutor Rowel{14}{n}{10:3}Ah, Prince Atlas.{11:30} A rather late greeting, is it not?
+m00071	{10:0}{16}Rowel{14}{n}{10:3}Prince,{11:10} listen to me carefully.
+m00072	{10:3}While we were busy{11:25} cleaning up{11:25} after the great earthquake,{11:40} you slipped out of town{11:20} to go slime bashing, did you not?
+m00073	{10:3}It is high time you gave up such foolish games.
+m00074	{10:3}We have had no time{11:40} for your studies of late,{11:60} so from today{11:20} you will make up{11:10} for every hour of it.
+m00075	{10:3}Now then,{11:20} I am going to fetch some books.
+m00076	{10:3}And do not even think of slipping away again.{11:50}{n}Wait here{11:10} like a good prince.
+m00077	{10:3}Is that understood?
+m00078	{10:0}{16}Parker{14}{n}{10:3}Y-{11:30}Yer Highness!{11:60}{n}{10:3}Don't go{11:14} tramplin'{11:14} where I just{11:14} pulled the weeds!
+m00079	{10:0}{1C:0}{n}{10:3}Oh, sorry, sorry.{11:15}{n}Anyway, Parker,{11:12} is you-know-what ready?
+m00080	{10:0}{16}Parker{14}{n}{10:3}Aye, aye.{11:10} That thing?{11:10}{n}Finished it just this mornin'.
+m00081	{10:0}{1C:0}{n}{10:6}Really?!{11:20}{n}{10:5}Then{11:08}{10:4} take me there, quick.
+m00082	{10:0}{16}Parker{14}{n}{10:3}Aye.{11:10} Yer Highness,{11:10} this way.
+m00083	{10:0}{16}Parker{14}{n}{10:3}Yer Highness,{11:20} here it is.
+m00084	{10:0}{1C:0}{n}{10:3}It must have been hard work?
+m00085	{16}Parker{14}{n}{10:3}No, no, no.{11:20} Looks like{11:20} there used to be a hole here that got filled in,
+m00086	{10:3}so it weren't all that much trouble.
+m00087	{10:3}Never mind that, Yer Highness.{11:30}{n}Get goin' quick, afore old Rowel catches ye.
+m00088	{1C:0}{n}{10:3}Thanks, Parker.
+m00089	{10:0}{16}Rowel{14}{n}{10:4}Prince!
+m00090	{10:3}{11:20} Stop right there!
+m00091	{16}Rowel{14}{n}Prince, listen to me carefully.{13}{n}While we were busy cleaning up after the great earthquake, you slipped out of town to go slime bashing, did you not?{13}{n}It is high time you gave up such foolish games.{13}{n}We have had no time for your studies of late, so from today you will make up for every hour of it.{13}{n}Now then, I am going to fetch some books.{13}
+m00092	And do not even think of slipping away again. Wait here like a good prince.{13}{n}Is that understood?{13}
+m00093	{16}Rowel{14}{n}Prince Atlas, you will soon be sixteen years old.{13}{n}And at sixteen, you are to succeed to the throne and...{13}{n}{1C:0}{n}Yes, yes, I know, I know.{13}{n}I've heard that speech many times already.{13}{n}{16}Rowel{14}{n}Have you? Then all is well.{13}
+m00094	Parker, I trust you understand as well?{13}{n}{16}Parker{14}{n}Aye, I won't never do nothin' like this again.{13}
+m00095	{16}Rowel{14}{n}Now then, let us go and see His Majesty.{13}{n}{1C:0}{n}To my father!?{13}{n}{16}Rowel{14}{n}Just so. King Selios has summoned you.{13}{n}Come, we shall be on our way.{13}{n}{1C:0}{n}You're coming with me, old man?{13}{n}{16}Rowel{14}{n}What are you so surprised about? There is a handy thing in this world called a Warp Wing.{13}{n}{18}Rowel used a Warp Wing.{14}{13}
+m00096	{16}Soldier{14}{n}Please wait, Your Highness.
+m00097	{13}{n}Master Rowel has told us not to let you outside.{13}{n}{1C:0}{n}Don't say that. Can't you let me out for just a little while?{13}{n}{16}Soldier{14}{n}Ask all you like, but no means no.{13}{n}Besides, have you finished your lessons? Master Rowel said you would be studying all day today.{13}
+m00098	{13}{n}{1C:0}{n}Old Rowel will never know if you keep quiet. Come on, let me go outside for a bit.{13}{n}{16}Soldier{14}{n}Prince, that is enough. Please go back to the manor.{13}
+m00099	{16}Soldier{14}{n}Please wait, Your Highness.{12}{n}That is enough. Please go back to the manor.{13}
