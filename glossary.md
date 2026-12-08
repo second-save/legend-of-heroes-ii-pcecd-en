@@ -53,7 +53,9 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | パウエル | Pawel | ? retired castle official in Amda with a bad stomach; elder brother of Powell (ポウエル) |
 | 情報屋 トミー | Informant Tommy | Suel; "Tommy the informant" in running text |
 | ジゴ / ジーナ | Jigo / Gina | ? fake innkeeper in Suel and his boss |
-| ハリー | Harry | Bazunoon Castle, weapon maker |
+| ハリー | Harry | inventor, laboratory on the roof of Bazunoon Castle (great kite, airship, Dragon set) |
+| アートス国王 / クレア王妃 | King Artos / Queen Claire | ? rulers of Soldis, Dina's parents, Atlas's grandparents; Artos says plain "Selios", "Elion" |
+| ボイル / ノーマ / ジャン | Boyle / Norma / Jean | ? dragon ranch family in Kaul |
 | ギャリー | Garry | ? old man from Seris who lives for the festival |
 | ロエル | Roel | ? Jeston's adviser ("Master Roel") |
 | ボブ | Bob | repairman in Rondo ("Bob the Repairman") |
@@ -79,6 +81,8 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | バズヌーン / スエル / コルクス / セダル / リシェール | Bazunoon / Suel / Corcus / Sedal (in Soldis) / Richelle | ? towns that sell spells |
 | ナッシュ / セレ / アムダ | Nash / Sele / Amda | ? Ranula town and villages |
 | 王家の墓 / 聖域 / ヨルド休憩所 | Royal Tomb / the sanctuary (Yord) / Yord Rest House | |
+| ルドラ / カウル | Rudra / Kaul | ? Soldis port and village (dragon ranch) |
+| カザミの塔 | Tower of Kazami | sunk in the old earthquake |
 | ジャグリ | Jagri | ? place of exile in northern Wonleek |
 | 試練の洞窟 / 流血の洞窟 / グエンの塔 | Cave of Trials / Cave of Bloodshed / Tower of Guen | |
 | セリス | Seris | ? town in Ranula |
@@ -109,7 +113,10 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | カノンの親書 | Letter for Canon (the one handed to Jeston; Harpa/Mariska likewise) |
 | 合併計画 | plan for union (Wonleek with Farlayne) |
 | Battle lines | "A X appeared!", "{1B} attacks!", enemy copies "X A", split slimes "Red Slime A'" / `A"` |
-| Monsters (unchecked) | Slime, Chantara, Death Bird, Whisker Whale, Darkria, Chi Rabbit, Nukatchi, Speed Beetle, Yolk Slime, Red Slime, Kaiser, Tonky, Rumbat, Sunleaf, Reicho, Power Angle, Steel Ant, Hobo, Poison Vine, Sealfish (アシカサゴ), Wing Dragon, Flame Knight, Evil Mask, Ink Crab, Tentacle Worm, Demon Monk, Voodoo, Shanshan, Crack, Gyude |
+| Monsters (unchecked) | Slime, Chantara, Death Bird, Whisker Whale, Darkria, Chi Rabbit, Nukatchi, Speed Beetle, Yolk Slime, Red Slime, Kaiser, Tonky, Rumbat, Sunleaf, Reicho, Power Angle, Steel Ant, Hobo, Poison Vine, Sealfish (アシカサゴ), Wing Dragon, Flame Knight, Evil Mask, Ink Crab, Tentacle Worm, Demon Monk, Voodoo, Shanshan, Crack, Gyude, Earthworm, Worm Master, Corado, Sand Mole, Bramna Dog, Staff Wielder, Dagnia, Hunter Claw, Thunder Maiden |
+| インパス / あやつりの笛 | Impass (spell) / Puppet Flute |
+| ドラゴンシリーズ / ドラゴンの布 | the Dragon set / dragon cloth |
+| 商人 | Merchant |
 | イグナ | Igna (spell) |
 | ランケアの親書 | Letter for Lankea (handed to Elion) |
 | 前夜祭 | eve of the festival / eve-of-festival feast |
