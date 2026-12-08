@@ -110,6 +110,18 @@ All LBAs below are data-track LBAs = sector numbers in `work/t02.iso` (track 2 w
   decoder is ~100 bytes at `$5796`-`$57F0`, its ring is 256 bytes at `$E000` in bank `$87`), dictionary or
   pair codes in the printer (bytes `80-9F`/`E0-FF` are free in English), growing a module to the full 0x50 sectors.
 
+## Debug menu (the game's own)
+- In the field loop (bank `$6A` `$6032`): hold Run, press Select. With bit 7 of zero page `$86` set the game
+  opens its debug menu (bank `$69` `$73E5`): WARP (list of every place, starting with "Debug Village"), LVL,
+  GOLD, ITEM, MAGIC, PATH/ENTRY/MASK/ENCNT/SPOT switches, VISUAL.
+  `TM2_POKE="20:2086:80" TM2_KEYS="100-119:run;120-130:run+select;300-305:i"` from a field state opens WARP.
+  `work/emu/q5/ctl.mss` = Atlas in control in Elasta (English build of 2026-12-08).
+- Font mode 2 (code `06`, set by every number) draws the game's own narrow glyphs (bank `$6C` `$6513`, 123
+  codes listed at `$6A33`); a code that set lacks goes through `$69C0`: the English `pair` hook answers with
+  a blank there.
+- Slots with header `78 64 F5` (20 23 26 29 2C 2F 32 35 38 3B 3E) are the chapter demos; their narration
+  is plain Shift-JIS with its own codes (`17`/`18` name, `01` newline, `0C n` wait, `00` end). Not extracted.
+
 ## Emulator recipes
 - `work/emu/start.mss`: new game, first dialogue of the first town (frame 7990 of
   `TM2_KEYS="900-905:run;1100-1105:i" TM2_MASH="i:1300-7400:30"`).
