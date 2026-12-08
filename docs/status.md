@@ -143,7 +143,10 @@ Updated 2026-12-08.
 - Leftover check (2026-12-08): every module message of the game's slots has English (3,767). Without English
   in the main program: blanks, code-only strings, the debug menu and debug errors (already Latin), and list F
   (`sF000`-`sF006`), which does not decode as text and is probably not text.
-- Shop screens are still unseen: no working shop was found in the prologue towns walked so far.
+- Shop screens are still unseen: no working shop was found in the prologue towns walked so far (Elasta,
+  Ludia by `WALK=... tools/warp.sh 2`).
+- All 135 English messages over 250 bytes carry dialogue codes (speaker label, page wait), so they should
+  all go through the caller that now prints in parts. Only one (m00097) was seen on screen.
 
 ## Next, in order
 0. Check on screen: a shop, an item use in battle, a level-up, the load screen, a chapter-end card (i73676F
