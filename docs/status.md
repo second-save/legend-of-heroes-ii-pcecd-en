@@ -33,8 +33,10 @@ Updated 2026-12-08.
    of town modules) is one line across the top of the screen.
 2. The plain Shift-JIS narration (slot 3B etc.) is not extracted. Name the `E3-E6 xx` pairs seen inside
    dialogue. Strings in modules outside the text tables (shop, battle code) not searched.
-3. Non-town modules have no filler after their text: `modules.rebuild` asserts when English grows there. Needs
-   blocks placed in other free runs (check at runtime that the run is really unused).
+3. Text that outgrows its area now spills into the module's other FF runs below 64K (`modules.rebuild`; a
+   loaded module is read-only at runtime, checked on slot 03). Not yet seen running: no module that spilled
+   has been visited in the emulator. With 97-letter markers on every message 71 of 92 modules fit; real
+   English is far shorter, so measure again once a town is translated.
 4. Phase 2 debug tool: `$67B3` (bank `$69`) loads the program in A (`$26F3` = current program); position and
    story flags not found yet.
 5. Graphics-text survey (title already shows "New Game / Continue" in English).

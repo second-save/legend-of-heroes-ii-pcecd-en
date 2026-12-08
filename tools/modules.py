@@ -89,7 +89,9 @@ def rebuild(iso, n, new):
 
     Blocks keep their order on disc; a block with a changed message is re-compressed, the others are copied as
     they are; the table is rewritten. The text may grow into the filler (FF or 00) that follows it, up to the
-    next resource or the table. Returns (old size, new size, room)."""
+    next resource or the table, and then into the module's other FF runs. Returns (old size, new size, room).
+    A block that moved to another run is followed by filler: `blocks` then reads junk messages after its
+    real ones (the game never does: it only skips to the message it wants)."""
     from lz import encode
     b = slot_base(n)
     tab = text_table(iso, n)
@@ -100,22 +102,33 @@ def rebuild(iso, n, new):
     limit, fill = last, iso[b + last]
     while fill in (0, 0xFF) and limit < min(bounds) and iso[b + limit] == fill:
         limit += 1
-    moved, out = {}, bytearray()
-    for k, (idx, p, e, msgs) in enumerate(bl):
-        moved[p] = start + len(out)
-        if k == len(bl) - 1:
-            break
+    # Room: the text's own area, then the module's other FF runs below 64K (pointers are 16 bits). A loaded
+    # module is never written to (checked on slot 03: RAM = disc), so FF filler is free.
+    from freespace import runs
+    regions = [[start, limit]] + [[o, o + ln] for o, ln, v in runs(bytes(iso[b:b + 0x10000]), 256)
+                                  if v == 0xFF and (o + ln <= start or o >= limit)]
+    room = sum(r[1] - r[0] for r in regions)
+    data = []
+    for k, (idx, p, e, msgs) in enumerate(bl[:-1]):
         if any((idx, i) in new for i in range(len(msgs))):
-            raw = b"".join(new.get((idx, i), m) + b"\x00" for i, m in enumerate(msgs))
-            out += encode(raw)
+            data.append(encode(b"".join(new.get((idx, i), m) + b"\x00" for i, m in enumerate(msgs))))
         else:
-            out += iso[b + p:b + bl[k + 1][1]]
-    assert start + len(out) <= limit, "slot %02X: text needs %d bytes, %d available" % (n, len(out), limit - start)
-    iso[b + start:b + limit] = bytes(out) + bytes([fill]) * (limit - start - len(out))
+            data.append(bytes(iso[b + p:b + bl[k + 1][1]]))
+    moved, top = {}, start
+    for (idx, p, e, msgs), raw in zip(bl, data):    # plan first: nothing is written when it does not fit
+        r = next((r for r in regions if r[0] + len(raw) <= r[1]), None)
+        assert r, "slot %02X: text needs %d bytes, %d available" % (n, sum(map(len, data)), room)
+        moved[p] = r[0]
+        r[0] += len(raw)
+        top = max(top, r[0])
+    iso[b + start:b + limit] = bytes([fill if fill in (0, 0xFF) else 0xFF]) * (limit - start)
+    for (idx, p, e, msgs), raw in zip(bl, data):
+        iso[b + moved[p]:b + moved[p] + len(raw)] = raw
+    moved[last] = top                       # the end mark stays the highest pointer
     for i, p in tab:
         o = b + t + 2 * i
         iso[o:o + 2] = moved[p].to_bytes(2, "little")
-    return last - start, len(out), limit - start
+    return last - start, sum(map(len, data)), room
 
 
 if __name__ == "__main__":
