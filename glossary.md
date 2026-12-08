@@ -19,6 +19,8 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | ラウエル | Rowel | ? the prince's old tutor |
 | パーカー | Parker | gardener |
 | シンディ | Cindy | ? |
+| スコット | Scott | weaponsmith in Ludia |
+| アロン長老 | Elder Aron | ? elder of Curs |
 
 ## Places
 | Japanese | English | Note |
@@ -30,6 +32,9 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | ベルガ | Belga | ? mine |
 | ネリア | Neria | ? port |
 | ロンド | Rondo | ? port |
+| モレストン | Moreston | ? |
+| ソルディス | Soldis | ? |
+| ウォンリーク | Wonleek | ? |
 
 ## Terms
 | Japanese | English |
@@ -38,3 +43,6 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | スライムいじめ | slime bashing |
 | 竜の卵 | the Dragon's Egg |
 | 侍女 / 兵士 / 武器屋 / 道具屋 / 男 | Maid / Soldier / Weaponsmith / Shopkeeper / Man |
+| 女 / 子供 / 老人 / 教育係 | Woman / Child / Old Man / Tutor |
+| ワプの翼 | Warp Wing |
+| 竜の祭 | Dragon Festival |
