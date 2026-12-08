@@ -240,3 +240,73 @@ m02561	{n}{1D}, right? Thank you.{13}
 m02562	{n}Which will you sell me?
 m02563	{0C}I can give you {1E} Gold for {1D}. Will that do?
 m02564	{n}That's a pity.{12}
+m02565	{n}Thanks.
+m02566	{n}Come again.{13}
+m02567	{16}Child{14}{n}I'm playing hide-and-seek, but nobody ever finds me.{13}{n}Are they really looking?{13}
+m02568	{16}Child{14}{n}I was playing hide-and-seek, but nobody found me, so I came home.{13}
+m02569	{16}Man{14}{n}Our Elisa is so hasty that she is always jumping to conclusions.{13}{n}If it weren't for that, she's a hard worker and a good sort.{13}
+m02570	{16}Man{14}{n}I hear our Elisa has jumped to conclusions again.{13}{n}If it weren't for that, she's a hard worker and a good sort.{13}
+m02571	{16}Man{14}{n}And who might you be? Looking for work here, are you?{13}
+m02572	{16}Man{14}{n}It will be hard at first, but bear with it and good things are sure to come.{13}{n}Well, do your best.{13}
+m02573	{16}Man{14}{n}Well? Have you been to the castle?{12}{n}The master has gone to the castle himself. I trust your errand is done?{13}
+m02574	{16}Man{14}{n}Hello, young people. Glad to see you looking so well.{13}{n}Life is full of ups and downs, and I dare say your time here taught you something.{13}{n}Don't trouble yourselves over the details. You are free now. Wa ha ha ha!{13}
+m02575	{16}Man{14}{n}Yeah, what is it!{12}{n}I'm tending this odd thing here.{13}
+m02576	{16}Man{14}{n}Yeah, what is it! This is called a "potted plant." Got a problem with that?{13}
+m02577	{16}Man{14}{n}The master's valuables are kept in here.{13}{n}As long as I'm around, nobody lays a finger on them.{13}
+m02578	{16}Elisa{14}{n}With a house as big as this, there is no end of work.{13}{n}You there, would you care to work here?{13}
+m02579	{16}Elisa{14}{n}What is it? You can't possibly have finished so soon.{13}{n}Get on with your work.{13}
+m02580	{16}Elisa{14}{n}You are going to the castle on the master's business?{13}{n}Oh dear, we have no uniforms. Whatever shall we do?{13}{n}Oh, you there.{13}{n}{1C:2}{n}Do you mean me?{13}{n}{16}Elisa{14}{n}Yes, yes. Your clothes look just like our uniform.{13}{n}When you get to the Guard at the Yuisis, you do the talking. I am sure it will be all right.{13}
+m02581	{16}Elisa{14}{n}Oh, is your errand done already? Then perhaps I shall have you sweep the garden again.{13}
+m02582	{16}Elisa{14}{n}Why, if it isn't you.{12}{n}I am so sorry about the other day.{13}{n}It seems I had it all wrong.{13}{n}I took you for the new people who were to start work here.{13}
+m02583	{16}Man{14}{n}Hello, I have met you somewhere.{13}{n}I know: you are those heartless people who walked right past me when I had lost my way.{13}
+m02584	{16}Man{14}{n}Hello, you are... I know your faces, but I can't place you.{13}
+m02585	{16}Man{14}{n}Hello, it's you from that time.{12}{n}I lost my way again and again after that, and only just made it to this town.{13}{n}It was dreadful.{13}
+m02586	{16}Woman{14}{n}Oh, it's you from that time. What brings you here?{13}{n}Have you been taken on to work here too?{13}
+m02587	{10:0}{16}Mayor{14}{n}{11:30}{10:2}I see.{11:60} So{11:25} if I rescue{n}Gale III{11:15}{10:2} and put him in my debt,{11:35}
+m02588	{10:2}getting him to take over from me{11:5}{n}will be all the {10:3}easier...{11:15}
+m02589	{10:2}Good.{11:50} That is what I shall do.{11:60}
+m02590	{10:2}Ah, the new hands.{11:20} You come at a good time.{11:30}{n}{10:2}I have an errand for you.{11:80}
+m02591	{10:2}Now,{11:20} listen carefully.{11:90}
+m02592	{10:2}I want you to take my precious{11:10} "Star of Gilmore"{n}{11:20}to Captain Naresa,{11:10} who was here{n}just now.{11:30}
+m02593	{10:2}Captain Naresa{11:10} should be at the main gate{n}{10:2}of Grostos Castle.{11:60}
+m02594	{10:2}Wear the uniform of my household{11:20}{n}{10:2}and they have agreed to let you{11:10} through the Yuisis{n}{10:2}into the castle.{11:60}
+m02595	{10:2}Speak to Elisa,{11:10} get your{n}{10:2}uniforms,{11:10} and be off{n}{10:2}to the castle.{11:50}
+m02596	{10:0}{1C:1}{n}{10:3}Yes!{11:8} Here's our chance.{11:20}
+m02597	{10:3}Old-ti...{11:15} I mean,{n}{10:3}er,{11:30} master,{n}{10:3}understood.{11:30}
+m02598	{10:0}{16}Mayor{14}{n}{10:2}Good.{11:30} Here is the jewel.{11:30}{n}{10:2}Mind{11:10}{n}you deliver it.{11:60}
+m02599	{16}Star of Gilmore{18} received.{1A}
+m02600	{16}Master Thief Gale{14}{n}
+m02601	So you have come at last. I have been waiting.{13}{n}There is something I managed, with no small trouble, to get out of Captain Naresa.{13}{n}From what the captain says, it seems safe to think, as I supposed, that the people from underground are behind the monsters.{13}{n}Among them, he says, there are some specially chosen people called Masters.{13}{n}They hold all manner of knowledge, and one of them, it seems, is able to make monsters.{13}
+m02602	But, I do not know why, they were stripped of their rank a good while ago,{13}{n}and are being held in the camp at Pros.{13}{n}Today, he says,{13}{n}there is only one such Master, who has taken every one of the several ranks for himself.{13}
+m02603	{1C:0}{n}So the monsters are the doing of the one who has taken them all?{13}{n}{1C:1}{n}I don't really follow, but it's got to be him.{13}{n}Why else would he grab every rank for himself?{13}
+m02604	{16}Master Thief Gale{14}{n}Just so.{13}{n}He will have had those who stood in his way carted off to the camp.{13}{n}{1C:1}{n}So where is he?{13}{n}{16}Master Thief Gale{14}{n}At the very back of the castle annex, I am told.{13}{n}It is watched far more closely than the place we got into before.{13}{n}{1C:1}{n}That's going to be a bit awkward.{13}{n}{1C:0}{n}The people in the camp might be easier to reach.{13}
+m02605	{16}Master Thief Gale{14}{n}I thought so too, and asked the captain where the camp is,{13}{n}but it may not be easy.{13}{n}Take the way out to the Cubera region, one of the four ways out of the Yuisis, and you come to Cubera Village.{13}{n}And farther in beyond that, it seems, is the camp at Pros.{13}{n}I asked Captain Naresa to get us a pass for Cubera somehow, but he said it could not be done.{13}
+m02606	Since that business of the rescue, the watch on the Yuisis has been tightened,{13}{n}and Naresa himself seems to be watched by someone, or so he made excuse.{13}{n}{1C:0}{n}At any rate, they are at Pros?{13}{n}We will ask the Resistance too.{13}{n}{16}Master Thief Gale{14}{n}Yes, that would be best.{13}{n}Even I can do no more than this.{13}
+m02607	I shall do what I can to get hold of a pass for Cubera,{13}{n}but do not count on it.{13}
+m02608	The age is calling for new heroes. Do your best, young ones.{13}
+m02609	{16}Man{14}{n}Oh, so you're the ones?{n}
+m02610	The three men and one woman who were to come.{13}{n}You took your time.{13}{n}Hey, Elisa! The new people are here.{13}
+m02611	{16}Elisa{14}{n}Well, so you have got here at last.
+m02612	{13}{n}How many hours do you think you have kept me waiting?{13}{n}Well, never mind. Come over here.{13}{n}I shall show you how the work is done.{13}{n}{1C:0}{n}Er, excuse me, what is this?{13}{n}{16}Elisa{14}{n}Never mind, never mind. Hurry up.{13}{n}{16}Man{14}{n}Hey, hold on!
+m02613	{13}{n}Hey, everyone, line up! The master is home.{13}{n}{16}Elisa{14}{n}Come on, you too, over here.{13}
+m02614	{16}Elisa{14}{n}Quick, stand beside me!{13}
+m02615	{16}Elisa{14}{n}Welcome home, sir.{13}
+m02616	{16}Mayor{14}{n}Mm, well done, well done.{13}{n}What, new hands? Well, work hard.{13}{n}Captain Naresa is with me, so see that there are no blunders.{13}
+m02617	{16}Elisa{14}{n}Now then...{n}
+m02618	what shall I have you start with?{13}{n}{1C:0}{n}Excuse me, but why should we have to do this...{13}{n}{16}Elisa{14}{n}No complaining!{13}{n}You were the ones who said you wanted to work here, weren't you?{13}{n}Well then, I think I shall have you sweep the garden first.{13}
+m02619	{1C:0}{n}Excuse me, but we really are not the...{13}{n}{16}Elisa{14}{n}Oh, do stop going on!{13}{n}Keep complaining and you will be sorry!{13}{n}{1C:2}{n}Why not, Atlas? Doing something that pleases others is a pleasure too.{13}{n}{1C:1}{n}You really do take life easy, young lady.{13}{n}{16}Elisa{14}{n}Yes, yes, that is enough idle chatter. Now follow me.{13}
+m02620	{16}Elisa{14}{n}All of this is garden, so you won't be done in a hurry.{13}{n}Come and see me when you have finished.{13}
+m02621	{10:0}{16}Captain Naresa{14}{n}{11:27}{10:3}Well then,{11:30}{n}think it over.{11:40}
+m02622	{10:0}{16}Mayor{14}{n}{10:2}If I hand over{11:10} that jewel,{11:20} you really{n}{10:2}will{11:10} let me inside?{11:25}
+m02623	{10:0}{16}Captain Naresa{14}{n}{10:3}Yes,{11:10} you have my word.{11:40}{n}
+m02624	{10:3}Then{11:15} I look forward{n}to a good answer.{11:40}
+m02625	{16}Mayor{14}{n}Captain Naresa is at the main gate. Go and deliver it, quickly.{13}
+m02626	{1C:0}{n}Lando! What are you doing here?{13}
+m02627	{1C:1}{n}Hey, Atlas. Keeping well?{13}{n}The young lady here kept saying she just had to see you.{13}{n}"I am so lonely without my Atlas...",{n}she says.{13}{n}{1C:2}{n}Oh, Lando, really! That is not true, Atlas.{13}{n}The fact is that afterward, before setting out to look for Freya, I thought I would pray,{13}{n}and so I went to the sanctuary in Yord.{13}
+m02628	And there I found the priestess Barbara.{13}{n}As we talked of one thing and another, I saw the goddess Freya once more.{13}{n}And I spoke aloud the words the goddess Freya said to me then.{13}
+m02629	Barbara heard them and seemed to think for a while,{13}{n}and then, as if she had made up her mind about something, she spoke to me.{13}{n}Even Barbara does not know where Freya is,{13}{n}but she says it is always inside the Dragon's Egg that she speaks with Freya.{13}{n}The other day, when Barbara went into the Dragon's Egg, she found that monsters were being sent there from somewhere{13}{n}and going out from there into the world.{13}
+m02630	So she said there may be some tie between Freya and the monsters.{13}{n}{1C:1}{n}Well, you'd better hear the details from Barbara herself.{13}{n}Anyway, it looks like whatever's behind the monsters has to do with Freya,{13}{n}so somewhere along the line we're all after the same thing.{13}{n}{1C:0}{n}Hm, so that's how it is.{13}{n}Then I can't stay here like this any longer.{13}{n}Let's go to the sanctuary in Yord and hear what she has to say.{13}
+m02631	Warrior's Cave
+m02632	Rock Cave
+m02633	{18}The rock will not budge.{14}{13}
+m02634	{1C:8} set the {16}Explosive{14} against the great rock.{13}
