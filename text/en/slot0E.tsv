@@ -1,0 +1,76 @@
+m03278	Main Wing 1F
+m03279	{16}Leader{14}{n}Ah, Atlas.{12}{n}Unless we break through here quickly, we cannot take the Emperor by surprise.{13}{n}Can you do something about it with your strength?{13}
+m03280	{16}Master of Joshua{14}{n}
+m03281	{16}Master of Biora{14}{n}
+m03282	{16}Master of Technica{14}{n}
+m03283	{16}Master of Freya{14}{n}I shall put Freya back as it was, without fail.{13}{n}For Flood's sake too, go after the Emperor and bring him down.{13}
+m03284	{16}Boza{14}{n}Let me rest a moment.{13}
+m03285	{16}Kelly{14}{n}We have been trying hard all this while, but we cannot break through.{13}
+m03286	{16}Man{14}{n}The Master of Histora and Captain Naresa{13}{n}have taken Flood somewhere else to rest.{13}
+m03287	{16}Man{14}{n}Leave this room to us and go after the Emperor.{13}
+m03288	{16}Man{14}{n}We shall never bring down the Emperor if we are held up in a place like this. Something must be done.{13}
+m03289	{16}Flood{14}{n}. . . . . . . . . .{13}
+m03290	Ah, it is you.{13}{n}Can you not do something, and quickly?{13}{n}The Technica room is close by.{13}
+m03291	{16}Boza{14}{n}Here at last. Sorry, but would you take over?{12}{n}Let me rest a moment.{13}
+m03292	{10:0}{16}Atlas{14}{n}{10:3}Come on, everyone,{11:20} let's go.{11:32}
+m03293	{10:0}{16}Boza{14}{n}{10:3}Wh-what is this!?{11:50}
+m03294	{10:0}{16}Master of Technica{1A}{n}{10:3}Curse it!{11:50} An electromagnetic beam.{11:20}
+m03295	{10:0}{16}Lando{14}{n}{10:3}Electro-what beam?{11:20} What's that?{11:50}
+m03296	{10:0}{16}Master of Technica{14}{n}{10:3}An electromagnetic beam is{11:60}
+m03297	{10:3}put simply,{11:70} electricity{11:20} and magnetism{n}act{11:30} on each other to give{11:50}{n}a force, which is applied to...{11:20}
+m03298	{10:2}. . . . . . . . . .{n}. . . . . . . . . .{n}{10:3}And there you have it.{n}Do you follow?{11:25}
+m03299	{10:0}{16}Atlas{14}{n}{10:3}Well... er...
+m03300	{10:0}{16}Lando{14}{n}{10:3}Not a word of it.{11:30}{n}{10:3}Anyway, this thing's in the way{n}and we can't get past, right?{11:30}
+m03301	{10:0}{16}Master of Technica{14}{n}{10:3}Mm.{11:50} But{11:30} to keep up{n}power like this{11:40} must take{n}a great deal of energy.{11:110}
+m03302	{10:3}As I recall,{11:30} the Energy Converter{11:40}{n}was under the annex.{11:90}{n}Stop that,{11:30} and this beam{n}can be put out.{11:20}
+m03303	{10:0}{16}Master of Joshua{1A}{n}{10:3}But{11:20} stop the main{n}converter{11:30} and the emergency one{11:30}{n}will surely start up.{11:50}
+m03304	{10:0}{16}Master of Technica{14}{n}{10:3}No,{11:30}{n}we need not fear that one.{11:70}
+m03305	{10:3}It is made to feed nothing{11:30}{n}but Freya and the lights.{11:10}
+m03306	{10:0}{16}Atlas{14}{n}{10:3}And this converter is...?{11:30}
+m03307	{10:0}{16}Master of Technica{14}{n}{10:3}No,{11:15}{n}there is no time to explain.{11:65}
+m03308	{10:3}In any case,{11:30} that is where{n}the power is coming from.{11:80}
+m03309	{10:3}Hurry{n}to the cellar of the annex.{11:40}{n}Stop the converter!{11:30}
+m03310	{1C:1}{n}We're never going to break through this "electro-thingy beam."{13}{n}Didn't the Master say{n}"go under the annex and stop it"?{13}
+m03311	{10:0}{16}Flood{14}{n}{10:2}It is you...{11:25}
+m03312	{10:0}{16}Lando{14}{n}{10:3}This is nasty...{11:50}{n}What do you have to use{11:10}{n}to leave a wound like this?{11:20}
+m03313	{10:0}{16}Atlas{14}{n}{10:3}Hold on!{11:10}{n}The Emperor did this to you?{11:70}
+m03314	{10:2}Forgive me...{11:40} I...{n}{11:20}misjudged... you...{n}{11:40}That was...{11:30} an unhappy...{n}{11:20}accident...
+m03315	{10:0}{16}Atlas{14}{n}{10:3}Accident?{11:40}
+m03316	{10:0}{16}Master of Freya{14}{n}{10:3}Flood!{11:45}
+m03317	{10:0}{16}Flood{14}{n}{10:2}M-master...{11:90}
+m03318	{10:2}Forgive me...{11:20} I...{n}{11:40}was... wrong...{n}{11:40}
+m03319	{10:0}{16}Master of Freya{14}{n}{10:3}It is all right,{11:5} Flood.{11:55}
+m03320	{10:3}I failed{11:30}{n}to understand your grief,{11:40}{n}and the blame is mine too.{11:40}
+m03321	{10:0}{16}Flood{14}{n}{10:2}No...{11:40} They killed{n}those I studied beside...{11:30} and I...{n}{11:10}
+m03322	{10:0}{16}Lando{14}{n}{10:3}Killed?{11:40} What's he talking about?{11:40}
+m03323	{10:0}{16}Master of Freya{14}{n}{10:3}...If it could be helped,{11:40}{n}I would rather{n}you had never known...{11:60}
+m03324	{10:3}After{11:40} that great earthquake,{11:60}{n}we sent the apprentices of the five Masters{11:40}{n}to look{11:40} at the surface.{11:50}
+m03325	{10:3}Each Master{11:50} has one apprentice{11:50}{n}as his successor,{11:40}{n}and mine{11:50} was{11:10} Flood{n}here.{11:80}
+m03326	{10:3}And{11:10} when the apprentices{11:10} came out{n}on the surface,{11:60} two men fell{n}upon them.{11:70}
+m03327	{10:3}Startled{11:10} by the strange look of them,{11:10}{n}perhaps,{11:60} or taking them{n}for monsters...{11:10}
+m03328	{10:0}{16}Lando{14}{n}{10:4}Hold on...{11:20}{n}I think{11:20} I've heard{n}this story before...{11:60}
+m03329	{10:0}{16}Cindy{14}{n}{10:3}Drake.{11:40}
+m03330	{10:0}{16}Lando{14}{n}{10:3}That's it!{11:30}
+m03331	{10:4}The monsters{n}Drake saw were Flood{n}and the others.{11:50}
+m03332	{10:0}{16}Cindy{14}{n}{10:3}Cindy{11:40} clever.{11:40}
+m03333	{10:0}{16}Flood{14}{n}{10:2}I...{11:40} thought the people{n}of the surface...{11:30} attacked us...{n}because they were evil...{11:10}
+m03334	{10:2}I told my master...{11:20} but he would{n}not...{11:30} so...{11:30} I went...{n}to the Emperor...{11:20} for revenge...{n}
+m03335	{10:0}{16}Flora{14}{n}{10:3}I understand{11:10} so well{11:20}{n}how you felt.{11:50}
+m03336	{10:0}{16}Flood{14}{n}{10:2}But...{11:20} the Emperor...{11:50}{n}was only... using me...{n}{11:20}nothing more...{11:40}
+m03337	{10:2}He misused...{11:20} Freya...{n}the monsters...{11:30}{n}I tried...{11:20} to thwart...{n}his ambition... but...{11:120}
+m03338	{10:3}M-...{11:30}master!{11:100}{n}Freya...{11:80} the monsters...{n}{11:30}st...{11:20}op...{11:20} them...{n}{11:10}
+m03339	{10:0}{16}Master of Freya{14}{n}{10:3}Rest easy,{11:20} Flood.{11:30}{n}I{11:20} shall see it done.{11:40}
+m03340	{10:0}{16}Flood{14}{n}{10:3}P-...{11:50}please...{11:50} do...{n}{11:10}{11:60}
+m03341	{10:0}{16}Flora{14}{n}{10:4}Flood!{11:10}
+m03342	{10:0}{16}Atlas{14}{n}{10:4}Flood!{11:10}
+m03343	{10:0}{16}Flood{14}{n}{10:2}. . . . . . . . . .{11:50}
+m03344	{10:0}{16}Atlas{14}{n}{10:3}Damn{11:60} that Emperor...{11:60}{n}I will never forgive him!{11:40}
+m03345	{10:0}{16}Man{1A}{n}{10:3}Hah, hah...{11:50}{n}W-{11:30}we lost him.{11:30}
+m03346	{10:0}{16}Atlas{14}{n}{10:4}Right.{11:20} We will go after him!{11:30}{n}We leave things here to you.{11:30}
+m03347	Main Wing 2F
+m03348	Main Wing 3F
+m03349	{16}Kelly{14}{n}The enemy up ahead is terribly strong, and we can do nothing against him.{13}{n}Please do something.{13}
+m03350	{16}Boza{14}{n}Take down the one up ahead. I have hurt my arm and cannot fight for a while.{13}{n}The rest is up to you.{13}
+m03351	{16}Man{1A}{n}Boza has been hurt, and we can go no farther than this.{13}
+m03352	{16}Leader{14}{n}With Boza as you see him, it seems we must rely on you.{13}{n}Will you break through here for us somehow?{13}
+m03353	{16}Master of Technica{14}{n}The Technica room is only a little way on.{13}{n}Bring that one down somehow.{13}
