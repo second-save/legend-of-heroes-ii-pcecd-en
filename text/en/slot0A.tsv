@@ -1,0 +1,64 @@
+m02669	Cubera Village
+m02670	{16}Man{14}{n}Oh! Th-the Warrior's Flute! Y-you have come from Izu?{13}{n}Please, do come in.{13}
+m02671	{16}Man{14}{n}Now I think of it, it was about time for the flow of Lake Sapia to change.{13}{n}I had quite forgotten.{13}
+m02672	{16}Man{14}{n}Have you not brought down the Emperor yet? Do your best. Everyone is counting on you.{13}
+m02673	{16}Child{14}{n}Aw, this is boring. I'm all better now.{13}
+m02674	{16}Child{14}{n}When I grow up, I'm going to join the Resistance and beat the Emperor.{13}
+m02675	{16}Child{14}{n}If I was bigger, I could have gone with them to beat the Emperor.{13}
+m02676	{16}Woman{14}{n}This child has caught a cold.{13}{n}He is not over it yet, but he keeps wanting to go out and play, and I am at my wits' end.{13}
+m02677	{16}Woman{14}{n}Everyone is longing for the Emperor to fall and a new country to be born.{13}
+m02678	{16}Man{14}{n}This village used to be lively with people going to visit the camp at Pros.{13}{n}But the present Emperor took the throne and forbade travel to other regions, and the village was left cut off.{13}{n}Going to the Yuisis now and then and meeting a new face is about the only pleasure left.{13}
+m02679	{16}Woman{14}{n}There has been a camp at Pros for a long time,{13}{n}and they say nobody has ever escaped from it.{13}{n}It must be very closely guarded.{12}{n}It must.{13}
+m02680	{16}Woman{14}{n}I saw the people who were seized being taken toward the Yuisis.{13}{n}They must have been taken to the camp at Bern.{13}
+m02681	{16}Woman{14}{n}I should like to help bring down the Emperor too, but is there anything I can do?{13}
+m02682	{16}Shady Dealer{14}{n}Welcome! What'll it be?
+m02683	{0C}Oh? No joking now, friend. You can't carry any more than that.{13}
+m02684	{n}What'll you buy?
+m02685	{n}{1D}, eh? Right, much obliged.{13}
+m02686	{n}Which will you sell?
+m02687	{0C}{1D} makes {1E} Gold. All right?
+m02688	{n}Just looking is no good, you know.{12}
+m02689	{n}Sorry about that.
+m02690	{n}Much obliged!{12}
+m02691	{16}Man{14}{n}Hey, you lot, I'm surprised you made it in one piece.{13}{n}With all those monsters out there.{13}{n}Oh!? The Warrior's Flute!{13}{n}So that's it. Anyone fit to carry that would be all right.{13}{n}The Cubera branch is over to the left.{13}
+m02692	{16}Man{14}{n}Leave this place to me.{13}{n}I am a Resistance man of some name in these parts myself.{12}{n}Set your minds at rest.{13}
+m02693	{16}Man{14}{n}Let's stop defying the Emperor.{13}{n}Even a life like this is far easier than the camp, isn't it?{13}
+m02694	{16}Man{14}
+m02695	{1C:0}{n}Have you seen Leicia and the others?{13}{n}{16}Man{14}{n}Well...{13}
+m02696	I have been here the whole time, and nobody has gone out.{13}
+m02697	{16}Woman{14}{n}There was a great hunt for the Resistance, and Grandfather and the others were marched away.{13}
+m02698	{16}Woman{14}{n}D-did you want something? If it is about the secret way to Wil, I cannot tell you.{13}{n}Leicia told me not to tell you.{13}{n}{1C:0}{n}Why would Leicia say that?{13}{n}{16}Woman{14}{n}Well... I do not know her reasons, but I was told not to tell you.{13}{n}Don't think badly of me.{13}
+m02699	{16}Woman{14}{n}In any case, I cannot tell you the secret way. Don't think badly of me.{13}
+m02700	{16}Woman{14}{n}I have seen nothing, so if you are going to Wil, go as you please.{13}
+m02701	Oh, now here are visitors one does not often see.{13}{n}{1C:0}{n}Forgive me, but do you happen to know someone in Ishta?{13}{n}{16}Old Man{14}{n}The Leader in Ishta, you mean? Know him? He and I go back a long way.{13}{n}I was in Ishta myself at first, but I came here to gather the young people of these parts and set up a branch.{13}
+m02702	{1C:0}{n}I see. The Leader told us the secret way here, and so we came.{13}{n}{16}Old Man{14}{n}I see. And what is your business?{13}{n}Has the plan been settled, is that it?{13}{n}{1C:0}{n}Plan? We know nothing of any...{13}{n}{16}Old Man{14}{n}I see. Then forget what I said.{13}
+m02703	Well, why have you taken the trouble to come here through all these monsters?{13}{n}{1C:0}{n}How do we get to the camp at Pros?{13}
+m02704	Pros lies southwest of here.{13}
+m02705	Forget about the plan.{12}{n}For you, that is still a long way off.{13}
+m02706	What is the matter? You seem deep in thought.{13}{n}{1C:0}{n}Is there no way to get into the camp at Pros?{13}{n}{16}Old Man{14}{n}
+m02707	The camp is not easily entered.{13}{n}It has a double gate,{13}{n}and even if you got the first one open, you would be caught while opening the second.{13}{n}Once, in a plan to rescue comrades who had been taken, I sent ten of our young people there,{13}{n}and not one has ever come back.{13}{n}Since then we have given up going in by the front.{13}
+m02708	{16}Leicia{14}{n}Oh, Atlas. You come at just the right time.{13}{n}I have something to tell you, so come with me.{13}
+m02709	{16}Man{14}{n}The secret ways for the Resistance were dug long ago, at our asking, by a stubborn old man named Morgan.{13}{n}But ever since, he has sworn that he will dig no more holes, come what may.{13}{n}He used to live in Cubera, but he wants nothing to do with us of the Resistance,{13}{n}and now, I hear, he lives near the entrance to the Yuisis with his one apprentice.{13}{n}A truly stubborn old man.{13}
+m02710	{16}Man{14}{n}Hello, I don't know your faces. Come from the town of Wil, have you?{13}{n}You came through the secret way from Wil to this town, I take it?{13}{n}What, no?{12}{n}Then you have come from Izu.{13}
+m02711	{16}Boza{14}{n}They say they will not stand against the Emperor any more.{13}{n}What a lot they are, honestly...{13}
+m02712	{16}Leicia{14}{n}The people you rescued have been taken again.{13}{n}I am sorry...{13}{n}{1C:0}{n}And the Master?{13}{n}{16}Leicia{14}{n}With them...{13}{n}After that there was a great hunt for the Resistance.{13}{n}While we were on our way to Ishta to fetch the Leader,{13}{n}Ishta had already been wiped out, they say.{13}
+m02713	So we hurried back here,{13}{n}only to find that here too the Resistance and the Master had just been taken away.{13}{n}{1C:0}{n}So that was it. What a blow...{13}{n}It seems the Emperor means to conquer the surface.{13}{n}To stop that as well, we needed to see the Master.{13}
+m02714	{16}Leicia{14}{n}If that is so, leave it to us.{13}{n}We are about to go to Bern and get our comrades out.{13}{n}{1C:0}{n}Then we will go with you.{13}
+m02715	{16}Leicia{14}{n}We can manage by ourselves.{13}{n}It is my fault that the Master was taken, after all.{13}{n}{1C:2}{n}That is not so at all.{13}{n}{1C:1}{n}Yeah, don't let it eat you. And the more of us there are, the better.{13}{n}{1C:3}{n}Yes. Go together.{13}{n}{16}Leicia{14}{n}All right. Then we leave tomorrow.{13}{n}Get a good rest until then.{13}
+m02716	{16}Leicia{14}{n}Boza, we are going.{13}{n}{16}Boza{14}{n}Are you sure we should say nothing?{13}{n}{16}Leicia{14}{n}It is our fault that the Master was taken.{13}{n}There is no need to put those people to any more trouble.{13}{n}Let's get to the secret way quickly, before they wake.{13}
+m02717	{1C:8} took {1D}.{n}
+m02718	{1C:8} took {1D}.{n}
+m02719	{16}Kazazoom{14}{n}Gwa ha ha ha! I have been waiting for you, last dregs of the Resistance.{13}{n}Now learn in your own flesh what comes of defying His Imperial Majesty.{13}
+m02720	{1C:1}{n}Hey, that Kazazoom,{13}{n}didn't he say flames that weak could never break the wall?{13}{n}{1C:0}{n}Yes. Does he mean our spells are too weak?{13}{n}{1C:1}{n}He probably means Bramna.{13}{n}{1C:0}{n}Bramna?{13}
+m02721	{1C:1}{n}Some of the monsters were using it, remember?{13}{n}It throws a stronger flame than Flam.{13}{n}{1C:2}{n}Lando, you know a great deal about that spell.{13}{n}{1C:0}{n}Is it to be had somewhere?{13}
+m02722	{1C:1}{n}No, I doubt there's a spellbook for it.{13}{n}But old Deem in Silica{13}{n}was working on a spell called Hyudna or something, that strengthens Hyul and throws arrows of ice at every enemy.{13}{n}And this Staff Fragment is from the staff of one that used Bramna,{13}{n}so I figure if we show it to the old man, he might know something.{13}
+m02723	Pros Camp
+m02724	{16}Sammy{14}{n}The old man's really something. Still as good as ever he was.{13}
+m02725	{16}Morgan{14}{n}Now, in with you, quickly. This is my last job.{13}
+m02726	{1C:0}{n}Those Guards never look this way at all.{13}{n}{1C:1}{n}You get that a lot. Gatekeepers are all like that.{13}
+m02727	Never mind them. We're not getting in this way.{13}
+m02728	{16}Sammy{14}{n}Ahh, I'm worn out. The rock's too hard, I can't dig any farther.{13}{n}{16}Morgan{14}{n}What did I tell you, you half-trained whelp?{13}
+m02729	{16}Sammy{14}{n}Old man!{13}{n}{16}Morgan{14}{n}A spot like that is nothing but hard. Of course it cannot be dug.{13}{n}Watch closely. If you mean to dig a hole, this is the sort of place to dig.{13}
+m02730	{16}Morgan{14}{n}How is that, Sammy?{13}{n}{16}Sammy{14}{n}Wow, that's my master for you. Amazing.{13}{n}{16}Morgan{14}{n}Now, young ones, go and rescue your comrades.{13}
+m02731	{16}Guard{14}{n}Who are you? How did you get in here? The Resistance, I'll be bound.{13}
+m02732	{16}Man{14}{n}What is this? Are you saying you will get us out?{13}
