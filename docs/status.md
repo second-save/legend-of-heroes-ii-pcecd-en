@@ -137,6 +137,14 @@ Updated 2026-12-08.
 - `tools/warp.sh N OUTDIR` warps to entry N of the debug list and walks around (states carry old code: make
   a new menu state after an engine change, `work/emu/y3/ctl.mss` = Atlas in control, cold boot, frame 9150).
 
+- Seen after the fix (`work/emu/y4`-`y6`, `w2b`): using an item in the field ("Atlas: / used Torch."), the
+  Elasta weaponsmith (he sells nothing in the prologue, by the story), a townsman in Ludia after a warp.
+  The warp entry 0 ("Debug Village") gives a black screen: do not use it.
+- Leftover check (2026-12-08): every module message of the game's slots has English (3,767). Without English
+  in the main program: blanks, code-only strings, the debug menu and debug errors (already Latin), and list F
+  (`sF000`-`sF006`), which does not decode as text and is probably not text.
+- Shop screens are still unseen: no working shop was found in the prologue towns walked so far.
+
 ## Next, in order
 0. Check on screen: a shop, an item use in battle, a level-up, the load screen, a chapter-end card (i73676F
    writes the chapter digit at a fixed offset), the runtime-joined lines listed above, later towns by WARP.

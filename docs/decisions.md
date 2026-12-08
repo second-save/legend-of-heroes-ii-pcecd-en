@@ -22,5 +22,11 @@
   (尾上 恭輔). Three surnames start with a glyph drawn by the program, read off the screen as 嶽本 (Takemoto),
   桒原 (Kuwahara) and 澤口 (Sawaguchi). ㈲ before two company names is dropped.
 
+- 2026-12-08, name spellings: two web searches found no official English spelling for this game (it never
+  had an English release; fan pages disagree: Rowell / Lowel, Farlane / Farlalyne, Iseruhasa). So the "?"
+  names in `glossary.md` stay as written there, under the user's ruling "Hepburn where nothing official
+  exists", read as natural English forms (Rowel, Cindy, Lando). Falcom's Japanese manuals and soundtrack
+  booklets were not checked.
+
 ## To ask (once, when reached)
 - Which text-as-graphics, if any, stays Japanese (default: all in scope).
