@@ -56,3 +56,57 @@ m01861	{16}Annie{14}{n}Do go and see my grandfather now and then.{13}
 m01862	{16}Annie{14}{n}Oh, Cindy, what is it?{13}{n}{1C:3}{n}Cindy go together.{13}
 m01863	{16}Annie{14}{n}What, you are travelling with these people now?{13}
 m01864	{16}Annie{14}{n}What, you are travelling with this person now?{13}
+m01865	I see... What a shame, just when we had become friends.{13}{n}Well then, take care on your journey.{13}{n}{1C:3}{n}Cindy all right.{13}
+m01866	{16}Annie{14}{n}What, you are travelling with these people now?{13}{n}I see... What a shame, just when we had become friends.{13}{n}Well then, take care on your journey.{13}{n}{1C:3}{n}Cindy all right.{13}
+m01867	{16}Annie{14}{n}Oh, I don't see Cindy with you. Has something happened?{13}
+m01868	{16}Shady Dealer{14}{n}Heh heh heh. Something you want?
+m01869	{0C}Looks like you can't carry any more.{13}
+m01870	{n}Which do you want to buy?
+m01871	{n}{1D}, eh? Much obliged.{13}
+m01872	{n}Which do you want to sell?
+m01873	{0C}I'll give you {1E} Gold for {1D}. That suit you?
+m01874	{n}No? Pity.{12}
+m01875	{n}Much obliged.
+m01876	{n}Come again.{12}
+m01877	{10:0}{1C:0}{n}{11:10}{10:3}Whoa,{11:20}{n}look at{11:10} the muscles on him.{11:10}
+m01878	{10:0}{1C:2}{n}{10:3}My,{11:20} yes!{11:40}{n}He looks so strong{11:8}{n}and dependable.{11:50}
+m01879	{10:0}{1C:1}{n}{10:3}Hmph.{11:20}{n}It's always that type{11:10}{n}who turn out to be all show.{11:30}
+m01880	{10:3}Shame the iron mask{11:15} hides his face.{11:30}{n}Not that{11:10} there'll be anything but a weakling's face under it...{11:52}
+m01881	{10:0}{16}Man{14}{n}{10:2}Hey!...{11:18}{n}You... money...{11:10} give back!{11:30}
+m01882	{10:0}{16}Drake{1A}{n}{10:3}Ow, ow!{11:20} That hurts...{n}{11:10}
+m01883	{10:3}H-here, I'll give it back, so let go of me.{11:100}
+m01884	{10:0}{1C:0}{n}{10:3}He's really something.{11:15}
+m01885	{10:0}{1C:1}{n}{10:3}Hmph.{11:20}{n}If I got serious, I'd twist him round my little finger.{11:30}
+m01886	{10:0}{1C:2}{n}{10:3}Oh,{11:3} Lando, really.{11:8}
+m01887	{10:0}{1C:1}{n}{10:3}Wh-what is it,{11:15} young lady?{11:30}{n}You look like you've got something to say.{11:20}
+m01888	{10:0}{1C:2}{n}{10:3}I'm sorry.{11:30}
+m01889	{10:4}It is only{11:25} that I don't believe I have ever seen you get serious, Lando...{11:10}
+m01890	{10:0}{1C:0}{n}{10:3}Flora got the better of you there.{11:15}{n}You lose, Lando.{11:20}
+m01891	{10:3}Come on,{11:20}{n}enough of this.{11:10}{n}Let's go and look for my father and the others.{11:30}
+m01892	{16}Drake{1A}{n}Urgh, damn it... M-my men... my own men, I tell you...{13}
+m01893	{16}Drake{1A}{n}Ow, that hurts... I'm an injured man, so don't go bumping into me.{13}
+m01894	Faeto Village
+m01895	{16}Headman{14}{n}I am the headman of the village of Faeto.{13}{n}My granddaughter Annie is away in Nasur, and I am lonely without her.{13}
+m01896	{16}Headman{14}{n}You look like travellers. Did you happen to see Cindy in Nasur?{13}{n}Cindy went to visit my granddaughter and is late coming back, so I am worried.{13}
+m01897	{16}Headman{14}{n}Cindy, I shall be lonely again without you,{13}{n}but look after yourself.{13}
+m01898	{16}Headman{14}{n}Cindy, has nothing come back to you yet?{12}{n}Keep your spirits up.{13}
+m01899	{16}Headman{14}{n}Where is Cindy?{13}{n}So Cindy remembered what was forgotten and has gone off somewhere.{13}
+m01900	{16}Old Man{14}{n}You have not seen my grandson, have you?{13}{n}It is good that he is lively, but he is more than I can manage.{13}
+m01901	{16}Old Man{14}{n}This village of Faeto is known as the village of the retired.{13}{n}The young have all gone off to the towns, and only we old folk are left.{13}
+m01902	{16}Old Woman{14}{n}If you go to the town of Corcus,{13}{n}have a word with my friend, old Zira.{13}{n}She knows all the old tales, and you will learn a good deal.{13}
+m01903	{16}Old Woman{14}{n}They say Fangus, the town of thieves, was crushed by the monsters.{13}{n}Where can the thieves have fled?{12}{n}No town would be glad to see them...{13}
+m01904	{16}Old Woman{14}{n}They say Fangus, the town of thieves, was crushed by the monsters,{13}{n}but where can the thieves have fled?{13}
+m01905	{16}Old Woman{14}{n}They say the thieves have been gathering around Fangus of late.{13}{n}What a nuisance they are.{13}
+m01906	{16}Child{14}{n}I'm playing tag with Grandpa,{13}{n}but it's no fun at all.{13}
+m01907	{16}Woman{14}{n}I came from Corcus with my little brother.{13}{n}We ought to visit our grandparents now and then, or it would be hard on them.{13}
+m01908	{16}Woman{14}{n}I came from Corcus with my little brother.{13}
+m01909	We ought to visit our grandparents now and then, or it would be hard on them.{13}
+m01910	We have been here quite a while, but my brother never wants to go home, so I have decided to stay until he tires of it.{13}
+m01911	{16}Woman{14}{n}I came from Corcus with my little brother.{13}{n}We have been here quite a while, but my brother never wants to go home, so I have decided to stay until he tires of it.{13}
+m01912	{10:0}{16}Man{14}{n}{10:2}Y... you...{11:20}
+m01913	{10:0}{1C:1}{n}{10:4}Stop it,{11:10} you iron-masked lout!{11:50}
+m01914	{10:4}I'm the one who made fun of you.{11:30} Atlas had nothing to do with it!{11:20}
+m01915	{10:3}Ah,{11:20} ow, ow, ow!{11:35}{n}So you want a fight?{11:35}
+m01916	{10:2}All right,{11:20}{n}{10:3}you think you can beat the lot of us?{11:43}
+m01917	{10:0}{16}Headman{14}{n}{10:4}W-{11:30}wait, please!{11:60}{n}Stop that, Cindy.{11:20}
+m01918	{10:0}{1C:0}{n}{10:4}C-{11:10}Cindy!?{11:30}
