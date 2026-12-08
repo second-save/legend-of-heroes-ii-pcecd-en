@@ -65,7 +65,7 @@ def english():
     out = {}
     for line in (ROOT / "text" / "jp" / "where.tsv").read_text().splitlines():
         slot, block, index, mid = line.split("\t")
-        if mid in en_text:
+        if mid in en_text and int(slot, 16) in modules.GAME_SLOTS:
             out.setdefault(int(slot, 16), {})[(int(block, 16), int(index, 16))] = en_text[mid]
     # sA000.. = main program lists (text/jp/main.tsv); i6A630C.. = inline strings (text/jp/inline.tsv)
     return out, {k: v for k, v in en_text.items() if k[0] in "si"}, words
@@ -115,6 +115,12 @@ def build(marker=()):
                 continue
             print("slot %02X text: %d -> %d bytes (room %d, filler %d)" % (slot, old, size, room, len(filler)))
             break
+    # nothing outside the main program, this game's modules, the demos and the warning screen may change
+    allowed = {0x01, demos.SYS_SLOT, demos.END_SLOT, *demos.SLOTS, *modules.GAME_SLOTS}
+    touched = {s for s in range(0x120) if iso[modules.slot_base(s):modules.slot_base(s + 1)]
+               != orig[modules.slot_base(s):modules.slot_base(s + 1)]}
+    assert marker or touched <= allowed, "build changed slots %s" % sorted("%02X" % s for s in touched - allowed)
+    assert iso[:modules.slot_base(0)] == orig[:modules.slot_base(0)]
     out = ROOT / "build"
     swap = os.environ.get("OPENING")
     if swap:  # debug: OPENING=3B plays that chapter demo (3 slots) where a new game plays the opening (slot 2C)

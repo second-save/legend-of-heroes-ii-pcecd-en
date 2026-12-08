@@ -14,6 +14,9 @@ from lz import decode
 
 ISO = Path(__file__).resolve().parents[1] / "work" / "t02.iso"
 SLOT = 128 * 2048
+# The slots that are this game's modules (header 4C 15 60 4C 15 60 4C 15 60). Other slots also parse as text
+# tables (chapter demo data, another game's leftovers) and must never be rebuilt.
+GAME_SLOTS = frozenset([*range(0x02, 0x0F), *range(0x10, 0x14), 0x15, 0x1C, 0x1D])
 MARK = bytes(range(16))
 
 
