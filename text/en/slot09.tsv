@@ -66,3 +66,73 @@ m02387	{1C:1}{n}{10:4}You're that{11:2} old geezer{n}from before!{11:20}
 m02388	{10:3}Where did you get to?{11:8} After we{n}{10:3}went and fetched your flute, too.{11:30}
 m02389	{16}Old Man{14}{n}{10:3}Well, here I am,{11:5}{n}am I not?{11:55}
 m02390	{16}Boza{14}{n}{10:3}I see.{11:8} So that's it...{11:60}{n}{10:3}Leicia,{11:8} that's enough.{11:2}{n}Show yourself as you are.{11:30}
+m02391	{16}Leicia{14}{n}{10:4}That's how it is,{11:4} Boza.{11:8}{n}{10:4}Show our guests{11:5} the way.{11:40}
+m02392	{1C:1}{n}{10:3}Whoa!{11:30} A woman!?{11:10} All along?{11:30}
+m02393	{1C:0}{n}{10:3}She fooled us completely.{11:60}
+m02394	{16}Boza{14}{n}{11:20}{10:3}Right,{11:5} this way.{11:30}{n}{10:3}Come on down.{11:30}
+m02395	{1C:2}{n}Oh... We are too late...{13}{n}{1C:0}{n}What is the meaning of this? What on earth happened here?{13}{n}{1C:1}{n}The place is a wreck.{13}{n}{1C:2}{n}I saw the Resistance being seized and taken away somewhere.{13}
+m02396	And then came a dazzling light, like nothing I have ever seen, and...{13}{n}{1C:0}{n}What can that mean?{13}{n}{1C:1}{n}Search me...{13}{n}{1C:3}{n}Go other town.{13}{n}{1C:0}{n}Yes, I suppose that is all we can do.{13}{n}There seems to be nobody here, so let's look for clues in another town.{13}
+m02397	{16}Man{14}{n}The Ishta region has three villages.{13}{n}But there has been a cave-in between Ishta and Izu.{13}
+m02398	The Emperor took his chance and closed the passage,{13}{n}so the only way left to the castle is by way of Aful.{13}
+m02399	Unless something is done about that, there is no getting to Izu.{13}
+m02400	{16}Man{14}{n}It was you who broke up that great rock, wasn't it?{13}{n}Well done. Thanks to you, we can get word to our comrades in Izu again.{13}
+m02401	{1C:0}{n}This Emperor, what sort of man is he?{13}{n}{16}Boza{14}{n}What!? You don't even know the Emperor? Is this "Surface" of yours such a backwater?{13}{n}The Emperor is the Emperor. The sovereign of this Fargesta Empire.{13}{n}Since the present Emperor took the throne, things have grown very harsh.{13}{n}That is why we do what we do.{13}
+m02402	{16}Boza{14}{n}The Warriors' Graves are the graveyard at the back of this town, on the right.{13}{n}Many comrades who have given their lives lie there.{13}
+m02403	{16}Boza{14}{n}The Emperor is afraid of our standing together.{13}{n}That is why he has cut Ishta off from Izu.{13}
+m02404	{16}Leicia{14}{n}Our scout should be back before long.{13}{n}The plan comes after that, but it will be very dangerous, so be careful.{13}
+m02405	{16}Leicia{14}{n}They say your father was taken to Grostos Castle.{13}
+m02406	{16}Leicia{14}{n}Right, we are setting out.{13}{n}Leave by the north exit of this town, and a little way on there is a village called Aful.{13}{n}We slip into the castle from there, so let's meet in that village.{13}
+m02407	{16}Leicia{14}{n}Congratulations. I hear you got your father out.{13}
+m02408	{16}Leicia{14}{n}You people take the most amazing things in your stride, don't you?{13}
+m02409	{16}Man{14}{n}So you lot are slipping into the castle?{13}{n}Well, just try not to get in Leicia's way.{13}
+m02410	{16}Man{14}{n}What's this? Want to back out after all?{13}{n}Leicia saw something in you, and look at you. A sorry lot.{13}
+m02411	{16}Man{14}{n}Don't take it so hard. Another chance will come along.{13}
+m02412	{10:0}{16}Boza{14}{n}{11:23}{10:3}Leader,{11:5} we have guests.{11:50}
+m02413	{10:0}{16}Leader{14}{n}{10:3}I see.{11:30}{n}Our first{11:10} guests in a long while.{11:40}
+m02414	{10:0}{16}Boza{14}{n}{10:3}Go on,{11:8} step forward.{11:25}
+m02415	{10:0}{16}Leicia{14}{n}{11:15}{10:3}Leader,{11:8}{n}these are the people{n}who struck down that Guard.{11:20}
+m02416	{10:3}I had{11:4} gone to look into{11:4}{n}what the {10:3}Guards were doing,{11:5} and came upon{n}them at that very moment.{11:40}
+m02417	{10:3}So,{11:5} to try their skill,{n}I sent them{11:5} to fetch the Warrior's{n}Flute,{11:5} and they fetched it{n}without the least trouble.{11:30}
+m02418	{10:3}What is more,{11:6} they even struck down{n}{10:4}the Guard{11:5} who came to take revenge{n}{10:4}on the village.{11:30}
+m02419	{10:0}{16}Leader{14}{n}{10:3}Oho.{11:50} Struck down{11:10} a Guard{11:50}{n}and fetched{11:10} the Warrior's Flute as well?{11:23}
+m02420	{10:0}{1C:0}{n}{10:4}Wait a moment!{11:20}
+m02421	{10:4}What{11:10}{n}is all this?{11:30}{n}{10:4}Who are you people?{11:30}
+m02422	{10:0}{16}Leader{14}{n}{10:2}Forgive me,{11:8}{n}but first{11:5} would {10:3}you answer{11:8}{n}our questions{10:3}?{11:35}
+m02423	{10:2}We can talk{11:6} after that.{11:40}
+m02424	{10:0}{16}Leicia{14}{n}{10:3}What region{11:4} have you{n}{10:4}come from?{11:35}
+m02425	{10:0}{1C:0}{n}{10:3}The surface.{11:22} It lies beyond{n}{10:4}the place the Guards were watching.{11:45}
+m02426	{10:0}{16}Leicia{14}{n}{10:3}"Surface"?{11:90} I{11:5} have never heard of it.{11:50}
+m02427	{10:0}{16}Leader{14}{n}{11:30}{10:3}So{11:10} it is as I thought.{11:50}
+m02428	{10:0}{16}Boza{14}{n}{10:3}Leader,{11:10} what do you mean?{11:45}
+m02429	{10:0}{16}Leader{14}{n}{10:2}I{11:15} suspected that beyond that cave{11:10}{n}there {10:2}was another region,{11:15}
+m02430	{10:2}and that by some chance{11:5} it had{n}become joined to ours.{11:40}
+m02431	{10:2}Fearing revolt,{11:8}{n}the Emperor joins as few{n}villages {10:3}as he can{11:5} into{n}any one {10:3}region.{11:40}
+m02432	{10:3}But{11:15} this{11:20} "Surface"{n}re{10:2}gion{11:20} became joined{n}to our {10:2}Ishta region,{11:10}
+m02433	{10:2}and so he has made {10:3}sure{n}no one can pass between them.{11:50}
+m02434	{10:2}The men seized the other day{11:8}{n}surely{11:18}{10:3} came from{11:5}{n}the Surface {10:3}too.{11:20}
+m02435	{10:0}{1C:0}{n}{10:4}So{11:6}{n}they did come this {10:3}way?{11:30}
+m02436	{10:0}{1C:1}{n}{10:3}Yeah, looks like it.{11:10}{n}{10:3}Your old man was here.{11:25}
+m02437	{10:0}{16}Boza{14}{n}{10:4}Old man?{11:30}
+m02438	{10:0}{1C:1}{n}{10:3}Yeah.{11:15}{n}Atlas here, it's his father.{11:30}
+m02439	{10:0}{16}Leicia{14}{n}{10:3}Then it is all quite simple.{11:10}{n}{10:3}Leader,{11:10} what do you say?{11:25}
+m02440	{10:0}{16}Leader{14}{n}{10:3}Mm,{11:5} I think we may.{11:30}{n}{10:3}We are the Resistance{n}{10:3}of this Ishta region.{11:35}
+m02441	{10:3}To hear{11:10} about this Surface,{11:10}{n}we {10:3}were{11:50} making{11:20} er,{11:30}
+m02442	{10:3}Atlas, was it?{11:20}{n}We were making ready{11:8}{10:2} to rescue{n}your father.{11:5}
+m02443	{10:0}{1C:0}{n}{10:3}Then{11:10}{n}you know where{n}{10:4}he was taken?{11:30}
+m02444	{10:0}{16}Leicia{14}{n}{10:3}We are looking into it now,{11:6}{n}{10:4}but most likely Grostos Castle,{n}{10:3}I think.{11:65}
+m02445	{10:4}More to the point,{11:12} striking down{n}{10:4}a Guard inside this village{11:5}{n}{10:4}was not very wise,{n}{10:4}was it?{11:30}
+m02446	{10:0}{16}Leader{14}{n}{10:2}Mm.{11:20}{10:3} That is so...{n}They have their eye{n}on this {10:3}place as it is.{11:35}
+m02447	{10:3}All of you,{11:20}{n}try not{11:5} to draw {10:3}attention{11:10}{n}to yourselves.{11:40}
+m02448	{10:2}When the time comes to carry out the plan,{11:6}{n}{10:3}we shall want your help too,{n}{10:3}so be ready for it.{11:40}
+m02449	{10:0}{16}Leicia{14}{n}{10:3}Our scout{n}should be {10:3}back{n}before long.{11:30}
+m02450	{10:3}The plan comes after that,{n}{10:3}but it will be very dangerous,{n}{10:3}so be careful.{11:30}
+m02451	{16}Leicia{14}{n}Oh, so this is where you were?{13}{n}You vanished so suddenly that I thought you had been caught, and I was worried.{13}{n}Well, never mind.{12}
+m02452	{16}Leader{14}{n}What is it? Why the long face?{13}{n}{16}Leicia{14}
+m02453	{n}Leader, we failed...{13}
+m02454	{16}Leader{14}{n}What happened, Leicia? For one such as you to fail?{13}{n}{16}Leicia{14}{n}The Guards found us.{13}{n}I do not think we can get into the castle by the Aful waterway any more.{13}
+m02455	{1C:0}{n}Leader, the truth is that we...{13}{n}{16}Leicia{14}{n}It had nothing to do with you!{13}{n}{16}Leader{14}{n}Then there can be no rescue for some time.{13}{n}{16}Boza{14}{n}The Guards will be on the alert, too.{13}{n}And sooner or later they will come round on patrol.{13}
+m02456	{1C:0}{n}Leader, we will go by ourselves.{13}{n}{16}Leicia{14}{n}What are you saying? How do you even mean to get into the castle?{13}{n}{16}Leader{14}{n}In any case, for now we wait for the right moment. Lose patience and we lose.{13}
+m02457	{16}Boza{14}{n}Hey, Leicia!{13}{n}{16}Leader{14}{n}Boza, let her be.{13}{n}She will be going to the Warriors' Graves again, I expect.{13}
+m02458	{16}Leader{14}{n}If the rescue is to succeed, be humble with the Guards.{13}{n}Put them on their guard and it will most likely fail.{13}
+m02459	{16}Leader{14}{n}Ah, you come at just the right time. Your turn has come.{13}{n}Slip into the castle with Leicia and bring your father out.{13}
+m02460	{16}Leader{14}{n}Mind, the castle is closely watched, so keep your wits about you.{13}{n}Make no loud noises.{13}
