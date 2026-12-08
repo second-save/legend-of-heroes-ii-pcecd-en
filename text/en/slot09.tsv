@@ -136,3 +136,37 @@ m02457	{16}Boza{14}{n}Hey, Leicia!{13}{n}{16}Leader{14}{n}Boza, let her be.{13}{
 m02458	{16}Leader{14}{n}If the rescue is to succeed, be humble with the Guards.{13}{n}Put them on their guard and it will most likely fail.{13}
 m02459	{16}Leader{14}{n}Ah, you come at just the right time. Your turn has come.{13}{n}Slip into the castle with Leicia and bring your father out.{13}
 m02460	{16}Leader{14}{n}Mind, the castle is closely watched, so keep your wits about you.{13}{n}Make no loud noises.{13}
+m02461	{16}Leader{14}{n}What is the matter? Have you lost Leicia?{13}{n}You would do well not to take Leicia lightly because she is a woman.{13}
+m02462	{16}Leader{14}{n}Leicia's father was a brave man.{13}{n}One day there was a great hunt for the Resistance,{12}{n}and he shielded us and let himself be taken alone.{13}{n}Ever since, whenever something happens, Leicia goes to the Warriors' Graves and tells her father of it.{13}
+m02463	{16}Leader{14}{n}What is the matter? Have you lost Leicia?{13}
+m02464	{16}Leader{14}{n}Atlas, I am sorry,{13}{n}but the plan to rescue your father cannot go ahead for some time.{13}{n}I have set our young people to keep watch so that no monsters get into the villages.{13}{n}So I must ask you to carry out the rescue by yourselves...{13}
+m02465	{1C:0}{n}That is all right. We will manage it by ourselves.{13}{n}{16}Leader{14}{n}I see. You will do that for us?{13}{n}Now, as to getting into the castle: the way from Aful that we used before is no good.{13}{n}It seems they found out we came in by that waterway, and the entrance has been shut so that it cannot be opened.{13}
+m02466	{16}Leader{14}{n}Somehow we must find a way into the castle from the Izu side.{13}{n}I wish you good luck.{13}
+m02467	{16}Leader{14}{n}
+m02468	{16}Leader{14}{n}Ah, Atlas. We were talking of you this very moment.{13}{n}It seems your rescue has succeeded.{13}{n}{1C:0}{n}Yes. A chance to slip into the castle came our way, and we managed to get him out.{13}{n}{16}Leader{14}{n}I am glad of it. And where is he now?{13}{n}{1C:0}{n}We took him to the surface as soon as he was out.{13}
+m02469	{16}Leader{14}{n}I see. That was well judged.{13}{n}Had you brought him here, the Guards would have found him.{13}{n}{1C:0}{n}By the way, Leader, there is something I would like to ask.{13}{n}{16}Leader{14}{n}Why so formal? You are our comrades in full now.{13}{n}Ask whatever you like.{13}
+m02470	{1C:0}{n}We want to stop the monsters from appearing.{13}{n}Do you know of anything that might give us a clue?{13}{n}{16}Leader{14}{n}Ah, that.{13}{n}They have us at our wits' end too, and there is nothing we can do...{13}{n}I am sorry, but we know nothing whatever about the monsters.{13}{n}For now, all we can do is keep watch so that they do not get into the villages.{13}{n}{1C:0}{n}I see...{12}{n}Then what about the Dragon's Eggs?{13}
+m02471	{16}Leader{14}{n}Dragon's Eggs?{12}{n}Now, what might those be? I have never heard of them.{13}{n}What are they?{12}{n}And where are they to be found?{13}
+m02472	{1C:0}{n}On the surface.{13}{n}{16}Leader{14}{n}Your region seems to have some very curious things in it.{13}{n}Even I have never heard of them.{13}{n}{1C:0}{n}I see... Then we will look into it a little further.{13}
+m02473	{16}Leader{14}{n}Atlas,{13}{n}what would you need to know to be rid of those monsters?{12}{n}I should like to help.{13}
+m02474	{1C:0}{n}Leader, do you know anything of some people called the Masters?{13}{n}{16}Leader{14}{n}Masters? No, I have never heard the name.{13}{n}{1C:0}{n}I see...{12}{n}Then is there any way to reach the camp at Pros?{13}{n}It seems that if we meet those people, we may find a clue to the monsters.{13}{n}I am told they are being held in the camp at Pros.{13}
+m02475	{16}Leader{14}{n}Pros...{12}{n}Very well. I shall tell you.{13}{n}I may have said so before, but these parts are divided into three great regions around the castle,{13}{n}and one of them is this Ishta region.{13}{n}The others are the regions of Cubera and Wil, and each region is cut off from the rest by a Yuisis,{13}{n}so that no one can pass between them.{13}
+m02476	But that holds only for the people. It does not hold for us of the Resistance.{13}{n}To keep the Resistance linked from region to region, we tried everything,{13}{n}and at long last we answered it by making secret ways through.{13}
+m02477	The three regions of the Empire can be reached by secret ways known only to us.{13}{n}The Cubera region is centered on Cubera: to the north it joins the castle, to the south the camp at Pros.{13}{n}Cross Lake Sapia, west of Izu, pass through the tower, and you are in the Cubera region.{13}
+m02478	But the flow of that lake changes back and forth month by month, so that in some months you can reach the far shore and in others you cannot.{13}{n}This is a month when you cannot, but the flow should change very soon.{13}{n}Cubera has a branch of the Resistance, and a friend of mine is there.{13}{n}Show the Warrior's Flute and give my name, and they will surely help you.{13}
+m02479	{16}Leader{14}{n}Ah, Atlas. We have had word that the flow of Lake Sapia has changed.{13}{n}Now you should be able to reach the camp at Pros.{13}
+m02480	{16}Leicia{14}{n}Oh, what is it?{13}{n}{1C:0}{n}I was wondering whether there is any way at all into the castle...{13}{n}{16}Leicia{14}{n}It is not that there is none...{12}{n}But you cannot get in from Aful.{13}{n}South of here there is a town called Izu,{13}{n}and some of the people there, I hear, are allowed in and out of the castle.{13}
+m02481	So if you could only reach Izu, I am sure someone would help you.{13}{n}But a great rock has fallen on the way from here to Izu, and nobody can get past.{13}{n}We cannot get word to our comrades in Izu or the other regions either, so we would like to do something about it,{13}
+m02482	{16}Leicia{14}{n}It is not as if we have done nothing,{13}
+m02483	but the rock is too big, and there is nothing to be done.{13}{n}If only we had explosives,{13}{n}but anything that might serve as a weapon in the slightest was taken from us...{13}
+m02484	{16}Leicia{14}{n}The Leader said he would leave{13}{n}your father's rescue to you yourselves.{13}{n}That suits you well, doesn't it? Good luck.{13}
+m02485	Aful Village
+m02486	{16}Harvey{14}{n}Now, now, there are precious things in there. Hands off.{13}
+m02487	{16}Man{14}{n}Now that we cannot get to Izu, I have lost touch with my friend.{13}{n}Why does the Emperor do such things?{13}
+m02488	{16}Man{14}{n}Monsters are roaming the passages.{13}{n}What on earth has happened?{13}
+m02489	{16}Man{14}{n}The people of Ishta were all taken away for treason.{13}{n}Because the Resistance had its hideout there, they say.{13}
+m02490	{16}Man{14}{n}They say the Emperor and the Guards in the castle live in great luxury.{13}{n}And they are the ones who tell us to do without...{13}
+m02491	{16}Man{14}{n}Sigh...{13}{n}Luxury is forbidden us, and we live as plainly as we can...{13}{n}And now even monsters have begun to roam the passages...{13}{n}What is to become of us?{13}
+m02492	{16}Man{14}{n}Now even our hope of freedom is gone...{13}{n}I have decided to help the Resistance no longer.{13}
+m02493	{16}Man{14}{n}We had a fine harvest this year and were so glad of it,{13}{n}and then nearly all of it was carried off by order of the Emperor.{13}
+m02494	{16}Man{14}{n}Hm!? You have the Warrior's Flute?{13}{n}See, I am one of you too.{13}{n}But I shall guard this village, so don't mind me. I can handle the monsters on my own.{13}
