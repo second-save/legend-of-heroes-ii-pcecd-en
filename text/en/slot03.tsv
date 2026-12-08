@@ -256,3 +256,57 @@ m00262	Sir, you can wait here all you like, but the ship won't be coming for a w
 m00263	{16}Man{14}{n}The ship for Rondo will be leaving shortly.{13}{n}Passengers, please board soon.{13}{n}There are no monsters out at sea...{12} or there shouldn't be, so you can rest easy.{13}
 m00264	There are no monsters out at sea...{12} or there shouldn't be, so you can rest easy.{13}
 m00265	{16}Woman{14}{n}Welcome. If you want to board the ship, please buy a ticket.{13}{n}They are 100 Gold each.{13}
+m00266	You don't have enough money, dear.{13}
+m00267	It looks as though you can't carry any more...{13}
+m00268	Buy a ticket?
+m00269	Oh, I see...{13}{n}You can't board the ship without a ticket. You do know that, don't you?{13}
+m00270	They won't let you aboard unless you show this ticket, so take care not to drop it or lose it.{12}
+m00271	{16}Innkeeper{14}{n}His Majesty the King himself once stayed at this inn, you know.{13}
+m00272	{16}Innkeeper{14}{n}His Majesty the King himself once stayed at this inn, you know.{13}{n}That is why a night costs 100 Gold.{13}
+m00273	Oh, it seems you don't have enough money. Please come again.{13}
+m00274	Will that be all right?
+m00275	I see. And even His Majesty the King has stayed here...{13}
+m00276	Thank you very much. Have a good rest.{13}
+m00277	{16}Weaponsmith{14}{n}There was a cave-in at Belga Mine, so no ore is coming in.{13}{n}Come back once the mine is working again. I promise to have strong weapons for sale.{13}
+m00278	{16}Weaponsmith{14}{n}Once Belga Mine is working again, I'll be able to get the ore for making weapons.{13}{n}I promise to have strong weapons for sale then, so look forward to it.{13}
+m00279	{16}Weaponsmith{14}{n}Belga Mine is working again, so I can finally get ore.{13}{n}I'm making weapons as fast as I can. Please wait a little longer.{13}
+m00280	{16}Weaponsmith{14}{n}Welcome.{13}
+m00281	{16}Shopkeeper{14}{n}Welcome. I'm terribly sorry, but...{13}{n}my goods from Rondo haven't arrived, so I'm out of stock.{13}
+m00282	{16}Shady Dealer{14}{n}Carry one of these and you'll be safe even if another great earthquake hits.{13}{n}Heh heh heh. How about a Disaster Charm?{13}{n}Just 300 Gold apiece!{12}
+m00283	You ain't got the cash. Come back when you've saved some up.{13}
+m00284	What, you can't carry any more? Come back later.{13}
+m00285	If you ain't buying, move along.{13}
+m00286	Here you go, that's my last charm. Pleasure doing business.{13}
+m00287	{16}Shady Dealer{14}{n}The Disaster Charms are all sold out.{13}{n}They made me a tidy profit, so I'm getting more ready to sell.{13}{n}Just wait till then.{13}
+m00288	{16}Rho{14}{n}Well, what's this? Coming all the way out here on your own?{13}{n}Say, Prince. You didn't go and buy one of those Disaster Charms, did you?{13}
+m00289	{1C:0}{n}Oh, that? Yes, I bought one.{13}{n}{16}Rho{14}{n}Aw, those things ain't good for anything at all.{13}{n}That's the trouble with folks who don't know the world.{13}{n}Well, no use saying so now.{13}{n}Prince, there are all kinds of people out there.{12}{n}You'd better watch yourself.{13}
+m00290	{1C:0}{n}No, I didn't buy anything like that.{13}{n}{16}Rho{14}{n}Good, then...{12}{n}Don't you go buying useless junk like that.{13}
+m00291	{16}Rho{14}{n}Don't go wandering around too much and worrying Selios.{13}
+m00292	{16}Man{14}{n}Your ticket, please.
+m00293	{13}
+m00294	Without one, I can't let you aboard.{13}{n}Please go and buy one over there.{13}
+m00295	Board the ship?
+m00296	I see...{n}Just between us, this ship is a very old one.{13}{n}So once she gets to Rondo, I expect something will go wrong again and she'll be in for repairs.{13}{n}Then she won't be back here for quite a while, so you may want to think it over.{13}
+m00297	Handed over the {16}ticket{14}.
+m00298	{08}{08}Ludia Castle
+m00299	{16}Soldier{14}{n}Ah, Your Highness.{n}
+m00300	Are you going to Elasta?{13}
+m00301	Welcome back.{13}
+m00302	{16}Soldier{14}{n}Ah, Your Highness.{13}{n}It is dangerous, so please stay away from the Dragon's Egg.{13}
+m00303	{16}Soldier{14}{n}Ah, Your Highness. Welcome back.{13}
+m00304	{16}Soldier{14}{n}Ah, Your Highness. Please take care on your way.{13}
+m00305	{16}Soldier{14}{n}Ah, Your Highness.{13}{n}It is still dangerous, so please stay away from the Dragon's Egg.{13}
+m00306	Please take care on your way.{13}
+m00307	{16}Tutor Rowel{14}{n}Well, Prince? How do you like that?{13}
+m00308	{16}Tutor Rowel{14}{n}I have brought Prince Atlas.{13}{n}{16}Soldier{14}{n}Master Rowel! Thank you for your trouble, sir.{13}
+m00309	{1C:0}{n}Rowel! When did you get ahead of me?{13}{n}{16}Tutor Rowel{14}{n}Listen, Prince.{13}{n}There is a handy thing in this world called a Warp Wing.{13}
+m00310	More to the point, why did you slip away again?{12}{n}I told you to wait where you were.{13}{n}Well, I shall overlook it this once. We are going to see His Majesty now.{13}{n}{1C:0}{n}To my father!?{13}{n}{16}Tutor Rowel{14}{n}Just so. King Selios has summoned you.{13}
+m00311	{16}Old Man{14}{n}Ah, Prince. Spells, you see, were once taught to the people by us sages.{13}{n}But before we knew it, spellbooks were being bought and sold.{13}{n}And so most sages were left with nothing to do.{13}
+m00312	{16}Old Man{14}{n}Ah, Prince Atlas. Whatever you do, take care not to lose your Book of Res.{13}
+m00313	{16}Old Man{14}{n}Ah, Prince Atlas. Do you not have a Book of Res?{13}{n}That must be a great bother.{12}{n}Here, take this.{12}{n}{16}Book of Res{18} received.{14}
+m00314	{16}Maid{14}{n}Your Highness, once you set off on a journey, you won't be able to enjoy fine meals anymore.{13}
+m00315	{16}Maid{14}{n}Your Highness, haven't you grown a little thin?{13}
+m00316	{16}Maid{14}{n}Oh, so busy...{n}My, Your Highness. Whatever is the matter?{13}
+m00317	{16}Soldier{14}{n}Oh, Your Highness! Have you been to every country already?{13}
+m00318	{16}Soldier{14}{n}Ah, Your Highness. Please take care on your way.{13}
+m00319	{16}Soldier{14}{n}Oh, Your Highness! Are you not with His Majesty?{13}
