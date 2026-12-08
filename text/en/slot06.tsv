@@ -1,0 +1,60 @@
+m01612	Kingdom of Soldis
+m01613	{10:0}Port of Richelle{11:30}
+m01614	{10:0}Port of Rudra{11:30}
+m01615	{10:0}Kaul Village{11:30}
+m01616	{10:0}Town of Bazunoon{11:30}
+m01617	Port of Rudra
+m01618	{16}Captain{14}{n}This ship is bound for Richelle, in the Republic of Moreston.{12}{n}If you are coming, come aboard quickly.{13}
+m01619	{16}Man{14}{n}Mind where you step, if you please.{13}{n}This is the house of Harry, the famous inventor.{13}{n}Harry is a friend of mine, but he never leaves his laboratory at the castle.{13}{n}So I look after the place for him.{13}
+m01620	{16}Woman{14}{n}The ferry here keeps very strict time,{13}{n}so quite a few people miss it.{13}
+m01621	{16}Woman{14}{n}Harry the inventor has been making all sorts of things for years.{13}{n}They built him a laboratory at the castle and he works there now, so he hardly ever comes home.{13}
+m01622	{16}Old Man{14}{n}We were so pleased when a Dragon's Egg appeared by the oasis of Eme,{13}{n}and then monsters came out of it.{13}{n}What on earth is a Dragon's Egg?{13}
+m01623	{16}Old Man{14}{n}I saw it with my own eyes.{13}{n}Barbara, the priestess of Ranula, stopped the monsters from appearing.{13}
+m01624	{16}Man{14}{n}Yes, welcome. Here is ticket office. One ticket, 100 Gold.{13}
+m01625	Money not enough.{13}
+m01626	Cannot carry more.{13}
+m01627	Truly not want?{13}
+m01628	Thank you, thank you.{13}
+m01629	{16}Captain{14}{n}Got your ticket?{13}
+m01630	Tickets are sold right there.{13}
+m01631	Board the ship?{n}
+m01632	If you are not coming aboard, keep clear. You are in the way.{13}
+m01633	{16}Boad{14}{n}Whew, I pushed her a bit hard there.{13}{n}We nearly hit something.{13}{n}Well, Your Highness, this is the Port of Rudra.{13}{n}{1C:0}{n}Thank you. What do I owe you?{13}
+m01634	{16}Boad{14}{n}I don't want your money. If you insist, bring me some rare liquor or a jewel.{13}{n}More to the point, you get along with that girl. I won't breathe a word to her folks.{13}{n}{1C:0}{n}Huh? What do you mean?{13}{n}{16}Boad{14}{n}Don't play dumb. I know how it is.{13}{n}So long. Come and see me again. And bring a bottle! Ha ha ha.{13}
+m01635	Kaul Village
+m01636	{16}Boyle{14}{n}In my young days I was master of the dragon ranch.{13}{n}Dragons are proud beasts and do not take easily to people,{13}
+m01637	but King Selios of Farlayne is the one exception.{13}{n}He was the first thing a young dragon saw when it hatched, so it takes him for its parent.{13}{n}That is why it carries him on its back and flies him through the sky.{13}{n}It has not been at the ranch of late,{13}{n}so no doubt it has gone off to Farlayne again to play.{13}
+m01638	{16}Boyle{14}{n}You there, do not go poking into other people's belongings.{13}
+m01639	{16}Jean{14}{n}I am the only man in the world who runs a dragon ranch.{13}{n}The dragons of Soldis lay an egg only once in a hundred years.{13}{n}My grandfather says the next one is eighty years off.{13}{n}It is sad that it will not come in my lifetime,{13}{n}but there is nothing to be done about that. I raise the dragons with care for the sake of my descendants.{13}
+m01640	{16}Jean{14}{n}Care for some weapons made by Harry of Bazunoon Castle?{13}
+m01641	{n}They are dear because the money goes on feed for the dragons.{13}{n}Raising dragons costs a great deal.{12}
+m01642	{16}Norma{14}{n}We have left the ranch to our son Jean{13}{n}and live here in retirement.{13}
+m01643	{16}Merchant{14}{n}I fled here from Eme.{13}{n}If you feel sorry for me, do buy something.{13}
+m01644	Town of Bazunoon
+m01645	{16}Soldier{14}{n}We are keeping watch so that no monsters get into the town.{13}
+m01646	{16}Soldier{14}{n}Rumor has it that the priestess of Ranula's Dragon Festival{13}{n}went into the Dragon's Egg near Eme.{13}{n}And a little while later, they say, the monsters stopped coming out.{13}
+m01647	{16}Soldier{14}{n}Your Highness, I have heard.{13}{n}They say it was you and your companions who set the Dragon's Egg right.{13}
+m01648	{16}Soldier{14}{n}Out in the middle of this country's desert there was an oasis called Eme.{13}
+m01649	But a few days ago monsters attacked it and the people fled,{13}{n}and now there is nothing there but monsters.{13}
+m01650	Monsters attacked it, and now there is no one left.{13}{n}The monsters are gone for the moment, but they may come back, so nobody has returned yet.{13}
+m01651	{16}Soldier{14}{n}Our young soldiers have gone out to restore the oasis of Eme.{13}{n}But in the old days that place was a den of bad characters.{13}{n}I only hope it does not go back to what it was...{13}
+m01652	{16}Soldier{14}{n}Say, did you know? A dragon can be ridden.{13}{n}It was the young one from Kaul Village, I think.{12}{n}King Selios came riding on it.{13}{n}You could have knocked me down with a feather.{13}
+m01653	It is a good while now since King Selios and the others set out,{13}{n}but the monsters show no sign of going away.{13}
+m01654	They say the monsters are gone{13}{n}thanks to a priestess of Ranula called Barbara.{13}{n}Was it not King Selios and the others we have to thank?{13}
+m01655	{16}Soldier{14}{n}Your Highness,{13}{n}do tell me how on earth you got rid of those monsters.{13}
+m01656	{16}Soldier{14}{n}Phew, that gave me a real turn.{13}{n}That great big dragon came dropping out of the sky all of a sudden.{13}
+m01657	Well, leave it to them,{13}{n}and it is only a matter of time before the monsters are gone.{13}
+m01658	Priestess or no priestess, did she really get rid of the monsters?{13}{n}I wonder if it was not just chance...{13}
+m01659	{16}Soldier{14}{n}Until now I never believed in Freya.{13}{n}But after all this, I have decided to. I mean to go and pray in Yord once a week.{13}
+m01660	{16}Man{14}{n}I keep an item shop,{13}{n}but I leave the shop to my wife, so all I need do is go and fetch the stock.{13}
+m01661	{16}Man{14}{n}There was an old tower near here called the Tower of Kazami,{13}{n}but it sank in the great earthquake long ago.{13}{n}Harry the inventor was terribly downcast when he saw it, so I asked him why,{13}{n}and he said that tower held memories for him.{13}{n}Come to think of it, he was always flying from it on a great kite in the old days.{13}
+m01662	{16}Woman{14}{n}King Artos{13}{n}built a laboratory in the castle to help Harry with his inventions.{13}
+m01663	{16}Woman{14}{n}The princess of this country, Princess Dina,{13}{n}married King Selios of Farlayne.{13}{n}I was still young then,{13}{n}and they made such a handsome couple that everyone was talking about them.{13}
+m01664	{16}Spell Seller{14}{n}Welcome.{13}
+m01665	{16}Shopkeeper{14}{n}Oh, welcome. What can I do for you?
+m01666	{0C}Oh?{n}Dear me, you can't carry any more.{13}
+m01667	{n}Which will you buy?
+m01668	{n}{1D}? Thank you very much.{13}
+m01669	{n}What will you sell me?
+m01670	{0C}For {1D} I can give you {1E} Gold. Will that do?
+m01671	{n}Oh, that is a pity.{12}
