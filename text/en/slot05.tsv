@@ -188,3 +188,55 @@ m01213	{16}Man{14}{n}Whaaat, a birthday? So how old does that make you thish yea
 m01214	{16}Man{14}{n}Heyyy, tonight'sh the eve of the feshtival.{13}{n}Only comes round onsh a year, y'know. Shomething to shelebrate.{13}
 m01215	{16}Man{14}{n}Have you come to see the festival?{13}{n}The Dragon Festival comes only once a year, so it is a bit like a birthday.{13}
 m01216	{16}Man{14}{n}This fellow has been drinking non-stop for a week.{13}{n}You are better off not paying him much mind.{13}
+m01217	{16}Man{14}{n}Old Garry seems to be perking up at last.{13}{n}The old fellow loves the festival. Every year at this season he looks twenty years younger.{13}
+m01218	{16}Man{14}{n}Tomorrow is the Dragon Festival at last. A happy day indeed. Ha ha ha ha...{13}
+m01219	{16}Bartender{14}{n}Care for a drink?
+m01220	{0C}I see...{12}{n}They are free just now, for the Dragon Festival...{13}
+m01221	{n}Oh, you are under age, aren't you?{13}{n}In Ranula, anyone who serves drink to a minor is guilty of a crime too. You will have to do without.{13}
+m01222	{n}Here you are.{13}
+m01223	No charge. It is on the house for the Dragon Festival.{13}
+m01224	{16}Charlie{14}{n}Pardon me, I am back again.{13}{n}{16}Soldier{14}{n}Ah, Charlie.{13}
+m01225	{1C:1}{n}Hey! How come he gets into the castle?{13}{n}{16}Soldier{14}{n}Charlie is here on Lord Gerald's behalf, to help prepare for the Dragon Festival.{13}{n}That has nothing to do with formalities.{13}{n}{1C:0}{n}I am Atla... of Farlayne...{13}{n}{16}Soldier{14}{n}Quiet! No means no!{13}
+m01226	{16}Charlie{14}{n}I have had a word with the soldier, so he should let you in now.{13}{n}{1C:0}{n}Thank you very much. Please tell Gerald that we are grateful.{13}{n}{16}Charlie{14}{n}Certainly. Then I shall take my leave.{13}
+m01227	Ah, I almost forgot.{13}
+m01228	I have a message from my master.{13}{n}{17}"Never come near my darling Flora again!"{14}{n}Those were his words.{13}
+m01229	{10:0}{1C:1}{n}{10:3}Whoa,{11:30} look at that!{11:25}
+m01230	{10:0}{16}Elion{14}{n}{10:3}So many of them!{11:50}
+m01231	{10:0}{16}Soldier{14}{n}{10:3}Many times more than before.{11:30}
+m01232	{10:0}{16}Elion{14}{n}{10:3}We could fight on and never see the end of them.{11:30}
+m01233	{10:3}Let us fall back to Yord for now{11:5}{n}and decide what to do.{11:55}
+m01234	{10:3}Prince,{11:60} seeing this, I fear for the other countries too.{11:60}{n}Farlayne{11:10} also has a Dragon's Egg, I believe...{11:80}
+m01235	{10:4}You too{11:10}{n}should go back to Farlayne for now and see.{11:40}
+m01236	{10:3}In time{11:20}{n}I shall come to King Selios myself.{11:15}
+m01237	{10:0}{1C:0}{n}{10:3}I understand.{11:20}{n}Please take care{11:4}{n}as well, Lord Elion.{11:30}
+m01238	{$A0}{n}  The Legend of Heroes II{12}
+m01239	Town of Nash
+m01240	{16}Man{14}{n}Oh, so it is your turn now? You have come to pull down Liston's mansion, haven't you?{13}{n}They say Liston's ghost haunts the place.{13}{n}People have tried to pull it down time and again.{13}{n}And every time there is an accident or some other queer thing.{13}{n}Mind you don't get hurt yourselves.{13}
+m01241	{16}Man{14}{n}The haunted house at the far end of town was the mansion of a noble named Liston.{13}{n}Liston was a tax collector, but behind the scenes{13}{n}he was up to all sorts of dirty tricks, and the people hated him for it.{13}{n}After he was dismissed, he came to believe the people were out to kill him,{13}{n}and they say he died still cowering in fear.{13}
+m01242	{16}Man{14}{n}Listen, listen, I saw it. I did!{13}{n}There was a ghost in that haunted house.{13}{n}Dressed like a noble, with a pale face, staring straight at me.{13}{n}A chill ran down my spine, and I ran for my life.{13}{n}I have kept away from that house ever since. You should stay away too.{13}
+m01243	{16}Old Man{14}{n}Gerald may be mayor of this town today,{13}{n}but he was once a common citizen like any other.{13}{n}Then he made a fortune in some trade or other, and before we knew it he was the great man of the town.{13}
+m01244	{16}Woman{14}{n}The big mansion up ahead belongs to the mayor, Gerald.{13}{n}He and his wife have dreadful taste. Inside it is all gold and glitter, so gaudy it hurts the eyes.{13}{n}That is the newly rich for you. I can't bear it.{13}{n}But their only daughter, Flora,{13}{n}is so well brought up you would never think she was theirs.{13}
+m01245	{16}Gerald's Wife{14}{n}Let me see, yesterday was a necklace,{12}{n}the day before was a ring,{13}{n}and the day before that...{12}{n}What shall it be today?{13}
+m01246	{16}Shopkeeper{14}{n}Welcome.{13}{n}This is an item shop, but these days it is all but the private shop of Gerald's wife.{13}{n}Every day she orders things I don't have, and off I must go to fetch them.{13}{n}But she pays so well that I can hardly refuse...{13}
+m01247	Gerald's Mansion
+m01248	{16}Man{14}{n}I'm a-mowin' the lawn, I am.{13}
+m01249	{16}Man{14}{n}You are new here, aren't you?{13}{n}If you leave your post and slack off, Charlie with the comb-over will have your hide.{13}{n}Better get back to work before he sees you.{13}
+m01250	{16}Housemaid{14}{n}The master and mistress are great eaters, so we are run off our feet.{13}{n}Breakfast is no sooner over than we start on lunch,{12}{n}then dinner,{12}{n}then supper,{13}{n}and then it is breakfast again the next day.{13}{n}We are so busy there is hardly a moment to rest.{13}
+m01251	{16}Housemaid{14}{n}Miss Flora simply loves beef curry.{13}{n}{1C:1}{n}Likes curry, does she...{12}{n}I can't stand spicy food.{13}
+m01252	{16}Housemaid{14}{n}Miss Flora is ever so kind{13}{n}and pure of heart. A truly good young lady.{13}{n}But she is so closely guarded that she may not leave the mansion unless someone is with her.{13}{n}So it seems she can't make any friends.{12}{n}Poor Miss Flora.{13}
+m01253	{16}Charlie{14}{n}Now then, do you have business with Lord Gerald?{13}{n}{1C:0}{n}We want to go into Seris Castle, but the soldiers won't listen to us.{13}{n}So we hoped Gerald might be able to help.{13}{n}{16}Charlie{14}{n}I do not know what you want at the castle,{13}{n}but my master would never help a stranger.{13}
+m01254	You come here with your smooth talk,{13}{n}but your real aim is to get near Miss Flora, is it not?{13}{n}My master has given strict orders that men like you are to be kept away from her.{13}{n}Now that you understand, kindly leave at once.{13}
+m01255	{16}Charlie{14}{n}Ahem, you there. You are an eyesore. Be off with you.{13}
+m01256	{16}Charlie{14}{n}Hm! Where did you sneak in from?{13}{n}You shall not get one step nearer Miss Flora.{13}
+m01257	{16}Gerald{14}{n}Zzz... snrk...{12}{n}Snrk... zzz...{13}
+m01258	{10:0}{1C:2}{n}{10:3}Father,{11:30} please wake up.{11:30}{n}You have visitors.{11:30}
+m01259	{16}Gerald{14}{n}{10:2}{11:60}...Fwah...{11:30} Hm!?{11:30}{n}{10:3}Ohh,{11:30}{n}my darling Flora.{11:40}
+m01260	{10:3}What is it?{11:60}{n}{10:5}Hm!?{11:23}{n}{10:3}Wh-{11:10}who{11:10} are you!{11:10}{n}Where did you sneak in from!{11:35}
+m01261	{10:3}Aha,{11:30} I see it now.{11:30}{n}You mean to kidnap my darling Flora!{11:30}
+m01262	{10:0}{1C:2}{n}{10:3}No,{11:7} Father.{11:23}{n}These gentlemen{11:25} are our guests.{11:45}
+m01263	{10:0}{16}Gerald{14}{n}{10:3}Ohh,{11:30}{n}my darling Flora.{11:30}{n}They have tricked you.{11:35}
+m01264	{10:3}I never invited vulgar louts like these.{11:50}
+m01265	{10:0}{1C:1}{n}{10:3}Vulgar!?{11:50}{n}Why, you dirty old...{11:10}
+m01266	{10:0}{1C:0}{n}{10:8}Lando!{11:52}
+m01267	{10:3}Gerald,{11:10} we have business at Seris Castle,{11:30}{n}but the soldiers will not listen{11:20}{n}or let us in.{11:20}
+m01268	{10:0}{16}Gerald{14}{n}{10:3}Naturally!{11:30} Vulgar louts like you,{11:8} let into the castle at a time like this? Never!{11:32}
