@@ -140,6 +140,9 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | ユイシス / マスター / 通行証 | Yuisis (? the barrier hub between regions, kept as a name) / the Masters / pass |
 | 戦士の笛 / キノコの王様 / ギルモアの星 | Warrior's Flute / King of Mushrooms / Star of Gilmore |
 | Monsters, slot 09 (unchecked) | Monster Fish, Guard, Zakon, Sound Weaver, High Doll, Dadarka, Actos |
+| Slot 0A names (unchecked) | Cubera Village, Bern (second camp), Pros Camp, Morgan (tunnel digger) / Sammy (his apprentice, calls him "old man"), Ralph (= Gale II) / Pom (his apprentice, says "Professor"), Flood (フラッド, apprentice of the Master of Freya, makes the monsters), Digens, Kazazoom (bosses) |
+| マスター titles | Master of Joshua / Histora / Freya / Biora / Technica; before they are named: "Nearer Old Man", "Farther Old Man", "Man in Blue Cloak". The Masters say plain "Freya" (a system, not a goddess to them); 人工衛星 = artificial satellite; シェルター = Shelter (their word for a Dragon's Egg) |
+| Monsters, slot 0A (unchecked) | De Octo, Branna, Red Rat, Morngar, Land Jellyfish, Long Arge, Danki, Gorikyu, Zoriard, Drast, Newt, Newt Honey, Dark Gas, Poison Guard, Drast Ghost; items Bis Mushroom, Healing Mushroom |
 | Chapter card | "Chapter 1: The Abyss Opens" + "The End" (as m00017) |
 | イグナ | Igna (spell) |
 | ランケアの親書 | Letter for Lankea (handed to Elion) |

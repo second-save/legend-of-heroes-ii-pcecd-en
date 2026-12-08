@@ -126,3 +126,136 @@ m02793	{10:0}{16}Digens{14}{n}{10:2}Ha ha ha ha!{11:70}{n}You must be well pleas
 m02794	{10:2}You are to meet your end{11:20}{n}by a weapon of your own making.{11:60}{n}You should thank{11:30} His Imperial Majesty.{11:70}
 m02795	{10:2}Good.{11:80} Begin the final adjustments.{11:25}
 m02796	{10:0}{1C:0}{n}{10:3}Stop!{11:15}
+m02797	{10:0}{1C:1}{n}{10:3}You're not having it all your own way.{11:30}
+m02798	{10:0}{16}Digens{14}{n}{10:3}Who{11:20} are you!?{11:60}{n}{10:2}Ah,{n}the last dregs of the Resistance.{11:80}
+m02799	{10:2}Very well.{11:60} Then{n}I shall{11:40} deal with you{n}first.{11:70}{n}Prepare yourselves!{11:30}
+m02800	Chapter 4: The Ruler of Darkness{n}{n}        The End{12}
+m02801	Cubera - Wil
+m02802	Cubera - Castle
+m02803	Cubera - Pros
+m02804	Lake Sapia
+m02805	{16}Ralph{14}{n}I am Ralph, an archaeologist.{13}{n}I heard word of an ancient tower on the far shore, and I am trying to think of a way to reach it.{13}{n}If the flow of the water would change a little, I could get across...{13}
+m02806	{16}Pom{14}{n}
+m02807	I'm Pom, adventurer, and Professor Ralph's first apprentice.{13}{n}Professor, I get almost all the way there, but it's still no good.{13}{n}{16}Ralph{14}{n}I see...{13}{n}We shall keep at it a little longer, and if it is still no good, we give up for this time.{13}
+m02808	If only the flow of the water would change, we could get to the far shore.{13}
+m02809	Izu Tower of Life
+m02810	Izu - Cubera
+m02811	Morgan's House
+m02812	{16}Morgan{14}{n}I am doing nothing more.{13}{n}Whenever I dig a hole, no good comes of it.{13}
+m02813	{16}Morgan{14}{n}Where has that fool Sammy got to?{13}{n}He went to Harvey's to fetch liquor, and that is the last I saw of him.{13}{n}Off like a shot and never back... When he does come home, he will catch it from me.{13}
+m02814	{16}Sammy{14}{n}The old man thinks the hunt for the Resistance happened{13}{n}because he dug the secret ways.{13}
+m02815	{16}Sammy{14}{n}What do you lot want?{13}
+m02816	{16}Sammy{14}{n}The old man gave up digging holes for my sake.{13}{n}The Guards thought my parents had dug a secret way that he dug, and took them away by mistake.{13}{n}I was only little then, and the old man found me crying and brought me up all this time.{13}
+m02817	{16}Sammy{14}{n}Once I'm a proper digger, I'll dig you a secret way without telling the old man.{13}
+m02818	{16}Morgan{14}{n}Wa ha ha ha!{13}{n}There is no liquor to touch Harvey's, and that is a fact.{13}{n}{16}Sammy{14}{n}I'd sooner have food than liquor.{13}
+m02819	{16}Morgan{14}{n}Hey, Sammy. I fancy some fish. Go and catch me some, will you?{13}{n}{16}Sammy{14}{n}Old man, never mind fish. Why not eat meat for once?{13}
+m02820	{16}Morgan{14}{n}I do not care for meat, as a rule. How many times must I tell you?{13}{n}{16}Sammy{14}{n}Honestly, a man who can't eat meat. What a joke.{13}
+m02821	{16}Morgan{14}{n}It is not that I cannot eat meat.{13}{n}Costly meat I can eat perfectly well.{13}{n}{16}Sammy{14}{n}You're just spoiled, old man.{13}
+m02822	{16}Morgan{14}{n}By the way, Sammy. Your liquor has not gone down at all this while. What is the matter?{13}{n}{16}Sammy{14}{n}Aw, I can't drink any more.{13}
+m02823	{16}Morgan{14}{n}Sammy, what use are you if you cannot hold this much?{13}{n}You will never make a proper man at that rate. Come on, drink up, drink up.{13}{n}{16}Sammy{14}{n}Give it a rest, old man. You drunk.{13}
+m02824	{16}Morgan{14}{n}Ahh, the room is going round and round.{13}
+m02825	{16}Morgan{14}{n}Hey, Sammy. There is somebody outside.{13}{n}{16}Sammy{14}{n}Who is it now? Just leave them.{13}{n}{16}Morgan{14}{n}Fool, that is no way to talk. Go and open the door at once.{13}{n}{16}Sammy{14}{n}Oh, what a bother.{13}
+m02826	{16}Morgan{14}{n}
+m02827	Hm, the Warrior's Flute... So you people want me to dig a hole again?{13}
+m02828	How many times must I say it? I dig no more holes...{13}{n}I have had my fill of strife.{12}{n}It only brings misery on everyone...{13}
+m02829	{1C:0}{n}Morgan.{13}{n}We are not doing this to bring misery on anyone.{13}{n}We are doing all we can to make a world at peace.{13}{n}To stop the monsters from appearing, we must have it. Please help us.{13}{n}{16}Morgan{14}{n}I have had my fill.{13}
+m02830	It is my doing that Sammy lost his parents, too.{12}{n}If only I had not dug that hole...{13}{n}{1C:2}{n}Morgan, I understand how you feel.{13}{n}But there is no one but you.{13}{n}We are told that someone who can make monsters is held in the camp at Pros.{13}{n}I believe that person will know how to stop the monsters from appearing.{13}
+m02831	To be rid of the monsters that are making people suffer, we must meet that person.{13}{n}Please. Make us a secret way into the camp at Pros.{13}{n}Things will surely be far more peaceful than they are now.{12}{n}Peace is what we wish for.{13}{n}{16}Sammy{14}{n}Oh, so that's how it is. You lot aren't half bad. Go on, old man, do it for them.{13}{n}{16}Morgan{14}{n}No. Say what you like, I will not dig.{13}
+m02832	{16}Sammy{14}{n}Honestly, you stubborn old man. Right, I'll do it myself.{13}{n}Let's go to Pros.{13}{n}{16}Morgan{14}{n}Fool! Sammy, stop.{13}{n}Wait, I say! Will you not do as I tell you?{13}
+m02833	That fool! And him not yet fit to be called a proper digger...{13}
+m02834	What is it? I dig no more holes, I tell you.{13}
+m02835	A De Octo and a Branna appeared!{12}
+m02836	The mist around {07} cleared, and it can be seen again.{n}
+m02837	De Octo A
+m02838	But nobody came.{n}{1B} felt a chill in its heart.{12}{n}
+m02839	De Octo B
+m02840	Branna
+m02841	{1B} stretched out its tentacles.{n}
+m02842	{07} was caught off guard by {1B}!{n}
+m02843	{1B} blew out a mist.{n}
+m02844	{1B} came out of the mist!{n}
+m02845	De Octo C
+m02846	De Octo D
+m02847	De Octo E
+m02848	De Octo F
+m02849	A Red Rat appeared!{12}
+m02850	Red Rat A
+m02851	{1B} let loose all the energy stored in its body at once!{n}
+m02852	Red Rat B
+m02853	A Morngar appeared!{12}
+m02854	Morngar A
+m02855	{1B} came back with its HP restored.{12}{n}
+m02856	{1B} attacks with its spear!{n}
+m02857	Morngar B
+m02858	A Morngar and a Land Jellyfish appeared!{12}
+m02859	Morngar
+m02860	Land Jellyfish A
+m02861	{1B} spread its cap.{n}
+m02862	Land Jellyfish B
+m02863	A Morngar and a Long Arge appeared!{12}
+m02864	Long Arge A
+m02865	{1B} leapt into the air.{n}
+m02866	Long Arge B
+m02867	A Danki appeared!{12}
+m02868	Danki A
+m02869	{1B} spotted its prey and flew off.{12}{n}
+m02870	{07} came flying in!{12}{n}
+m02871	Danki B
+m02872	Danki C
+m02873	Danki D
+m02874	Danki E
+m02875	Danki F
+m02876	Danki G
+m02877	Danki H
+m02878	A Gorikyu appeared!{12}
+m02879	Gorikyu A
+m02880	{1B} sensed something near.{12}{n}
+m02881	Gorikyu B
+m02882	A Zoriard appeared!{12}
+m02883	Zoriard A
+m02884	{1B} drove its tail sting into its own back.{n}
+m02885	Zoriard B
+m02886	Zoriard C
+m02887	A Drast appeared!{12}
+m02888	Drast A
+m02889	Drast B
+m02890	A Newt appeared!{12}
+m02891	Newt A
+m02892	{1B} gave birth to young!{12}{n}
+m02893	Newt B
+m02894	Newt Honey A
+m02895	The three Newt Honeys joined forces!{n}
+m02896	Newt Honey B
+m02897	Newt Honey C
+m02898	A Dark Gas appeared!{12}
+m02899	Dark Gas
+m02900	You hear {1B}'s heart beating.
+m02901	A Poison Guard appeared!{12}
+m02902	{1B} breathed in poison gas.{12}{n}
+m02903	Poison Guard A
+m02904	{1B} rang a bell.{n}
+m02905	{1B} let out poison gas!{12}{n}
+m02906	Poison Guard B
+m02907	Digens appeared!{12}
+m02908	{07} ran away!{n}
+m02909	{07} stepped in front of {1B} and took the blow!{n}
+m02910	Digens
+m02911	{16}Digens{1A} used the {16}Bis Mushroom{1A} on {16}himself{1A}!{12}{n}
+m02912	{1B} summoned a Drast Ghost!{12}{n}
+m02913	{1B} made ready to attack.{12}{n}
+m02914	{1B} neutralized the poison.{12}{n}
+m02915	Drast Ghost A
+m02916	{1B} sank its teeth into {07}'s neck!{n}
+m02917	Drast Ghost B
+m02918	{1B} lashes with its tail!{n}
+m02919	Kazazoom appeared!{12}
+m02920	{0C}{16}Kazazoom{14}{n}Gwa ha ha ha!{n}The likes of you will never break this wall of ice!{12}{n}
+m02921	{0C}{1B}{n}Gwa ha ha ha!{n}Flames as weak as that will never break this wall!{12}{n}
+m02922	But the wall of ice does not break.{12}{n}
+m02923	Kazazoom
+m02924	Kazazoom split in two!
+m02925	{1B} used the {16}Healing Mushroom{1A} on {16}himself{1A}!{12}{n}
+m02926	Kazazoom A
+m02927	Kazazoom B
+m02928	{10:0}{16}Kazazoom{14}{n}{10:2}Gwa ha ha ha!{11:35}{n}{10:2}The likes of you{11:15} will never{11:15}{n}beat me!{11:30}
+m02929	{10:0}{16}Kazazoom{14}{n}{10:2}Gwa ha ha ha!{11:60}{n}{10:2}The likes of you{11:25} will never{11:20}{n}beat us!{11:30}

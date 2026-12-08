@@ -64,8 +64,11 @@ Updated 2026-12-08.
 - **Slot 09 (underground: Ishta, Aful, Izu) is fully translated**: 346 messages in `text/en/slot09.tsv`.
   Not read in the emulator. Total so far: 2,661 of 8,697 messages (slots 03-09).
 
+- **Slot 0A (underground: Cubera, Pros camp, Morgan's house) is fully translated**: 261 messages in
+  `text/en/slot0A.tsv`. Not read in the emulator. Total so far: 2,922 of 8,697 messages (slots 03-0A).
+
 ## Next, in order
-0. Next module, slot 0A (`awk -F'\t' '$3 ~ /^0A:/' text/jp/messages.tsv > work/slot0A.tsv`),
+0. Next module, slot 0B (`awk -F'\t' '$3 ~ /^0B:/' text/jp/messages.tsv > work/slot0B.tsv`),
    in batches of about 30 messages (read, translate, build, commit), glossary first.
    Then 05, 06... (messages first seen per slot are listed in docs/status history: 04=480, 05=541, 07=326,
    09=328, 16=898 name lists and battle text...).
