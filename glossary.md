@@ -39,6 +39,8 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | ロデリック | Roderick | sage of Silica, Lando's father; calls him "my fool son", Lando says "old coot" |
 | オセ / セオラ / セリム / オレム / アベル / タバル / リゾン / ガンク / ハンナ | Ose / Seora / Selim / Orem / Abel / Tabal / Rizon / Gank / Hanna | ? old folk of Silica (Ose = headman, Hanna = Gank's wife) |
 | オレア / アルノー / ディーム / マルク | Orea / Arnaud / Deem / Mark | ? sages of Silica |
+| ジェストン | Jeston | ? ruler of Wonleek ("Lord Jeston") |
+| エリック | Eric | Maskoon |
 | ボブ | Bob | repairman in Rondo ("Bob the Repairman") |
 | ダバール / ジバール / ゴバール | Dabar / Jibar / Gobar | ? thugs in Rondo; they call Lando "old man" |
 | ボアード | Boad | ? owner of Boad Shipping (ボアード海運) |
@@ -59,6 +61,7 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | ラヌーラ | Ranula | ? kingdom |
 | ラルファ / ヨルド | Ralfa / Yord | ? ports (Wonleek / Ranula side) |
 | シリカ / マスクーン / リーゼル | Silica / Maskoon / Riesel | ? Wonleek village, town, castle town |
+| バズヌーン / スエル / コルクス / セダル / リシェール | Bazunoon / Suel / Corcus / Sedal (in Soldis) / Richelle | ? towns that sell spells |
 | 試練の洞窟 / 流血の洞窟 / グエンの塔 | Cave of Trials / Cave of Bloodshed / Tower of Guen | |
 | セリス | Seris | ? town in Ranula |
 | イセルハーサ | Iselhasa | the world (Falcom spelling) |

@@ -204,3 +204,57 @@ m00749	{0C}You do not want one? Then come when you have need of it.{13}
 m00750	{0C}{16}Book of Bramna{14}, then?
 m00751	{0C}{16}Book of Hyudna{14}, then?
 m00752	{16}Mark{14}{n}I am something of a guide. I tell folk which towns sell which spells.{12}
+m00753	{0C}Which spell do you wish to know about?{12}
+m00754	{0C}{1D}, is it...{12}{n}You will find that{n}on sale in {19}
+m00755	Bazunoon
+m00756	Riesel
+m00757	Suel
+m00758	Corcus
+m00759	Rondo
+m00760	{n}Sedal in Soldis
+m00761	Ralfa
+m00762	Richelle
+m00763	{14}.{12}
+m00764	Maskoon Town
+m00765	{16}Fols{14}{n}Fo fo fo. A lively child is the best kind of child.{13}{n}I am Fols, mayor of this town of Maskoon.{13}{n}Now then...?{12}{n}I have a feeling I have seen you somewhere before, but where could it have been...{13}
+m00766	{16}Eric{14}{n}This scar on my right hand? I cut myself with a knife when I was young.{12}
+m00767	{16}Child{14}{n}Yay, yay! This house is fun. It has lots of places to hide.{13}
+m00768	{16}Child{14}{n}Oh, you scared me. I'm playing hide-and-seek.{13}
+m00769	{16}Man{14}{n}They say Lord Jeston's successor will be announced soon.{13}{n}Who on earth will it be?{13}
+m00770	{16}Woman{14}{n}Now where have those children of mine got to?{13}{n}Don't tell me they are playing hide-and-seek at Mayor Fols's house again...{13}{n}He is fond of children, and never scolds mine for running about his house.{13}{n}No doubt he is at it again,{12}{n}saying "Fo fo fo, a lively child is the best kind of child,"{13}{n}and enjoying every minute.{13}
+m00771	{16}Old Man{14}{n}North of here, east of Riesel, lies a place called the Cave of Trials.{13}{n}Weapons and such were once kept there, but at some point they all disappeared.{13}
+m00772	{16}Weaponsmith{14}{n}Hey there, welcome. Nothin' but fine weapons here.{13}
+m00773	{0C}Looks like you can't carry any more.{13}
+m00774	{n}What'll it be?
+m00775	{n}{1D}, eh? There you go. Much obliged!{13}
+m00776	{n}Come again, now.{13}
+m00777	{16}Shopkeeper in the Back{14}{n}Sorry, friend. I haven't decided what to sell yet.{13}{n}The Revealing Bells stopped selling altogether, you see...{12}{n}I keep wondering what might do in their place.{13}
+m00778	{16}Shopkeeper{14}{n}Welcome. What can I do for you?
+m00779	{n}That is a pity.{12}
+m00780	{n}Please come again.{12}
+m00781	Town of Riesel
+m00782	{16}Soldier{14}{n}Ah, Your Highness.{12}{n}Lord Jeston is on the second floor of the castle.{13}{n}Please, go in.{13}
+m00783	{16}Man{14}{n}When darkness covers the world, a crimson dragon shall hatch from the Dragon's Egg and burn away all evil.{13}{n}Do you know that old saying?{12}{n}
+m00784	My father used to say it all the time.{13}
+m00785	My father used to say it all the time,{13}{n}and I mean to go on saying it all my life, so that people will remember it.{13}
+m00786	{16}Man{14}{n}When darkness covers the world, a crimson dragon shall hatch from the Dragon's Egg and burn away all evil.{13}{n}Do you know that old saying? My father used to say it all the time, but it turned out nothing like that.{13}{n}Who would have thought monsters would come out?{13}
+m00787	{16}Man{14}{n}Listen to this. I saw them.{13}{n}The candidates to succeed Lord Jeston!{13}{n}Just between us, whichever of those three gets it, I fear for our future.{13}
+m00788	{16}Man{14}{n}Listen to this. I saw them, the candidates to succeed Lord Jeston!{13}{n}Just between us, whichever of that lot gets it, I fear for our future.{13}{n}And with monsters outside on top of that, what is to become of Wonleek?{13}
+m00789	{16}Man{14}{n}Listen to this.{13}{n}The candidates to succeed Lord Jeston have been thrown out.{13}{n}With them gone, what will he do for a successor?{13}
+m00790	{16}Man{14}{n}Listen to this.{13}{n}I thought it odd when Lord Jeston threw out his would-be successors.{13}{n}And now, would you believe it, the rumor is that he means to unite us with the Kingdom of Farlayne.{13}
+m00791	{16}Woman{14}{n}My boy keeps catching slimes and bringing them home. It is such a bother.{13}{n}The other day I stepped right on one without noticing. You cannot imagine how horrid it felt.{13}
+m00792	{16}Woman{14}{n}My boy has found some playmates.{13}{n}Two little boys who fled here from Maskoon.{13}
+m00793	But their mother seems to have fled to Ralfa, so they are apart for now. I hope they can be together again soon.{13}
+m00794	Look, that is their mother, right over there.{13}
+m00795	{16}Woman{14}{n}Now that the monsters are gone,{13}{n}my children are overjoyed and running about everywhere.{13}
+m00796	{16}Old Man{14}{n}That earthquake the other day must surely be a sign that the Dragon's Egg is about to hatch.{13}
+m00797	{16}Old Man{14}{n}I was sure that earthquake the other day was a sign that the Dragon's Egg would hatch.{13}{n}But I never dreamed monsters would be born from it.{13}
+m00798	{16}Old Man{14}{n}It is a long while now since King Selios went off to fight the monsters.{13}{n}What can have become of him?{13}
+m00799	{16}Old Man{14}{n}Good, good. The goddess Freya's anger seems to have passed at last.{13}{n}The trouble with young people today is that they do not believe in the gods.{13}
+m00800	{16}Child{14}{n}Hey, hey, mister. It's fun when you poke a slime.{13}{n}I love it. But Mama gets mad.{13}
+m00801	{16}Child{14}{n}Mama says I can't go outside the town.{13}
+m00802	She says there are scary monsters, so I'm not allowed.{13}
+m00803	But I made some friends, so it's fun in town too.{13}
+m00804	{16}Child{14}{n}The scary monsters are finally gone, so I can go outside the town now.{13}
+m00805	{16}Fols{14}{n}
+m00806	Fo fo fo. A lively child is the best kind of child.{13}{n}I fled all the way here with the children who were playing at my house.{13}
