@@ -170,3 +170,73 @@ m02491	{16}Man{14}{n}Sigh...{13}{n}Luxury is forbidden us, and we live as plainl
 m02492	{16}Man{14}{n}Now even our hope of freedom is gone...{13}{n}I have decided to help the Resistance no longer.{13}
 m02493	{16}Man{14}{n}We had a fine harvest this year and were so glad of it,{13}{n}and then nearly all of it was carried off by order of the Emperor.{13}
 m02494	{16}Man{14}{n}Hm!? You have the Warrior's Flute?{13}{n}See, I am one of you too.{13}{n}But I shall guard this village, so don't mind me. I can handle the monsters on my own.{13}
+m02495	{16}Man{14}{n}Phew...{12}{n}I am not lifting another finger.{13}{n}Defying the Emperor was never going to work...{13}
+m02496	{16}Man{14}{n}Ah, Atlas.{13}{n}The monsters are slow to disappear. Are they giving you trouble?{13}{n}The whole village is counting on you. Do your best.{13}
+m02497	{16}Woman{14}{n}Who are you people? Don't get in the way of my washing, will you?{13}
+m02498	{16}Woman{14}{n}My boy loves playing in water and is always in the waterway.{13}{n}The other day he said that waterway over there runs all the way to the castle. Can that be true?{13}
+m02499	{16}Woman{14}{n}Monsters have started roaming about outside the village.{13}{n}I must warn the children not to go outside.{13}
+m02500	{16}Woman{14}{n}You are with the Resistance, aren't you? I'm sorry, but please leave my house.{13}{n}In Ishta, even people who had nothing to do with it were taken.{13}{n}I do not want to be taken. Don't think badly of me.{13}
+m02501	{16}Woman{14}{n}You are with the Resistance, aren't you? I am sorry I was so hard on you before.{13}{n}But now nobody fears the Emperor, and we are all behind you. Do your best.{13}
+m02502	{16}Child{14}{n}Yay, yay! Mister, shall I take you to my secret base?{13}{n}No, I've changed my mind.{13}
+m02503	{16}Child{14}{n}Oh, Mister. Don't tell anyone about the secret base.{13}
+m02504	{16}Old Man{14}{n}Those were good days. A man could drink as he pleased, and nothing was so very strict.{13}{n}Now, defy the Emperor and you are off to the camp at once.{13}
+m02505	{16}Old Man{14}{n}No liquor, the camp if you defy the Emperor, and monsters on top of it all...{13}{n}This world is at its end...{13}
+m02506	{16}Old Man{14}{n}Hmph. You people, get out of my house!{13}{n}I do not want so much as a word with the likes of you.{13}
+m02507	{16}Old Man{14}{n}They say the Resistance has risen at last to bring down the Emperor.{13}
+m02508	{16}Shady Dealer{14}{n}What do you want?
+m02509	{0C}Looks like you can't carry any more.{13}
+m02510	{n}What do you want to buy?
+m02511	{n}{1D}, eh? Much obliged.{13}
+m02512	{0C}I'll take {1D} for {1E} Gold. All right?
+m02513	{n}What, you won't sell?{12}
+m02514	{n}Much obliged.{12}
+m02515	{16}Leicia{14}{n}This waterway runs right into the castle. Come on, let's go.{13}
+m02516	{16}Leicia{14}{n}You knew about it?{13}{n}We slip into the castle by this waterway.{12}{n}Well then, let's go.{13}
+m02517	{16}Harvey{14}{n}Those Guards...{13}{n}Are they standing in my way there because they have found out about my secret place?{13}
+m02518	{1C:1}{n}Hey, old-timer. I hear you used to be a liquor seller.{13}{n}{16}Harvey{14}{n}Oh, yes, I was.{13}{n}Those were good days. I did not have to make it in hiding as I do now.{13}{n}{1C:0}{n}In hiding!?{13}{n}{16}Harvey{14}{n}Oh! Oh dear, now I have done it. You will keep that from the Guards, won't you?{13}
+m02519	{1C:1}{n}For nothing?{13}{n}{1C:0}{n}Lando!{13}{n}{1C:2}{n}Lando, do leave him alone.{13}{n}{1C:1}{n}It's fine.{13}{n}Look, old-timer, I'm after some liquor. Couldn't you let me have a bottle?{13}
+m02520	{16}Harvey{14}{n}Now that is a pity. I have not one bottle of good liquor left.{13}{n}Only lately, my secret place, where the King of Mushrooms grows that I make it from,{13}{n}seems to have become known to the Guards.{13}{n}Whenever I go, there is a Guard watching the entrance, so I cannot get in to gather what I need.{13}
+m02521	I make my liquor from nothing but the King of Mushrooms, so of late I have made no good liquor at all.{13}{n}What I had made and put by is all gone too.{13}{n}For want of better I tried making some from the mushrooms that grow hereabouts, but it is poor stuff.{13}{n}So there it is. I am sorry, but you must give up the idea.{13}
+m02522	{1C:0}{n}Then if we fetched this King of Mushrooms, would you make some for us?{13}{n}{16}Harvey{14}{n}I do not mind, but have you friends among the Guards?{13}{n}There is a Guard watching the entrance to my secret place.{13}
+m02523	{1C:1}{n}Never mind that. Just tell us where this secret place is, and we'll have it for you in no time.{13}{n}{16}Harvey{14}{n}Hmm...{13}
+m02524	Not a word to anyone.{13}{n}Leave here and head toward Ishta, and you come to a crossroads.{13}{n}Go a long, long way east from there and you reach the Tower of Anes,{12}{n}and the very bottom of that tower is my secret place.{13}
+m02525	{16}Harvey{14}{n}Not a word to anyone.{13}{n}Leave here and head toward Ishta, and you come to a crossroads.{13}{n}A long, long way east from there is my secret place.{13}
+m02526	{16}Harvey{14}{n}Well? Did you find the King of Mushrooms?{13}{n}{1C:1}{n}Take a look. This is the one, right?{13}
+m02527	{16}Harvey{14}{n}Oh, what a splendid mushroom.{13}{n}So the King of Mushrooms really does grow only in my secret place.{13}{n}Very well. You may take the liquor from that chest there.{13}
+m02528	{1C:1}{n}Why, you old geezer! It was sitting there all along!{13}{n}{16}Harvey{14}{n}No, I only said I had no good liquor left.{13}{n}Of the bad, I still had some.{13}{n}That was not made from the King of Mushrooms, which is the only reason I do not care for it.{13}{n}The likes of you would never taste the fine difference.{13}{n}Take it and welcome.{13}
+m02529	{16}Harvey{14}{n}Take it from that chest. And not a word about the liquor.{13}
+m02530	{16}Harvey{14}{n}You are giving me the King of Mushrooms?{n}
+m02531	Good, good. Now I can make good liquor again and have it ready.{13}
+m02532	{1C:1}{n}What, you old geezer! No liquor for us?{13}{n}{16}Harvey{14}{n}Do not be so greedy.{13}{n}You still have some of my liquor, have you not?{13}{n}I will not have anyone keep a taste like this all to himself.{13}
+m02533	Well then, take the Moonshine from that chest there.{13}
+m02534	{16}Harvey{14}{n}
+m02535	Liquor makes the world go round.{13}{n}Bring me the King of Mushrooms again and I will trade you liquor for it.{13}
+m02536	{16}Harvey{14}{n}Oh, welcome.{13}{n}Would you care for some Moonshine? 50000 Gold a bottle.{13}
+m02537	Will you buy the Moonshine?
+m02538	Thanks to you I have made a great deal of Moonshine, so I have gone into business.{13}
+m02539	Oh, you seem to be short of money.{13}{n}This is business, so no money, no liquor.{13}
+m02540	Do not be so greedy. Your hands are full.{13}
+m02541	{16}King of Mushrooms{18} handed over.{1A}
+m02542	Town of Izu
+m02543	{16}Man{14}{n}Th-the Warrior's Flute! You are most welcome here.{13}{n}I am keeping watch so that no monsters get into this town.{13}
+m02544	{16}Man{14}{n}They say that in Ishta even people with no part in the Resistance were taken.{13}{n}When I heard that, I lost all wish to defy the Emperor.{13}
+m02545	{16}Man{14}{n}I too would rather not be standing here watching for monsters.{13}{n}I wanted to go to the castle and fight beside everyone else.{13}{n}But guarding the town matters too, so I shall obey my orders.{13}
+m02546	{16}Woman{14}{n}We keep an item shop.{13}{n}We have plenty of good things, so why not drop in?{13}
+m02547	{16}Woman{14}{n}We keep an item shop,{13}{n}but lately an odd person has settled in across from it, and it is a nuisance.{13}{n}He carries a strange pot about. What on earth is he doing?{13}
+m02548	{16}Woman{14}{n}The new mayor sometimes gives us food we have never seen before.{13}{n}People from the castle often call on the mayor, it seems, so I expect he brings it from there.{13}
+m02549	{16}Woman{14}{n}The new mayor and his servants were taken off toward the castle.{13}{n}They say there was a hunt for the Resistance in Ishta, so no doubt they had a hand in the Resistance as well.{13}
+m02550	{16}Woman{14}{n}Well now, you are with the Resistance, aren't you?{13}{n}Everyone is counting on you, so do your best.{13}
+m02551	{16}Old Man{14}{n}Until just the other day I was the mayor of this town.{13}{n}But I am getting on in years,{12}{n}so I had the newcomer at the back of town take my place.{13}
+m02552	{16}Old Man{14}{n}They say there is no one left in Ishta.{13}{n}Never mind the Resistance: women and children too were marched off for treason.{12}{n}The poor things...{13}
+m02553	{16}Old Man{14}{n}Freedom is coming soon.{13}{n}And I had given up hope of it long ago...{13}
+m02554	{16}Old Man{14}{n}If someone had to take over as mayor,{13}{n}would it not have been better to pick a younger man?{13}
+m02555	{16}Old Man{14}{n}What can the new mayor have done wrong?{13}
+m02556	{16}Old Man{14}{n}They say that once the Emperor has fallen, the new leader will make some grave announcement.{13}{n}What can it be about?{13}
+m02557	{16}Shady Dealer{14}{n}Heh heh heh. What can I do for you?
+m02558	{16}Shady Dealer{14}{n}Heh heh heh. I've got some good stuff.
+m02559	{0C}Oh? Looks like you can't carry any more.{13}
+m02560	{n}Which will you buy?
+m02561	{n}{1D}, right? Thank you.{13}
+m02562	{n}Which will you sell me?
+m02563	{0C}I can give you {1E} Gold for {1D}. Will that do?
+m02564	{n}That's a pity.{12}
