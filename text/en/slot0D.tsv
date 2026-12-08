@@ -1,5 +1,5 @@
 m03100	Annex 2F
-m03101	Grostos Castle
+m03101	Grostos
 m03102	{16}Guard{14}{n}What?{12}{n}Why are you lot in here?{12}{n}Come here a sec!!{13}
 m03103	{16}Guard{14}{n}Huh!? How'd you kids get into a place like this?{13}{n}Oh, Captain Naresa? The captain's up ahead.{13}
 m03104	{16}Guard{14}{n}One funny move and it's off to the Pros camp for you.{13}
@@ -32,8 +32,8 @@ m03130	{10:3}The plan is off.{11:30}{n}We are going back to Ishta.{11:30}
 m03131	{10:0}{16}Guard{14}{n}{10:4}Intruders!{11:20} Seize them!{11:30}
 m03132	{16}Guard{14}{n}Hey, did you hear something?{13}{n}{16}Guard{14}{n}Nah, I didn't hear a thing. Maybe you heard Lord Dalis torturing someone again?{13}{n}The guard's this heavy. No way the Resistance gets in that easy.{13}{n}{16}Guard{14}{n}Yeah, must be hearing things.{13}
 m03133	{1C:1}{n}Okay Cindy, you're up.{13}{n}{1C:3}{n}Cindy break.{13}
-m03134	{16}Guard{14}{n}Huh !? What's that noise?{13}{n}{16}Guard{14}{n}Well... Someone's raising a ruckus in there, no doubt.{13}{n}Hey! Pipe down in there, keep it quiet !!{13}
-m03135	{16}Guard{14}{n}A-A breakout !! Catch them, quick !!{13}
+m03134	{16}Guard{14}{n}Huh!? What's that noise?{13}{n}{16}Guard{14}{n}Well... Someone's raising a ruckus in there, no doubt.{13}{n}Hey! Pipe down in there, keep it quiet!!{13}
+m03135	{16}Guard{14}{n}A-A breakout!! Catch them, quick!!{13}
 m03136	{16}Man{14}{n}Now, hurry on ahead.{13}
 m03137	{16}Man{14}{n}It's dangerous up ahead. Please be careful.{13}
 m03138	{16}Man{14}{n}This area's secured now. Hurry on ahead.{13}
@@ -69,7 +69,7 @@ m03167	{10:3}That one{11:30} is my{11:10} grandson.{11:40}
 m03168	{10:3}Well,{11:30} all that can wait.{11:30}{n}{10:3}Quick,{11:10} let us get out of here.{11:60}
 m03169	Chapter 2: Where Heroes Went The End{12}
 m03170	Annex B1
-m03171	Converter Room
+m03171	Converter
 m03172	{18}The main power is already off.{14}{13}
 m03173	{18}The main power was switched off.{14}{13}
 m03174	Freya Room

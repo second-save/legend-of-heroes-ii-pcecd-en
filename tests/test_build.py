@@ -13,6 +13,7 @@ assert en.encode("{10:3}14 men") == b"\x103\x0f14 men"      # a digit after a nu
 assert en.encode("{1D:2}5") == b"\x1d25" and en.encode("{1D}5") == b"\x1d\x0f5"
 assert en.wrap("a" * 20 + " " + "b" * 20) == "a" * 20 + "{n}" + "b" * 20
 assert en.wrap("{1D}, then. Thank you very much.") == "{1D}, then.{n}Thank you very much."   # item = 16 letters
+assert en.wrap("aaaaaa bbbbbb cccccc dddddd eeee") == "aaaaaa bbbbbb cccccc{n}dddddd eeee"            # no one-word last line
 assert en.fit("{1B} h {1B} m") == "{1B} h {1B} m"                                           # numbers in a menu
 assert en.fit("a" * 20 + " {!0d0d}  " + "b" * 20) == "a" * 20 + " {!0d0d}  " + "b" * 20     # raw newline, spaces kept
 assert en.wrap("{10:3}" + "a b " * 7) == "{10:3}" + "a b " * 6 + "a b"

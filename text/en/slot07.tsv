@@ -3,8 +3,8 @@ m01808	{10:0}Port of Nasool{11:30}
 m01809	{10:0}Faeto Village{11:30}
 m01810	{10:0}Town of Corcus{11:30}
 m01811	{10:0}Wolf's Mouth{11:30}
-m01812	{10:0}Mouth of the Abyss{11:30}
-m01813	Port Rishell
+m01812	{10:0}Abyss Mouth{11:30}
+m01813	Rishell Port
 m01814	{16}Old Man{14}{n}This ship sails to Rudra Port. If you're boarding, do it quick.{13}
 m01815	{16}Child{14}{n}My mom and dad both run shops.{13}{n}But they're right next door, so I don't get lonely.{13}
 m01816	{16}Old Man{14}{n}The town of Seris was attacked, so we fled here, to this town where our daughter lives.{13}{n}Most of the folk who fled are struggling, but we were lucky to have a place to take us in. We're truly grateful.{13}
@@ -28,14 +28,14 @@ m01833	Quit teasing me. I've got all sorts of things to keep me busy too.{13}
 m01834	Thanks, come again!{13}
 m01835	{16}Spell Seller{14}{n}Welcome. This is the spell shop.{13}
 m01836	{0C}Oh dear. You can't carry any more.{13}
-m01837	{n}What will you sell me?
+m01837	{n}What would you like to buy?
 m01838	{n}{1D}? Thank you very much.{13}
 m01839	{n}Come again.{13}
 m01840	{16}Old Man{14}{n}Your ticket, please.
 m01841	You don't seem to have a ticket.{13}
 m01842	We leave soon. Better hurry.{13}
 m01843	{13}{n}Have a safe trip.{13}
-m01844	Port of Nasool
+m01844	Nasool Port
 m01845	{16}Man{14}{n}I've gotta head all the way to Soldis now. Wonder if I'll make it back safe.{13}
 m01846	{16}Man{14}{n}When I went to Soldis I heard that King Selios and the others set out to go slay monsters.{13}{n}And they say he rode off on a dragon's back. Pretty cool, huh?{13}
 m01847	{16}Man{14}{n}When I went to Soldis I heard that King Selios and the others set out to go slay monsters.{13}{n}And they say he rode off on a dragon's back. Pretty cool, huh?{13}

@@ -1,5 +1,5 @@
-m02669	Kubera Village
-m02670	{16}Man{14}{n}Oh !! Th-the Warrior Flute !! Did you come here from Izu?{13}{n}Please, do come in.{13}
+m02669	Kubera
+m02670	{16}Man{14}{n}Oh!! Th-the Warrior Flute!! Did you come here from Izu?{13}{n}Please, do come in.{13}
 m02671	{16}Man{14}{n}Come to think of it, it's about time the current of Sapia Lake shifted. I'd completely forgotten.{13}
 m02672	{16}Man{14}{n}You still haven't beaten the Emperor? Keep at it! We're all counting on you.{13}
 m02673	{16}Child{14}{n}Aww, this is boring. I'm all better already.{13}
@@ -11,7 +11,7 @@ m02678	{16}Man{14}{n}This village once bustled with folk going to visit the Pros
 m02679	{16}Woman{14}{n}Pros has had that prison camp forever, but they say no one's ever managed to escape from there.{13}{n}The security must be awfully tight, I bet.{13}
 m02680	{16}Woman{14}{n}I saw the captured folks being led off toward Yuisis.{13}{n}They must've taken them to the camp in Bern.{13}
 m02681	{16}Woman{14}{n}I'd love to help beat the Emperor too. Is there anything I can do?{13}
-m02682	{16}Shady Dealer{14}{n}Welcome !! What'll it be?
+m02682	{16}Shady Dealer{14}{n}Welcome!! What'll it be?
 m02683	{0C}No joking around, customer. You can't carry any more than that.{13}
 m02684	{n}What'll you buy?
 m02685	{n}{1D}, eh? Right, much obliged.{13}
@@ -20,7 +20,7 @@ m02687	{0C}{1D} makes {1E} Gold. All right?
 m02688	{n}No window-shoppin' now.{12}
 m02689	{n}Sorry, pal.
 m02690	{n}Thanks, come again!{12}
-m02691	{16}Man{14}{n}Hey, you lot made it okay? With all those monsters out there and all.{13}{n}Oh !? The Warrior Flute !! So that's it. If you can carry that, you'll be fine. The Kubera branch is to the left.{13}
+m02691	{16}Man{14}{n}Hey, you lot made it okay? With all those monsters out there and all.{13}{n}Oh!? The Warrior Flute!! So that's it. If you can carry that, you'll be fine. The Kubera branch is to the left.{13}
 m02692	{16}Man{14}{n}Leave this to me.{13}{n}I'm a Resistance fighter with a name around these parts. Don't you worry.{13}
 m02693	{16}Man{14}{n}Let's quit defying the Emperor. Even a life like this beats the camps by a long shot, right?{13}
 m02694	{16}Man{14}
@@ -131,16 +131,16 @@ m02798	{10:0}{16}Digens{14}{n}{10:3}Who{11:20} are you!?{11:60}{n}{10:2}Ah,{n}th
 m02799	{10:2}Very well.{11:60} Then{n}I shall{11:40} deal with you{n}first.{11:70}{n}Prepare yourselves!{11:30}
 m02800	Chapter 4: The Dark Ruler The End{12}
 m02801	Kubera - Wil
-m02802	Kubera - Castle
+m02802	Kubera-Castle
 m02803	Kubera - Pros
 m02804	Lake Sapia
 m02805	{16}Ralph{14}{n}I'm Ralph, an archaeologist.{13}{n}I heard there's an ancient tower on the far shore, so I'm trying to figure out a way across.{13}{n}If the current shifts a bit more, I could make it across...{13}
 m02806	{16}Pom{14}{n}
 m02807	I'm Pom, an adventurer. Professor Ralph's top pupil.{13}{n}Professor, I get almost all the way there, but no luck.{13}{n}{16}Ralph{14}{n}I see... Let's hang on a little longer. If it still won't work, we give up for now.{13}
 m02808	If only the current would change, I could reach the far shore.{13}
-m02809	Izu Life Tower
+m02809	Izu Lifetower
 m02810	Izu - Kubera
-m02811	Morgan's House
+m02811	Morgan's Home
 m02812	{16}Morgan{14}{n}I ain't doin' nothin' no more.{13}{n}Whenever I dig a hole, nothin' good comes of it.{13}
 m02813	{16}Morgan{14}{n}Where in the world has that fool Sammy run off to?{13}{n}He went to Harvey's to fetch the booze and never came back.{13}{n}When that loose cannon gets back... he'll get what's coming to him.{13}
 m02814	{16}Sammy{14}{n}I reckon it's 'cause that old man dug the escape tunnel that the Resistance hunts started.{13}

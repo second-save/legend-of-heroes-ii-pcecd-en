@@ -69,7 +69,7 @@ m01094	{0C}Here you go. Please come again.{13}
 m01095	{16}Weaponsmith{14}{n}Welcome.{13}
 m01096	{16}Man{14}{n}Your ticket, please, sir.{13}
 m01097	{13}{n}Thank you, as always, for choosing Board Shipping.{13}
-m01098	Yord Rest House
+m01098	Yord Lodge
 m01099	{16}Man{14}{n}Now that the pilgrimage's done, all that's left is to see the Dragon Festival and head home.{13}
 m01100	{16}Man{14}{n}Care to buy this pilgrimage medal? At the Dragon Festival price, it's only 2,500,000 Gold today!{13}{n}Huh!? You don't want it?{13}{n}How about a pilgrimage portrait, then? This one's marked down too, just 6,000,000 Gold.{13}{n}Huh!? You really don't want it?{13}{n}Don't blame me if Lady Freya's curse falls on you.{13}
 m01101	{16}Man{14}{n}Welcome! This here's a rest house.
@@ -132,7 +132,7 @@ m01157	{16}Soldier{14}{n}Prince Atlas. If just the two of you is too dangerous, 
 m01158	{16}Soldier{14}{n}Thank goodness. So Lady Flora was safe after all.{13}{n}I hear Lord Gerald was worried and asked the border soldiers to send word if Lady Flora passed through. This will set his mind at ease.{13}
 m01159	{16}Priestess Barbara{14}{n}Thanks to Prince Atlas, more folk have been coming to pray at the sanctuary.{13}{n}Many of them think it's thanks to me, and they often come to give their thanks.{13}{n}I'd like to tell them I'm a priest in name only, but...{13}
 m01160	{1C:2}{n}That's not true at all. Thanks to you, Lady Barbara, we were able to enter the Dragon's Egg too.{13}{n}{1C:0}{n}She's right, Barbara. You shouldn't dwell on it so deeply.{13}{n}The folk who come all this way to pray surely don't want to see such a gloomy face on you either.{13}
-m01161	Yord Sanctuary
+m01161	Yord Shrine
 m01162	{16}Old Woman{14}{n}A dragon egg came up near an oasis called Eme, out in the middle of the Soldis desert.{13}{n}So we came to thank Lady Freya, who made the dragon egg appear in Soldis.{13}
 m01163	{16}Old Woman{14}{n}We come from Soldis. We wanted to see this sanctuary just once.{13}{n}My, the power of the gods truly is a wondrous thing.{13}
 m01164	{16}Man{14}{n}Lady Freya is amazing! From now on I've decided to put my faith in her.{13}
@@ -218,7 +218,7 @@ m01243	{16}Old Man{14}{n}Mr. Gerald may be the town mayor now, but once he was j
 m01244	{16}Woman{14}{n}That big mansion up ahead is the home of Gerald, the mayor.{13}{n}That couple has such awful taste -- the inside is all glitz and gold, gaudy enough to hurt your eyes.{13}{n}That's the nouveau riche for you. Just awful, isn't it?{13}{n}But their only daughter, Flora, is such a fine young lady you'd never believe she came from those parents.{13}
 m01245	{16}Gerald's Wife{14}{n}Let's see, yesterday was a necklace, before that a ring, before that... What shall it be today?{13}
 m01246	{16}Shopkeeper{14}{n}Welcome. This is an item shop, but these days it's pretty much Mrs. Gerald's private shop.{13}{n}Every day she orders things we don't have, so I've got to go out and stock them.{13}{n}But she pays good money, so I can't very well say no...{13}
-m01247	Gerald's Manor
+m01247	Gerald Manor
 m01248	{16}Man{14}{n}I be mowin' the lawn right now.{13}
 m01249	{16}Man{14}{n}You're the new hires, right? Leave your post to slack off and comb-over Charlie will chew you out.{13}{n}Better get back to work quick, before you're spotted.{13}
 m01250	{16}Housemaid{14}{n}The master and mistress are big eaters, so it's rough on us too.{13}{n}Breakfast ends, then prep lunch; that's done, then dinner, then a late-night snack, then it's the next day's breakfast all over again.{13}{n}We're so busy, we've hardly a moment to rest.{13}
@@ -284,7 +284,7 @@ m01309	{10:0}{1C:0}{n}{10:3}It's nothing.{11:12}{n}Never mind him.{11:25}
 m01310	{10:3}More to the point,{11:15}{n}{10:3}we need to speak with your father.{11:10} Could you help us somehow?{11:25}
 m01311	{10:0}{1C:2}{n}{10:3}You seem to be in a great hurry.{11:35}
 m01312	{10:3}Then{11:7} I shall wake him for you.{11:10}{n}Please come with me.{11:10}
-m01313	Riston's Manor
+m01313	Riston Manor
 m01314	Sere Village
 m01315	{16}Man{14}{n}Me an' the wife look after Lord Gerald's summer villa, we do.{13}
 m01316	He hardly ever comes, yet he's got this whoppin' big villa. Can't figure what rich folk are thinkin'.{13}
@@ -313,13 +313,13 @@ m01338	{16}Jenny{14}{n}Welcome back, milady. What came of the matter of the godd
 m01339	{16}Jenny{14}{n}Milady, did you learn anything from the tale of the goddess Freya?{13}
 m01340	{16}Flora{14}{n}Hah! Talk if you can, go on!{13}
 m01341	{16}Gerald{14}{n}
-m01342	Y-you're the ones !! You spirited away my darling Flora !!{13}{n}Where have you taken my darling Flora !!{13}
-m01343	{1C:0}{n}W-wait just a moment, please. We have no idea whatsoever what you're talking about.{13}{n}{16}Gerald{14}{n}Don't play dumb with me !!{13}{n}My darling Flora has vanished !! Someone's kidnapped her !!{13}
+m01342	Y-you're the ones!! You spirited away my darling Flora!!{13}{n}Where have you taken my darling Flora!!{13}
+m01343	{1C:0}{n}W-wait just a moment, please. We have no idea whatsoever what you're talking about.{13}{n}{16}Gerald{14}{n}Don't play dumb with me!!{13}{n}My darling Flora has vanished!! Someone's kidnapped her!!{13}
 m01344	{1C:1}{n}Hey, you dirty old man. I get you're in a panic, but think it over a little harder.{13}{n}If we'd kidnapped her, there's no way we'd be loiterin' around a place like this, is there.{13}
 m01345	{16}Gerald{14}{n}Hmph, I was only joking. Oh, my darling Flora. Wherever has she gone.{13}{n}Hey, you lot.{n}
 m01346	If you bring my darling Flora back, I'll give you all the reward you could want.{13}
 m01347	Ohh
-m01348	W-why, you !! You've gone and carried off my sweet Flora !!{13}{n}{1C:2}{n}It's not what you think, Father.{13}{n}{16}Gerald{14}{n}What, it's not? I see...{n}
+m01348	W-why, you!! You've gone and carried off my sweet Flora!!{13}{n}{1C:2}{n}It's not what you think, Father.{13}{n}{16}Gerald{14}{n}What, it's not? I see...{n}
 m01349	You saved my precious Flora?{13}{n}Then I'll give you any reward you like. What would you want?{13}{n}{1C:0}{n}That's not it either, Mr. Gerald.{13}{n}{16}Gerald{14}{n}What, you want no reward? Admirable. Never forget that attitude.{13}
 m01350	{1C:2}{n}Father, please listen. I want to go with these people,{n}
 m01351	to go to Soldis.{13}
@@ -335,7 +335,7 @@ m01360	Oh, I can't just stand here. Heey, Charlie!{13}
 m01361	Go to the border and cancel the order. My precious Flora is to accompany Prince Atlas now.{13}{n}Hurry, go now.{13}
 m01362	{1C:1}{n}Isn't that great, young lady.{13}{n}{1C:2}{n}But Father seems to have gotten something all wrong...{13}{n}{1C:1}{n}Don't worry about it. It's a pain, so just leave it be.{13}
 m01363	At last my lifelong dream comes true, and our house can join the ranks of the noble families...{13}
-m01364	Y-you're the ones !! You spirited away my darling Flora !!{13}{n}Where have you taken my darling Flora !!{13}{n}{1C:0}{n}W-wait just a moment, please. We have no idea whatsoever what you're talking about.{13}{n}{16}Gerald{14}{n}What? I thought you lot looked suspicious, but I was wrong?{13}{n}My darling Flora has disappeared. Someone has kidnapped her!{13}{n}Hey, you there.{n}
+m01364	Y-you're the ones!! You spirited away my darling Flora!!{13}{n}Where have you taken my darling Flora!!{13}{n}{1C:0}{n}W-wait just a moment, please. We have no idea whatsoever what you're talking about.{13}{n}{16}Gerald{14}{n}What? I thought you lot looked suspicious, but I was wrong?{13}{n}My darling Flora has disappeared. Someone has kidnapped her!{13}{n}Hey, you there.{n}
 m01365	If you bring my darling Flora back, I'll give you all the reward you could want.{13}
 m01366	Why, Prince Atlas. What has become of my darling Flora?{13}{n}Was there something about her that displeased you, my prince?{13}
 m01367	{16}Gerald's Wife{14}{n}Oh, Flora... Where have you gone...{13}{n}Leaving the Nash manor must have been a shock to her. Oh, poor Flora...{13}
@@ -495,7 +495,7 @@ m01520	{16}Soldier{14}{n}The King is inside. He is in the midst of festival talk
 m01521	{16}Soldier{14}{n}You are Lord Atlas, are you not? Welcome, we're honored by your visit.{13}
 m01522	{16}Soldier{14}{n}Even this busy, he listens properly to his people. Don't you think he's a good King?{13}
 m01523	{16}Soldier{14}{n}You are Lord Atlas... are you not?{13}{n}Well, well, welcome to Seris Castle. The King is waiting in the back.{13}
-m01524	{16}King Elion{14}{n}Hm !? You need something?{13}
+m01524	{16}King Elion{14}{n}Hm!? You need something?{13}
 m01525	{1C:0}{n}A pleasure to meet you. I am Atlas, prince of Farleyn. My father entrusted me with a letter.{13}
 m01526	{16}Letter for Lankea{18} handed over.{1A}
 m01527	{13}{n}{16}King Elion{14}{n}From Farleyn... For a prince to come all this way himself... what has happened?{13}{n}{1C:0}{n}Yes. I am touring the nations while delivering royal letters.{13}{n}After this, I plan to go to Soldis and Moreston.{13}{n}{16}King Elion{14}{n}I see. So this is King Selios' idea. A tour of the world, is it?{13}

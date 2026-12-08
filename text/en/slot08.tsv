@@ -5,7 +5,7 @@ m02136	{16}Guide{14}{n}Look to your right, everyone. Rastaban is coming into vie
 m02137	{16}Guide{14}{n}Now then, everyone. We are drawing near to Baruazus Island, where Nilgid lies.{13}{n}Twenty years ago, the evil god Agnija appeared here at Nilgid and threw the whole world into chaos,{13}{n}but it is told that this is the place where four heroes, led by King Selios, faced Agnija and won back the peace.{13}
 m02138	{16}Guide{14}{n}We will stop the ship here, everyone, so please take your time viewing this historic place.{13}
 m02139	{16}Guide{14}{n}Everyone, our ship is now nearing the Kingdom of Ranura.{13}{n}We will soon arrive at Suel. Please ready yourselves to disembark and stand by.{13}{n}Thank you so very much for riding the Gina Sightseeing Tour today.{13}
-m02140	Board Shipping
+m02140	Board Company
 m02141	{16}Gina{14}{n}W-what's with this slime man... He's creepy, don't go near him.{13}
 m02142	{16}Gina{14}{n}Don't you ever bring that slime man around here again.{13}
 m02143	{16}Gina{14}{n}Have you lot been to Suel yet?{13}{n}They just started a Gina sightseeing tour, so go give it a try.{13}
@@ -147,14 +147,14 @@ m02278	{10:4}Please,{11:5} help me!{11:30}
 m02279	{1C:1}{n}{10:4}Right!{11:10} Leave it to us.{11:40}
 m02280	{16}Puldarm{14}{n}{10:4}You scum.{11:30}{10:3} How dare you walk{11:20}{n}into my lair uninvited...{11:30}{n}You will not{11:10} leave alive!{11:20}
 m02281	{1C:0}{n}Are you hurt?{13}{n}{1C:2}{n}No, nothing serious. More than that, thank you so much for saving me.{13}{n}{1C:0}{n}Actually, we came here looking for you in the first place.{13}
-m02282	{1C:2}{n}Huh !? How did you know I was here?{13}{n}{1C:0}{n}A soldier happened to find your Warp Wing.{13}
+m02282	{1C:2}{n}Huh!? How did you know I was here?{13}{n}{1C:0}{n}A soldier happened to find your Warp Wing.{13}
 m02283	Why did you come alone into such a dangerous place?{13}{n}{1C:2}{n}Well... the truth is...{12}{n}No, I can't say after all.{13}
 m02284	{1C:1}{n}Ahaa, I've got it now, miss. You did something bad, didn't you?{13}{n}{1C:2}{n}No! I would never do such a thing.{13}
-m02285	{1C:0}{n}Rando !! There's no way she'd do anything bad.{13}
+m02285	{1C:0}{n}Rando!! There's no way she'd do anything bad.{13}
 m02286	{1C:1}{n}So you just ran away from home, then.{13}{n}{1C:2}{n}I suppose I did run away, but...{13}
 m02287	{1C:0}{n}There's a reason, isn't there? If you don't mind, won't you tell us?{13}{n}{1C:2}{n}But... you'll only make fun of me...{13}
 m02288	{1C:0}{n}We won't. For a girl like you to run away, there must be a good reason, right?{13}{n}{1C:2}{n}I came to search for Lady Freya.{13}
-m02289	{1C:1}{n}Huh !? What did you say?{13}{n}{1C:2}{n}The goddess, Lady Freya, is calling me.{13}
+m02289	{1C:1}{n}Huh!? What did you say?{13}{n}{1C:2}{n}The goddess, Lady Freya, is calling me.{13}
 m02290	{1C:1}{n}Hey, miss, do you even know what you're saying?{13}{n}{1C:2}{n}Yes, I do. I know it sounds strange even to me, but she really is calling.{13}{n}{1C:0}{n}How do you know?{13}
 m02291	{1C:2}{n}When monsters attacked Nash, my family fled to our villa in Sere.{13}
 m02292	And that night, Lady Freya appeared and gazed steadily at me.{13}{n}Even when I spoke to her, she stayed silent and gave no answer.{13}{n}But she looked so very sad, as if she wanted to say something.{13}
@@ -166,7 +166,7 @@ m02297	{1C:2}{n}Well... I wish I knew it clearly, but...{13}{n}{1C:1}{n}With tha
 m02298	{1C:1}{n}After a scare like this, you still mean to go wandering around?{13}{n}And not just here, monsters are swarming out of dragon eggs and all.{13}{n}Better head home before something awful happens to you, miss.{13}
 m02299	{1C:2}{n}Thank you for your advice.{13}{n}But no matter what, I must go to Lady Freya.{13}
 m02300	{1C:1}{n}Good grief, what a troublesome young lady.{13}{n}{1C:0}{n}Come on, let it be, Rando.{13}{n}It's thanks to her we got into Seris Castle. Come with us to the Soldis Kingdom.{13}{n}My father should be at Baznoon Castle.{13}
-m02301	Let's tell my father about the dream you saw and ask if there's any clue to be had.{13}{n}{1C:2}{n}Really !! Thank you so much.{13}
+m02301	Let's tell my father about the dream you saw and ask if there's any clue to be had.{13}{n}{1C:2}{n}Really!! Thank you so much.{13}
 m02302	{18}Flora joined the party.{14}
 m02303	{13}{n}Um... this is hard to say, but...{13}{n}It seems my father has arranged things with the border soldiers so that I can't leave Ranura...{13}
 m02304	{1C:1}{n}See, Atlas? Now we're in a real mess. This is why I said we should've left it alone.{13}{n}{1C:0}{n}Oh, let it be. There must be a way.{13}{n}More to the point, Queen Sonia was worried about you.{12}{n}We must hurry back to Yord and set her mind at rest...{13}

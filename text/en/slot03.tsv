@@ -1,7 +1,7 @@
 m00008	Farleyn
 m00009	{10:0}Town of Elasta{11:30}
 m00010	{10:0}Ludia Castle{11:30}
-m00011	{10:0}Town of Ludia{11:30}
+m00011	{10:0}Ludia Town{11:30}
 m00012	{10:0}Cruz Village{11:30}
 m00013	{10:0}Berga Mine{11:30}
 m00014	{10:0}Port of Neria{11:30}
@@ -149,7 +149,7 @@ m00155	{n}That's a shame.{13}
 m00156	{n}Thank you very much.
 m00157	{n}Please come again.{13}
 m00158	{16}Bartender{14}{n}Ah, Prince, welcome. I can't offer you any drink, but please take your time.{13}
-m00159	{16}Scott{14}{n}Waaah !!{12}{n}H-help me !!{12}{n}I've had it with the weapon shop !!{12}
+m00159	{16}Scott{14}{n}Waaah!!{12}{n}H-help me!!{12}{n}I've had it with the weapon shop!!{12}
 m00160	{16}Scott{14}{n}Ah, if it isn't the Prince! During the quake a weapon in my house came falling right at me.{13}{n}Even now, the sight of a weapon sets my whole body trembling and won't stop.{13}
 m00161	{16}Scott{14}{n}Ah, if it isn't my prince. During the earthquake a weapon in my house came falling right down at me.{13}{n}Even now, the moment I see a weapon my whole body won't stop trembling.{13}{n}So I'm thinking of quitting the weapon shop and starting up a fish shop instead.{13}
 m00162	{16}Scott{14}{n}Ah, if it isn't the Prince. I've quit the weapon shop and decided to start a fish shop.{13}
@@ -165,9 +165,9 @@ m00171	{16}Woman from Cruz{14}{n}When the monsters attacked, only Aron and I wer
 m00172	{16}Woman from Cruz{14}{n}
 m00173	I only hope this town doesn't end up like Cruz.{13}
 m00174	I'm so glad this town didn't end up like Cruz.{13}
-m00175	{08}{08}Cruz Village
-m00176	Cluck~! !?{13}
-m00177	{1C:0}{n}Hey Aron, you're looking well.{13}{n}{16}Aron{14}{n}Ah !! Prince Atlas. It has been too long. And that attire...{13}{n}That is what King Selios himself once wore. What a valiant sight...{13}
+m00175	Cruz Village
+m00176	Cluck~!!?{13}
+m00177	{1C:0}{n}Hey Aron, you're looking well.{13}{n}{16}Aron{14}{n}Ah!! Prince Atlas. It has been too long. And that attire...{13}{n}That is what King Selios himself once wore. What a valiant sight...{13}
 m00178	You look just like Lord Selios in his youth. To think the prince has grown so...{13}{n}This old man... this old man is overjoyed.{13}
 m00179	{16}Aron{14}{n}The prince will soon be sixteen, won't he...{13}
 m00180	{16}Aron{14}{n}Prince, to become a fine king, go and take a good long look at all the many things of this world.{13}
@@ -181,8 +181,8 @@ m00187	{16}Man{14}{n}I see,{13}{n}Speaking of Ludia, there's Scott at the weapon
 m00188	I had no idea a dragon egg was buried in a place like that.{13}{n}Maybe the goddess Freya herself will come out one of these days.{13}
 m00189	What, Pete wants me to come help with the repair work? That quake really was something...{13}{n}All right, I'll bring the villagers and go help. Thanks for coming all this way, kid.{13}
 m00190	{16}Man{14}{n}Slimes are wrecking the fields and it's a real bother.{13}
-m00191	{16}Rho{14}{n}Hm !?{13}{n}Hey, squirt. You're not Prince Atlas by any chance, are you?{13}{n}{1C:0}{n}Huh? N-no way. I'm no prince.{13}{n}{16}Rho{14}{n}Don't play dumb, I can tell from that face. You're the spitting image of Selios.{13}
-m00192	{1C:0}{n}H-how do you know about my father !?{13}{n}{16}Rho{14}{n}Long ago I used to travel together with him.{13}{n}I saved his neck more times than I can count...{13}
+m00191	{16}Rho{14}{n}Hm!?{13}{n}Hey, squirt. You're not Prince Atlas by any chance, are you?{13}{n}{1C:0}{n}Huh? N-no way. I'm no prince.{13}{n}{16}Rho{14}{n}Don't play dumb, I can tell from that face. You're the spitting image of Selios.{13}
+m00192	{1C:0}{n}H-how do you know about my father!?{13}{n}{16}Rho{14}{n}Long ago I used to travel together with him.{13}{n}I saved his neck more times than I can count...{13}
 m00193	{1C:0}{n}Then you saved my father's life?{13}{n}{16}Rho{14}{n}Sure did. But don't go spreading it around.{13}
 m00194	{16}Rho{14}{n}Hey, squirt. Don't go spreading word about me around.{13}
 m00195	Berga Mine
@@ -320,7 +320,7 @@ m00326	{16}Soldier{14}{n}My prince, I saw it!! That famous strongest weapon.{13}
 m00327	{16}Soldier{14}{n}Whatever became of Lord Selios's Light Sword?{13}
 m00328	{16}Soldier{14}{n}Lord Selios has gone out in his armor again.{13}{n}I'm worried some monster might come out again.{13}
 m00329	{16}Selios{14}{n}Atlas, deliver the four letters and see many lands as you go.{13}
-m00330	{16}Selios{14}{n}Hm !? And who is this...?{13}{n}{1C:0}{n}Oh, I'm sorry, Father. I won't be traveling alone...{13}{n}{1C:1}{n}Ah, greetings, Your Majesty. The name's Rando.{13}{n}{16}Selios{14}{n}No, I'd never be angry. Finding comrades you can trust is one aim of this journey too.{13}
+m00330	{16}Selios{14}{n}Hm!? And who is this...?{13}{n}{1C:0}{n}Oh, I'm sorry, Father. I won't be traveling alone...{13}{n}{1C:1}{n}Ah, greetings, Your Majesty. The name's Rando.{13}{n}{16}Selios{14}{n}No, I'd never be angry. Finding comrades you can trust is one aim of this journey too.{13}
 m00331	But Sir Rando, I have a request. Please let Atlas be as free as you can. That is all.{13}{n}{1C:1}{n}Of course, Your Majesty. I'm only tagging along behind Prince Atlas.{13}
 m00332	{16}Selios{14}{n}Sir Rando, forgive me for asking, but when the moment comes, please look after him.{13}
 m00333	{16}Selios{14}{n}. . . . . . . . . .{13}
@@ -332,7 +332,7 @@ m00338	And try not to be too much trouble to Rando.{13}
 m00339	{16}Dina{14}{n}Atlas, there should be weapons left in the dungeon. Take them with you.{13}{n}And if you go to the armory, they'll hold your belongings for you.{13}
 m00340	{16}Dina{14}{n}Join His Majesty as fast as you can. Take care not to become a burden to him.{13}
 m00341	{16}Dina{14}{n}Atlas, as you know, Their Majesties have gone missing. No one knows where they are.{13}{n}{1C:0}{n}Yes, President Hans told me. But I do have one idea where to look.{13}
-m00342	I'm about to go investigate, so please keep what's happened to Father and the others a secret.{13}{n}{16}Dina{14}{n}Oh !! What do you mean by that?{13}{n}{1C:0}{n}Please wait just a little longer. I can't say much more right now.{13}
+m00342	I'm about to go investigate, so please keep what's happened to Father and the others a secret.{13}{n}{16}Dina{14}{n}Oh!! What do you mean by that?{13}{n}{1C:0}{n}Please wait just a little longer. I can't say much more right now.{13}
 m00343	{16}Dina{14}{n}I see... You've grown into quite a fine young man, Atlas.{13}{n}I'll stop telling you what to do. Act as you see fit.{13}{n}But above all, take care of your life.{13}
 m00344	{16}Queen Dina{14}{n}Right now you're all we can rely on. Please find out where Their Majesties have gone, and quickly.{13}
 m00345	{16}Queen Dina{14}{n}

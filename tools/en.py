@@ -88,6 +88,11 @@ def wrap(s, width=COLS, inserts=INSERT):
                 cur, n = "", 0
             cur, n = cur + word, n + w
         lines.append(cur.rstrip())
+        # no one-word last line ("...Is that all / right?"): the word before it comes down too, when it fits
+        head, _, tail = lines[-2].rpartition(" ") if len(lines) > 1 else ("", "", "")
+        if head.strip() and lines[-1] and " " not in lines[-1] and not re.search(r"\{1[B-E]", tail + lines[-1]) \
+                and len(TAG.sub("", tail + lines[-1])) < width:
+            lines[-2:] = [head.rstrip(), tail + " " + lines[-1]]
         done += len(lines)
         out.append("{n}".join(lines) + "".join(paras[k + 1:k + 2]))
     return "".join(out)

@@ -306,7 +306,7 @@ m02627	{1C:1}{n}Yo, Atlas. How you holding up?{13}{n}The young lady just wouldn'
 m02628	And there, Priestess Barbara happened to be present.{13}{n}As we talked about many things, the goddess Freya's form appeared to me once more.{13}{n}And in that moment, I blurted out what the goddess Freya had said to me.{13}
 m02629	Barbara heard this and seemed to ponder a while, then, as if resolved on something, told me:{13}{n}Even Barbara doesn't know where Freya dwells, but she always speaks with her inside the Dragon's Egg.{13}{n}The other day, when Barbara went into the Dragon's Egg, monsters were being sent from somewhere and coming out from there.{13}
 m02630	So she said there may be some connection between Lady Freya and the monsters.{13}{n}{1C:1}{n}Well, you're better off hearing the full story straight from Barbara herself.{13}{n}Anyway, the cause of the monsters seems tied to Lady Freya, so our goals must line up somewhere along the way.{13}{n}{1C:0}{n}Hmm, so that's how it was.{13}{n}Then we can't just keep standing around like this forever.{13}{n}Let's head to the Yord Sanctuary and hear what she has to say.{13}
-m02631	Warrior's Cave
+m02631	Warrior Cave
 m02632	Rock Cave
 m02633	{18}The rock won't budge at all.{14}{13}
 m02634	{1C:8} set the {16}Explosive{14} against the great rock.{13}
@@ -314,9 +314,9 @@ m02635	Tower of Anes
 m02636	{16}Guard{14}{n}
 m02637	Who are you? By His Majesty the Emperor's order, this area is off-limits. Get lost, now.{13}
 m02638	{1C:1}{n}Aw come on, just let us in there for a bit, huh?{13}{n}{16}Guard{14}{n}Nngh! You... what are you trying to do?{13}
-m02639	Anyone who crosses me gets this !!{13}
+m02639	Anyone who crosses me gets this!!{13}
 m02640	{1C:8} found {1D}.
-m02641	{1C:3}{n}Door close.{13}{n}{1C:0}{n}Huh? What'd you say?{13}{n}{1C:3}{n}Monster come out.{13}{n}{1C:1}{n}Hey, Cindy. We came here to grab the Mushroom King, remember?{13}{n}Just leave the monsters be.{13}{n}{1C:2}{n}Rando, talking like that is too mean to Cindy.{13}{n}{1C:1}{n}It's fine. Come on, let's go !!{13}
+m02641	{1C:3}{n}Door close.{13}{n}{1C:0}{n}Huh? What'd you say?{13}{n}{1C:3}{n}Monster come out.{13}{n}{1C:1}{n}Hey, Cindy. We came here to grab the Mushroom King, remember?{13}{n}Just leave the monsters be.{13}{n}{1C:2}{n}Rando, talking like that is too mean to Cindy.{13}{n}{1C:1}{n}It's fine. Come on, let's go!!{13}
 m02642	A Monster Fish appeared!{12}
 m02643	{n}{07}'s strange bubble burst.
 m02644	Monster Fish A

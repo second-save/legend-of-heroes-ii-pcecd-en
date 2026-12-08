@@ -147,7 +147,7 @@ m00692	Looks like you don't have a ticket.{13}
 m00693	Please board quickly. We're about to depart.{13}
 m00694	{1C:1}{n}Now that you mention it, we've no money for tickets. Hey Atlas, how come a prince like you is broke?{13}{n}{1C:0}{n}Huh? You know too, Rando. Some punk at Rondo harbor made off with it...{13}{n}{1C:1}{n}Oh, right, that's how it was. Then we'll have to scrape up some money somehow.{13}
 m00695	{1C:1}{n}We've got to come up with the money for a ticket somehow.{13}
-m00696	Silica Village
+m00696	Silica
 m00697	{16}Ose{14}{n}I'm the elder of this village of Silica. Long ago, I taught spells only to those who played a game with me.{13}{n}But these days, even if you play a game with me, I won't teach you a thing. Wa-ha-ha...{13}
 m00698	{16}Theola{14}{n}Well, well, how rare. A guest coming to a village of nothing but old folk like this.{13}
 m00699	{16}Selim{14}{n}Play here and that turns into this, so play over there, and then... mutter, mutter...{13}
@@ -297,7 +297,7 @@ m00842	{10:0}{1C:1}{n}{10:3}Mm... I know, right?{11:35}
 m00843	{10:3}Well, well.{n}{11:10}You're a good kid, you know that?{11:20}
 m00844	{10:3}So tell me,{11:27} how old do I look to you?{11:20}
 m00845	{10:0}{1C:0}{n}{10:3}Hmm...{11:15}{n}Twenty-one,{11:21} maybe twenty-two?{11:30}
-m00846	{10:0}{1C:1}{n}{10:3}Right, right, exactly.{11:20}
+m00846	{10:0}{1C:1}{n}{10:3}Right, right, exactly.{11:20}{n}
 m00847	{10:4}Ha ha ha ha...{11:17}
 m00848	{10:3}The name's Rando.{11:10}
 m00849	{10:0}{1C:0}{n}{10:3}I'm Atlas.{11:20}
@@ -341,7 +341,7 @@ m00886	{10:0}{1C:1}{n}{10:3}By the way,{11:15} Atlas,{11:17}{n}can't you do some
 m00887	{10:3}Those are antiques.{11:30}
 m00888	{10:4}Why not just sell the lot and be done with it?{11:20}
 m00889	Liesel Castle
-m00890	{16}Drant{14}{n}Where do you think you are !! This is no place for country bumpkins. Get out, now !!{13}
+m00890	{16}Drant{14}{n}Where do you think you are!! This is no place for country bumpkins. Get out, now!!{13}
 m00891	{16}Drant{14}{n}Oh my, if it isn't the prince! When I take over the post, do be good to me, won't you.{13}
 m00892	{16}Rolance{14}{n}What is it? I'm a busy man. I've no time to waste on commoners like you.{13}
 m00893	{16}Rolance{14}{n}I'm very busy, but for the prince I've all the time in the world.{13}
@@ -416,7 +416,7 @@ m00961	{16}Soldier{14}{n}Oh, it's you, my prince. It was my first time ever seei
 m00962	{16}Soldier{14}{n}Oh ho, it's Prince Atlas! Nothing gladdens me more than to see you well.{13}
 m00963	{16}Soldier{14}{n}These fellows are a strange bunch. They say their bodies go soft, so they begged me for a rope.{13}{n}And what do they do with it? They keep at this the whole time.{13}
 m00964	{16}Soldier{14}{n}These are truly odd prisoners. Seems they've always settled turf by tug-of-war.{13}{n}What wholesome prisoners they are.{13}
-m00965	Cave of Trials
+m00965	Trial Cave
 m00966	A Yolk Slime appeared!{12}
 m00967	Yolk Slime A
 m00968	{1B} fixed {07} with an icy stare!{12}{n}

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """release.py VERSION [--force]: release/Legend_of_Heroes_II_EN_vVERSION.zip (xdelta3 patch of Track 02 + README.txt).
 
-Stops at the first failure: build -> tests -> visual-QA gate and README placeholders (the guard hook's own checks)
+Packages the build already in build/ (the one the QA tour ran on). Stops at the first failure: tests -> visual-QA gate and README placeholders (the guard hook's own checks)
 -> xdelta3 patch -> re-apply to the original and compare -> zip. Writes release/notes.md for `gh release create`.
 --force overwrites an existing zip of that version."""
 import hashlib
@@ -37,7 +37,7 @@ def main(argv):
     name = "Legend_of_Heroes_II_EN_v%s" % version
     if (out / (name + ".zip")).exists() and "--force" not in argv:
         sys.exit("release/%s.zip exists: pass --force to overwrite" % name)
-    run(sys.executable, "-X", "utf8", "tools/build.py")
+    # no build here: the gate below only passes on the exact build the QA tour ran on (tools/build.py first)
     for t in sorted((ROOT / "tests").glob("test_*.py")):
         run(sys.executable, "-X", "utf8", str(t))
     spec = importlib.util.spec_from_file_location("guard", ROOT / ".claude/hooks/guard_bash.py")

@@ -21,7 +21,7 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | シンディ | Cindy | ? |
 | スコット | Scott | weaponsmith in Ludia |
 | アロン長老 | Elder Aron | ? elder of Cruz |
-| ロー | Rho | ? travelled with Selios in the first game; rough speech, calls Atlas "pipsqueak" |
+| ロー | Rho | ? travelled with Selios in the first game; rough speech, calls Atlas "squirt" |
 | ピート | Pete | foreman of Berga Mine |
 | フレイア | Freya | goddess |
 | ディーナ | Dina | ? queen, Atlas's mother |
@@ -89,7 +89,7 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | カザミの塔 | Tower of Kazami | sunk in the old earthquake |
 | ナスール / ファエト / コルクス | Nasool / Faeto / Corcus | ? Moreston port, village, capital |
 | ファンガス | Fangus | ? town of thieves (Gale is its chief) |
-| 狼の口 / 奈落の口 / 水晶の塔 | Wolf's Mouth / Mouth of the Abyss / Crystal Tower | |
+| 狼の口 / 奈落の口 / 水晶の塔 | Wolf's Mouth / Abyss Mouth / Crystal Tower | |
 | ジャグリ | Jaguri | ? place of exile in northern Wonleek |
 | 試練の洞窟 / 流血の洞窟 / グエンの塔 | Cave of Trials / Cave of Bloodshed / Tower of Guen | |
 | セリス | Seris | ? town in Ranura |
@@ -155,7 +155,7 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | ランケアの親書 | Letter for Lankea (handed to Elion) |
 | 前夜祭 | eve of the festival / eve-of-festival feast |
 | 賢さ | Wisdom (status box labels hold 8 letters) |
-| Place banners (15 letters) | countries by bare name (Farleyn, Wonleek, Ranura, Soldis, Moreston); "X Town" / "X Port" / "X's Manor"; Mouth of Abyss, Izu / Wil Life Tower, Converter Room, Resolve Stairs, Waking Bridge. Dialogue keeps the long forms (Mouth of the Abyss, Tower of Life, Energy Converter) |
+| Place banners (13 letters: seen on screen 2026-12-09, a 14th is drawn over the panel's border; a name that does not fit goes bare: Silica, Kubera, Baznoon, Grostos, Converter) | countries by bare name (Farleyn, Wonleek, Ranura, Soldis, Moreston); "X Town" / "X Port" / "X's Manor"; Mouth of Abyss, Izu / Wil Life Tower, Converter Room, Resolve Stairs, Waking Bridge. Dialogue keeps the long forms (Mouth of the Abyss, Tower of Life, Energy Converter) |
 | Item list names (16 letters) | Mushroom King, Recovery Armor, Solar Blade, Gilmore Rainbow; full list in `text/en/main.tsv` |
 | ○○の書 from the menu | "X Book" (the game appends a suffix; dialogue says "Book of X") |
 | 杖のかけら | Staff Shard |
