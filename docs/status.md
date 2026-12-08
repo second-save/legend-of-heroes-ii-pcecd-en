@@ -89,8 +89,24 @@ Updated 2026-12-08.
 - The debug grids in slot 10 (m03429, m03437, m03438) have rows wider than 28 letters: if the build wraps
   them the grid breaks. Debug-only screens.
 
+- **Main program text is in English** (2026-12-08): `text/en/main.tsv` (items, spells, places, names,
+  options) and `text/en/inline.tsv` (menus, status, save screen, battle lines). `inline.insert` reuses the
+  slots of strings it moved (bank `$6F` has under 200 free bytes: keep its strings short).
+- **Seen on screen, cold boot of the English build** (`work/emu/q*`, `d*`): opening scene, command menu,
+  item list, status, system options, the debug menu and its warp list, one battle (command box, attack,
+  critical, damage, victory, EP and Gold lines). Measured: command menu 6 letters, place banner 15, status
+  labels 8, item list 16.
+- Printer fixes found there (`tools/asm/halfwidth.s`): numbers (font mode 2) no longer draw stale cells; a
+  name that ends on half a cell is redrawn with the next letter, so "Atlas attacks!" and "Slime A!" have no gap.
+- **Debug tool = the game's own menu**: docs/re "Debug menu". `work/emu/battle_keys.txt` + the mash in
+  `work/emu/d14` reach a battle from a cold boot (about 14,700 frames).
+
 ## Next, in order
-0. Main program strings: `text/jp/main.tsv` (248) and `text/jp/inline.tsv` (155) into `text/en/`.
+0. Chapter demos (slots 20-3E, header `78 64 F5`): about 9.8 KB of plain Shift-JIS narration, own printer.
+   Find its printer and font call, extract with pointers, make half-width English work there, translate.
+   Then check on screen: a shop, a spell cast and an item use in battle (the joined pieces in
+   `text/en/inline.tsv` i6F7583, i707881...), the save and load screens (i73676F writes the chapter digit at a
+   fixed offset), a chapter-end card, the runtime-joined lines listed above.
 1. Walk a town, a shop and a battle on the all-marker build: find boxes that are not the 28-column dialogue
    window (status panel names, shop lists, battle lines) and measure their widths. The chapter title (block 01
    of town modules) is one line across the top of the screen.
