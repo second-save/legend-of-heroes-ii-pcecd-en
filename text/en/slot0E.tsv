@@ -74,3 +74,76 @@ m03350	{16}Boza{14}{n}Take down the one up ahead. I have hurt my arm and cannot 
 m03351	{16}Man{1A}{n}Boza has been hurt, and we can go no farther than this.{13}
 m03352	{16}Leader{14}{n}With Boza as you see him, it seems we must rely on you.{13}{n}Will you break through here for us somehow?{13}
 m03353	{16}Master of Technica{14}{n}The Technica room is only a little way on.{13}{n}Bring that one down somehow.{13}
+m03354	{16}Master of Joshua{14}{n}The Master of Biora has left us in a fine fix.{13}{n}An enemy with no weakness at all...{13}
+m03355	{16}Master of Biora{14}{n}Why did I ever make such a monster...?{13}
+m03356	{16}Kelly{14}{n}Come, quickly! Let us go together.{13}{n}{1C:0}{n}Right. Leave the rear to us and go on ahead!{13}
+m03357	Main Wing 4F
+m03358	{16}Kelly{1A}{n}Never mind this place. Hurry and find the Emperor.{13}
+m03359	The Leader and the others have gone on to bring down the Emperor.{13}
+m03360	Main Wing 5F
+m03361	Main Wing 6F
+m03362	Main Wing 7F
+m03363	Technica Room
+m03364	{16}Boza{14}{n}We shall hold this place until the weapons are made, so you go on ahead.{13}
+m03365	{16}Master of Technica{1A}{n}With this, we should be able to make powerful weapons.{13}
+m03366	{16}Master of Joshua{1A}{n}Leave the weapons to us, and go on ahead.{13}
+m03367	{16}Master of Biora{1A}{n}The Guards I created attack in strange ways, so be ready for that when you fight them.{13}
+m03368	{16}Leader{14}{n}We shall follow as soon as the weapons are made,{13}{n}so find the Emperor before then.{13}
+m03369	{16}Man{14}{n}This, I am told, is the Technica room. It is wholly in our hands now.{13}
+m03370	Great Hall
+m03371	{10:0}{16}Atlas{14}{n}{10:3}Phew,{11:30} that was close...{11:30}
+m03372	{10:0}{16}Lando{14}{n}{10:3}Why did they just vanish?{11:50}
+m03373	{10:0}{16}Cindy{14}{n}{10:3}Master.{11:30} Saved us.{11:30}
+m03374	{10:0}{16}Flora{14}{n}{10:3}Yes.{11:40} I am sure{n}the Master of Freya{n}came to our aid.{11:50}
+m03375	{10:0}{16}Master of Freya{1A}{n}{10:3}Atlas,{11:30}{n}can you hear me?{11:70}
+m03376	{10:3}I have managed{11:20}{n}to break into{11:40} a part of Freya.{11:40}
+m03377	{10:3}But{11:45} its core...{11:35}{n}is still in Flood's hands.{11:60}
+m03378	{10:3}It is only a matter of time{n}before the monsters{11:45} appear again.{11:75}
+m03379	{10:3}Mind, now.{11:30} Be very{11:10}{n}careful.{11:40}
+m03380	{10:0}{16}Lando{14}{n}{10:3}Hey,{11:30} that was{n}the Master of Freya's voice,{n}right?{11:25}
+m03381	{10:3}Where on earth{n}is he talking from?{11:25}
+m03382	{10:0}{16}Atlas{14}{n}{10:3}It seems to carry{n}all through the castle...{11:30}
+m03383	{10:3}In any case,{11:20}{n}more enemies are coming.{11:15}{n}Let's be careful.{11:40}
+m03384	{10:0}{16}King Selios{14}{n}{10:3}Atlas!{11:30}
+m03385	{10:0}{16}Atlas{14}{n}{10:3}Father!{11:60}
+m03386	{10:0}{16}King Selios{14}{n}{10:3}Gale has told me{11:5}{n}the whole story.{11:25}
+m03387	{10:3}Find the Emperor{11:20}{n}without a moment's delay.{11:30}{n}We shall be close behind you.{11:25}
+m03388	{10:3}{11:10}Atlas,{11:40} stay on your guard.{11:30}
+m03389	{10:3}And, Atlas.{11:45} If{11:5}{n}you need powerful weapons,{11:30}{n}go to Harry{11:10}{n}at Bazunoon Castle.{11:10}
+m03390	{10:4}I hear the gear{n}called the Dragon set{11:20} is finished.{11:40}{n}Remember:{11:50} stay on your guard.{11:30}
+m03391	Joshua Room
+m03392	Lava Furnace
+m03393	{1C:8} opened the strange chest.{13}{n}But there was nothing inside.{13}
+m03394	{1C:8} opened the strange chest.{13}{n}Inside was {1D}.{n}
+m03395	Biora Room
+m03396	Biora Room
+m03397	. . . . . . . . . .{13}{n}{1C:2}{n}This person has a Warrior's Flute.{13}{n}{1C:1}{n}You call this a person?{13}{n}{1C:3}{n}Blow flute.{13}{n}{1C:2}{n}Yes, let us try it.{13}
+m03398	{18}Atlas and the others blew the Warrior's Flute.{1A}{13}
+m03399	{16}Man{14}{n}Mm... what is that... the sound of a flute...{13}{n}I see. You are of the Resistance.{13}{n}I too was of the Resistance.{13}{n}But the Guards took me and used me in some experiment, and left me with this hideous body.{13}
+m03400	After that they brought in Garby, said to be the bravest in all the Resistance.{13}{n}They made Garby a monster that obeys none but the Emperor, and set him to guard these parts.{13}
+m03401	Garby and I are the only ones they made into monsters.{13}{n}Whatever they have done to his body, something of his old heart must remain.{13}{n}I beg you, save him too.{13}
+m03402	A Silent Lord appeared!{12}
+m03403	Silent Lord A
+m03404	{1B} hurled a ring of light!{n}
+m03405	Silent Lord B
+m03406	A Red Fang Warrior and a Zanoh appeared!{12}
+m03407	{07} fell into a bad temper.{n}
+m03408	{1B} is pleased and getting carried away.{n}
+m03409	Red Fang Warrior
+m03410	Zanoh
+m03411	A Stripes appeared!{12}
+m03412	Stripes A
+m03413	{1B} came back with its HP restored!{12}{n}
+m03414	Stripes B
+m03415	A Sea King Knight appeared!{12}
+m03416	Sea King Knight
+m03417	{1B} gripped its staff.{n}
+m03418	A Yuarn appeared!{12}
+m03419	Yuarn A
+m03420	{1B} spat slime!{n}
+m03421	{1B} wagged its tail and laughed.{12}{n}
+m03422	Yuarn B
+m03423	A Domy appeared!{12}
+m03424	Domy A
+m03425	{1B} reared its head and struck!{n}
+m03426	Domy B

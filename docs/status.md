@@ -75,8 +75,12 @@ Updated 2026-12-08.
   emulator. Total so far: 3,270 of 8,697 messages (slots 03-0D). In 0C the Guard's exit line is joined at
   runtime (m03073 + region name + m03078): check the wrapping.
 
+- **Slot 0E (Grostos Castle main wing) is fully translated**: 149 messages. Not read in the emulator.
+  Total so far: 3,419 of 8,697 messages (slots 03-0E).
+
 ## Next, in order
-0. Next module, slot 0E (`awk -F'\t' '$3 ~ /^0E:/' text/jp/messages.tsv > work/slot0E.tsv`, 149 messages),
+0. Next modules, slots 10-15 (small: 20, 10, 6, 42, 96 messages), then slot 16 (1,286: the shared
+   dungeon set with the item and monster name lists). `awk -F'\t' '$3 ~ /^10:/' text/jp/messages.tsv`,
    in batches of about 30 messages (read, translate, build, commit), glossary first.
    Then 05, 06... (messages first seen per slot are listed in docs/status history: 04=480, 05=541, 07=326,
    09=328, 16=898 name lists and battle text...).

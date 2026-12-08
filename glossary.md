@@ -147,6 +147,8 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | Monsters, slot 0B (unchecked) | Gans, G-Head, Shellman (甲殻亜人), Drown, Ebyun, Hologna, Bramna Queen, Bodyguard, Puppet Warrior, Wabba, Hyuges, Grol |
 | Slots 0C-0D names (unchecked) | Town of Yuisis, Annex 1F / 2F / B1, Torture Room, Energy Converter, Freya Room, Technica room, Courtyard; Emperor Godwin II, Daris ("Lord Daris", torturer, boss); items Smiting Sword (撃破のつるぎ), Silver Plate, Wil Pass; 生産階級 = the producing class |
 | Monsters, slot 0D (unchecked) | Slash Soldier, Wormed, Demon Cannon, Buffer, Fanx, Riegel, Floating King, Poison Ore, Dorner, Biored, Metal Steam (Hammer Axe) |
+| Slot 0E names (unchecked) | Main Wing 1F-7F (本館), Technica Room / Joshua Room / Biora Room, Great Hall, Lava Furnace; Garby (Resistance man made into a monster); 電磁ビーム = electromagnetic beam (Lando: "electro-thingy beam"); cutscene labels Atlas / Lando / Flora / Cindy / King Selios |
+| Monsters, slot 0E (unchecked) | Silent Lord, Red Fang Warrior, Zanoh, Stripes, Sea King Knight, Yuarn, Domy |
 | Chapter cards so far | 1 The Abyss Opens, 2 The Fate of the Heroes, 3 The Dragon's Egg, 4 The Ruler of Darkness |
 | Chapter card | "Chapter 1: The Abyss Opens" + "The End" (as m00017) |
 | イグナ | Igna (spell) |
