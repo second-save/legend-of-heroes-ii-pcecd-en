@@ -56,6 +56,10 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | ハリー | Harry | inventor, laboratory on the roof of Bazunoon Castle (great kite, airship, Dragon set) |
 | アートス国王 / クレア王妃 | King Artos / Queen Claire | ? rulers of Soldis, Dina's parents, Atlas's grandparents; Artos says plain "Selios", "Elion" |
 | ボイル / ノーマ / ジャン | Boyle / Norma / Jean | ? dragon ranch family in Kaul |
+| シンディ (more) | Cindy | third companion (`{1C:3}`): a huge man in an iron mask with no memory; others say "he"; joins in Faeto |
+| アニー | Annie | granddaughter of Faeto's headman, lives in Nasur |
+| ドレイク | Drake | ? injured ruffian in Nasur |
+| ジーラ | Zira | ? old woman in Corcus who knows the old tales |
 | ギャリー | Garry | ? old man from Seris who lives for the festival |
 | ロエル | Roel | ? Jeston's adviser ("Master Roel") |
 | ボブ | Bob | repairman in Rondo ("Bob the Repairman") |
@@ -83,6 +87,9 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | 王家の墓 / 聖域 / ヨルド休憩所 | Royal Tomb / the sanctuary (Yord) / Yord Rest House | |
 | ルドラ / カウル | Rudra / Kaul | ? Soldis port and village (dragon ranch) |
 | カザミの塔 | Tower of Kazami | sunk in the old earthquake |
+| ナスール / ファエト / コルクス | Nasur / Faeto / Corcus | ? Moreston port, village, capital |
+| ファンガス | Fangus | ? town of thieves (Gale is its chief) |
+| 狼の口 / 奈落の口 / 水晶の塔 | Wolf's Mouth / Mouth of the Abyss / Crystal Tower | |
 | ジャグリ | Jagri | ? place of exile in northern Wonleek |
 | 試練の洞窟 / 流血の洞窟 / グエンの塔 | Cave of Trials / Cave of Bloodshed / Tower of Guen | |
 | セリス | Seris | ? town in Ranula |

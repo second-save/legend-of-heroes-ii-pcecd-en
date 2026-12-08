@@ -110,3 +110,59 @@ m01915	{10:3}Ah,{11:20} ow, ow, ow!{11:35}{n}So you want a fight?{11:35}
 m01916	{10:2}All right,{11:20}{n}{10:3}you think you can beat the lot of us?{11:43}
 m01917	{10:0}{16}Headman{14}{n}{10:4}W-{11:30}wait, please!{11:60}{n}Stop that, Cindy.{11:20}
 m01918	{10:0}{1C:0}{n}{10:4}C-{11:10}Cindy!?{11:30}
+m01919	{10:0}{1C:1}{n}{10:4}Hold on,{11:20}{10:3} you're not telling me this great hulk is called Cindy?{11:33}
+m01920	{10:0}{16}Headman{14}{n}{10:3}Why,{11:25} yes, just so.{11:20}
+m01921	{10:0}{1C:1}{n}{10:3}. . . . . . . . . .{n}{10:3}Who on earth
+m01922	{10:3}comes up with a name like that?{11:35}
+m01923	{10:0}{16}Headman{14}{n}{10:3}Cindy{11:28}{n}seems to have lost all memory,{11:40}
+m01924	{10:3}and remembers nothing{11:30} but the name.{11:60}
+m01925	{10:3}The other day{11:27} Cindy wandered into this village,{11:20}{n}so I am looking after him at my house.{11:31}
+m01926	{10:0}{1C:1}{n}{10:3}I can't make this guy out.{11:30}
+m01927	{10:0}{1C:2}{n}{10:3}Lando,{11:20}{n}you must not say such rude things.{11:30}
+m01928	{10:3}And{11:30} as for the name,{11:30}{n}it suits him very well.{11:10} It's sweet.{11:50}
+m01929	{10:0}{1C:1}{n}{10:3}Tell me,{11:10} young lady.{11:20}
+m01930	{10:3}Just suppose{11:10}{n}my name{11:30} was Flora. What would you think?{11:38}
+m01931	{10:0}{1C:2}{n}{10:3}I think it would be{11:18}{n}charming.{11:32}
+m01932	{10:0}{1C:1}{n}{10:0}. . . . . . . . . .{n}{10:3}Y-{11:40}you really mean that?{11:30}
+m01933	{10:0}{16}Headman{14}{n}{10:3}Now, now.{11:50} For today,{11:30}{n}for my sake,{11:12} please forgive him.{11:35}
+m01934	{10:0}{1C:1}{n}{10:3}Mm,{11:20} well, nobody got hurt,{11:10}{n}so fine.{11:32}
+m01935	{10:0}{16}Headman{14}{n}{10:3}Thank you.{11:30}
+m01936	{10:3}And yet...{n}{10:3}Cindy{11:10} would never{11:18}{n}turn violent{11:10}{n}without a reason...{11:20}
+m01937	{10:3}At heart{11:30}{n}he is a gentle soul.{11:15}
+m01938	{10:0}{1C:2}{n}{10:3}I do hope{11:20} Cindy's memory{11:30}{n}comes back soon.{11:30}
+m01939	{10:0}{16}Headman{14}{n}{10:3}I am very sorry{11:20} for the trouble we have caused you all.{11:60}
+m01940	{10:0}{1C:0}{n}{10:3}Goodbye, then.{11:15}
+m01941	{10:0}{1C:3}{n}{10:3}You!{11:50}{n}{10:2}Look like.{11:30}
+m01942	{10:0}{1C:1}{n}{10:3}Look like?{11:10}{n}Look like who?{11:35}
+m01943	{10:0}{1C:3}{n}{10:2}Not know...{11:5}{n}You.{11:20} Like you.{11:15}
+m01944	{10:0}{16}Headman{14}{n}{10:3}Cindy,{11:30}{n}{10:3}what has come over you?{11:30}
+m01945	{10:0}{1C:2}{n}{10:3}I think{11:5}{n}this is what Cindy means.{11:42}
+m01946	{10:3}He cannot say who it is,{11:10}{n}{10:3}but Atlas{11:20}{n}looks like someone Cindy once knew.{11:30}
+m01947	{10:3}Isn't that so,{11:2} {10:4}Cindy?{11:33}
+m01948	{10:0}{1C:3}{n}{10:2}Go together.{11:30}
+m01949	{10:0}{16}Headman{14}{n}{10:3}Go?{11:30}{n}{10:3}You mean{11:20} to go with these people?{11:28}
+m01950	{10:0}{1C:3}{n}{10:2}Like.{11:60}
+m01951	{10:0}{16}Headman{14}{n}{10:3}That is what he says...{11:30}
+m01952	{10:0}{1C:1}{n}{10:3}You want us to look after this guy?{11:20}
+m01953	{10:0}{1C:2}{n}{10:3}That is an unkind way to put it.{11:30}
+m01954	{10:3}His memory{11:10} may come back some day,{11:35} and above all{11:20} he looks as if we could rely on him.{11:20}{n}Don't you think so, Atlas?{11:20}
+m01955	{10:0}{1C:0}{n}{10:3}Sure,{11:5} I don't mind.{11:10}
+m01956	{10:0}{1C:1}{n}{10:3}Tch.{11:11} Have it your way.{11:44}
+m01957	{10:0}{16}Headman{14}{n}{10:3}Thank you very much.{11:60}
+m01958	{10:3}Cindy,{11:20}{n}I shall be lonely{11:10}{n}without you,{11:20}
+m01959	{10:3}but if your heart is so set on it,{11:20} there is no help for it.{11:20}{n}{11:30}Look{11:30} after yourself.{11:30}
+m01960	{18}Cindy joined the party.{14}
+m01961	Town of Corcus
+m01962	{16}Aide{14}{n}In all Iselhasa, only Moreston is a republic.{13}{n}For my part, I have served as aide to President Hans for twenty years.{13}
+m01963	{16}Aide{14}{n}Until now I thought our soldiers quite dependable.{13}{n}But I see only too well that, as the President says, we must be far stricter with them.{13}
+m01964	{16}Official{14}{n}Restoring the Crystal Tower takes all sorts of paperwork.{13}{n}Oh, so busy, so busy.{13}
+m01965	{16}Official{14}{n}Sending the soldiers out takes all sorts of paperwork.{13}{n}Oh, so busy, so busy.{13}
+m01966	{16}Official{14}{n}Stepping up the soldiers' training takes all sorts of paperwork.{13}{n}Oh, so busy, so busy.{13}
+m01967	{16}Official{14}{n}Phew... Office work wears a man out.{13}{n}I have to sit here in a daze all day long.{13}{n}I must have been sitting in a daze like this for twenty years now.{13}
+m01968	{16}Official{14}{n}President Hans really listens to what the people have to say. He is a very good president.{13}{n}That is why he has held the office for close to twenty years.{13}
+m01969	{16}Official{14}{n}President Hans really listens to what the people have to say. He is a very good president.{13}
+m01970	{16}Woman{14}{n}I heard a rumor that the evil god the heroes destroyed long ago has risen again.{13}{n}Can it be true?{13}
+m01971	{16}Zira{14}{n}Hmmm! Travellers, are you? Then I shall tell you a fine tale.{13}{n}Long ago the goddess Freya rescued our ancestors from the dark power of the evil god and led them to this land.{13}{n}She gave them speech, and taught them much wisdom.{13}{n}Freya is the great mother of all humankind.{13}{n}Well? Were you moved?{13}
+m01972	{16}Girl{14}{n}My grandmother knows ever so many old tales.{13}{n}Thanks to her, I have learned all sorts of them myself.{13}
+m01973	{16}Woman{14}{n}When I was a child,{13}{n}there was a time when monsters roamed about, just as they do now.{13}{n}{16}Woman{14}{n}King Selios and his companions put things right then, I am told.{13}{n}I do hope they will do the same this time.{13}
+m01974	{16}Woman{14}{n}Listen, listen.{13}{n}King Selios and the others came here riding on a dragon.{13}{n}Then they got back on the dragon and flew away,{13}{n}and I am sure they went to fight the monsters.{13}{n}What a relief. If we hold out a little longer, there will be peace again.{13}
