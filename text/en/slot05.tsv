@@ -1,4 +1,4 @@
-m01027	Kingdom of Ranula
+m01027	Ranula
 m01028	{10:0}Town of Seris{11:30}
 m01029	{10:0}Town of Nash{11:30}
 m01030	{10:0}Sele Village{11:30}
@@ -218,7 +218,7 @@ m01243	{16}Old Man{14}{n}Gerald may be mayor of this town today,{13}{n}but he wa
 m01244	{16}Woman{14}{n}The big mansion up ahead belongs to the mayor, Gerald.{13}{n}He and his wife have dreadful taste. Inside it is all gold and glitter, so gaudy it hurts the eyes.{13}{n}That is the newly rich for you. I can't bear it.{13}{n}But their only daughter, Flora,{13}{n}is so well brought up you would never think she was theirs.{13}
 m01245	{16}Gerald's Wife{14}{n}Let me see, yesterday was a necklace,{12}{n}the day before was a ring,{13}{n}and the day before that...{12}{n}What shall it be today?{13}
 m01246	{16}Shopkeeper{14}{n}Welcome.{13}{n}This is an item shop, but these days it is all but the private shop of Gerald's wife.{13}{n}Every day she orders things I don't have, and off I must go to fetch them.{13}{n}But she pays so well that I can hardly refuse...{13}
-m01247	Gerald's Mansion
+m01247	Gerald's Manor
 m01248	{16}Man{14}{n}I'm a-mowin' the lawn, I am.{13}
 m01249	{16}Man{14}{n}You are new here, aren't you?{13}{n}If you leave your post and slack off, Charlie with the comb-over will have your hide.{13}{n}Better get back to work before he sees you.{13}
 m01250	{16}Housemaid{14}{n}The master and mistress are great eaters, so we are run off our feet.{13}{n}Breakfast is no sooner over than we start on lunch,{12}{n}then dinner,{12}{n}then supper,{13}{n}and then it is breakfast again the next day.{13}{n}We are so busy there is hardly a moment to rest.{13}
@@ -284,7 +284,7 @@ m01309	{10:0}{1C:0}{n}{10:3}It's nothing.{11:12}{n}Never mind him.{11:25}
 m01310	{10:3}More to the point,{11:15}{n}{10:3}we need to speak with your father.{11:10} Could you help us somehow?{11:25}
 m01311	{10:0}{1C:2}{n}{10:3}You seem to be in a great hurry.{11:35}
 m01312	{10:3}Then{11:7} I shall wake him for you.{11:10}{n}Please come with me.{11:10}
-m01313	Liston's Mansion
+m01313	Liston's Manor
 m01314	Sele Village
 m01315	{16}Man{14}{n}Me an' the wife look after Lord Gerald's villa, we do.{13}
 m01316	Hardly ever comes here, an' he keeps a great big villa like this.{13}{n}I can't make out what rich folk are thinkin'.{13}

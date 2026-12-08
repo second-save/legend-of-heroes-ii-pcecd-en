@@ -1,4 +1,4 @@
-m03427	Prologue, Ch. 1 Battle Test
+m03427	Battle Test 0-1
 m03428	Town of Elasta
 m03429	{01}000     {01}001     {01}002     {01}003     {01}004{n}{01}005     {01}006     {01}007     {01}008     {01}009{n}{01}010     {01}011     {01}012     {01}013     {01}014{n}{01}015     {01}016     {01}017     {01}018     {01}019{n}{01}020     {01}021     {01}022     {01}023     {01}024{n}{01}025     {01}026     {01}027     {01}028     {01}029
 m03430	{0C}Add Lando to the party?{n}{01}Yes {01}No
@@ -18,7 +18,7 @@ m03443	First half of chapter 1{12}
 m03444	Just before rescuing Flora{12}
 m03445	After Cindy joins{12}
 m03446	End of chapter 1 (before the Grog Guard battle){12}
-m03447	Chapters 2-3 Battle Test
+m03447	Battle Test 2-3
 m03448	{01}200     {01}201     {01}202     {01}203     {01}204{n}{01}205     {01}206     {01}207     {01}208     {01}209{n}{01}210     {01}211     {01}212     {01}213     {01}214{n}{01}215     {01}216     {01}217     {01}218     {01}219{n}{01}220     {01}221     {01}222     {01}223     {01}224{n}{01}225     {01}226     {01}227     {01}228     {01}229
 m03449	Chapter 2, after beating the Grog Guard{12}
 m03450	Around when Izu opens up{12}
@@ -28,13 +28,13 @@ m03453	First half of chapter 3, as far as Lake Sapia.{12}
 m03454	Middle of chapter 3, about the first visit to the Pros camp.{12}
 m03455	Second half of chapter 3, after Pros is freed{12}
 m03456	End of chapter 3, before the battle with Ganoa{12}
-m03457	Chapter 4 Battle Test
+m03457	Battle Test 4
 m03458	{01}400     {01}401     {01}402     {01}403     {01}404{n}{01}405     {01}406     {01}407     {01}408     {01}409{n}{01}410     {01}411     {01}412     {01}413     {01}414{n}{01}415     {01}416     {01}417     {01}418     {01}419
 m03459	When captured at Grostos Castle.{12}
 m03460	The Resistance captured again.{12}
 m03461	Before the battle with Kazazoom{12}
 m03462	Before the battle with Digens.{12}
-m03463	Final Chapter Battle Test
+m03463	Battle Test End
 m03464	{01}500     {01}501     {01}502     {01}503     {01}504{n}{01}505     {01}506     {01}507     {01}508     {01}509{n}{01}510     {01}511     {01}512     {01}513     {01}514{n}{01}515     {01}516     {01}600     {01}601     {01}602
 m03465	Right after the final chapter starts{12}
 m03466	Middle of the final chapter...{12}

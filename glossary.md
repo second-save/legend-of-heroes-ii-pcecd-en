@@ -155,6 +155,7 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | ランケアの親書 | Letter for Lankea (handed to Elion) |
 | 前夜祭 | eve of the festival / eve-of-festival feast |
 | 賢さ | Wisdom (status box labels hold 8 letters) |
+| Place banners (15 letters) | countries by bare name (Farlayne, Wonleek, Ranula, Soldis, Moreston); "X Town" / "X Port" / "X's Manor"; Mouth of Abyss, Izu / Wil Life Tower, Converter Room, Resolve Stairs, Waking Bridge. Dialogue keeps the long forms (Mouth of the Abyss, Tower of Life, Energy Converter) |
 | Item list names (16 letters) | Mushroom King, Recovery Armor, Holy Sun Sword, Gilmore Rainbow; full list in `text/en/main.tsv` |
 | ○○の書 from the menu | "X Book" (the game appends a suffix; dialogue says "Book of X") |
 | 杖のかけら | Staff Fragment |
