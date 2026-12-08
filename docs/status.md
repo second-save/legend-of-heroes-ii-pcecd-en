@@ -71,8 +71,12 @@ Updated 2026-12-08.
   Not read in the emulator. Total so far: 3,044 of 8,697 messages (slots 03-0B).
   m03003 + spell name + m03004 are joined at runtime: check in battle.
 
+- **Slots 0C (Yuisis) and 0D (Grostos Castle) are fully translated**: 48 + 178 messages. Not read in the
+  emulator. Total so far: 3,270 of 8,697 messages (slots 03-0D). In 0C the Guard's exit line is joined at
+  runtime (m03073 + region name + m03078): check the wrapping.
+
 ## Next, in order
-0. Next module, slot 0C (`awk -F'\t' '$3 ~ /^0C:/' text/jp/messages.tsv > work/slot0C.tsv`),
+0. Next module, slot 0E (`awk -F'\t' '$3 ~ /^0E:/' text/jp/messages.tsv > work/slot0E.tsv`, 149 messages),
    in batches of about 30 messages (read, translate, build, commit), glossary first.
    Then 05, 06... (messages first seen per slot are listed in docs/status history: 04=480, 05=541, 07=326,
    09=328, 16=898 name lists and battle text...).

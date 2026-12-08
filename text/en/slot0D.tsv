@@ -68,3 +68,111 @@ m03166	{10:0}{16}Mayor{14}{n}{11:30}{10:3}I am{11:20} by rights{11:10} a man of 
 m03167	{10:3}That one{11:30} is my{11:10} grandson.{11:40}
 m03168	{10:3}Well,{11:30} all that can wait.{11:30}{n}{10:3}Quick,{11:10} let us get out of here.{11:60}
 m03169	Chapter 2: The Fate of the Heroes{n}{n}        The End{12}
+m03170	Annex B1
+m03171	Energy Converter
+m03172	{18}The main power is already off.{14}{13}
+m03173	{18}The main power was switched off.{14}{13}
+m03174	Freya Room
+m03175	{10:0}{16}Flood{14}{n}{10:3}Wh-{11:30}who are you?{11:40}{n}How did you get in here?{11:20}
+m03176	{10:0}{1C:0}{n}{10:4}You are Flood, are you not?{11:30}{n}Stop making{n}monsters.{11:40}
+m03177	{10:0}{16}Flood{14}{n}{10:3}You are{11:30} from the surface?{11:100}
+m03178	{10:3}Hmph.{11:40}{n}{10:3}I take no orders from you.{11:80}
+m03179	{10:3}Until every last one{11:15}{n}of the surface people is dead,{11:15}{n}I shall go on making monsters.{11:50}
+m03180	{10:0}{1C:1}{n}{10:3}Too bad. There isn't a single{n}monster on the surface.{11:10}
+m03181	{10:3}We shut down{n}the Dragon's Eggs, you see.{11:40}
+m03182	{10:0}{16}Flood{14}{n}{10:4}What!?{11:40}
+m03183	{10:0}{1C:2}{n}{10:3}The monsters{11:15} never reach{n}the surface.{11:15} They only roam{n}about underground.{11:40}
+m03184	{10:3}Do you not care{n}{10:3}that the people underground suffer?{11:40}
+m03185	{10:0}{16}Flood{14}{n}{10:3}Th-{11:10}that cannot be.{11:50}
+m03186	{10:3}If the monsters{n}{10:3}were underground,{11:30} His Imperial{11:20}{n}Majesty would surely have{n}ordered me to stop.{11:30}
+m03187	{10:0}{1C:0}{n}{10:3}That Emperor{11:15} knows very well{n}that the monsters are making{n}the people underground suffer.{11:30}
+m03188	{10:0}{1C:2}{n}{10:3}Worse than that,{11:10} he wiped out{n}the village of Ishta.{11:40}
+m03189	{10:0}{16}Flood{14}{n}{10:4}Do not talk such nonsense!{11:35}
+m03190	{10:3}His Imperial Majesty would{n}never do such a thing.{11:35}
+m03191	{10:0}{1C:2}{n}{10:3}Oh!{11:40} My head!{11:30}
+m03192	{10:0}{1C:0}{n}{10:5}What is it, Flora?{11:45}
+m03193	{10:0}{1C:2}{n}{10:3}. . . . . . . . .{n}Freya!{11:50}
+m03194	{10:3}. . . . . . . . .{11:20}{n}What?{11:30} You are close by?{11:50}
+m03195	{10:3}. . . . . . . . .{11:50}{n}What must I do?{11:20}
+m03196	{10:0}{1C:0}{n}{10:3}Hey,{11:10} Flora!{11:30}
+m03197	{10:0}{1C:2}{n}{10:3}Mmm...{11:90}{n}Oh,{11:30} Atlas.{11:10}
+m03198	{10:0}{1C:0}{n}{10:4}What on earth happened?{11:50}
+m03199	{10:0}{1C:2}{n}{10:3}All at once{11:20} my head began to hurt,{11:50}{n}and after that I do not{n}remember clearly...{11:10}
+m03200	{10:0}{1C:1}{n}{10:3}You were saying{n}something about Freya.{11:40}
+m03201	{10:0}{1C:2}{n}{10:3}Now you say so,{11:20} I think{n}I saw Freya...{11:25}
+m03202	{10:0}{1C:3}{n}{10:3}Flora.{11:30} All right?{11:40}
+m03203	{10:0}{1C:2}{n}{10:4}Yes.{11:5} Thank you,{11:5} Cindy.{11:15}{n}I am quite all right now.{11:35}
+m03204	{10:0}{1C:1}{n}{10:4}Anyway,{11:20} let's keep moving.{11:30}
+m03205	{10:0}{1C:1}{n}{10:3}Hey,{11:10} there's Flood.{11:40}{n}Is that the Emperor{n}he's talking to?{11:55}
+m03206	{10:0}{1C:3}{n}{10:3}Emperor.{11:25} Bad man.{11:40}{n}Cindy{11:37} beat him.{11:23}
+m03207	{10:0}{1C:0}{n}{10:3}Shh!{11:15} Quiet!{11:35}
+m03208	{10:0}{16}Flood{14}{n}{10:3}Then{11:50} I am{n}to go on sending monsters{11:70}{n}as before?{11:40}
+m03209	{10:0}{16}Emperor Godwin II{14}{n}{10:2}Of course, Flood.{11:45}{n}Our own people{11:60} will bear{n}a little hardship.{11:40}
+m03210	{10:0}{16}Flood{14}{n}{10:2}But, Your Majesty,{11:40}{n}is it true{n}that Ishta{11:40} was wiped out?{11:35}
+m03211	{10:0}{16}Emperor Godwin II{14}{n}{10:2}Flood,{11:40} listen{11:20} well.{11:60}{n}We have{11:50} a great purpose:{n}to take back the surface.{11:140}
+m03212	{10:2}Such a thing is never done{11:50}{n}without some sacrifice.{11:110}{n}If we fret{11:50} over small matters,{11:20}{n}we shall never achieve it.{11:180}
+m03213	{10:2}I shall show you{n}something good.{11:70}{n}Come with me.{11:20}
+m03214	{16}Master Thief Gale{14}{n}What is it? I am nearly done, so wait.{13}
+m03215	Phew, I wondered who it was, and it is only you.{13}{n}The Emperor seems to have finished a monstrous weapon.{13}{n}With it the village of Ishta was wiped out in an instant. If he brings a thing like that up to the surface, we are in for it.{13}{n}{1C:0}{n}Where have the Masters and the Resistance been taken?{13}{n}{16}Master Thief Gale{14}{n}The camp at Bern. It lies beyond the town of Wil.{13}
+m03216	If you are going to Bern, take this.{13}
+m03217	{16}Wil Pass{18} received.{14}
+m03218	I have something good for you, so go and lighten your load.{13}
+m03219	If you know of any chests that have not been opened yet, tell me, will you?{13}
+m03220	What, you want another pass?{13}
+m03221	Then go and lighten your load, and I shall give it to you.{13}
+m03222	Courtyard
+m03223	{07} dodged the attack!{12}{n}
+m03224	{1B} raised his sword overhead.{12}{n}
+m03225	{1B} brought his sword down!{n}
+m03226	Daris appeared!{12}
+m03227	{07} was poisoned!{12}{n}
+m03228	{0C}{16}Daris{1A}{n}Grr... Y-you insolent...{12}{n}For the likes of you, the strength I have now is enough. Prepare yourselves!{12}{n}
+m03229	Daris
+m03230	{n}With a shout, {1B} wrapped his body in an aura.{12}{n}
+m03231	{1B} crushed {07}'s chest with his aura!{12}{n}
+m03232	{10:0}{16}Daris{14}{n}{10:2}Heh heh heh...{11:50}{n}Now learn{11:20} what true{11:70} terror{11:15} is!
+m03233	A Slash Soldier appeared!{12}
+m03234	Slash Soldier A
+m03235	{1B} threw a boomerang!{n}
+m03236	Slash Soldier B
+m03237	A Wormed appeared!{12}
+m03238	Wormed A
+m03239	{1B} opened its third eye.{n}
+m03240	Wormed B
+m03241	Wormed C
+m03242	A Demon Cannon appeared!{12}
+m03243	Demon Cannon A
+m03244	Demon Cannon B
+m03245	A Buffer appeared!{12}
+m03246	Buffer A
+m03247	{1B} attacks twice!{n}
+m03248	Buffer B
+m03249	A Fanx appeared!{12}
+m03250	{07} bounced the spell back!{n}
+m03251	Fanx A
+m03252	Fanx B
+m03253	A Riegel appeared!{12}
+m03254	{07} withstood the attack.{12}{n}
+m03255	Riegel A
+m03256	Riegel B
+m03257	A Floating King and a Poison Ore appeared!{12}
+m03258	{07} came into view.{12}{n}
+m03259	Floating King
+m03260	{1B} vanished from sight.{12}{n}
+m03261	Poison Ore
+m03262	{1B} began brewing poison.{12}{n}
+m03263	{1B} finished a deadly poison!{12}{n}
+m03264	A Dorner appeared!{12}
+m03265	Dorner A
+m03266	{1B}'s true body came out of its clothes!{12}{n}
+m03267	{1B} is watching and waiting.{12}{n}
+m03268	Dorner B
+m03269	A Biored appeared!{12}
+m03270	{1B} shook its head and forced itself awake.{12}{n}
+m03271	{1B} shook its head and came to its senses.{12}{n}
+m03272	Biored A
+m03273	Biored B
+m03274	A Metal Steam appeared!{12}
+m03275	Metal Steam
+m03276	{1B}'s Hammer Axe turned into a red-hot axe!{n}
+m03277	A scorching wind rose around {07}!{n}
