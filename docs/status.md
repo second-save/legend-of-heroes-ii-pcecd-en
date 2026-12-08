@@ -27,7 +27,16 @@ Updated 2026-12-08.
   `sA000..` and `i6A630C..` from `text/en/*.tsv`; a string that grows moves to filler in its bank.
   Seen: command menu box = 8 letters, item list = 16 letters; code `06` switches to a larger font (drop it).
 
+- **Translation started** (2026-12-08): `glossary.md` (names marked "?" are unchecked spellings) and
+  `text/en/slot03.tsv` (first 45 messages of slot 03: place banners and block 14 up to index 024). The mixed
+  build boots (`work/emu/e1`). Measured: those 48 places grew slot 03's text from 24,694 to 25,150 bytes
+  (room 30,362), so a fully English town will be near or over its room: re-measure after block 14 is done,
+  and if it does not fit add dictionary codes (bytes 80-FF are free in English) before translating further.
+  The place banner (top right panel) holds 14 letters: "Kingdom of Farlayne" is too long there.
+
 ## Next, in order
+0. Keep translating slot 03 (`work/slot03.tsv` = its messages in order; 539 distinct, blocks 14-1B are the
+   bulk), build, cold boot, read the opening dialogue in English.
 1. Walk a town, a shop and a battle on the all-marker build: find boxes that are not the 28-column dialogue
    window (status panel names, shop lists, battle lines) and measure their widths. The chapter title (block 01
    of town modules) is one line across the top of the screen.

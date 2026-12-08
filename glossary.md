@@ -1,0 +1,40 @@
+# Glossary
+
+Rulings (docs/decisions.md): Falcom's official spellings where they exist, plain Hepburn otherwise; no
+honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom source yet.
+
+## Style
+- Speaker label as in the Japanese: `{16}Name{14}{n}` then the line. `{13}` = wait for a button; `{13}{n}`
+  starts a new page. Lines are wrapped by the build (28 letters): write no `{n}` inside a sentence.
+- Drop `{0E}`/`{0F}` (katakana on/off) and the font codes `{04}`/`{06}`. Keep `{10:n}`, `{11:n}`, `{12}`,
+  `{1A}`-`{1F}` and every other code where the Japanese has it.
+- Parker speaks a rustic dialect ("Yer Highness", "ain't").
+- 王子さま = "Your Highness" when addressed, "the prince" when spoken of. じい (Rowel) = "old Rowel".
+
+## People
+| Japanese | English | Note |
+|---|---|---|
+| アトラス | Atlas | hero, prince of Farlayne |
+| セリオス | Selios | his father, hero of the first game |
+| ラウエル | Rowel | ? the prince's old tutor |
+| パーカー | Parker | gardener |
+| シンディ | Cindy | ? |
+
+## Places
+| Japanese | English | Note |
+|---|---|---|
+| ファーレーン | Farlayne | kingdom |
+| エルアスタ | Elasta | starting town |
+| ルディア | Ludia | ? castle and town |
+| クルス | Curs | ? village |
+| ベルガ | Belga | ? mine |
+| ネリア | Neria | ? port |
+| ロンド | Rondo | ? port |
+
+## Terms
+| Japanese | English |
+|---|---|
+| モンスター | monsters |
+| スライムいじめ | slime bashing |
+| 竜の卵 | the Dragon's Egg |
+| 侍女 / 兵士 / 武器屋 / 道具屋 / 男 | Maid / Soldier / Weaponsmith / Shopkeeper / Man |
