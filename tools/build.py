@@ -16,6 +16,7 @@ import check_rom
 import disc
 import en
 import extract
+import mainstrings
 import modules
 import patch_engine
 import textcodec
@@ -54,7 +55,14 @@ def english():
         slot, block, index, mid = line.split("\t")
         if mid in en_text:
             out.setdefault(int(slot, 16), {})[(int(block, 16), int(index, 16))] = en_text[mid]
-    return out
+    return out, {k: v for k, v in en_text.items() if k.startswith("s")}  # s... = main program strings
+
+
+def main_strings(iso, new):
+    free = next((addr + len(data), 0x8000) for bank, addr, data, orig in patch_engine.chunks()
+                if bank == 0x71 and orig is None)
+    moved = mainstrings.insert(iso, new, free)
+    print("main program strings: %d changed, lists at %s" % (len(new), " ".join("%04X" % a for a in moved.values())))
 
 
 def build(marker=()):
@@ -63,8 +71,12 @@ def build(marker=()):
     iso = bytearray(orig)
     tab = textcodec.load_tables(orig)
     patch_engine.apply(iso)
-    if not marker:
-        for slot, new in sorted(english().items()):
+    if marker:
+        main_strings(iso, {i: en.encode(i[1:]) for i, m in mainstrings.ids(orig) if m})
+    else:
+        by_slot, main = english()
+        main_strings(iso, main)
+        for slot, new in sorted(by_slot.items()):
             old, size, room = modules.rebuild(iso, slot, new)
             print("slot %02X text: %d -> %d bytes (room %d), %d messages" % (slot, old, size, room, len(new)))
     for slot in marker:

@@ -67,6 +67,14 @@ All LBAs below are data-track LBAs = sector numbers in `work/t02.iso` (track 2 w
   `$70B9` (82, 691 bytes), `$736C` (4), `$7388` (16), `$73CD` (9, ends `$73FB`). 248 strings, longest 14 bytes.
   Same byte format as dialogue. A list can move (to the `FF` filler from `$741E`) by changing its two operands.
   Other banks hold a few more strings (`$70` `$6A00`/`$7800`, `$6F` `$6000`, `$6A` `$6300`): not looked at.
+  `tools/mainstrings.py` extracts and repacks them (marker build, cold boot: list A = items, shown in a
+  16-letter list window; list D = party names, shown in the status panel). A savestate keeps the old main
+  program in RAM: test main-program changes from a cold boot only.
+- **Inline strings**: the command menu, SAVE/LOAD menu and system prompts sit inside the code, printed by
+  `JSR $4ED5` / `BIT addr` (145 distinct strings, 3.3 KB, banks `$69`-`$73`, most in `$70`, `$6F`, `$6A`; e.g.
+  the command menu at `$630C` in bank `$6A`) and `JSR $503E` / `BIT addr` (12 short ones). They are in the
+  printer's buffer format (`16 x y w h` opens a window box of that size, numbers are raw bytes). Not
+  extracted yet (`work/probe27.py` counts them).
 - Non-town modules have no filler after their text (`build.py --marker all`: room = old size), so English that
   grows there needs blocks placed in other free runs of the module (pointers are 16-bit module offsets).
 - Module header: only resources 3, 4 (text table) and 5 are offsets. Later 3-byte entries are something else;
