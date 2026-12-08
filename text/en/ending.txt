@@ -1,0 +1,359 @@
+
+
+
+
+
+  The little sun will one day surpass
+
+  his father and shine as a great sun.
+/*
+
+
+
+ Dragon Slayer
+ The Legend of
+ Heroes II
+
+      Staff
+/*
+
+
+
+
+
+
+{09}General Producer
+{09} Yuji Kudo
+/*
+{07}
+ Programming
+
+{09}Original Program
+{09} Nihon Falcom
+
+{09}System Program
+{09} Hiroshi Hasegawa
+{09} Kazuhisa Miyazaki
+
+{09}Battle Program
+{09} Masayuki Akazawa
+/*
+
+
+{09}Scenario Program
+{09} Katsuya Kira
+{09} Koji Yamamoto
+{09} Keiji Kuroiwa
+
+{09}Visual Program
+{09} Takahiro Haga
+
+{09}Assistant
+{09} Isao Kobayashi
+/*
+
+
+ Sound
+
+{09}Music
+{09} Falcom
+{09} Sound Team
+{09} J.D.K.
+{09} Ryo Yonemitsu
+
+{09}Arrangement
+{09} Ryo Yonemitsu
+
+/*
+
+
+
+{09}CD Audio
+
+{09}Recording Studio
+{09} MIT Studio
+
+{09}Mixing Engineer
+{09} Haruo Saito
+/*
+
+
+
+
+{09}Assistant Engineer
+{09} Shigeru Matsumura
+
+{09}Sound Production
+{09} Compozila
+{09} Makoto Suzuki
+/*
+
+
+
+
+{09}PSG
+{09} Keita Hoshi
+{09} Osamu Narita
+
+{09}ADPCM
+{09} Akihiro Honma
+/*
+
+
+{09}Sound Producer
+{09} Toshiaki Takimoto
+
+{09}Sound Engineer
+{09} Masaaki Inoue
+
+{09}Narration Support
+{09} Aoni Production
+{09} Toshio Furuichi
+{09} Studio Tavac
+/*
+
+
+
+ Game Graphics
+
+{09}Original Design
+{09} Nihon Falcom
+
+{09}Graphics Chief
+{09} Hidemasa Oshima
+/*
+
+
+
+
+{09}Map Backgrounds
+{09} Yohei Ariyoshi
+{09} Koji Hisatomi
+{09} Masaaki Kokubu
+{09} Kenji Umeda
+{09} Kimimasa Yokonuma
+/*
+
+
+
+{09}Monsters
+{09} Hidemasa Oshima
+
+{09}Map Characters
+{09} Ryuichi Sato
+{09} Ayumi Takemoto
+{09} Nami Saeki
+{09} Tomonori Kishida
+/*
+{07}
+ Visual Graphics
+
+{09}Original Design
+{09} Nihon Falcom
+
+{09}Graphics Chief
+{09} Kayo Fujimoto
+
+{09}Storyboards
+{09} Kayo Fujimoto
+{09} Moto Yamaguchi
+/*
+{07}
+{09}Animation Director
+{09} Sanae Chikanaga
+
+{09}Key Animation
+{09} Hiromi Matsushita
+{09}Toshiyuki Fujisawa
+{09} Hiroshi Takeuchi
+{09} Hiroshi Kojina
+{09} Tomoya Iida
+{09} (Studio Live)
+{09} Sanae Chikanaga
+/*
+{07}
+{09}Visual Demo
+{09} Yasuaki Kuwahara
+{09} Moto Yamaguchi
+{09} Tomoaki Urita
+{09} Shinichi Hidaka
+{09} Taisuke Sato
+{09} Kohei Maruyama
+{09} Tatsuya Tsuchie
+{09} Hideki Yamaguchi
+{09} Toshiki Horii
+{09} Tomomi Tada
+/*
+
+
+
+
+ Original Scenario
+{09} Nihon Falcom
+
+ Scenario Adaptation
+{09} Yutaka Nagayama
+{09} Takeo Ito
+/*
+
+
+
+ Voice Cast
+
+{09}Atlas
+{09} Ayako Sasaki
+
+{09}Flora
+{09} Yuka Koyama
+/*
+
+
+
+
+{09}Lando
+{09} Yusaku Yara
+
+{09}Cindy
+{09} Daisuke Gori
+/*
+
+
+
+
+{09}Selios
+{09} Masaaki Okura
+
+{09}Princess Dina
+{09} Yuko Minaguchi
+/*
+
+
+
+{09}Ryunan
+{09} Koji Totani
+
+{09}Sonia
+{09} Eriko Hara
+
+{09}Rowel
+{09} Kohei Miyauchi
+/*
+{07}
+{09}Master of Technica
+{09} Banjo Ginga
+
+{09}Master of Joshua
+{09} Toshio Kobayashi
+
+{09}Master of Biora
+  Michitaka Kobayashi
+
+{09}Master of Freya
+{09} Masato Hirano
+
+/*
+
+
+
+{09}Leicia
+{09} Rie Hayashi
+
+{09}Boza
+{09} Masashi Hironaka
+
+{09}Captain Naresa
+{09} Hisao Egawa
+/*
+
+
+
+{09}Master Thief Gale
+{09} Ichiro Nagai
+
+{09}Barbara
+{09} Nobue Tsuda
+
+{09}Headman
+{09} Kazumi Tanaka
+/*
+{07}
+{09}Flood
+{09} Kaneto Shiozawa
+
+{09}Emperor Godwin II
+{09} Hidekatsu Shibata
+
+{09}Goddess Freya
+{09} Yuriko Yamamoto
+
+{09}Narration
+{09} Banjo Ginga
+/*
+
+
+ Special Thanks
+{07}{09} Masaki Kobayashi
+{09} (RED Company)
+{09} Kazuhiko Aida
+{09} (Studio Live)
+{07}{09} Satoru Sugimoto
+{09} Toshimasa Ebina
+{09} Hideki Sahashi
+{09} Takeshi Sawaguchi
+/*
+
+ Debug
+{09} Masaaki Kokubu
+{09} Tomotaro Kozono
+{09} Kaoru Koga
+{09} Daisuke Takagi
+{09}Toshinari Miyauchi
+{09} Kyosuke Onoe
+{09} Takeshi Maeda
+{09} Hideki Sakamoto
+{09} Junko Yamamoto
+{09} Hiroshi Okada
+{09} Tetsuya Sasaki
+/*
+
+
+
+ Production Manager
+{09} Norihito Miyamoto
+
+ Director
+{09} Takahiro Haga
+
+ Adviser
+{09} Yutaka Nagayama
+/*
+
+
+ Producer
+{09} Satoshi Matsunaga
+
+ Supervisors
+{09} Toshinori Oyama
+{09} Masanori Wake
+{09} Shun Kimoto
+
+ Executive Producer
+{09} Shinichi Nakamoto
+/*
+
+
+
+ Production Support
+{07}{09}Aoni Production
+{09}Studio Tavac
+{09}Studio Live
+{09}Compozila
+{07}{09}Alfa System
+/*
+
+
+
+
+
+   Produced by
+

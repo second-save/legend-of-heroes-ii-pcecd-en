@@ -117,15 +117,16 @@ def encode(text):
     return bytes(out)
 
 
-def engine(org):
-    """the glyph routine + font assembled at org (tools/asm/demo.s)"""
+def engine(org, ending=False):
+    """(the glyph routine + font assembled at org, symbols) from tools/asm/demo.s; ending adds `pair`"""
     import os
     import subprocess
     import tempfile
     import font
     with tempfile.TemporaryDirectory() as t:
         obj, link, out = (os.path.join(t, n) for n in ("a.o", "a.link", "a.bin"))
-        subprocess.run(["wla-huc6280", "-D", "ORG=%d" % org, "-o", obj, "demo.s"], cwd=HERE / "asm", check=True)
+        subprocess.run(["wla-huc6280", "-D", "ORG=%d" % org] + (["-D", "ENDING=1"] if ending else [])
+                       + ["-o", obj, "demo.s"], cwd=HERE / "asm", check=True)
         Path(link).write_text(f"[objects]\n{obj}\n")
         subprocess.run(["wlalink", "-S", "-r", link, out], check=True, capture_output=True)
         binary = bytearray(Path(out).read_bytes())
@@ -134,7 +135,7 @@ def engine(org):
                if len(p) == 2 and ":" in p[0]}
     f = sym["font"] - 0x4000
     binary[f:f + 96 * 16] = font.table()
-    return bytes(binary[org - 0x4000:sym["glyph_end"] - 0x4000])
+    return bytes(binary[org - 0x4000:sym["glyph_end"] - 0x4000]), sym
 
 
 def insert(iso, en):
@@ -151,7 +152,7 @@ def insert(iso, en):
         a, n = max(((m.start(), m.end() - m.start()) for m in re.finditer(rb"\xff{64,}", bytes(seg[:0x6000]))),
                    key=lambda r: r[1])
         free, end = 0x4000 + a, 0x4000 + a + n
-        code = engine(free)
+        code, _ = engine(free)
         seg[a:a + len(code)] = code
         seg[g + 5:g + 7] = bytes([free & 255, free >> 8])
         # free regions [address, size]: the rest of the FF run and the old place of every string that moves
@@ -176,8 +177,82 @@ def insert(iso, en):
         iso[base(s):base(s) + 0xC000] = seg
 
 
+# ---- slot 29: ending narration and staff roll -------------------------------------------------------------
+# One block of CR LF lines at $5C88 (pointer: BIT $5C88 at $54FE), ended by 1A. A line "/*" ends a page;
+# 09 = tab, 07 = half line down, 01-06 = the program's own 16x16 glyphs, 20-5F = its 8x16 capitals.
+END_SLOT, END_TEXT, END_PTR = 0x29, 0x5C88, 0x54FF
+CODE = re.compile(r"\{([0-9A-F]{2})\}")
+
+
+def ending_block(seg):
+    o = END_TEXT - 0x4000
+    return bytes(seg[o:seg.index(0x1A, o) + 1])
+
+
+def ending_text(seg):
+    """the block as text: one line per line, codes as {hh}"""
+    lines = ending_block(seg)[:-1].split(b"\r\n")
+    return "\n".join(re.sub(r"[\x01-\x1f]", lambda m: "{%02X}" % ord(m.group()), ln.decode("cp932"))
+                     for ln in lines) + "\n"
+
+
+END_WIDTH = 132     # pixels from the text origin to the screen edge on the pages with a picture (the first
+                    # page has none: 240). A tab is 16 px, a letter 6, a Japanese character 12.
+
+
+def ending_line(ln, page):
+    """one line of text/en/ending.txt -> bytes: runs of letters in pairs (padded with a space), codes as is"""
+    import font
+    if ln == "/*":
+        return b"/*"
+    out, x = bytearray(), 0
+    for it in re.findall(r"\{[0-9A-F]{2}\}|[\x20-\x7a’…]+|[^\x00-\x7f’…]+", ln):
+        if it[0] == "{":
+            out.append(int(it[1:3], 16))
+            x += 16 if it == "{09}" else 0
+        elif ord(it[0]) >= 0x80 and it[0] not in "’…":
+            out += it.encode("cp932")
+            x += 12 * len(it)
+        else:
+            it += " " * (len(it) % 2)
+            out += bytes(font.CODES[c] for c in it)
+            x += 6 * len(it)
+    assert x <= (END_WIDTH if page else 240), "staff roll line too wide (%d px): %s" % (x, ln)
+    return bytes(out)
+
+
+def insert_ending(iso, text):
+    """text = text/en/ending.txt, in the format of ending_text. Letters go through the half-width font (the
+    program's own 8 px capitals are too wide for names): hooks at $72CA (reader) and $74A1 (EX_GETFNT)."""
+    seg = bytearray(iso[base(END_SLOT):base(END_SLOT) + 0xC000])
+    old = ending_block(seg)
+    lines, page = [], 0
+    for ln in text[:-1].split("\n"):       # the file ends with one newline; the block's last line is empty
+        lines.append(ending_line(ln, page))
+        page += ln == "/*"
+    assert len(lines) == old.count(b"\r\n") + 1, "the staff roll must keep its %d lines" % (old.count(b"\r\n") + 1)
+    new = b"\r\n".join(lines) + b"\x1a"
+    a, n = max(((m.start(), m.end() - m.start()) for m in re.finditer(rb"\xff{64,}", bytes(seg[:0x6000]))),
+               key=lambda r: r[1])
+    code, sym = engine(0x4000 + a, ending=True)
+    assert seg[0x72CA - 0x4000:0x72CD - 0x4000] == bytes.fromhex("207b75")
+    assert seg[0x749D - 0x4000:0x74A5 - 0x4000] == GETFNT
+    seg[a:a + len(code)] = code
+    seg[0x72CB - 0x4000:0x72CD - 0x4000] = sym["pair"].to_bytes(2, "little")
+    seg[0x74A2 - 0x4000:0x74A4 - 0x4000] = sym["glyph"].to_bytes(2, "little")
+    o = END_TEXT - 0x4000
+    if len(new) > len(old):  # move it after the code and repoint
+        assert len(code) + len(new) <= n and seg[END_PTR - 0x4000] | seg[END_PTR - 0x3FFF] << 8 == END_TEXT
+        o = a + len(code)
+        seg[END_PTR - 0x4000:END_PTR - 0x3FFE] = (0x4000 + o).to_bytes(2, "little")
+    seg[o:o + len(new)] = new
+    print("ending: %d -> %d bytes" % (len(old), len(new)))
+    iso[base(END_SLOT):base(END_SLOT) + 0xC000] = seg
+
+
 def main():
     iso = (ROOT / "work/t02.iso").read_bytes()
+    (ROOT / "text/jp/ending.txt").write_text(ending_text(iso[base(END_SLOT):base(END_SLOT) + 0xC000]), encoding="utf-8")
     rows = []
     for s in SLOTS:
         seg = iso[base(s):base(s) + 128 * 2048]

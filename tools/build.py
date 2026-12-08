@@ -98,6 +98,9 @@ def build(marker=()):
         inline.insert(iso, {k: v for k, v in main.items() if k[0] == "i"})
         if not os.environ.get("JPDEMO"):    # debug: JPDEMO=1 leaves the demos Japanese, to compare timing
             demos.insert(iso, DEMO)
+            ending = ROOT / "text" / "en" / "ending.txt"
+            if ending.is_file():
+                demos.insert_ending(iso, ending.read_text(encoding="utf-8"))
         for slot, new in sorted(by_slot.items()):
             old, size, room = modules.rebuild(iso, slot, new)
             print("slot %02X text: %d -> %d bytes (room %d), %d messages" % (slot, old, size, room, len(new)))

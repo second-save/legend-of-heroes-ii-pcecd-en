@@ -106,10 +106,12 @@ Updated 2026-12-08.
   the `OPENING=` test build. 32, 35, 38 and the rest of 3B are only checked by the encoder (36 letters, 4 lines).
   Not seen through the real story path (chapter card, then demo).
 
+- **Ending and staff roll are in English** (2026-12-08): `text/en/ending.txt`, seen on screen from the first
+  page to the Falcom / Hudson logos through `OPENING=29` (`work/emu/v9`). Default taken without the user:
+  see docs/decisions.md (romanised names, 15 unconfirmed readings).
+
 ## Next, in order
-0. Slot 29 (ending narration and staff roll, lines ended by `0D`, engine with EX_GETFNT at `$749D`): not
-   extracted. Ask the user: credits in Japanese or English.
-   Then check on screen: a shop, a spell cast and an item use in battle (the joined pieces in
+0. Check on screen: a shop, a spell cast and an item use in battle (the joined pieces in
    `text/en/inline.tsv` i6F7583, i707881...), the save and load screens (i73676F writes the chapter digit at a
    fixed offset), a chapter-end card, the runtime-joined lines listed above.
 1. Walk a town, a shop and a battle on the all-marker build: find boxes that are not the 28-column dialogue

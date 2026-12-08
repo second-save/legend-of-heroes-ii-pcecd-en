@@ -79,6 +79,21 @@ glyph:  lda $F9
         bpl @row
         cla
         rts
+
+.IFDEF ENDING
+; Slot 29 (ending, staff roll): its reader sends a byte 20-7F to its own 8 px capitals ($757B). Here that
+; byte and the next one become one cell of the two-byte path instead ($73FA, which draws through `glyph`).
+pair:   lda $F9
+        cmp #$2F
+        bne +
+        jsr $72DA           ; peek at the next byte
+        cmp #$2A
+        bne +
+        jmp $757B           ; a line "/*" ends the page: the program's own handling
++       jsr $72CF           ; next byte = the right-hand letter
+        sta $F8
+        jmp $73FA
+.ENDIF
 font:
         .DSB 96*16, 0       ; filled by tools/demos.py
 glyph_end:

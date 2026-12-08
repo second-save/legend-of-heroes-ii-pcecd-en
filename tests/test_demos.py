@@ -20,6 +20,18 @@ for bad in ("x" * 37 + "{00}", "a{n}b{n}c{n}d{n}e{00}"):
 en = dict(line.split("\t", 1) for line in (ROOT / "text/en/demo.tsv").read_text(encoding="utf-8").splitlines())
 for text in en.values():
     demos.encode(text)
+assert demos.ending_line("{09} Yuji Kudo", 1) == b"\x09 Yuji Kudo" and demos.ending_line("/*", 1) == b"/*"
+assert demos.ending_line("{09}Music", 1) == b"\x09Music "        # letters go in pairs
+for bad in ("{09}" + "x" * 20, "x" * 23):
+    try:
+        demos.ending_line(bad, 1)
+    except AssertionError:
+        continue
+    raise SystemExit("ending_line accepted " + bad)
+page = 0
+for ln in (ROOT / "text/en/ending.txt").read_text(encoding="utf-8")[:-1].split("\n"):
+    demos.ending_line(ln, page)
+    page += ln == "/*"
 iso = ROOT / "work/t02.iso"
 if not iso.is_file():
     print("test_demos: no work/t02.iso, disc part skipped")

@@ -137,6 +137,14 @@ All LBAs below are data-track LBAs = sector numbers in `work/t02.iso` (track 2 w
   letters, 36 per line. `demos.encode` pads odd runs (or passes the space across a code).
 - Strings that grow move to the FF run or to the old place of another moved string; `BIT` operands updated.
   Slot 3B has 1.2 KB left, the others over 7 KB.
+- **Slot 29, ending and staff roll**: one block of CR LF lines at `$5C88` (359 lines, ended by `1A`; only
+  pointer: `BIT $5C88` at `$54FE`). A line `/*` ends a page (14 lines at most), `09` = tab (16 px), `07` =
+  half a line down, `01`-`06` = the program's own 16x16 glyphs (`$7EC5`: three surname kanji, "II", ㈲ in two
+  halves). Reader `$72A1`: 80-9F/E0+ two bytes -> `$73FA` (EX_GETFNT at `$749D`), A0-DF half-width kana
+  (`$76C5`), 20-7F its own 8x16 capitals (`$7AC5`, 20-5F only; `$757B`). Text origin on the pages with a
+  picture is x = 124, so a line has 132 px: 8 px capitals are too wide for names. English goes through
+  `pair` (JSR at `$72CA`) + `glyph` (JSR at `$74A1`) in the FF run at `$7FF4`: 6 px letters, two per cell.
+  `demos.insert_ending` reads `text/en/ending.txt` (same 359 lines) and moves the block after that code.
 - How the game starts one: script command at bank `$6E` `$73DB` (program number from the script): normally
   it stores the chapter index in `$26E2` and restarts program 01 (chapter card, save), which then runs the
   demo; with bit 5 of `$86` set it runs the program at once through `$40D5` (A = slot).
