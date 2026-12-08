@@ -310,3 +310,27 @@ m00316	{16}Maid{14}{n}Oh, so busy...{n}My, Your Highness. Whatever is the matter
 m00317	{16}Soldier{14}{n}Oh, Your Highness! Have you been to every country already?{13}
 m00318	{16}Soldier{14}{n}Ah, Your Highness. Please take care on your way.{13}
 m00319	{16}Soldier{14}{n}Oh, Your Highness! Are you not with His Majesty?{13}
+m00320	{16}Soldier{14}{n}Ah, Your Highness. Welcome back.{13}
+m00321	{16}Soldier{14}{n}Hey! No playing inside the castle!{13}{n}I am practicing how to pretend I don't know Your Highness if we meet in town.{13}{n}Is that about right?{13}
+m00322	{16}Soldier{14}{n}Hey! No playing inside the castle!{12}{n}Oh! Forgive me, Your Highness.{13}{n}It has become a habit of mine...{13}
+m00323	{16}Soldier{14}{n}Ah, Your Highness. I am glad to see you well.{13}
+m00324	{16}Soldier{14}{n}Oh, Your Highness. Do you have business in the treasury?{13}
+m00325	{16}Soldier{14}{n}Your Highness, they say the strongest weapon in the world is kept in this armory.{13}{n}The story goes that King Selios wielded it twenty years ago,{13}{n}when he saved the world.{13}
+m00326	{16}Soldier{14}{n}Your Highness, I saw it! The strongest weapon, the one I told you about.{13}{n}It is called the Sword of Light, I hear.{13}{n}King Selios came to fetch it before he set out.{13}
+m00327	{16}Soldier{14}{n}What can have become of King Selios's Sword of Light?{13}
+m00328	{16}Soldier{14}{n}King Selios has armed himself and set out again.{13}{n}I am worried the monsters may be about to return.{13}
+m00329	{16}Selios{14}{n}Atlas, see the many countries of the world as you deliver the four letters.{13}
+m00330	{16}Selios{14}{n}Hm!? And who is this...{13}{n}{1C:0}{n}Oh! I'm sorry, Father. I didn't travel all on my own...{13}{n}{1C:1}{n}Pleased to meet you, Your Majesty. My name is Lando.{13}{n}{16}Selios{14}{n}No, I am not angry at all.{13}{n}Finding companions you can trust is one of the aims of this journey.{13}
+m00331	But I have one request, Lando. As far as you can,{13}{n}let Atlas do things his own way.{12}{n}That is all.{13}{n}{1C:1}{n}Of course, Your Majesty.{13}{n}I'm only tagging along behind Prince Atlas.{13}
+m00332	{16}Selios{14}{n}Lando, I know it is selfish of me to ask,{13}{n}but should the worst happen, please look after him.{13}
+m00333	{16}Selios{14}{n}. . . . . . . . . .{13}
+m00334	{16}Selios{14}{n}You fiends...{n}The surface...{13}
+m00335	{16}Dina{14}{n}Atlas, do not go near dangerous places. And do not stay up late.{13}
+m00336	{16}Dina{14}{n}My, Atlas, and who is this?{13}{n}{1C:0}{n}Oh! I'm sorry, Mother.{12}{n}I didn't travel all on my own...{13}{n}{1C:1}{n}Pleased to meet you, Your Majesty. My name is Lando.{13}
+m00337	{16}Dina{14}{n}No, I am not angry at all.{13}{n}This journey has many aims, and finding companions you can trust was one of them.{13}{n}Lando, please take good care of Atlas.{13}
+m00338	And try not to be too much trouble to Lando.{13}
+m00339	{16}Dina{14}{n}Atlas, there should be weapons left in the dungeon. Take them with you.{13}{n}And if you go to the armory, they will look after your belongings.{13}
+m00340	{16}Dina{14}{n}Join His Majesty as quickly as you can.{13}{n}And take care not to be a burden to him.{13}
+m00341	{16}Dina{14}{n}Atlas, I expect you already know,{13}{n}but His Majesty and his companions have gone missing.{13}{n}{1C:0}{n}Yes, President Hans told me.{13}{n}But I have an idea where they might be.{13}
+m00342	I'm about to go and find out, so please keep what happened to Father and the others a secret.{13}{n}{16}Dina{14}{n}My! What do you mean?{13}{n}{1C:0}{n}Please wait a little longer. I can't say much just yet.{13}
+m00343	{16}Dina{14}{n}I see...{n}Atlas, you have grown into a fine young man.{13}{n}I will stop telling you what to do.{12}{n}Do as you think best.{13}{n}Only promise me you will value your life.{13}

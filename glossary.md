@@ -24,6 +24,9 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | ロー | Rho | ? travelled with Selios in the first game; rough speech, calls Atlas "pipsqueak" |
 | ピート | Pete | foreman of Belga Mine |
 | フレイア | Freya | goddess |
+| ディーナ | Dina | ? queen, Atlas's mother |
+| ランドー | Lando | ? first companion (speaker code `{1C:1}`); casual speech |
+| ハンス大統領 | President Hans | ? |
 
 ## Places
 | Japanese | English | Note |
@@ -49,3 +52,9 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | 女 / 子供 / 老人 / 教育係 | Woman / Child / Old Man / Tutor |
 | ワプの翼 | Warp Wing |
 | 竜の祭 | Dragon Festival |
+| 災害のお守り | Disaster Charm |
+| 光の剣 | Sword of Light |
+| レスの書 / 呪文の書 / 賢者 | Book of Res / spellbook / sage |
+| 親書 | (royal) letter |
+| 宿屋 / ヤミ屋 / バーテン | Innkeeper / Shady Dealer / Bartender |
+| ＧＯＬＤ | Gold |
