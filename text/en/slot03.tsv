@@ -196,3 +196,63 @@ m00202	{16}Pete{14}{n}Why does one bad thing keep following another?{13}{n}First
 m00203	{16}Pete{14}{n}Why does one bad thing keep following another?{13}{n}First a cave-in, and now monsters...{13}
 m00204	{16}Pete{14}{n}Phew...{13}{n}It's good the mine is back in order, but weaponsmiths keep coming one after another. I don't get a moment's rest.{13}
 m00205	{16}Pete{14}{n}Whew... I'm worn out...{13}{n}We're shoring up the tunnels while we can. There's no telling when another quake will hit.{13}
+m00206	{16}Man{14}{n}There's been a cave-in and everyone is busy. Don't get in the way of the work.{13}
+m00207	{16}Man{14}{n}Hey now, everyone is busy. Don't get in the way of the work.{13}
+m00208	{16}Man{14}{n}Everyone is busy, so don't get in the way of the work.{13}
+m00209	{16}Man{14}{n}Busy, busy...{13}
+m00210	{16}Man{14}{n}Dig and dig, and there's still no end to it. Ah, I'm worn out...{13}
+m00211	{16}Man{14}{n}Ah, I'm worn out...{13}
+m00212	{16}Man{14}{n}Phew, what a mess.{13}{n}While I was helping to repair the mine, Curs was wiped off the map.{13}{n}I'm helping here until the work is done anyway, so it makes no difference for now,{13}{n}but what do I do after that? Maybe I'll plow a field here.{13}
+m00213	{16}Man{14}{n}Phew, what a mess.{13}{n}While I was helping to repair the mine, Curs was wiped off the map.{13}
+m00214	{16}Man{14}{n}How much digging will it take before they're satisfied?{13}{n}I wish they'd call it a day.{13}
+m00215	{16}Man{14}{n}One of the miners is an old man who just loves to talk.{13}{n}Once he gets going, there's no stopping him.{13}{n}He's been here forever, they say. He's something of a local legend.{13}
+m00216	{16}Weaponsmith{14}{n}Welcome, welcome.{13}
+m00217	{n}Come again.{13}
+m00218	{16}Shopkeeper{14}{n}Welcome. What can I do for you?
+m00219	{16}Old Man{14}{n}That great earthquake the other day caused a cave-in.{13}{n}It's a mercy no one was hurt,{12}{n}but who knows when the mine will be back in order.{13}
+m00220	{16}Old Man{14}{n}The repairs to the mine are dragging on, and it still isn't back in order.{13}{n}And just when the monsters have shown up and we need so much ore for making weapons...{13}
+m00221	{16}Old Man{14}{n}The repairs to the mine are dragging on, and it still isn't back in order.{13}{n}And just when the monsters have shown up and we need so much ore for making weapons...{13}
+m00222	{16}Old Man{14}{n}The mine is back in order at last.{13}{n}Right now we're digging out all the ore we can for making weapons.{13}
+m00223	{16}Old Man{14}{n}The mine is working again and the monsters are gone. What a relief.{13}
+m00224	{16}Man{14}{n}Hey, hey! The tunnels are dangerous. You can't go in there.{13}
+m00225	{08}{08}Port of Neria
+m00226	{16}Child{14}{n}I always watch the ships from here. I wish one would come soon.{13}
+m00227	{16}Child{14}{n}When I grow up, I'm going to ride that ship all the way to the next country.{13}
+m00228	{16}Child{14}{n}Hey, monsters are scary, aren't they?{13}{n}How long will they be around? We can't leave town, and it's no fun.{13}
+m00229	{16}Child{14}{n}The monsters are gone, so why can't we go outside?{13}
+m00230	{16}Child{14}{n}The monsters are gone now, so they say we can play outside the town.{13}{n}Hooray!{13}
+m00231	{16}Man{14}{n}Honestly, the ferry here is forever being repaired.{13}{n}I'm a trader, and with no ship coming in I can't do any business.{13}{n}They should stop patching up that old tub and get a new ship already.{13}
+m00232	{16}Man{14}{n}I'm a trader, so my work takes me to places like Wonleek.{13}{n}Monsters have shown up over there too, and the whole place is in an uproar.{13}{n}What is to become of us?{13}
+m00233	{16}Man{14}{n}I'm a trader, so my work takes me to all sorts of countries.{13}
+m00234	Rumor has it King Selios and his companions have set out to hunt down the monsters.{13}
+m00235	I'd heard a rumor that King Selios and his companions set out to hunt down the monsters. So it was true.{13}
+m00236	{16}Man{14}{n}I'm a trader, so my work takes me to all sorts of countries.{13}{n}They say there isn't a single monster left in any of them.{13}
+m00237	{16}Man{14}{n}Hey, are you here to buy a Disaster Charm too?{13}{n}I bought two at first, but then I thought the more the better, and ended up with seven.{13}{n}Now I can rest easy whatever disaster strikes.{13}
+m00238	{16}Man{14}{n}The other day I went all the way out toward Curs to get a look at the monsters.{13}{n}I had my seven Disaster Charms, so I felt perfectly safe.{13}{n}And then, for some reason, the monsters attacked me.{13}{n}I ran for my life, tripped on a stone and hurt myself.{13}{n}Seven of them, and they were no use at all.{13}{n}That merchant swindled me.{13}
+m00239	{16}Man{14}{n}Has your Disaster Charm brought you any luck?{13}
+m00240	{16}Man{14}{n}Hey, want to buy a Disaster Charm?{13}{n}It's my last one, so how about 100 Gold?{13}
+m00241	Oh, my mistake. I didn't know you were short of money.{13}
+m00242	Oh, you can't carry any more?{13}{n}Come back if you feel like buying it.{13}
+m00243	Buy the Disaster Charm?
+m00244	I see. That's a shame. It might have come in handy, you know...{13}
+m00245	You're a lifesaver. I bought seven of them and had no idea what to do with them all.
+m00246	{12}
+m00247	{16}Woman{14}{n}Do those Disaster Charms really work, I wonder?{13}{n}There's something shady about that merchant...{13}
+m00248	{16}Woman{14}{n}I hear the Disaster Charms were a sham.{12}{n}I'm glad I didn't buy one.{13}
+m00249	{16}Woman{14}{n}What has become of King Selios?{13}{n}He could wipe out these monsters in no time.{13}
+m00250	{16}Woman{14}{n}That's King Selios for you. It must be thanks to him that the monsters are gone.{13}
+m00251	{16}Woman{14}{n}If the monsters are gone,{13}{n}it must be because King Selios hunted them down. I'm sure of it.{13}
+m00252	{16}Woman{14}{n}I heard we have Prince Atlas to thank for the monsters being gone.{13}{n}What a dependable prince we have.{13}
+m00253	{16}Old Man{14}{n}Honestly, young people these days. They carry a charm and think they're safe...{13}{n}Those Disaster Charms are a sham, mark my words.{12}{n}Ridiculous.{13}
+m00254	{16}Old Man{14}{n}Hmph. So the Disaster Charms were a sham after all.{13}{n}Just as I said.{13}
+m00255	{16}Old Man{14}{n}King Selios is a brave man.{13}
+m00256	He will surely do something about this trouble too.{13}
+m00257	It seems he hunted down the monsters after all.{13}
+m00258	{16}Old Man{14}{n}It was Prince Atlas who hunted down the monsters,{13}{n}or so the rumor goes...{13}
+m00259	{16}Man{14}{n}Sir, you can wait here all you like, but the ship won't be coming for a while.{13}{n}It's being repaired in Rondo. It's an old ship, so it's quite a job.{13}
+m00260	{16}Man{14}{n}They say the repairs to the ship are finally done.{13}{n}Please wait a little longer.{13}
+m00261	{16}Man{14}{n}The ship for Rondo will be leaving shortly.{13}{n}Passengers, please board soon.{13}
+m00262	Sir, you can wait here all you like, but the ship won't be coming for a while.{13}{n}It has broken down again. It's an old ship, so it's quite a job.{13}
+m00263	{16}Man{14}{n}The ship for Rondo will be leaving shortly.{13}{n}Passengers, please board soon.{13}{n}There are no monsters out at sea...{12} or there shouldn't be, so you can rest easy.{13}
+m00264	There are no monsters out at sea...{12} or there shouldn't be, so you can rest easy.{13}
+m00265	{16}Woman{14}{n}Welcome. If you want to board the ship, please buy a ticket.{13}{n}They are 100 Gold each.{13}
