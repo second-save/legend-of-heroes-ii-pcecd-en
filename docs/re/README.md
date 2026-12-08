@@ -1,0 +1,44 @@
+# Reverse-engineering notes
+
+Dragon Slayer: The Legend of Heroes II, PC Engine CD-ROM² (Hudson/Falcom, disc id `EIYU_DENSETSU_2 921107`).
+All LBAs below are data-track LBAs = sector numbers in `work/t02.iso` (track 2 with its 231-sector pregap removed).
+
+## Disc layout
+- 24 tracks: 1 = warning audio, 2 = the only data track (49,304 sectors after the pregap), 3-24 = CD audio music.
+- No filesystem. LBA 0-1 = IPL (loads 3 sectors from LBA 2 to `$3000`, runs `$3A00`).
+- **LBA 2, offset 0: 256-byte size table**, one byte per program = sector count (copied to `$3B08` at boot).
+- **Program N sits at LBA `N*128 + 2`** (128-sector slots; `$3AE7` in the boot program). `tools/slots.py` lists them.
+  - Slots 00-7F: programs. 01 = main program (0x40 sectors, loaded at bank `$68` = `$4000`). 20 = title/boot,
+    2C/3E = opening. Most slots 60-7F start `JMP $6015` (modules run at `$6000`). 03 = first town.
+  - `$3A6B` loads a program's first 0x50 sectors at bank `$73` (MPR4 up); `$3A8A` loads the rest.
+  - Slots 80-11F (LBA 0x4002+): ADPCM streams, played by `$3AC4` (LBA `0x4002 + N*128`).
+  - **LBA 0x9000+ (slots 120-17F) is a byte-identical copy of slots 00-5F.** A patch must write both copies.
+- Trap: tile maps, sound data and ADPCM match a naive Shift-JIS pattern. Only ~25 KB of the disc is plain
+  Shift-JIS (`tools/survey.py`, kana-density filter): cutscene narration (slot 3B has 5 KB), a few system strings.
+
+## Text engine (main program, slot 01; bank `$68` is fixed at `$4000`, banks `$69`-`$77` swap into `$6000`)
+- Far call: `JSR $4812`/`$4830` + `BIT $addr` (target after the JSR), caller's MPR3 bank kept at `$2F02,X` (depth `$3E`).
+- **Dialogue printer: bank `$71`, loop at `$6709`**. `JSR $5021` fetches the next byte from `($7C)`; `$672F` dispatches:
+  - `00-1F` control codes, jump table `$6778` (32 entries). Seen: `00` end, `0D` newline, `10 xx`, `11 xx` (wait?).
+  - `80-9F`, `E0-FF`: Shift-JIS lead byte, the next byte is the trail byte (kanji).
+  - `20-7F` (except `60` -> `$688C`) and `A0-DF`: one-byte characters (half-width-katakana codes shown as kana;
+    handler table `$67B9` indexed by mode `$2C0B`). **The engine already prints one byte per character.**
+  - Glyphs come from the System Card: `EX_GETFNT $E060`, `_dh=1` (12x12), buffer `$309B`; drawn by bank `$6C` `$601E`.
+    Four custom 12x12 glyphs: codes at `$6919`, bitmaps (24 bytes each) at `$6921` (bank `$6C`).
+- Messages are copied into the RAM buffer `$30E5` first (`$5036`/`$5056`/`$5066`), then printed from there.
+- **Dialogue is LZSS-compressed on disc.** Decoder in bank `$68`: `$5796` = init (source A/X -> `$31/$32`, clears a
+  256-byte ring at `$E000`, write position `$EF`), `$57AC` = next output byte:
+  - flag bits MSB first (`$35` counter, `$33` shift register): 1 = literal byte; 0 = match;
+  - match = one byte ring position (absolute, 0-255) + a 4-bit length, value + 2; length nibbles come two per
+    byte (high nibble first) from the same stream (`$5776`);
+  - every output byte is also written to the ring.
+  - `$57F1`/`$5811` patch the fetch code for sources in other banks (variants at `$582D`/`$5835`).
+- Not yet known: where each scenario's compressed streams start (pointer table), and whether a message is one
+  stream or the stream is skipped forward to message N.
+
+## Emulator recipes
+- `work/emu/start.mss`: new game, first dialogue of the first town (frame 7990 of
+  `TM2_KEYS="900-905:run;1100-1105:i" TM2_MASH="i:1300-7400:30"`).
+- CD reads: `TM2_TRACE=E009` (zp columns = `_al _ah _bl _bh _cl _ch _dl _dh`; record = `_cl _ch _dl`).
+- Font calls with caller stack: `tools/lua/fontcalls.lua` (FC_STATE, FC_FRAMES, FC_OUT, FC_KEYS).
+- Who writes an address range: `TM2_WATCH="pceCdromRam:E0AA:E0AB"`.
