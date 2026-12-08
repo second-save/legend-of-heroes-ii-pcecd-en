@@ -1,6 +1,6 @@
 # Dragon Slayer: The Legend of Heroes II (PC Engine CD-ROM², Hudson/Falcom 1992) English translation
 
-The dialogue reuses Alammo's (delacannon) PC-98 English script with his permission (2026-12-08; `ref/pc98-script`,
+The dialogue reuses Alammo's (delacannon) PC-98 English script with their permission (2026-12-08; `ref/pc98-script`,
 imported by `tools/pc98.py`); everything it does not cover is our own translation. Credit him in any release.
 Skill: translate-retro-game (`~/.claude/skills/translate-retro-game`; `python3 tools/skill.py` prints it). Read it
 before disc, text or QA work. Sister project with the same harness: `~/develop/gulliver-pcecd`.

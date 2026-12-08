@@ -1,0 +1,27 @@
+Dragon Slayer: The Legend of Heroes II (PC Engine Super CD-ROM2) - English fan translation v{version}
+
+Unofficial fan translation. Not affiliated with Nihon Falcom or Hudson Soft (now Konami).
+No game data is included: you need your own dump of the Japanese disc.
+
+Dialogue: Alammo's (delacannon) English script for the PC-98 version, used with their permission,
+adapted to this version; everything that script does not cover was translated for this patch.
+
+WHAT YOU NEED
+  The Redump BIN/CUE dump "Dragon Slayer - The Legend of Heroes II (Japan)": one .cue and 24 track files.
+  Only Track 02 (the data track) changes. A single-.bin dump or a CHD will not work: convert it to
+  BIN/CUE with one file per track first.
+
+HOW TO PATCH
+  1. Check Track 02 against the hashes at the end of this file. The patch applies to that exact file only.
+  2. Apply {patch} to Track 02 with any xdelta3 patcher (Delta Patcher, xdelta UI), or:
+       xdelta3 -d -B {size} -s "ORIGINAL Track 02.bin" {patch} "PATCHED Track 02.bin"
+  3. Put the patched file in a copy of the disc folder, under the original Track 02 file name.
+     Keep the .cue and the 23 other tracks as they are.
+  4. Load the .cue. Start from a cold boot: savestates made on the Japanese disc keep the old code.
+
+  Tested in Mesen 2.
+
+THIS IS A BETA
+  All the text is in English, but most of it has only been checked by tools, not played through.
+  Please report anything odd: https://github.com/second-save/legend-of-heroes-ii-pcecd-en/issues
+  Known issues are listed on that page's README.
