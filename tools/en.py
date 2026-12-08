@@ -60,7 +60,9 @@ def wrap(s, width=COLS):
         for word in re.findall(r"(?:\{[^}]*\}|[^ {])+| +", para):
             w = len(TAG.sub("", word))
             if word.isspace():
-                if cur and n + w <= width:
+                # spaces that open a paragraph are deliberate (" Book" after a spell name); those left over
+                # from a wrap are not
+                if (cur or not lines) and n + w <= width:
                     cur, n = cur + word, n + w
                 continue
             if n + w > width and cur.strip():
