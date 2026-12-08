@@ -345,3 +345,55 @@ m01370	Flora, see that Prince Atlas does not tire of you.{13}{n}Such a chance wi
 m01371	Oh, Flora. Where have you gone?{13}{n}Leaving the mansion in Nash must have been a shock for her.{13}{n}Oh, my poor Flora...{13}
 m01372	Prince Atlas, if Flora has any fault, we shall have her mend it.{13}{n}Please, look kindly on Flora once more.{13}
 m01373	{16}Charlie{14}{n}
+m01374	Hm! One moment, if you please.{13}{n}My master has given strict orders that no man is to come near the young lady.{13}{n}You two, I am told, are especially dangerous. Now that you understand, kindly leave.{13}
+m01375	Hm! You again.{13}{n}My master is taking his sleep after his meal.{13}{n}And even were he awake, we are much occupied at present, so kindly be on your way.{13}
+m01376	Oh, Miss Flora, thank heaven you are safe.{13}{n}The moment you disappeared, I went straight to the border and told every soldier there.{13}{n}It seems I judged rightly.{13}
+m01377	If you wish to leave this place, you will leave the young lady behind.{13}
+m01378	I had not the faintest notion that you were a prince.{13}{n}You blended in so very well with the common people.{13}
+m01379	What has become of the young lady?{13}{n}Surely no one else has caught your eye?{13}{n}You will find no one who suits Your Highness as well as she does.{13}{n}Might you not think again?{13}
+m01380	Suel Village
+m01381	{16}Informant Tommy{14}{n}Hey, hey, hey, hey.{13}
+m01382	This one is not confirmed, but they say Boad has got married. To someone from Moreston.{13}
+m01383	Did you hear? Seris Castle was attacked, and Lord Elion and his people have taken refuge in Yord.{13}
+m01384	{16}Informant Tommy{14}{n}Hey, hey, hey, hey, did you hear?{13}
+m01385	They say Lord Elion and his companions have gone to fight the monsters.{13}{n}Now we can sleep easy.{13}
+m01386	This one is top secret, the best I have:{13}{n}they say Lord Elion and his companions are badly wounded.{13}{n}Someone else is fighting the monsters now, it seems, but who on earth can it be?{13}
+m01387	{16}Informant Tommy{14}{n}Hey, hey, hey, hey, did you hear?{13}{n}This one is top secret, the best I have: they say it was the prince of Farlayne who beat the monsters.{13}
+m01388	{16}Informant Tommy{14}{n}Hey, hey, hey, hey, hey, did you hear?{13}{n}They say Harry, up at Bazunoon Castle, has made the strongest weapon in the world.{13}
+m01389	They say an inn is to open on the edge of the village.{13}{n}And while the opening offer lasts, you may stay for nothing.{13}
+m01390	The inn on the edge of the village has opened,{13}{n}but not one guest has come, it seems. Well, this is the back of beyond...{13}
+m01391	About that inn. It seems the innkeeper has gone off.{13}{n}Well, this is the back of beyond...{13}
+m01392	{16}Old Man{14}{n}Twenty years ago, too, monsters appeared as they have now,{13}{n}and a terrible time it was.{13}{n}But they did not come out of the Dragon's Eggs then, so this is a rather different matter.{13}
+m01393	{16}Old Man{14}{n}It seems the inn at the far end of the village has opened again.{13}{n}Closing, opening... what a busy inn it is.{13}
+m01394	{16}Old Man{14}{n}Tommy the informant was going on about people who live underground.{13}{n}He prides himself that his news has never once been wrong, but where on earth does he get it?{13}
+m01395	{16}Fisherman{14}{n}Hey, ever heard of a fish called the seerus?{13}{n}Queer fish. Swallows anything shiny it sees.{13}{n}So you find spoons and coins in its belly,{13}{n}but where does it pick up them spoons and coins?{13}{n}Could be a sunken ship loaded with treasure, or some such...{13}
+m01396	{16}Fisherman{14}{n}Hey, ever heard of a fish called the seerus?{13}{n}Queer fish. Swallows anything shiny it sees.{13}{n}So you find spoons and coins in its belly,{13}{n}but where does it pick up them spoons and coins?{13}{n}Could be it comes ashore at night and walks about the town...{13}
+m01397	{16}Fisherman{14}{n}Hey, ever heard of a fish called the seerus?{13}{n}Queer fish. Swallows anything shiny it sees.{13}{n}So you find spoons and coins in its belly,{13}{n}but where does it pick up them spoons and coins?{13}{n}Could be some rich fellow feeds 'em to it instead of bait...{13}
+m01398	{16}Fisherman{14}{n}Hey, ever heard of a fish called the seerus?{13}{n}Queer fish. Swallows anything shiny it sees.{13}{n}So you find spoons and coins in its belly.{13}{n}But where does it pick up them spoons and coins?{13}{n}Could be . . . . . .{13}{n}Huh!? I've run out of ideas.{13}
+m01399	{16}Jigo{14}{n}Welcome. This is an inn, but I am still getting ready to open.{13}{n}When I do, you can stay free as a special offer, so be sure to come.{13}
+m01400	{16}Jigo{14}{n}Hello, Your Highness. You look well.{13}
+m01401	{16}Jigo{14}{n}Hello, Your Highness. If you are tired, stay and rest.{13}
+m01402	{16}Sailor{14}{n}Step right up!{13}{n}How about a cruise round the Three Great Sights of the World?{13}
+m01403	{16}Sailor{14}{n}Well, how was it?{13}{n}A pretty guide, and all three of the great sights.{13}{n}Even at 10000 Gold, you can't feel cheated, can you?{13}
+m01404	{16}Sailor{14}{n}Why do we have to stand here holding this thing?{13}{n}I'd just stick it in the ground, but no, they say somebody might steal it.{13}{n}Ahh, I'm worn out.{13}
+m01405	{16}Sailor{14}{n}Ahh, my arms are so tired I can't move.{13}{n}We have to stand like this all day long.{13}
+m01406	{16}Jigo{14}{n}Welcome. This is an inn, and just now it is free of charge.{13}{n}{1C:1}{n}Hey, Atlas, it's free. Let's stay the night, eh?{13}{n}{1C:0}{n}Why not? A place like this could be fun.{13}{n}{1C:1}{n}Right, then, give us a room.{13}{n}{16}Jigo{14}{n}Thank you kindly. I hope to see you often.{13}
+m01407	{10:0}{16}Gina{14}{n}{10:3}Well, Jigo, are they asleep?{11:5}
+m01408	{10:0}{16}Jigo{14}{n}{10:3}Yes'm.{11:10} That sleeping mushroom knocked 'em right out.{11:15}
+m01409	{10:0}{16}Gina{14}{n}{10:3}Then hurry up and find the valuables.{11:10}{n}{10:4}Don't dawdle.{11:10}
+m01410	{10:0}{16}Jigo{14}{n}{10:3}Y-yes'm.{11:15}{n}{10:2}..............
+m01411	{10:3}Hey,{11:35} huh?{11:15}{n}{10:4}What's this, then!?{11:5}
+m01412	{10:0}{16}Gina{14}{n}{10:4}Here, let me see.{11:10}
+m01413	{10:2}..............
+m01414	{10:4}Well, I'll be!{11:20}{n}This boy{11:10} is the prince of Farlayne!{11:15}
+m01415	{10:0}{16}Jigo{14}{n}{10:3}What?{11:10} A p-{11:20}prince!{11:15}
+m01416	{10:0}{16}Gina{14}{n}{10:4}Come on,{11:10} don't dawdle.{11:10} Get him to the hideout, quick.{11:20}
+m01417	{10:0}{16}Jigo{14}{n}{10:4}{11:7}What for?{11:10}
+m01418	{10:0}{16}Gina{14}{n}{10:4}Honestly,{11:5} can't you work out even that much,{11:5} you fool!{11:55}
+m01419	{10:4}Listen,{11:12} we use him as bait and collect a ransom.{11:23}{n}Got that? Then get on with it!{11:20}
+m01420	{10:0}{16}Jigo{14}{n}{10:3}That's my Gina.{11:15}{n}Got it.{11:10}
+m01421	{10:3}...So,{11:10}{n}{10:4}what about{11:5} the old guy here?{11:5}
+m01422	{10:0}{16}Gina{14}{n}{10:3}There's no money in that one.{11:4} {10:5}Leave him!{11:12}
+m01423	{10:4}Now,{11:10} let's go.{11:10}{n}Dawdle, and you'll be sorry.{11:10}
+m01424	{10:0}{16}Jigo{14}{n}{10:3}Whoa!{11:25} C-{11:5}coming.{11:20}
+m01425	{16}Sailor{14}{n}How about a cruise round the Three Great Sights of the World?{13}{n}It is 10000 Gold for the round trip. Will you come aboard?
