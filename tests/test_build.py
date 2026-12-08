@@ -15,6 +15,22 @@ assert en.wrap("a" * 20 + " " + "b" * 20) == "a" * 20 + "{n}" + "b" * 20
 assert en.wrap("{10:3}" + "a b " * 7) == "{10:3}" + "a b " * 6 + "a b"
 assert all(len(line) <= en.COLS for line in en.wrap("word " * 40).split("{n}"))
 assert len(font.table()) == 96 * 16 and not any(b & 3 for b in font.table())
+assert en.encode("Hey{11:10} You") == b"Hey \x1110You"           # the space fills the half cell before the code
+assert en.encode("Hey.{11:10} You") == b"Hey.\x1110 You" and en.encode("Hey{n} You") == b"Hey\x0d You"
+# word dictionary: codes for the words that pay, and the letters come back
+import dictionary
+
+runs = [b"Your Highness, the monsters are gone.", b"Your Highness is here, and the monsters too."] * 4
+words = dictionary.train(runs)
+assert b"Your" in words and b" monsters" in words and all(len(w) > 2 for w in words)
+sub = dictionary.sub(words)
+for r in runs:
+    assert len(sub(r)) < len(r) and dictionary.expand(sub(r), words) == r
+t = dictionary.table(words, 0x7100)
+k = words.index(b" monsters")
+p = t[(1 + k) * 2] | t[(1 + k) * 2 + 1] << 8
+assert t[p - 0x7100:p - 0x7100 + 10] == b" monsters\x00" and len(t) == dictionary.AREA
+assert dictionary.sub([]) is None and en.encode("{1F:4D}and", dictionary.sub([b"Mand"])) == b"\x1f\x4dand"
 
 if not modules.ISO.is_file():
     print("test_build: no work/t02.iso, disc part skipped")

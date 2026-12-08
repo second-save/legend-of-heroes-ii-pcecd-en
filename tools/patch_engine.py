@@ -11,6 +11,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+import dictionary  # noqa: E402
 import font  # noqa: E402
 
 MAIN = 0x41000                 # slot 01 on the data track; bank $68+k at MAIN + k*0x2000
@@ -21,11 +22,15 @@ PATCHES = [
     (0x71, 0x73FB, "pair_end", None),
     (0x6C, 0x60D2, 0x60D5, bytes.fromhex("20ea60")),
     (0x6C, 0x7966, "glyph_end", None),
+    (0x6E, 0x7DDD, 0x7DE1, bytes.fromhex("c9209008")),
+    (0x6E, 0x7F3E, "dict_end", None),
+    (0x6B, 0x70C6, "getbyte_end", None),
+    (0x6B, 0x7100, "words_end", None),
 ]
-ASM_BANK = {0x71: 0, 0x6C: 1}
+ASM_BANK = {0x71: 0, 0x6C: 1, 0x6E: 2, 0x6B: 3}
 
 
-def assemble():
+def assemble(words=()):
     with tempfile.TemporaryDirectory() as t:
         obj, link, out = (os.path.join(t, n) for n in ("a.o", "a.link", "a.bin"))
         subprocess.run(["wla-huc6280", "-o", obj, "halfwidth.s"], cwd=HERE / "asm", check=True)
@@ -37,15 +42,18 @@ def assemble():
             parts = line.split()
             if len(parts) == 2 and ":" in parts[0]:
                 sym[parts[1]] = int(parts[0].split(":")[1], 16)
-    assert len(binary) == 0x4000, len(binary)
+    assert len(binary) == 0x8000, len(binary)
     f = 0x2000 + sym["font"] - 0x6000
     binary[f:f + 96 * 16] = font.table()
+    w = 3 * 0x2000 + sym["words"] - 0x6000
+    assert sym["words_end"] - sym["words"] == dictionary.AREA and sym["words"] & 0xFF == 0
+    binary[w:w + dictionary.AREA] = dictionary.table(list(words), sym["words"])
     return binary, sym
 
 
-def chunks():
-    """[(bank, address, bytes, original or None)]"""
-    binary, sym = assemble()
+def chunks(words=()):
+    """[(bank, address, bytes, original or None)]; words = the dictionary (tools/dictionary.py)"""
+    binary, sym = assemble(words)
     out = []
     for bank, start, end, orig in PATCHES:
         end = sym[end] if isinstance(end, str) else end
@@ -55,9 +63,9 @@ def chunks():
     return out
 
 
-def apply(iso):
+def apply(iso, words=()):
     written = []
-    for bank, addr, data, orig in chunks():
+    for bank, addr, data, orig in chunks(words):
         for base in (MAIN, MAIN + MIRROR):
             o = base + (bank - 0x68) * 0x2000 + addr - 0x6000
             want = orig if orig is not None else b"\xFF" * len(data)

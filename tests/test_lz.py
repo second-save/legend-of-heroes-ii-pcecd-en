@@ -28,4 +28,12 @@ enc = encode(raw)
 assert decode(enc, 0, n=len(raw))[0] == raw
 assert len(enc) <= 0x9AF9 - 0x9251, len(enc)
 assert encode(b"") == b"" and decode(encode(b"\x00" * 40), 0, n=40)[0] == b"\x00" * 40
+# shortest-path parse: same bytes back, never larger than the greedy one
+from lz import encode_best
+
+for sample in (raw, raw[:300], b"\x00" * 40, b"abcabcabc" * 50, b""):
+    best = encode_best(sample)
+    assert decode(best, 0, n=len(sample))[0] == sample
+    assert len(best) <= len(encode(sample)), (len(best), len(encode(sample)))
+print("greedy %d, shortest path %d bytes" % (len(enc), len(encode_best(raw))))
 print("test_lz ok")

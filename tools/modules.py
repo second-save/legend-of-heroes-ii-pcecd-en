@@ -92,7 +92,7 @@ def rebuild(iso, n, new):
     next resource or the table, and then into the module's other FF runs. Returns (old size, new size, room).
     A block that moved to another run is followed by filler: `blocks` then reads junk messages after its
     real ones (the game never does: it only skips to the message it wants)."""
-    from lz import encode
+    from lz import encode_best as encode
     b = slot_base(n)
     tab = text_table(iso, n)
     t = iso[b + 12] * 0x2000 + (iso[b + 13] | iso[b + 14] << 8)

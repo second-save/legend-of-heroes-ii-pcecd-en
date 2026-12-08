@@ -14,9 +14,9 @@ DEFAULTSLOT 0
 SLOT 0 $6000 $2000
 .ENDME
 .ROMBANKMAP
-BANKSTOTAL 2
+BANKSTOTAL 4
 BANKSIZE $2000
-BANKS 2
+BANKS 4
 .ENDRO
 .EMPTYFILL $FF
 
@@ -119,3 +119,83 @@ glyph:  lda $F9
 font:
         .DSB 96*16, 0       ; filled by tools/patch_engine.py
 glyph_end:
+
+; ---- word dictionary (tools/dictionary.py) ----------------------------------------------------------------
+; A stored message goes through $7DDA (bank $6E), which copies it to the print buffer one byte at a time
+; ($7D91 = next stored byte, $7F13 = put A in the buffer). Bytes F9/FA never occur in the Japanese dialogue:
+; here F9/FA + n (1-250) stands for word n of page 0/1, and the word's letters go to the buffer instead.
+; The words live in bank $6B, reached through the game's far call (JSR $480C / BIT addr = call in bank $6B;
+; A, X, Y pass in, A and X come back).
+.DEFINE STORED   $7D91
+.DEFINE PUT      $7F13
+.DEFINE FAR6B    $480C
+
+.BANK 2 SLOT 0              ; bank $6E
+.ORGA $7DDD                 ; was: CMP #$20 / BCC $7DE9 (control code)
+        jmp dict
+        nop
+
+.ORGA $7F3E                 ; free (FF) to the end of the bank
+dict:   cmp #$20
+        bcs +
+        jmp $7DE9
++       cmp #$F9
+        bcs @word
+        cmp #$80
+        bcc @plain
+        cmp #$A0
+        bcc @lead
+        cmp #$E0
+        bcc @plain
+@lead:  stz $7E4F           ; a Shift-JIS pair (text left in Japanese): its second byte may be F9/FA
+        jsr PUT
+        jsr STORED
+@plain: jmp $7DE1           ; an ordinary character
+@word:  sbc #$F9
+        sta.w @page+1
+        stz $7E4F           ; as $7DE1 does for a character
+        jsr STORED
+        sta.w @idx+1
+        stz.w @k+1
+@next:
+@idx:   lda #$00
+@page:  ldx #$00
+@k:     ldy #$00
+        jsr FAR6B
+        bit.w getbyte
+        cmp #$00
+        beq @done
+        jsr PUT
+        inc.w @k+1
+        bra @next
+@done:  jmp $7DDA
+dict_end:
+
+.BANK 3 SLOT 0              ; bank $6B
+.ORGA $70C6                 ; free (FF) to the end of the bank
+getbyte:                    ; A = word number, X = page, Y = position -> A = letter, 0 after the last
+        pha
+        txa
+        asl a               ; two table pages (256 pointers) per dictionary page
+        adc #>words
+        sta.w @lo+2
+        sta.w @hi+2
+        pla
+        asl a
+        tax
+        bcc +
+        inc.w @lo+2
+        inc.w @hi+2
++
+@lo:    lda.w words,x
+        sta.w @w+1
+@hi:    lda.w words+1,x
+        sta.w @w+2
+@w:     lda $FFFF,y
+        rts
+getbyte_end:
+
+.ORGA $7100
+words:                      ; 2 x 256 pointers, then the 00-terminated words; filled by tools/patch_engine.py
+        .DSB $F00, 1
+words_end:

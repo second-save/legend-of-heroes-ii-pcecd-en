@@ -3,7 +3,8 @@
 Text form = tools/textcodec.py's: control codes as {XX} / {XX:123}, {n} = newline; everything else is a
 character of tools/font.py (one byte each; the printer draws two per 12 px cell and pads an odd run itself).
 
-    encode(s) -> bytes (no 00)
+    pieces(s) -> [(is_code, bytes)]   control codes and runs of letters
+    encode(s, sub=None) -> bytes (no 00); sub rewrites each run of letters (tools/dictionary.py)
     wrap(s, width=COLS) -> s with {n} inserted at word boundaries (existing {n} kept; tags have no width)"""
 import re
 import sys
@@ -17,23 +18,39 @@ COLS = 28   # 14 cells of 12 px in the dialogue window (measured: docs/re/README
 TAG = re.compile(r"\{[^}]*\}")
 
 
-def encode(s):
-    out, i = bytearray(), 0
+def pieces(s):
+    out, i = [], 0
     while i < len(s):
         if s[i] == "{":
             j = s.index("}", i)
             b = textcodec.tag_bytes(s[i + 1:j])
-            out += b
             i = j + 1
             # the game reads a code's number greedily: {0F} (kana mode off, no effect here) fences off a digit
             if s[i:i + 1].isdigit() and len(b) - 1 < textcodec.DIGITS.get(b[0], 0):
-                out.append(0x0F)
+                b += b"\x0f"
+            out.append((True, b))
             continue
         if s[i] not in font.CODES:
             raise ValueError("no glyph for %r in %r" % (s[i], s))
-        out.append(font.CODES[s[i]])
+        if not out or out[-1][0]:
+            out.append((False, b""))
+        out[-1] = (False, out[-1][1] + bytes([font.CODES[s[i]]]))
         i += 1
-    return bytes(out)
+    # The printer pairs letters into cells and a code ends a pair: an odd run before a code leaves half a
+    # cell empty. When the text goes on with a space after the code(s), the space joins the run before.
+    for a in range(len(out)):
+        if not out[a][0] and len(out[a][1]) % 2:
+            b = a + 1
+            while b < len(out) and out[b][0] and out[b][1][0] != 0x0D:
+                b += 1
+            if a + 1 < b < len(out) and not out[b][0] and out[b][1][:1] == b" ":
+                out[a] = (False, out[a][1] + b" ")
+                out[b] = (False, out[b][1][1:])
+    return [p for p in out if p[1]]
+
+
+def encode(s, sub=None):
+    return b"".join(b if code or not sub else sub(b) for code, b in pieces(s))
 
 
 def wrap(s, width=COLS):

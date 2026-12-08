@@ -75,6 +75,55 @@ def encode(data, newest=False):
     return pack(tokens(data, newest))
 
 
+def encode_best(data):
+    """Smallest stream for the same decoder: shortest-path parse (literal = 9 bits, match = 13) instead of the
+    greedy one. Used for rebuilt text; `encode` stays the one that reproduces the original blocks."""
+    n = len(data)
+    ring = bytearray(256)
+    best = [(0, 0)] * n                      # longest match at i: (length, ring position)
+    pairs = {}
+    for i in range(n):
+        w = (0xEF + i) & 0xFF
+        top, pos = 0, 0
+        if i < 256:                          # the ring still holds its starting zeros: try every position
+            for p in range(256):
+                k = 0
+                while k < 17 and i + k < n:
+                    src = (p + k) & 0xFF
+                    dist = (src - w) & 0xFF
+                    if (data[i + dist] if dist < k else ring[src]) != data[i + k]:
+                        break
+                    k += 1
+                if k > top:
+                    top, pos = k, p
+        else:
+            for j in reversed(pairs.get(data[i:i + 2], ())):
+                if j < i - 256:
+                    break
+                k = 2
+                while k < 17 and i + k < n and data[j + k] == data[i + k]:
+                    k += 1
+                if k > top:
+                    top, pos = k, (0xEF + j) & 0xFF
+                    if k == 17:
+                        break
+        best[i] = (top, pos)
+        ring[w] = data[i]
+        pairs.setdefault(data[i:i + 2], []).append(i)
+    cost = [0] * (n + 18)
+    take = [1] * n
+    for i in range(n - 1, -1, -1):
+        cost[i] = cost[i + 1] + 9
+        for k in range(2, best[i][0] + 1):
+            if cost[i + k] + 13 < cost[i]:
+                cost[i], take[i] = cost[i + k] + 13, k
+    toks, i = [], 0
+    while i < n:
+        toks.append(data[i] if take[i] == 1 else (best[i][1], take[i]))
+        i += take[i]
+    return pack(toks)
+
+
 def decode(d, p, stop=None, n=None, end=None):
     """end: a source offset; decoding stops once the source pointer reaches it (a block's next neighbour)."""
     ring = bytearray(256)

@@ -77,6 +77,14 @@ All LBAs below are data-track LBAs = sector numbers in `work/t02.iso` (track 2 w
   extracted yet (`work/probe27.py` counts them).
 - Non-town modules have no filler after their text (`build.py --marker all`: room = old size), so English that
   grows there needs blocks placed in other free runs of the module (pointers are 16-bit module offsets).
+- **Word dictionary** (`tools/dictionary.py`, `dict` in `tools/asm/halfwidth.s`): the copy loop's test at
+  `$7DDD` (bank `$6E`) now jumps to `dict` (`$7F3E`). A stored byte F9/FA + n (1-250) is replaced by word n,
+  fetched letter by letter from bank `$6B` (`getbyte` `$70C6`, pointers and words at `$7100`-`$7FFF`) through
+  the game's far call `JSR $480C` / `BIT addr` (far calls: `$4800` + 6k = bank `$69` + k, bank numbers
+  filled in at start; A, X, Y pass in, A and X come back). F9/FA are not used as lead bytes by the Japanese
+  dialogue, but they are trail bytes (日 = 93 FA): `dict` passes a Shift-JIS pair through whole. Only module
+  messages go through this loop; the main program's own strings cannot use the dictionary.
+  The zero run at `$5463` (bank `$68`) is not free: it is a 256-byte table (`STA $5463,X`, count at `$5563`).
 - Module header: only resources 3, 4 (text table) and 5 are offsets. Later 3-byte entries are something else;
   reading them as block ends cut blocks short (fixed 2026-12-08). A text block runs to the next text pointer.
 - Printer control codes (buffer format, handlers `$6778`): `01` page/wait, `02 x` / `03 y` cursor, `04-07` font mode, `08-0B` cursor

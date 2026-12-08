@@ -30,9 +30,11 @@ Updated 2026-12-08.
 - **Translation started** (2026-12-08): `glossary.md` (names marked "?" are unchecked spellings) and
   `text/en/slot03.tsv` (slot 03's place banners and all of block 14, ids m00008-m00099). The mixed build
   boots and the opening scene reads in English (`work/emu/e1`). Measured: block 14 in English is 32% bigger
-  compressed than the Japanese (slot 03 text 24,694 -> 25,816 bytes with one block done; room 30,362). At
-  that rate the whole town needs about 32.6 KB: 2 KB too much. Before translating much further, gain 10%:
-  optimal LZ parsing in `lz.encode` (it is greedy), or dictionary codes (bytes 80-FF are free in English).
+  compressed than the Japanese (slot 03 text 24,694 -> 25,816 bytes with one block done; room 30,362).
+  Fixed with a **word dictionary** (up to 500 words picked from the English text at each build, expanded by
+  the engine; docs/re) plus shortest-path LZ parsing (`lz.encode_best`, about 1%): the same block is now 5%
+  bigger than the Japanese (slot 03: 24,884 bytes). The dictionary was trained on the text it compresses, so
+  expect less once the script is large: watch the "slot NN text" lines of `build.py`.
   The place banner (top right panel) holds 14 letters: "Kingdom of Farlayne" is too long there.
   The hero's name label is still Japanese: it comes from main list D (`text/jp/main.tsv`, not translated).
 
