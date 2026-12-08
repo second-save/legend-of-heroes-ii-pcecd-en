@@ -49,6 +49,11 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | チャーリー / ジェニー | Charlie / Jenny | Gerald's steward (comb-over) / Flora's governess |
 | ジェラルド夫人 | Gerald's Wife | Gerald = mayor of Nash, newly rich; "Lord Gerald" from servants and soldiers; calls Flora "my darling Flora"; Lando calls him "dirty old man" |
 | リストン | Liston | ? dead noble, haunted mansion in Nash |
+| フラート / ジェルマン | Flart / Germain | ? Elion's elder brothers, former rulers of Ranula, now chicken farmers in Amda ("King Flart" for the past) |
+| パウエル | Pawel | ? retired castle official in Amda with a bad stomach; elder brother of Powell (ポウエル) |
+| 情報屋 トミー | Informant Tommy | Suel; "Tommy the informant" in running text |
+| ジゴ / ジーナ | Jigo / Gina | ? fake innkeeper in Suel and his boss |
+| ハリー | Harry | Bazunoon Castle, weapon maker |
 | ギャリー | Garry | ? old man from Seris who lives for the festival |
 | ロエル | Roel | ? Jeston's adviser ("Master Roel") |
 | ボブ | Bob | repairman in Rondo ("Bob the Repairman") |
@@ -108,6 +113,10 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | 賢さ | Intelligence |
 | 杖のかけら | Staff Fragment |
 | 竜の涙 | Dragon's Tear |
+| 女中 / 船員 / 漁師 / 村長 / 老婆 | Housemaid / Sailor / Fisherman / Headman / Old Woman |
+| シーラス | seerus (fish that swallows shiny things) |
+| 国境の洞窟 / 世界３大名所 | Border Cave / Three Great Sights of the World |
+| 地底人 | people from underground |
 | おつげ / 祭壇 | oracle / altar |
 | エメ | Eme (oasis in Soldis) |
 | ラスタバン | Rastaban (land the sages came from) |

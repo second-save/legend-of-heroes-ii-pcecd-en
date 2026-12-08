@@ -397,3 +397,55 @@ m01422	{10:0}{16}Gina{14}{n}{10:3}There's no money in that one.{11:4} {10:5}Leav
 m01423	{10:4}Now,{11:10} let's go.{11:10}{n}Dawdle, and you'll be sorry.{11:10}
 m01424	{10:0}{16}Jigo{14}{n}{10:3}Whoa!{11:25} C-{11:5}coming.{11:20}
 m01425	{16}Sailor{14}{n}How about a cruise round the Three Great Sights of the World?{13}{n}It is 10000 Gold for the round trip. Will you come aboard?
+m01426	{0C}I see...{n}It would make a nice change for you, I should think...{13}
+m01427	{n}{18}Paid 10000 Gold.{14}
+m01428	Amda Village
+m01429	{16}Flart{14}{n}Honestly, the chickens here do nothing but peck at me...{13}{n}What have they got against me?{13}
+m01430	{16}Germain{14}{n}If it is chicken you want,{13}{n}kindly go to the chicken shop at the entrance to the village.{13}
+m01431	{16}Germain{14}{n}For chicken, kindly go to the chicken shop at the entrance.{13}
+m01432	{16}Pawel{14}{n}I once served at the castle.{13}
+m01433	But it was nothing but strain on the nerves, and it ruined my stomach.{13}{n}So I left the post to my younger brother and came home here to rest. Peaceful days, those were.{13}{n}But then, by the verdict of some court or other,{13}{n}the very brothers who ruined my stomach were sent here.{13}{n}When shall I ever have any peace...{13}
+m01434	Let me see, it must be twenty years ago now.{13}{n}Monsters appeared then too, and Seris Castle was occupied,{13}{n}and King Flart, as he then was, was kidnapped. A terrible time.{13}{n}I would go to Lord Elion this instant, but my health is not what it was... Urgh, my stomach again...{13}
+m01435	{16}Pawel{14}{n}I once served at the castle.{13}{n}Let me see, it must be twenty years ago now.{13}{n}Monsters appeared then too, and Seris Castle was occupied,{13}{n}and King Flart, as he then was, was kidnapped. A terrible time.{13}{n}But the castle was never destroyed. Whatever can have happened this time?{13}{n}Urgh, my stomach again...{13}
+m01436	{16}Pawel{14}{n}I once served at the castle.{13}{n}Let me see, it must be twenty years ago now.{13}{n}Monsters appeared then too, and Seris Castle was occupied,{13}{n}and King Flart, as he then was, was kidnapped. A terrible time.{13}
+m01437	{16}Headman{14}{n}The brothers keeping chickens over there once ruled this country.{13}{n}But they governed so badly that the people turned against them, and a court stripped them of the right to rule{13}{n}and set them to keeping chickens.{13}{n}Then the third brother, Lord Elion, became king and put the country back on its feet.{13}
+m01438	Now it is safe, taxes are low, and it has become a good country to live in.{13}
+m01439	But just when it had become a good country to live in,{13}{n}the monsters appear again. Lord Elion's troubles never end.{13}
+m01440	{16}Woman{14}{n}The other day the hens at the chicken farm were making a terrible fuss.{13}{n}And then that great earthquake struck.{13}
+m01441	The hens must have known the earthquake was coming.{13}{n}How handy it would be if we could tell too.{13}
+m01442	But it seems even they could not tell that monsters were coming.{13}
+m01443	{16}Woman{14}{n}Tommy, the informant in Suel, was saying that Lord Elion and his companions have been hurt.{13}{n}He has always known all sorts of things, but where on earth does he get his news?{13}
+m01444	{16}Woman{14}{n}Some prince or other has beaten the monsters,{13}{n}or so Tommy, the informant in Suel, was saying.{13}{n}He has always known all sorts of things, but where on earth does he get his news?{13}
+m01445	{16}Woman{14}{n}Listen, have you heard?{13}{n}According to Tommy the informant, people from underground are coming to conquer the surface.{13}{n}How frightening.{13}
+m01446	{16}Old Man{14}{n}Welcome.
+m01447	This is the chicken shop. Do you have an order in?{13}{n}What, you don't?{13}{n}A pity. With the Dragon Festival coming, everything is by advance order only.{13}{n}Well, will you place an order?{13}
+m01448	This is the chicken shop, but we are sold out for today and tomorrow.{13}{n}Lately a man with a comb-over comes every day and orders a great deal.{13}
+m01449	Unless you get your order in before him, you will not be able to buy any.{13}
+m01450	He has come every day for months now. I wonder that he keeps it up.{13}
+m01451	Town of Sedal
+m01452	{16}Man{14}{n}I was in charge of the works when this town was built.{13}{n}It is growing little by little, and that makes me glad.{13}
+m01453	{16}Man{14}{n}The soldier who works the bridge has fallen into the river.{13}{n}Another soldier has gone to save him, but the current is fast here. Will they be all right?{13}
+m01454	{16}Woman{14}{n}This town was built by Ranula and Soldis together.{13}
+m01455	{16}Woman{14}{n}Does the goddess Freya really exist, I wonder?{13}{n}After all, if she did, monsters would hardly come out of the Dragon's Eggs, would they?{13}
+m01456	{16}Woman{14}{n}Is it true that the monsters vanished because the goddess Freya's anger has passed?{13}
+m01457	{16}Child{14}{n}That river runs really fast.{13}{n}When I crossed the bridge with my mother I nearly fell in. It was scary.{13}
+m01458	{16}Old Man{14}{n}In the old days the border between Ranula and Soldis was joined by a cave, the Border Cave.{13}{n}It was a dark place, and travellers were forever being set upon by robbers.{13}{n}So the cave was sealed, and a bridge was thrown across this swift river in its place.{13}
+m01459	{16}Old Man{14}{n}Ah, what a dreadful thing.{13}{n}This must be the work of that evil god. He has risen again...{13}
+m01460	{16}Old Man{14}{n}Ah, what a dreadful thing.{13}{n}Any day now that evil god will come to destroy the world.{13}{n}The monsters vanishing is only a sign of it.{13}
+m01461	{16}Soldier{14}{n}Are you going to Soldis?{13}{n}You have done the formalities beforehand, I trust?{13}{n}If not, you will have to give it up. Since you are here, why not stay and see the Dragon Festival?{13}{n}It comes but once a year, and the whole country takes part.{13}
+m01462	{16}Soldier{14}{n}Are you going to Soldis?{13}{n}Would you tell me that young lady's name?{13}{n}Oh, it is nothing much,{13}{n}only Lord Gerald's daughter has gone missing, and we are making inquiries.{13}
+m01463	{1C:2}{n}You see? That is how it is. So I do not think I can leave this country.{13}{n}{1C:1}{n}Oh, brother.{12} You really are a troublesome young lady.{13}{n}{1C:0}{n}We can't use the Warp Wing... we can't cross this river...{12}{n}That leaves the sea...{13}{n}{1C:1}{n}Swim across the sea? That's a good one.{13}{n}Hm!{n}Wait, there is a way!{13}
+m01464	Are you going to Soldis?{13}
+m01465	Then write your names here.{13}
+m01466	Good. Now go over there and have them put out the bridge.{13}
+m01467	Would you tell me that young lady's name?{13}{n}Oh, it is nothing much,{13}{n}only Lord Gerald's daughter has gone missing, and we are making inquiries.{13}{n}{1C:1}{n}How long are they going to keep us out, I wonder.{13}{n}{1C:2}{n}Until I go home, I should think.{13}
+m01468	Have them put out the bridge over there.{13}
+m01469	I wonder that you have the heart to travel with monsters about.{13}
+m01470	Are you going to pray at the sanctuary in Yord as well?{13}
+m01471	{16}Soldier{14}{n}We put the bridge out from here only when someone is crossing.{13}{n}It is not left out all the time.{13}
+m01472	{16}Soldier{14}{n}Phew, that gave me a fright.{13}{n}I fell into this river. If he had not pulled me out, who knows what would have become of me...{13}
+m01473	{16}Soldier{14}{n}Wait there a moment. It is dangerous.{13}
+m01474	{16}Soldier{14}{n}Mind you don't fall into the river.{13}
+m01475	{16}Soldier{14}{n}You look as though you want to know why we don't leave the bridge out.{13}{n}I will tell you.{13}{n}The current here is so fast that a bridge left out would wear away all the sooner.{13}
+m01476	Seris Castle
+m01477	{16}Soldier{14}{n}I don't know what brings you here, but everyone is busy preparing for the festival,{13}{n}so try not to get in the way.{13}
