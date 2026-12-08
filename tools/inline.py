@@ -1,6 +1,6 @@
 """inline.py: strings inside the main program's code (menus, prompts; docs/re "Inline strings").
 
-Printed by JSR $4ED5 / BIT addr and JSR $503E / BIT addr; the string is in the same bank as the call, or in
+Printed by JSR $4ED5 / BIT addr, JSR $4ED1 / BIT addr and JSR $503E / BIT addr; the string is in the same bank as the call, or in
 bank $68 when addr < $6000. Printer buffer format: a code's numbers are raw bytes (ARGS), written {!hex} here.
 
     python3 -X utf8 tools/inline.py     write text/jp/inline.tsv: id (iBBAAAA = bank, address), text
@@ -17,7 +17,7 @@ from freespace import runs
 
 MAIN = 0x41000
 BANKS = 0x10
-CALLS = (0x4ED5, 0x503E)
+CALLS = (0x4ED5, 0x503E, 0x4ED1)     # $4ED1: found late (level-up lines), same string format
 ARGS = {0x02: 1, 0x03: 1, 0x10: 1, 0x11: 1, 0x13: 1, 0x15: 1, 0x16: 4, 0x18: 4, 0x1C: 1, 0x1D: 1, 0x1E: 1}
 
 

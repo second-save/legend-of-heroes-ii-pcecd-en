@@ -24,6 +24,15 @@ i6F6073	{0C}{!1388} fled!{!120d}
 i6F6081	{0C}{!1388}'s party ran away!{!120d}
 i6F6091	{0C}{!1389}{n}braced to defend.{!120d}
 i6F60A4	{0C}The battle is won!{12}
+i6F60E6	{0C}{!1389} levels up!
+i6F60F5	Max HP up by {!1585}{1B}{14}.{!120d}
+i6F6113	Attack up by {!1585}{1B}{14}.{!120d}
+i6F612F	Magic up by {!1585}{1B}{14}.{!120d}
+i6F614D	{!1585}{1B}{14} points to spend.{12}
+i6F61B3	Strength up by {!1585}{1B}{14}.{!120d}
+i6F61CC	Wisdom up by {!1585}{1B}{14}.{!120d}
+i6F61E6	Speed up by {!1585}{1B}{14}.{!120d}
+i6F6200	Luck up by {!1585}{1B}{14}.{!120d}
 i6F60B3	{n}{!1380} was routed.{12}
 i6F60C3	{!16858c9085}{01}Back to last town{!0d01}Back before battle
 i6F616A	{!1882959685}Raise which power?{n}
