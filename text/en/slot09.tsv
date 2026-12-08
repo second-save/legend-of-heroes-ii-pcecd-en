@@ -1,0 +1,68 @@
+m02323	Ishta - Izu
+m02324	{16}Old Man{14}{n}Keep going east. The Warrior's Flute is put away in the chest at the very back.{13}
+m02325	{10:0}{1C:1}{n}{11:30}{10:3}Hey, hold on!{11:30}{n}{10:3}What do you make of him?{11:30}
+m02326	{10:0}{1C:0}{n}{10:3}He seems{11:10}{n}{10:3}a little different from that last lot.{11:30}
+m02327	{10:0}{1C:3}{n}{10:2}Sure.{11:10} Good man.{11:30}
+m02328	{10:0}{1C:2}{n}{10:3}Yes.{11:20}{n}To me too{11:15} he looks like nothing {10:3}but an old man.{11:20}
+m02329	{10:0}{1C:1}{n}{10:4}How did{11:10} I end up{n}with such a trusting{11:10}{n}bunch?{11:30}
+m02330	{10:4}Some plain old geezer{11:20} wouldn't be{n}{10:3}wandering about a place like this,{n}now {10:4}would he!{11:35}
+m02331	{10:3}Listen.{11:10}{n}Follow my lead!{11:15}
+m02332	{10:0}{1C:1}{n}{10:3}You!{11:10} Say your prayers!{11:30}
+m02333	{10:0}{16}Old Man{14}{n}{10:3}Wh-{11:10}what are you doing!{11:20}{n}{10:3}To an old man like me!{11:25}
+m02334	{10:0}{1C:0}{n}{10:4}Wait, Lando!{11:35}{n}{10:4}Something is not right here.{11:40}
+m02335	{10:0}{16}Old Man{14}{n}{10:3}I see.{11:20} Now I understand.{11:40}
+m02336	{10:3}You took me{11:20} for one of those{n}Guards from before,{n}did you not?{11:30}
+m02337	{10:3}Set your minds at rest.{11:40}{n}{10:3}I am{11:10} only an old man.{11:30}
+m02338	{10:0}{1C:0}{n}{10:3}Sir.{11:30}
+m02339	{10:3}A few days ago,{11:20} did {1A}three{n}{10:3}men come this way,{n}{10:3}do you know?{11:20}
+m02340	{10:0}{16}Old Man{14}{n}{10:3}Oh,{11:30} I know,{11:10} I know.{11:40}
+m02341	{10:3}I can tell you all about it,{11:20}{n}{10:3}but first, would you do something{n}{10:3}for me?{11:80}
+m02342	{10:2}A good{11:8} way{11:6} east of here{11:10}{n}{10:2}there is a chest{11:40} that holds{n}{10:3}the Warrior's Flute.{11:25}
+m02343	{10:2}But{11:25} in the pond{11:5} there are fearsome{n}fish,{11:50}{10:3} and an old man{n}like me{11:20} cannot easily{n}get near.{11:50}
+m02344	{10:3}Please,{11:30} would you fetch{n}the Warrior's Flute for me?{11:40}
+m02345	{10:0}{1C:0}{n}{10:3}If we fetch the flute,{11:10}{n}{10:3}you will tell us{n}all about {10:4}it?{11:10}
+m02346	{10:0}{16}Old Man{14}{n}{10:3}You have my word.{11:30}{n}Fetch the Warrior's Flute{11:18}{n}and I shall tell you.{11:60}
+m02347	{16}Old Man{14}{n}Not that way. The Warrior's Flute
+m02348	 is to the east of here.{12}
+m02349	{1C:1}{n}Huh?
+m02350	 Where's that old geezer got to?{13}{n}I knew it. There's something fishy about him.{13}
+m02351	Ishta - Aful
+m02352	Aful Castle
+m02353	Ishta Village
+m02354	{16}Child{14}{n}When I grow up, I'm going to beat the Guards.{13}{n}I hate them, they're such bullies.{13}
+m02355	{16}Child{14}{n}They say it's dangerous outside the village because of the monsters.{13}{n}Mister Boza and the others keep watch at the entrance.{13}
+m02356	{16}Man{14}{n}Those Guards! What are we supposed to have done?{13}{n}Taking it out on us for no reason at all!{13}
+m02357	{16}Man{14}{n}Where are those wretched monsters coming from?{13}{n}It's too dangerous even to step outside.{13}
+m02358	{16}Man{14}{n}So it was you who saved our boy?{13}{n}I ought to thank you,{13}{n}but now that you have struck down a Guard, other Guards are sure to come and take revenge.{13}{n}What have you done to us?{13}
+m02359	{16}Man{14}{n}This Empire is finished.{13}{n}First the Emperor makes himself a tyrant, and now there are even monsters...{13}{n}Soon the towns will be crushed, chaos will come, and it will all go to ruin.{13}
+m02360	{16}Woman{14}{n}If the Guards come, we can simply hide again,{13}{n}so pay no mind to what my husband says.{13}
+m02361	{16}Woman{14}{n}I'm sorry. My husband is a little timid,{13}{n}and he always looks on the dark side. Please don't let it trouble you.{13}
+m02362	{16}Woman{14}{n}Long ago, when drinking was still allowed, Grandfather was a great lover of liquor.{13}{n}There is a liquor seller in Aful Village named Harvey,{12}{n}and he loved the liquor that man made.{13}{n}But drinking is forbidden now,{12}{n}so Grandfather has lost his one pleasure.{13}
+m02363	{16}Old Man{14}{n}What a hard world to live in this has become.{13}
+m02364	Why is it that we have nothing but hardship, while those in the castle live so well?{13}
+m02365	{16}Man{14}{n}A little while ago,{13}{n}there was a cave-in in the cave between here and Izu, and a great rock blocked the way.{13}{n}But the Emperor makes no move to clear it, and so nobody can get through.{13}{n}What can the Emperor be thinking?{13}
+m02366	{16}Man{14}{n}They say the great rock between here and Izu is gone.{13}{n}But with those monsters about, getting to Izu is no easy matter.{12}{n}If only we had weapons.{13}
+m02367	{16}Man{14}{n}I don't know why, but there are no monsters on this side.{13}{n}Still, I am keeping watch to be safe.{13}
+m02368	{16}Man{14}{n}Thanks to the monsters showing up,{13}{n}the Resistance has had to put its work aside for a while.{13}
+m02369	{16}Boza{14}{n}Why do monsters have to turn up when we are as busy as this?{13}
+m02370	I'm sorry, but we can no longer spare men for the plan to rescue your father.{13}{n}We of the Resistance have decided to guard the villages.{13}
+m02371	{10:0}{16}Child{14}{n}{11:40}{10:3}Help me!{11:36}{n}{10:3}What did{11:5} I do?{11:45}
+m02372	{10:0}{16}Guard{14}{n}{10:3}Quiet!{11:40} You{11:10} laughed{11:10}{n}when you looked at me just now.{11:60}
+m02373	{10:0}{16}Child{14}{n}{10:3}I didn't{11:5} do anything.{11:30}
+m02374	{10:0}{16}Guard{14}{n}{10:3}Silence!{11:40}{n}{10:3}I can tell{11:10} by your eyes.{11:40}
+m02375	{10:2}Come here.{11:20}{10:3} You are{n}{11:8}going to{11:8} the camp{11:5} at Pros!{11:50}
+m02376	{10:0}{16}Child{14}{n}{10:3}Not the camp!{11:8} I don't want to!{11:94}
+m02377	{10:0}{1C:0}{n}{10:3}Stop!{11:42} Leave{n}the poor boy alone.{11:40}
+m02378	{10:0}{16}Guard{14}{n}{10:2}What?{11:100}
+m02379	{10:3}So there is{11:8}{n}still someone who dares{11:10}{n}to speak{11:5} to me like that.{11:50}
+m02380	{10:3}I will take the lot of you{11:10} to the camp{11:5}{n}{10:3}as well.{11:65}{n}{10:3}Come!{11:90}
+m02381	{16}Child{14}{n}Mister, Mister Boza might know something.{13}
+m02382	{16}Child{14}{n}Where did you come from? You're really strong.{13}{n}{1C:2}{n}Did you do something naughty?{13}{n}{16}Child{14}{n}Uh-uh. The Guards are always bullying people, so I hate them.{13}{n}{1C:1}{n}Nasty bunch. Isn't there anyone else strong around here?{13}{n}{16}Child{14}{n}They all got taken away to the camp at Pros. My big brother too...{13}{n}{1C:2}{n}Oh, you poor thing...{13}
+m02383	{1C:0}{n}Are you the only one here?{13}{n}{16}Child{14}{n}There was trouble with the Guards, so I think everyone is hiding somewhere.{13}{n}{1C:0}{n}I see. So they are somewhere nearby?{13}{n}We will look for them. Thank you. Take care from now on.{13}{n}{16}Child{14}{n}I will. Thank you.{13}
+m02384	{10:0}{16}Boza{14}{n}{11:30}{10:3}Who are you people?{11:30}{n}{10:3}If you have no business here,{11:5} leave.{11:60}
+m02385	{10:0}{16}Old Man{14}{n}{11:20}{10:3}Now, wait,{11:5} Boza.{11:20} These guests{11:5}{n}are here{11:5} at my invitation.{11:30}
+m02386	{11:5}{10:3}It seems{11:5} you have brought{11:8}{n}{10:3}the Warrior's Flute{11:5} for me,{n}{10:3}have you not?{11:50}
+m02387	{1C:1}{n}{10:4}You're that{11:2} old geezer{n}from before!{11:20}
+m02388	{10:3}Where did you get to?{11:8} After we{n}{10:3}went and fetched your flute, too.{11:30}
+m02389	{16}Old Man{14}{n}{10:3}Well, here I am,{11:5}{n}am I not?{11:55}
+m02390	{16}Boza{14}{n}{10:3}I see.{11:8} So that's it...{11:60}{n}{10:3}Leicia,{11:8} that's enough.{11:2}{n}Show yourself as you are.{11:30}
