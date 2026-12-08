@@ -296,3 +296,52 @@ m01321	{16}Man{14}{n}Miss Flora, I am relieved to see you looking well.{13}{n}So
 m01322	{16}Man{14}{n}The young lady still hasn't come home. Is she all right, I wonder?{13}
 m01323	{16}Man{14}{n}Since we come here, there ain't no work left for me.{13}
 m01324	{16}Man{14}{n}I got to go fishin' soon. Don't you get in my way.{13}
+m01325	{16}Housemaid{14}{n}There is so little to cook with here that it is a trial.{13}{n}Charlie goes all the way to Amda every day to buy chicken,{13}{n}but one does tire of nothing but chicken.{13}
+m01326	{16}Housemaid{14}{n}The day before the young lady disappeared,{13}{n}I saw her quarrelling with the master.{13}{n}That must be why she left.{13}
+m01327	{16}Housemaid{14}{n}Why, if it isn't Miss Flora. We were all so worried about you.{13}
+m01328	{16}Housemaid{14}{n}Since she came here, Miss Flora seems to have nothing but strange dreams,{13}{n}and I hear she is short of sleep.{12}{n}But can you be short of sleep if you are dreaming?{13}
+m01329	{16}Housemaid{14}{n}What can Miss Flora be doing now, I wonder?{13}{n}She does not know what it is to doubt anyone,{13}{n}so I only hope no scoundrel has taken her in...{13}
+m01330	{16}Housemaid{14}{n}Welcome home, Miss Flora.{13}{n}No scoundrel took you in, I hope? That was my one worry.{13}
+m01331	{16}Housemaid{14}{n}What can Miss Flora be doing now, I wonder?{13}
+m01332	She does not know what it is to doubt anyone,{13}{n}so I only hope no scoundrel has taken her in...{13}
+m01333	{16}Jenny{14}{n}Since coming here, the young lady seems to spend more and more time lost in thought.{13}
+m01334	{16}Jenny{14}{n}Before the young lady disappeared,{13}{n}she said the goddess Freya was calling for help.{13}{n}Whatever can have come over her?{13}
+m01335	{16}Jenny{14}{n}Miss Flora, what became of that matter of the goddess Freya?{13}{n}What? You are going to travel with these people?{13}{n}I see... It is a pity that your lessons must stop,{13}{n}but you will learn things you could never study here.{12}{n}Take care on your journey.{13}
+m01336	{16}Jenny{14}{n}Before the young lady disappeared,{13}{n}she said the goddess Freya was calling for help.{13}{n}Whatever can have come over her?{13}
+m01337	{16}Jenny{14}{n}Oh, you are the ones who were travelling with the young lady, are you not?{13}{n}What has become of her?{13}
+m01338	{16}Jenny{14}{n}Welcome home, Miss Flora. What became of that matter of the goddess Freya?{13}
+m01339	{16}Jenny{14}{n}Miss Flora, have you learned anything about that matter of the goddess Freya?{13}
+m01340	{16}Flora{14}{n}Nyah nyah, talk to me if you can!{13}
+m01341	{16}Gerald{14}{n}
+m01342	I-it was you!{n}You carried off my darling Flora!{13}{n}Where have you taken my darling Flora!{13}
+m01343	{1C:0}{n}P-please, wait a moment.{13}{n}We have no idea what you are talking about.{13}{n}{16}Gerald{14}{n}Don't play the innocent with me!{13}{n}My darling Flora is gone!{12}{n}Someone has kidnapped her!{13}
+m01344	{1C:1}{n}Hey, dirty old man. I get that you're in a panic, but think it through.{13}{n}If we'd kidnapped her, would we be hanging around a place like this?{13}
+m01345	{16}Gerald{14}{n}Hmph. I was only joking.{13}{n}Oh, my darling Flora. Wherever have you gone?{13}{n}You there.{n}
+m01346	If you bring back my darling Flora,{13}{n}I will reward you with anything you like.{13}
+m01347	Ohh,
+m01348	Y-you!{n}You carried off my darling Flora!{13}{n}{1C:2}{n}No, Father, that is not so.{13}{n}{16}Gerald{14}{n}What, it is not?{13}{n}I see.{n}
+m01349	So you rescued my darling Flora.{13}{n}Then I shall reward you with anything you like. What will it be?{13}{n}{1C:0}{n}That is not it, Gerald.{13}{n}{16}Gerald{14}{n}What, you want no reward? Admirable. See that you never lose that spirit.{13}
+m01350	{1C:2}{n}Father, please listen.{13}{n}With these gentlemen, I wish{n}
+m01351	to go to Soldis.{13}
+m01352	to travel.{13}
+m01353	{16}Gerald{14}{n}Are you still on about that? I said no, and no it is.{13}{n}{1C:1}{n}Ugh, what a pain. Let's just leave her and go.{13}{n}{1C:0}{n}That would not be fair to Flora. Let's run for it together.{13}{n}{16}Gerald{14}{n}
+m01354	Hey, stop, you! Do not kidnap my darling Flora!{13}
+m01355	{16}Gerald{14}{n}Wh-what are you saying!{13}{n}Travel with vulgar louts like these, and you will turn vulgar yourself.{13}
+m01356	{1C:1}{n}You've had plenty to say for yourself, you dirty old man.{13}{n}Let me tell you something. Atlas here is the prince of Farlayne.{13}{n}Calling Prince Atlas vulgar to his face. That takes some nerve.{13}
+m01357	{16}Gerald{14}{n}F-Farlayne!?{12}{n}Th-the prince!?{13}{n}N-now that you say so, you do resemble King Selios as I once saw him in his youth.{13}{n}I do beg your pardon.{13}{n}So that is how it is...{13}{n}My darling Flora is to be considered as a bride for Prince Atlas, is she not?{13}
+m01358	{1C:0}{n}No, I never said a word about...{13}{n}{16}Gerald{14}{n}You need not hide it. I understand.{13}
+m01359	I beg you, take good care of my darling Flora.{13}
+m01360	Oh, I must not stand about. Charlie! Charlie!{13}
+m01361	Go to the border and call off the search.{13}{n}My darling Flora is to accompany Prince Atlas.{13}{n}Hurry, off with you.{13}
+m01362	{1C:1}{n}Well, that worked out, didn't it, young lady?{13}{n}{1C:2}{n}But I think Father has got hold of the wrong idea...{13}{n}{1C:1}{n}Who cares? It's too much bother. Leave it.{13}
+m01363	At last the dream of my life comes true,{13}{n}and our house takes its place among the great families...{13}
+m01364	I-it was you!{n}You carried off my darling Flora!{13}{n}Where have you taken my darling Flora?{13}{n}{1C:0}{n}P-please, wait a moment.{13}{n}We have no idea what you are talking about.{13}{n}{16}Gerald{14}{n}What, I took you for the culprits, but I was wrong?{13}{n}My darling Flora is gone.{13}{n}Someone has kidnapped her.{13}{n}You there.{n}
+m01365	If you bring back my darling Flora,{13}{n}I will reward you with anything you like.{13}
+m01366	Why, Prince Atlas. What has become of my darling Flora?{13}{n}Was there something about her that displeased Your Highness?{13}
+m01367	{16}Gerald's Wife{14}{n}Oh, Flora... Where have you gone...{13}{n}Leaving the mansion in Nash must have been a shock for her.{13}{n}Oh, my poor Flora...{13}
+m01368	{16}Gerald's Wife{14}{n}
+m01369	Oh, Flora. You have come back to us.{13}{n}You will put up with this poky little country villa, won't you?{13}
+m01370	Flora, see that Prince Atlas does not tire of you.{13}{n}Such a chance will not come twice.{13}
+m01371	Oh, Flora. Where have you gone?{13}{n}Leaving the mansion in Nash must have been a shock for her.{13}{n}Oh, my poor Flora...{13}
+m01372	Prince Atlas, if Flora has any fault, we shall have her mend it.{13}{n}Please, look kindly on Flora once more.{13}
+m01373	{16}Charlie{14}{n}
