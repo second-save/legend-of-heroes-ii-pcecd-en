@@ -109,7 +109,10 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | カノンの親書 | Letter for Canon (the one handed to Jeston; Harpa/Mariska likewise) |
 | 合併計画 | plan for union (Wonleek with Farlayne) |
 | Battle lines | "A X appeared!", "{1B} attacks!", enemy copies "X A", split slimes "Red Slime A'" / `A"` |
-| Monsters (unchecked) | Slime, Chantara, Death Bird, Whisker Whale, Darkria, Chi Rabbit, Nukatchi, Speed Beetle, Yolk Slime, Red Slime, Kaiser, Tonky, Rumbat, Sunleaf, Reicho, Power Angle, Steel Ant, Hobo, Poison Vine |
+| Monsters (unchecked) | Slime, Chantara, Death Bird, Whisker Whale, Darkria, Chi Rabbit, Nukatchi, Speed Beetle, Yolk Slime, Red Slime, Kaiser, Tonky, Rumbat, Sunleaf, Reicho, Power Angle, Steel Ant, Hobo, Poison Vine, Sealfish (アシカサゴ), Wing Dragon, Flame Knight, Evil Mask, Ink Crab, Tentacle Worm, Demon Monk, Voodoo, Shanshan, Crack, Gyude |
+| イグナ | Igna (spell) |
+| ランケアの親書 | Letter for Lankea (handed to Elion) |
+| 前夜祭 | eve of the festival / eve-of-festival feast |
 | 賢さ | Intelligence |
 | 杖のかけら | Staff Fragment |
 | 竜の涙 | Dragon's Tear |

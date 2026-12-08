@@ -47,8 +47,12 @@ Updated 2026-12-08.
   Not read in the emulator. The spell-guide lines m00754-m00763 are joined at runtime (sentence + town
   name + ending): check the wrapping there.
 
+- **Slot 05 (Ranula) is fully translated**: 585 messages in `text/en/slot05.tsv`, 31,230 bytes of 34,650.
+  Not read in the emulator. Total so far: 1,604 of 8,697 messages (slots 03, 04, 05). The dictionary is
+  full (2,816 bytes) and each module grows about 5-8% over the Japanese: watch "room" on later towns.
+
 ## Next, in order
-0. Next module, slot 05 (`awk -F'\t' '$3 ~ /^05:/' text/jp/messages.tsv > work/slot05.tsv`),
+0. Next module, slot 06 (`awk -F'\t' '$3 ~ /^06:/' text/jp/messages.tsv > work/slot06.tsv`),
    in batches of about 30 messages (read, translate, build, commit), glossary first.
    Then 05, 06... (messages first seen per slot are listed in docs/status history: 04=480, 05=541, 07=326,
    09=328, 16=898 name lists and battle text...).

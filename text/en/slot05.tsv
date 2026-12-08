@@ -503,3 +503,83 @@ m01528	Now, Prince Atlas, do you know of the Dragon Festival?{13}{n}Since you ha
 m01529	But please do not go to any trouble for me.{13}{n}I shall call again on the day of the festival. Until then, let me look around your country.{13}{n}{16}King Elion{14}{n}Very well. Until then we shall keep it quiet that you are a prince.{13}{n}Take your time and see all you wish.{13}
 m01530	{10:0}{16}King Elion{14}{n}{10:3}Prince Atlas,{11:40}{n}welcome to Seris Castle.{11:70}{n}Tomorrow, at last,{11:5} is the Dragon Festival.{11:65}
 m01531	{10:3}Tonight is the eve-of-festival feast,{11:50}{n}so both of you,{11:10} please make yourselves at home.{11:20}
+m01532	{10:0}{1C:1}{n}{10:3}Much obliged,{11:5} Your Majesty.{11:15}{n}We'll be glad to look around.{11:10}
+m01533	{10:3}Right, Atlas?{11:10}
+m01534	{10:0}{1C:0}{n}{10:3}Yes,{11:5} Lord Elion.{11:35}
+m01535	{10:0}{16}Soldier{14}{n}{10:4}T-{11:10}terrible news!{11:90}
+m01536	{10:0}{16}Soldier{14}{n}{10:3}Hah...{11:20} hah...{11:30} T-terrible news.{11:20}{n}Th-{11:5}the Egg,{11:20} the Dragon's Egg...{11:20}
+m01537	{10:0}{16}Elion{14}{n}{10:3}What is it? Calm yourself.{11:30}{n}What about{11:20}{n}the Dragon's Egg?{11:15}
+m01538	{10:0}{16}Soldier{14}{n}{10:3}Hah...{11:10} hah...{n}The Dragon's Egg{11:30}{n}has begun to glow red.{11:20}
+m01539	{10:3}We were preparing for the festival,{11:20} and suddenly...{11:20}
+m01540	{10:0}{16}Elion{14}{n}{10:4}Wh-{11:5}what?{11:45}{n}What can it mean?{11:45}
+m01541	{10:0}{16}Priestess Barbara{14}{n}{10:3}L-{11:40}Lord Elion,{11:80}{n}this is grave indeed!{11:140}
+m01542	{10:0}{16}Priestess Barbara{14}{n}{10:3}Hear me.{11:50} The Dragon's Egg{11:20}{n}{10:2}has turned red.{11:40}
+m01543	{10:2}A Dragon's Egg{11:20} glowing red.{11:20} I have never heard of such a thing.{11:60}
+m01544	{10:2}I cannot{11:30}{n}see it well from the castle,{11:30}{n}so I shall go to the Egg itself.{11:8}
+m01545	{10:0}{16}Elion{14}{n}{10:3}Very well, Barbara.{11:8}{n}{10:4}I shall go with you.{11:20}
+m01546	{10:0}{1C:0}{n}{10:4}Lord Elion,{11:25} please let me go with you too.{11:20}
+m01547	{10:0}{16}Elion{14}{n}{10:3}You, Prince!?{11:30} No.{11:30}{n}If anything were to happen to you, it would be a grave matter.{11:30}
+m01548	{10:4}Please wait here.{11:70}
+m01549	{10:0}{1C:1}{n}{10:3}A red Dragon's Egg.{11:30}{n}Never seen one of those.{11:50}
+m01550	{10:4}Your Majesty,{11:30} we won't get in the way, so take us along.{11:20}
+m01551	{10:0}{16}Elion{14}{n}{10:4}There is no help for it...{11:30}{n}Prince,{11:30}{10:3} see that you do nothing dangerous.{11:40}
+m01552	{10:3}Now,{11:40}{10:4} let us hurry.{11:30}
+m01553	{10:0}{16}Soldier{14}{n}{10:4}Ah!{11:10} Lord Elion!{11:15}
+m01554	{10:4}You must flee at once!{11:3}
+m01555	{10:0}{16}Elion{14}{n}{10:4}Flee?{11:20} What do you mean?{11:10}
+m01556	{10:0}{16}Soldier{14}{n}{10:4}The Dragon's Egg turned red,{11:40}{n}and monsters came pouring out of it.{11:40}
+m01557	{10:4}One after another, more of them than we can count,{11:40}
+m01558	{10:4}and fight as we may, there is no end to them.{11:40}
+m01559	{10:4}They have already got into the town.{11:30}{n}It is only a matter of time{11:10}{n}before they reach the castle.{11:30}
+m01560	{10:0}{16}Elion{14}{n}{10:4}The townspeople are in danger!{11:40}{n}Where is Sonia?{11:25}
+m01561	{10:0}{16}Soldier{14}{n}{10:4}Queen Sonia has already{11:20}{n}put the townspeople aboard the ship{11:20}{n}and is waiting for Your Majesty.{11:15}
+m01562	{10:0}{16}Elion{14}{n}{10:3}I see.{11:20}{n}Then there is no need to worry.{11:30}
+m01563	{10:0}{16}Soldier{14}{n}{10:4}I shall go{11:18} and tell Lord Powell and the others.{11:22}{n}Please hurry.{11:30}
+m01564	A Sealfish and a Wing Dragon appeared!{12}
+m01565	{07} took a defensive stance.{n}
+m01566	Sealfish A
+m01567	{1B} cast Silence!{n}
+m01568	Sealfish B
+m01569	Wing Dragon
+m01570	A Flame Knight appeared!{12}
+m01571	Flame Knight A
+m01572	Flames burst from {1B}'s lance!{n}
+m01573	Flame Knight B
+m01574	An Evil Mask appeared!{12}
+m01575	Evil Mask A
+m01576	{1B} cast Igna!{n}
+m01577	Evil Mask B
+m01578	An Ink Crab appeared!{12}
+m01579	{07} withdrew into its shell.{n}Its Defense doubled!{12}{n}
+m01580	Ink Crab A
+m01581	{1B} is shut up in its shell.{12}
+m01582	{1B} raised its claws!{n}
+m01583	Ink Crab B
+m01584	A Tentacle Worm appeared!{12}
+m01585	Tentacle Worm A
+m01586	Tentacle Worm B
+m01587	A Demon Monk appeared!{12}
+m01588	Demon Monk A
+m01589	{1B}'s crystal ball flashed!{12}{n}
+m01590	{n}{07}'s HP was halved!
+m01591	{07} left behind a curse.{12}{n}
+m01592	Demon Monk B
+m01593	Demon Monk C
+m01594	A Voodoo and a Shanshan appeared!{12}
+m01595	Voodoo A
+m01596	{1B} called for help!{12}{n}
+m01597	{07} came to help!{12}{n}
+m01598	Voodoo B
+m01599	Shanshan
+m01600	{1B} waved its staff.{12}{n}{n}{07} came to its senses.{12}{n}
+m01601	A Voodoo appeared!{12}
+m01602	Voodoo C
+m01603	A Crack appeared!{12}
+m01604	Crack A
+m01605	{1B} rammed into you!{n}
+m01606	Crack B
+m01607	Crack C
+m01608	A Gyude appeared!{12}
+m01609	Hit, {07} flew into a frenzy!{n}
+m01610	Gyude A
+m01611	Gyude B
