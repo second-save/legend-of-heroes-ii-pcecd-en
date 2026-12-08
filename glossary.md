@@ -170,4 +170,6 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | シンディ's speech | broken, third person: "Cindy not know." |
 | 聖なるつるぎ / ヨロイ / たて | Holy Sword / Holy Armor / Holy Shield |
 | 地底 / ガード / レジスタンス | underground / the Guards / the Resistance |
+| Chapter demos | ５つの技 = the five Arts; 冷凍睡眠 = frozen sleep; 人工衛星 = satellite; 人格部 = persona unit; 破壊神 = God of Destruction; 収容所 = the camp; 地上人 = Surface folk (said by the Empire); Flora says "Prince Atlas" and "the goddess Freya"; the Masters say plain "Freya" |
+| Staff roll | given name first; roles: General Producer, Scenario Adaptation, Production Manager, Production Support; 村長 = Headman; ﾘｭﾅﾝ = Ryunan |
 | ○○をもらいました / 渡しました / 装備しました | "X received." / "X handed over." / "X equipped." |

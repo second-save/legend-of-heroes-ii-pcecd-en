@@ -119,6 +119,12 @@ Updated 2026-12-08.
   `work/emu/magic_battle_keys2.txt` = cold boot, learn Flam by the debug menu, walk to a battle (starts near
   frame 16590, command box at 17060); `work/emu/x7/battle.mss` = that battle's start.
 
+- Slot 14 (System Card version and backup RAM warnings) is in English, full-width, same 2 x 15 layout
+  (`demos.insert_system`). Not seen on screen: it needs a wrong card or a full backup RAM.
+- Graphics-text survey so far: title screen and logos are already Latin; the opening after New Game is
+  pictures with voiced narration and no text on screen (`work/emu/v2`), so it stays untranslated unless
+  subtitles are added (not planned). Not looked at: game over, chapter-end cards.
+
 ## Next, in order
 0. Check on screen: a shop, an item use in battle, a level-up, the load screen, a chapter-end card (i73676F
    writes the chapter digit at a fixed offset), the runtime-joined lines listed above, later towns by WARP.
