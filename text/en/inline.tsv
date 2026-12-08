@@ -1,0 +1,119 @@
+i6A6258	{!1682868b89}{!1501}{01}Warp Wing{n}{!1501}{!011a}{n}{!1501}{01}Bisna Fruit{n}{!1501}{!011a}{!1581}
+i6A630C	{!168286878f}{01}Magic{!0d01}Use{!0d01}Equip{!0d01}Discard{!0d01}Status{!0d01}Other{!0d01}Leader
+i6A633C	{!1882868789}{01}Save{!0d01}Load{!0d01}System{n}{01}Tactics
+i6A635F	{!1682868783}{!1582}Magic{14}
+i6A636C	{!1682868783}{!1582}Use{14}
+i6A6378	{!1682868783}{!1582}Equip{14}
+i6A6385	{!1682868783}{!1582}Discard{14}
+i6A6392	{!1682868783}{!1582}Status{14}
+i6A639E	{!1682868783}{!1582}Leader{14}
+i6A63AE	{0C}Who will learn the spell?
+i6A63C0	{n}Learn it in which slot?
+i6A63CD	{n}{!1389} learned{!0d1a}.
+i6A63E0	{!1882868783}{!1582}Tactics{14}
+i6A63F1	{!1882868783}{!1582}System{14}
+i6A6400	{0C}{!1501}{01}Auto Battle {08}{08}{1A}{n}{!1501}{01}Auto Heal   {08}{08}{1A}{n}{!1501}{01}Combat Magic{08}{08}{1A}{n}{!1501}{01}Heal Magic  {08}{08}{1A}{n}{01}Heal Items  {08}{08}{1A}{n}{!1501}{01}All Members {08}{08}{1A}
+i6A650D	{!188d868c8f}{!1581}{01}Strength{!028e}{!1b0d}{01}Wisdom{!028e}{!1b0d}{01}Speed{!028e}{!1b0d}{01}Luck{!028e}{!1b0d}{!1585}Attack{!028e}{!1b0d}Defense{!028e}{!1b0d}Magic{!028e}{1B}{!1581}
+i6A6615	{!1584}Down{!1581}
+i6A7374	{0C}{!1581}{01}Narration     {08}{08}{1A}{n}{01}Level Up      {08}{08}{1A}{n}{01}EP Display    {08}{08}{1A}{n}{01}BGM           {08}{08}{1A}{n}{01}Walk Speed    {08}{08}{1A}{n}{01}Message Speed {08}{08}{1A}
+i6A73E9	{!0282}{!0399}{!1585}Time{08}{08}{1B}h {1B}m
+i6F6000	{!1891868785}{01}Tactics{!0d01}{08}Run
+i6F6016	{!1891868789}{01}Tactics{!0d01}{08}Run{!0d01} Win{!0d01} Lose
+i6F603A	{0C}{!1389}{n}  {01}Fight   {01}Magic   {01}Guard{n}  {01}Use     {01}Weapon  {01}Auto{n}  {01}Status  {01}Run
+i6F6073	{0C}{!1388} fled!{!120d}
+i6F6081	{0C}{!1388}'s party ran away!{!120d}
+i6F6091	{0C}{!1389}{n}braced to defend.{!120d}
+i6F60A4	{0C}The battle is won!{12}
+i6F60B3	{n}{!1380} was routed.{12}
+i6F60C3	{!16858c9085}{01}Back to last town{!0d01}Back before battle
+i6F616A	{!1882959685}Raise which power?{n}
+i6F617F	That power cannot go higher.{n}
+i6F6195	Is this OK?{n}
+i6F61A4	{!1882868685}{01} Yes{!0d01}No
+i6F621C	{n}{!1585}{1B}{14} EP gained.{n}
+i6F6233	{!1585}{1B}{14} Gold received.{!120d}
+i6F66EB	{!1389} came to.{!120d}
+i6F6CB2	{n}{!1389} is confused!{!120d}
+i6F6CC8	{n}{!1389} snapped out of it.{!120d}
+i6F6CDA	{n}{!1389} is asleep.{!120d}
+i6F6CEC	{n}{!1389} woke up.{!120d}
+i6F6CFE	{n}The poison is working on{n}{!1389}.{!120d}
+i6F6D16	{n}{!1389} is paralyzed!{!120d}
+i6F6D2E	{n}Poison has spread all through{n}{!1389}!{!120d}
+i6F754A	{!1582}self{14} targeted,
+i6F7555	 targeted,
+i6F7558	{1A} takes hold.{n}
+i6F7567	But nothing happened.{!120d}
+i6F7583	{0C}{!1389}: {!1a0d}used {1A}.{!120d}
+i6F7596	{0C}{!1389}: {!1a0d}cast {1A}.{!120d}
+i6F75A9	{!1389}'s spells are sealed.{!120d}
+i706000	{1B} damage to {!1389}!
+i7069A4	A critical hit!{n}
+i7069B2	A crushing blow!{n}
+i7069C7	{!1389} attacks!{!120d}
+i7069D2	But it missed{n}{!1389}.
+i7069EE	It missed {!1389}.
+i706A03	But by bad luck it missed{n}{!1389}.
+i706A25	By bad luck it missed{n}{!1389}.
+i706A40	But by good luck it missed{n}{!1389}.
+i706A62	By good luck it missed{n}{!1389}.
+i706A7D	But it had no effect on{n}{!1389}.
+i706A97	It had no effect on{n}{!1389}.
+i706AAA	But {!1389}'s HP{n}was not restored.
+i706ACA	{!1389}'s HP{n}was not restored.
+i706AE3	But nothing happened.
+i706AFC	{!1389} fainted!{!1110}
+i706B13	{!1389} was defeated!{!1110}
+i706B20	{0C}{!1382}'s debug info... here it is.{n}Now, Mr. Akazawa, take a look.{!120d}Right now the A register is [{1B}], own code is [{1B}], target code is [{1B}].{!120d}
+i706B9E	{!1382}{n}is a debug weight.{!120d}
+i706BDA	Base Strength{1B}
+i706BE6	Base Wisdom{1B}
+i706BF2	Attack now{1B}
+i706BFE	Defense now{1B}
+i706C0A	Str{1B}Wis{1B}
+i706C13	Spd{1B}Luk{1B}
+i706C1C	AtL{1B}Def{1B}
+i706C25	Damage{1B}
+i707881	{0C}{!1501}{!1389}
+i707889	, facing {!1389},{n}
+i70788F	, facing {!1502}inward{!1501},{n}
+i70789F	 cast {1A}.{n}
+i7078AA	{!1389}'s spells are sealed!{!120d}
+i7078C8	{!1389} recovered {1B} HP.
+i7078E0	Drained {1B} HP from {!1389}!
+i7078F5	{!1389}{n}was poisoned!
+i70790C	{!1389} fell{n}
+i707912	even deeper
+i70791B	asleep!
+i70792D	{!1389}'s{n}spells were sealed!
+i707946	{!1389}'s Defense fell by{!0d1b}.
+i70795D	{!1389}'s Speed fell by{!0d1b}.
+i707976	{!1389}'s Luck fell by{!0d1b}.
+i70798F	{!1389}'s Luck rose by{!0d1b}.
+i7079A8	{!1389}'s Wisdom fell by{!0d1b}.
+i7079C1	{!1389}'s Attack rose by{!0d1b}.
+i7079D8	{!1389}'s Defense rose by{!0d1b}.
+i7079EF	{!1389}'s Speed rose by{!0d1b}.
+i707A08	All spells were sealed!
+i707A24	{!1389}'s Magic rose by{!0d1b}.
+i707A3D	{!1389} came to.{!120d}
+i707A4E	{!1389} is confused!
+i707A5E	{!1389} was wrapped in light.
+i707A71	{!1389} bounced the spell back!
+i707A8C	{!1389}'s spells are{n}already sealed.{!120d}
+i707AAE	{!1389} is already{n}poisoned.{!120d}
+i707B2E	But nothing happened.{12}
+i716475	Empty{14}
+i71655F	{!1882868783}{!1582}Load{14}
+i716570	{!1882868783}{!1582}Save{14}
+i716581	{!18858e9083}{!1584}Format error{!1219}
+i71659D	{!18858e9083}{!1584}Not enough space{!1219}
+i7165B7	{!18858e9083}{!1584}No data{!1219}
+i7165D3	{!18858e9083}{!1584}Data is corrupted{!1219}
+i716C77	Debug Village
+i716C82	 Book
+i73676F	{!1585}L{!141a} Ch{=8277} {1A}{!02ac}{1B}{!1585}h{!141b}{!1585}m{14}
+i736790	{!1584}Empty{14}
+i73679A	{!0384}{!028a}Legend of Heroes II: choose a file{n}{!038a}{01}1:{!0d0d}{!0390}{01}2:{!0d0d}{!0396}{01}3:{!0d0d}{!039c}{01}4:{!0d0d}{!03a2}{01}5:{!0d0d}{!03a8}{01}*:{08}Start a new adventure.
+i7368DD	{!1585}Backup memory has room for{n}{1B} more new files.{14}
+i736917	{!1584}Backup memory has no room{n}for another new file.{14}

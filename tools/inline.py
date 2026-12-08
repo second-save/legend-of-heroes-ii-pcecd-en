@@ -64,6 +64,7 @@ def show(d, o, tab):
 def insert(iso, new):
     found = strings(bytes(iso))
     free = {}
+    grown = []
     for sid, data in sorted(new.items()):
         bank, addr, refs = found[sid]
         o = _off(bank, addr)
@@ -72,6 +73,9 @@ def insert(iso, new):
         if len(data) <= old:
             iso[o:o + len(data)] = data
             continue
+        grown.append((sid, data, old))
+    for sid, data, old in sorted(grown, key=lambda g: -len(g[1])):   # biggest first: small ones reuse freed slots
+        bank, addr, refs = found[sid]
         if bank not in free:        # filler runs of this bank, 2 bytes kept as a guard after what precedes
             seg = bytes(iso[MAIN + bank * 0x2000:MAIN + (bank + 1) * 0x2000])
             free[bank] = [[a + 2, a + n] for a, n, _ in runs(seg, 48)]
@@ -82,6 +86,8 @@ def insert(iso, new):
         r[0] += len(data)
         for p in refs:
             iso[p], iso[p + 1] = to & 0xFF, to >> 8
+        a = addr - (0x4000 if bank == 0 else 0x6000)    # the old copy has no reference left: its bytes are free
+        free[bank].append([a, a + old])
 
 
 if __name__ == "__main__":

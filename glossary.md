@@ -154,7 +154,9 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | イグナ | Igna (spell) |
 | ランケアの親書 | Letter for Lankea (handed to Elion) |
 | 前夜祭 | eve of the festival / eve-of-festival feast |
-| 賢さ | Intelligence |
+| 賢さ | Wisdom (status box labels hold 8 letters) |
+| Item list names (16 letters) | Mushroom King, Recovery Armor, Holy Sun Sword, Gilmore Rainbow; full list in `text/en/main.tsv` |
+| ○○の書 from the menu | "X Book" (the game appends a suffix; dialogue says "Book of X") |
 | 杖のかけら | Staff Fragment |
 | 竜の涙 | Dragon's Tear |
 | 女中 / 船員 / 漁師 / 村長 / 老婆 | Housemaid / Sailor / Fisherman / Headman / Old Woman |
