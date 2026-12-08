@@ -33,8 +33,21 @@ All LBAs below are data-track LBAs = sector numbers in `work/t02.iso` (track 2 w
     byte (high nibble first) from the same stream (`$5776`);
   - every output byte is also written to the ring.
   - `$57F1`/`$5811` patch the fetch code for sources in other banks (variants at `$582D`/`$5835`).
-- Not yet known: where each scenario's compressed streams start (pointer table), and whether a message is one
-  stream or the stream is skipped forward to message N.
+  - `tools/lz.py` decodes it; `tests/test_lz.py` checks it against the game (message and source position).
+
+## Module format (program slots holding a map/scenario)
+- Offset 0: resource table, 3 bytes per entry (`$4743`): bank offset from the module's first bank (`$41`), then a
+  16-bit value whose top 3 bits add banks and low 13 bits are the address (`$46EF`) = **a plain offset in the module**.
+  Entries 0-2 are `JMP`s (code at `$6000`). **Resource 4 = text table.**
+- Text table: 16-bit module offsets, one per text block, `0000` = none, running up to the first block.
+- A text block = one LZSS stream of `00`-terminated messages. To show message N of block `$AF` the game
+  (`$7DA2`, bank `$6E`) restarts the decoder at the block start and skips N messages (`$7DC0`). When `$7EFA` is
+  non-zero the block is read raw instead (`$7D84`/`$7D91`), not seen yet.
+- So a block can change size freely as long as the table is rewritten; message order inside a block is the id.
+- `tools/modules.py`: slots 02-1D parse this way: 626 blocks, 11,431 messages, 182 KB compressed -> 236 KB.
+  First town = slot 03: 27 blocks, 804 messages; the first line of a new game is block 14, message 3B.
+- Not yet covered: slots 1E-7F (most start with `JMP`s too but fail the table check: other layouts, battle,
+  cutscenes), the main program's own strings (slot 01: menus, items, names), plain Shift-JIS narration.
 
 ## Emulator recipes
 - `work/emu/start.mss`: new game, first dialogue of the first town (frame 7990 of

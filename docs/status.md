@@ -9,15 +9,19 @@ Updated 2026-12-08.
 - No existing PC Engine CD translation found (searched 2026-12-07). delacannon did not answer about reusing the
   PC-98 script, so this is a new translation.
 
+- LZSS decoder (`tools/lz.py`, tested against the game) and module text tables (`tools/modules.py`): slots 02-1D
+  hold 626 text blocks, 11,431 messages, 236 KB decoded.
+- User rulings recorded in `docs/decisions.md` (Falcom official names, no honorifics, straight through).
+
 ## Next (phase 1, in order)
-1. `tools/lz.py`: the LZSS decoder from the notes, then a compressor; test = decode the stream that yields the
-   first dialogue (its bytes are in work RAM `$30E5` in `work/emu/start.mss`).
-2. Find how a scenario's messages are addressed: break on `$5796` (decoder init) from `start.mss`, log A/X, the
-   mapped banks and the caller; map the source back to its slot with `tools/rammap.py`.
-3. Decode the one-byte character table (`20-7F`, `A0-DF`, mode `$2C0B`) and the 32 control codes (`$6778`).
-4. Extract every message of every slot; count the script. Cutscene narration is plain Shift-JIS (slot 3B etc.).
-5. Graphics-text survey (title already shows "New Game / Continue" in English).
-6. Free space: slots are 128 sectors, the size table byte must grow with a program; both disc copies get patched.
+1. Cover the slots `tools/modules.py` rejects (1E-7F): find their text tables (same decoder? `$7EFA` raw mode?).
+2. Decode the one-byte character table (`20-7F`, `A0-DF`, mode `$2C0B`, handlers `$67B9`) and the 32 control
+   codes (`$6778`, bank `$71`): needed before any message can be shown as text.
+3. Main program strings (slot 01: menus, items, spells, names) and the plain Shift-JIS narration (slot 3B etc.).
+4. LZSS compressor + roundtrip test (decode -> encode -> decode equal; fits the slot).
+5. Extract everything to `text/`; count the script.
+6. Graphics-text survey (title already shows "New Game / Continue" in English).
+7. Free space: slots are 128 sectors, the size table byte must grow with a program; both disc copies get patched.
 
 ## Then
 Phase 2 debug tool (warp by program number looks feasible: `$3A6B` takes the program in A), phase 3 identity build.

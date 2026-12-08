@@ -1,0 +1,86 @@
+"""modules.py [SLOT..]: text blocks of the program modules (default: every slot 00-7F that has them).
+
+A module starts with a resource table of 3-byte entries (the first three are JMPs): bank offset, then a 16-bit
+value that is a plain offset inside the module from that bank ($4743/$46EF: top 3 bits = bank, low 13 = address).
+Resource 4 is the text table: 16-bit module offsets, one per text block, up to the first block. A block is one
+LZSS stream (tools/lz.py) of 00-terminated messages; the game opens block $AF and skips N messages ($7DA2).
+
+Prints per slot: blocks, messages, compressed and decoded bytes. `python3 tools/modules.py 03 -v` lists blocks."""
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from lz import decode
+
+ISO = Path(__file__).resolve().parents[1] / "work" / "t02.iso"
+SLOT = 128 * 2048
+
+
+def slot_base(n):
+    return (n * 128 + 2) * 2048
+
+
+def text_table(d, n):
+    """[(block index, module offset)] or None when the slot has no plausible text table."""
+    b = slot_base(n)
+    if d[b] != 0x4C or d[b + 3] != 0x4C or d[b + 6] != 0x4C:
+        return None
+    t = d[b + 12] * 0x2000 + (d[b + 13] | d[b + 14] << 8)
+    if not 0x20 <= t < SLOT - 2:
+        return None
+    # entries run up to the first block; 0000 = no block
+    ptrs, lowest, o = [], SLOT, t
+    while o < lowest and o < t + 0x400:
+        p = d[b + o] | d[b + o + 1] << 8
+        if p:
+            if p <= t:
+                return None
+            lowest = min(lowest, p)
+        ptrs.append(p)
+        o += 2
+    if o != lowest:
+        return None
+    return [(i, p) for i, p in enumerate(ptrs) if p]
+
+
+def blocks(d, n):
+    """[(index, offset, end, messages)] for each distinct text block of slot n."""
+    tab = text_table(d, n)
+    if not tab:
+        return []
+    b = slot_base(n)
+    starts = sorted(set(p for _, p in tab))
+    out = []
+    for i, p in tab:
+        if any(o[1] == p for o in out):
+            continue
+        k = starts.index(p)
+        end = starts[k + 1] if k + 1 < len(starts) else None
+        if end is None:
+            raw, e = decode(d, b + p, n=0x4000)  # last block: no neighbour, trimmed by the caller if needed
+        else:
+            raw, e = decode(d, b + p, end=b + end)
+        out.append((i, p, e - b, raw.split(b"\x00")))
+    return out
+
+
+if __name__ == "__main__":
+    d = ISO.read_bytes()
+    args = [a for a in sys.argv[1:] if a != "-v"]
+    verbose = "-v" in sys.argv
+    slots = [int(a, 16) for a in args] or range(0x80)
+    tot = [0, 0, 0, 0]
+    for n in slots:
+        bl = blocks(d, n)
+        if not bl:
+            continue
+        msgs = sum(len(m) for _, _, _, m in bl)
+        comp = sum(e - p for _, p, e, _ in bl[:-1])
+        dec = sum(sum(len(x) + 1 for x in m) for _, _, _, m in bl[:-1])
+        tot = [tot[0] + len(bl), tot[1] + msgs, tot[2] + comp, tot[3] + dec]
+        print("slot %02X: %3d blocks %5d messages, %6d bytes compressed -> %6d (last block not counted)" % (
+            n, len(bl), msgs, comp, dec))
+        if verbose:
+            for i, p, e, m in bl:
+                print("  block %02X at %05X-%05X: %4d messages, %5d bytes" % (i, p, e, len(m), sum(len(x) + 1 for x in m)))
+    print("total: %d blocks, %d messages, %d compressed -> %d bytes" % tuple(tot))
