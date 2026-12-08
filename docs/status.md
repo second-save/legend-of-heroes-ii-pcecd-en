@@ -148,6 +148,27 @@ Updated 2026-12-08.
 - All 135 English messages over 250 bytes carry dialogue codes (speaker label, page wait), so they should
   all go through the caller that now prints in parts. Only one (m00097) was seen on screen.
 
+- **PC-98 script import, IN PROGRESS, NOT APPLIED** (2026-12-08): Alammo (delacannon) agreed to the reuse of
+  his PC-98 script; the export is in `ref/pc98-script/` (ignored by git). `tools/pc98.py` aligns it with the
+  PC Engine messages by speaker turn (83-90% of the text matches) and `pc98.py apply` rewrites
+  `text/en/slot*.tsv`. `text/en` is still the old translation: every trial run was reverted.
+  Left to do before applying:
+  1. `fragment()` marks far too many messages as glued at runtime (1,800): `{=8148}` (the question mark) is
+     stripped as a code, and lists and banners count. Use the old English as the signal instead: an empty
+     line protects itself and the next two ids; a line that starts with a space or a lower-case letter
+     protects itself.
+  2. Run `apply`, then the review script idea: list turns whose new English is 1.8x longer or shorter than
+     the old (the first run flagged 137; real faults found were all in PROG/MON/NAMES rows, now skipped,
+     a doubled row in a run scored under 0.9, now refused, and " / " line marks, now removed).
+  3. Names: take his spellings in the lines that stay mine and in `glossary.md` (Rauel, Rando, Farleyn,
+     Iselharsa, Cruz, Berga, Kubera, Ranura, Board...; spells Hur, Saktas, Hydna, Sailes...), and his item
+     names in `text/en/main.tsv` except the ones only shortened for PC-98 (Gilm. Rainbow, Sleep Mush, place
+     squeezes like RoyalTmb). "Silence" the spell is renamed by hand (m01567, m02123).
+  4. Colours on names are lost in imported turns (cosmetic). Rebuild (all modules fitted in the trial:
+     slot 05 was the tightest, 32.9 of 34.6 KB), run the tests, cold-boot check, new CHD.
+  5. AGENTS.md still says "brand-new translation, PC-98 patch never copied": update it and
+     `docs/decisions.md`, and credit Alammo in the README.
+
 ## Next, in order
 0. Check on screen: a shop, an item use in battle, a level-up, the load screen, a chapter-end card (i73676F
    writes the chapter digit at a fixed offset), the runtime-joined lines listed above, later towns by WARP.
