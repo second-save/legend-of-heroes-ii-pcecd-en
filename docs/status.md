@@ -78,12 +78,19 @@ Updated 2026-12-08.
 - **Slot 0E (Grostos Castle main wing) is fully translated**: 149 messages. Not read in the emulator.
   Total so far: 3,419 of 8,697 messages (slots 03-0E).
 
+- **All module dialogue is translated: 3,767 messages** (2026-12-08). Slots 10-13 (battle-test menus, final
+  boss battles; in `slot10.tsv`), 15 (final chapter, epilogue Elasta), 02 (chapter titles) and 1C/1D
+  (battle-test monster names; in `slot1C.tsv`). Nothing after the opening scene has been read in the emulator.
+- **The other 4,930 "messages" are not this game.** Slots whose header starts `4c15604c1660` (16-7E, the
+  "shared dungeon set") hold leftover data from another Hudson game set in old Japan (province and town
+  names, a different kanji table, so they decode as garbage). `work/slotkind.txt` lists each slot's kind.
+  They are left untouched. Not proven by a trace that the game never loads them: check `$26F3` (current
+  program) stays within 02-15/1C/1D during a playthrough.
+- The debug grids in slot 10 (m03429, m03437, m03438) have rows wider than 28 letters: if the build wraps
+  them the grid breaks. Debug-only screens.
+
 ## Next, in order
-0. Next modules, slots 10-15 (small: 20, 10, 6, 42, 96 messages), then slot 16 (1,286: the shared
-   dungeon set with the item and monster name lists). `awk -F'\t' '$3 ~ /^10:/' text/jp/messages.tsv`,
-   in batches of about 30 messages (read, translate, build, commit), glossary first.
-   Then 05, 06... (messages first seen per slot are listed in docs/status history: 04=480, 05=541, 07=326,
-   09=328, 16=898 name lists and battle text...).
+0. Main program strings: `text/jp/main.tsv` (248) and `text/jp/inline.tsv` (155) into `text/en/`.
 1. Walk a town, a shop and a battle on the all-marker build: find boxes that are not the 28-column dialogue
    window (status panel names, shop lists, battle lines) and measure their widths. The chapter title (block 01
    of town modules) is one line across the top of the screen.
