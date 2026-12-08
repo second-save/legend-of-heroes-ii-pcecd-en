@@ -10,7 +10,8 @@ tools/*/
 !tools/debug/
 !tools/lua/
 !tools/hooks/
-!tools/vwf/
+!tools/asm/
+!tools/font/
 *.sfc
 *.smc
 *.gba
