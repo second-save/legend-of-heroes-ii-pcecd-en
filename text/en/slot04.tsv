@@ -258,3 +258,55 @@ m00803	But I made some friends, so it's fun in town too.{13}
 m00804	{16}Child{14}{n}The scary monsters are finally gone, so I can go outside the town now.{13}
 m00805	{16}Fols{14}{n}
 m00806	Fo fo fo. A lively child is the best kind of child.{13}{n}I fled all the way here with the children who were playing at my house.{13}
+m00807	Their mother is in Ralfa, I am told, so she will no doubt come here before long.{13}
+m00808	Now that the monsters are gone,{13}{n}I mean to go back to Maskoon and rebuild the town.{13}
+m00809	{16}Eric{14}{n}I lived in this town once, long ago.{13}{n}It takes me back...{13}
+m00810	{16}Child{14}{n}
+m00811	They say my mother is in Ralfa.{12}{n}But I'm not lonely.{13}{n}I made a friend here.{13}
+m00812	We ran away from Maskoon.{13}{n}We were apart from our mother until the other day, but now we're together at last.{13}
+m00813	{16}Child{14}{n}There's lots of room outside the town, so playing tag is fun there.{13}
+m00814	{16}Child{14}{n}The two of us always played hide-and-seek together,{13}{n}but it was even more fun with three.{13}
+m00815	{16}Child{14}{n}We played hide-and-seek outside the town, but I could hardly find anyone, and I got fed up.{13}
+m00816	{16}Woman{14}{n}I had been apart from my children ever since the monsters appeared.{13}{n}But we are together again at last.{13}
+m00817	{16}Woman{14}{n}Mayor Fols of Maskoon{13}{n}has gone there with the soldiers to repair the ruined town.{13}
+m00818	{16}Weaponsmith{14}{n}Welcome. If it is weapons you want, a shipment is due from Ranula any day now.{13}{n}Ranula's rules are strict, so getting weapons out is no easy matter.{13}
+m00819	{16}Weaponsmith{14}{n}Welcome.{12}
+m00820	{n}Do come again.{12}
+m00821	{1C:1}{n}Hey, what's your business here? Come on, tell me.{13}{n}{1C:0}{n}Well, that's...{13}
+m00822	{16}Soldier{14}{n}The castle lies beyond here. Do you have business at the castle?{13}
+m00823	{1C:0}{n}I am Prince Atlas of the Kingdom of Farlayne.{13}{n}I would like to give this letter to Lord Jeston.{13}{n}{16}Soldier{14}{n}F-Farlayne!? Do forgive me.{13}{n}Lord Jeston is on the second floor.{13}
+m00824	{16}Soldier{14}{n}Lord Jeston is on the second floor. Please, go in.{13}
+m00825	{16}Soldier{14}{n}Y-Your Highness. It just slipped out.{12}{n}I am terribly sorry.{13}
+m00826	{16}Soldier{14}{n}It was the first time I had ever met Your Highness,{13}{n}and I was so pleased that I was simply bursting to tell someone.{13}
+m00827	{16}Soldier{14}{n}Your Highness,{13}{n}the truth is, he was bursting to tell someone himself.{13}{n}But I said it first, and now he is furious.{13}
+m00828	{16}Soldier{14}{n}You there, what is that sword? You cannot enter the castle carrying such a thing.{13}
+m00829	{1C:0}{n}My name is Atlas. I am the prince of the Kingdom of Farlayne.{13}{n}I have come with a letter from the King for Lord Jeston.{13}{n}{16}Soldier{14}{n}D-do forgive me.{13}{n}Lord Jeston is on the second floor of the castle. Please, go in.{13}
+m00830	{16}Soldier{14}{n}Lord Jeston is on the second floor of the castle. Please, go in.{13}
+m00831	{16}Soldier{14}{n}I told him not to, but he went and blabbed.{13}
+m00832	{16}Soldier{14}{n}I have never seen a man with such a loose tongue.{13}{n}He has no business being a gatekeeper.{13}
+m00833	I am a model gatekeeper. I would never do anything so careless.{13}{n}I am not like him, you see...{13}
+m00834	{10:0}{1C:1}{n}{10:3}Yo.{11:30} You still hanging around here? Never learn, do you?{11:25}
+m00835	{10:0}{1C:0}{n}{10:3}Oh, hello. Thanks for the other day.{11:28}
+m00836	{10:0}{1C:1}{n}{10:0}Hmph.{10:3}{11:26} Thanks to you, I got called an old man the other day.{11:31}
+m00837	{10:3}Quit hanging around{11:20} and go home and stay put, will you?{11:30}
+m00838	{10:0}{1C:0}{n}{10:3}I'm sorry.{11:10}
+m00839	{10:3}It seems{11:5} I put you through something unpleasant{10:0}...{11:20}
+m00840	{10:0}{1C:1}{n}{10:0}Heh.{11:30}
+m00841	{1C:0}{n}{10:3}But{11:30} whichever way I look,{11:15} you don't seem anywhere near old to me.{11:30}
+m00842	{10:0}{1C:1}{n}{10:3}Mm... I know, right?{11:35}
+m00843	{10:3}Well, well.{n}{11:10}You're a good kid, you know that?{11:20}
+m00844	{10:3}So tell me,{11:27} how old do I look to you?{11:20}
+m00845	{10:0}{1C:0}{n}{10:3}Hmm...{11:15}{n}Twenty-one,{11:21} maybe twenty-two?{11:30}
+m00846	{10:0}{1C:1}{n}{10:3}Right, right, exactly.{11:20}
+m00847	{10:4}Ha ha ha ha...{11:17}
+m00848	{10:3}The name's Lando.{11:10}
+m00849	{10:0}{1C:0}{n}{10:3}I'm Atlas.{11:20}
+m00850	{10:0}{1C:1}{n}{10:3}Atlas, huh?{11:40}{n}
+m00851	{10:3}So what are you{11:10} up to?{11:20}{n}You've been wandering around for days.{11:30}
+m00852	{10:0}{1C:0}{n}{10:4}I'm going to Riesel Castle.{11:30}
+m00853	{10:0}{1C:1}{n}{10:3}The castle?{11:20}{n}Don't give me that, a kid like you.{11:30}
+m00854	{10:3}All right, then,{11:30}{n}what business have you got in a place like that?{11:40}
+m00855	{10:0}{1C:0}{n}{10:3}I have{11:25} something to do there.{11:10}
+m00856	{10:0}{1C:1}{n}{10:3}Something to do?{11:30}{n}Like what?{11:14} Come on, tell me.{11:37}
+m00857	{10:0}{1C:0}{n}{10:3}Well, that's...{11:30}
+m00858	{10:0}{1C:1}{n}{10:3}Hey, hey,{11:30}{n}so you're{11:7} a prince?{11:30}
