@@ -2,51 +2,51 @@ m00547	Wonleek
 m00548	{10:0}Port of Ralfa{11:30}
 m00549	{10:0}Silica Village{11:30}
 m00550	{10:0}Maskoon Town{11:30}
-m00551	{10:0}Town of Riesel{11:30}
+m00551	{10:0}Town of Liesel{11:30}
 m00552	{10:0}Cave of Trials{11:30}
 m00553	{10:0}Port of Yord{11:30}
-m00554	Port of Rondo
-m00555	{16}Captain{14}{n}I've had it. That ship is about done for.{13}
-m00556	{16}Captain{14}{n}Hello there.{13}{n}No need to worry about the ship breaking down anymore. The repairman was just cutting corners.{13}{n}That good-for-nothing Bob, slacking off on me.{13}
-m00557	{16}Captain{14}{n}Hello there. No need to worry about the ship breaking down anymore.{13}{n}I got myself a new one.{13}
-m00558	{16}Bob the Repairman{14}{n}I only just fixed that thing, and now I have to fix it again.{13}{n}The captain ought to give up and get a new ship.{13}
-m00559	{16}Bob the Repairman{14}{n}I repaired the ferry the other day,{13}{n}but it seems the part I worked on wasn't quite fixed.{12}{n}The captain happened to spot it, and he docked my pay.{13}
-m00560	{16}Bob the Repairman{14}{n}The captain finally got a new ship.{13}{n}It won't need repairs for a good while, so my job just got easier.{13}
-m00561	{16}Man{14}{n}Lately there are nasty red slimes all over the place. They're a real nuisance.{13}
-m00562	{16}Man{14}{n}It's fine that the red slimes are gone,{13}{n}but now even nastier monsters are prowling about.{13}
-m00563	{16}Man{14}{n}When will those monsters ever go away?{13}{n}I can't sleep easy like this.{13}
-m00564	{16}Man{14}{n}Those accursed things are gone at last,{13}{n}so from now on I can sleep easy.{13}
-m00565	{16}Man{14}{n}Ahh, this drink is good. With nothing to worry about, it tastes better than ever.{13}
-m00566	{16}Old Man{14}{n}Long ago, west of this town, there was a cave called the Cave of Bloodshed.{13}{n}Fearsome monsters made their lair there and demanded that we offer up our children as sacrifices.{13}{n}But one day four young people came and slew those fearsome monsters for us.{13}
-m00567	Some time later, King Selios of Farlayne and his companions saved the world.{13}{n}Only then did we understand.{13}{n}Those four young people had been Selios and the other heroes.{13}{n}The townsfolk said it was ill-omened to leave the Cave of Bloodshed as it was, and filled it in at once.{13}
-m00568	I only hope it does not come to that again...{13}
-m00569	I am truly glad it did not come to that again.{13}
-m00570	{16}Old Man{14}{n}With the monsters gone, it looks as though we can live quietly once more.{13}
-m00571	{16}Old Man{14}{n}With the monsters gone, we can live quietly once more.{13}{n}For a time I feared the evil god Agnija had returned, and could hardly sleep at night.{13}
-m00572	{16}Man{14}{n}Welcome. The ship is under repair, but I can still sell you a ticket.{13}
-m00573	{16}Man{14}{n}Welcome. The ship has been fixed.{13}
+m00554	Port Rondo
+m00555	{16}Captain{14}{n}What a pain. That ship's about done for.{13}
+m00556	{16}Captain{14}{n}Hey there, customer. No need to worry about the ship breaking down anymore. The mechanic was just slacking off.{13}{n}Honestly, that Bob, slacking off on the job.{13}
+m00557	{16}Captain{14}{n}Hey there, friend. No need to worry about the ship breaking down anymore. We got a new ship.{13}
+m00558	{16}Bob the Repairman{14}{n}Just fixed it the other day, and now I've gotta go repair that thing all over again.{13}{n}The captain oughta just give up and get a new ship already.{13}
+m00559	{16}Bob the Repairman{14}{n}I repaired the ferry a while back, but it seems the part I fixed wasn't completely fixed after all.{13}{n}The captain just happened to find out, so they cut my pay.{13}
+m00560	{16}Bob the Repairman{14}{n}The captain finally got us a new ship.{13}{n}No need for repairs for a while now, so the job's gotten easy.{13}
+m00561	{16}Man{14}{n}Lately these nasty red slimes are all over the place, and it's a real problem.{13}
+m00562	{16}Man{14}{n}I'm glad the red slimes are gone, but now even nastier monsters are prowling around. Go figure.{13}
+m00563	{16}Man{14}{n}When are those monsters ever going to go away? Like this, I can't sleep easy.{13}
+m00564	{16}Man{14}{n}Those infernal creatures are gone now, so from here on I can sleep easy.{13}
+m00565	{16}Man{14}{n}Ahh, this booze is good. No worries on my mind, so the drink tastes amazing.{13}
+m00566	{16}Old Man{14}{n}Long ago, west of this town, there was a cave called the Cave of Bloodshed.{13}{n}Terrible monsters settled there and demanded that we offer up children as sacrifices.{13}{n}But one day, four young people came and slew those terrible monsters.{13}
+m00567	A while after that, Lord Selios of Farleyn and his companions saved the world.{13}{n}That's when we finally understood. Those four young people were Lord Selios and the other heroes.{13}{n}And the townsfolk said it was ill-omened for the Cave of Bloodshed to remain, so they filled it in at once.{13}
+m00568	I just hope it won't turn out like it did back then...{13}
+m00569	I'm so glad it didn't turn out like it did back then.{13}
+m00570	{16}Old Man{14}{n}The monsters are gone, so it looks like we can have a quiet life again.{13}
+m00571	{16}Old Man{14}{n}The monsters are gone, so I can live a quiet life again.{13}{n}For a while I was so worried that evil god Agnija had revived, I could barely sleep at night.{13}
+m00572	{16}Man{14}{n}Welcome. The ship's under repair, but I'm still selling tickets.{13}
+m00573	{16}Man{14}{n}Welcome. The ship's trouble is all fixed now.{13}
 m00574	{16}Man{14}{n}Welcome.{13}
 m00575	A ticket to Neria costs 100 Gold.{13}
 m00576	You don't have enough money.{13}
 m00577	Looks like you can't carry any more.{13}
-m00578	I thought as much. It makes no difference if you buy it once the repairs are done.{13}
-m00579	Thought so. I didn't think you would buy one.{13}
-m00580	The ship should sail as soon as the repairs are done, so don't be late.{12}
-m00581	Here you are. Don't lose it before you board.{13}
-m00582	{16}Man{14}{n}The weapon shop in this town has sold the same old weapons for ages,{13}{n}so nobody comes, and I hear they can barely make a living.{13}
-m00583	{16}Man{14}{n}The weapon shop in this town says it is closing for a while.{13}{n}Are they planning to start selling something new, I wonder?{13}
-m00584	{16}Man{14}{n}The weapon shop in this town has reopened as a spell shop,{13}{n}and this time it seems to be drawing plenty of customers.{13}
-m00585	{16}Man{14}{n}The monsters are gone, and yet the spell shop in this town{13}{n}was glad to tell me the customers keep coming.{13}
-m00586	{16}Weaponsmith{14}{n}Welcome. They are a little old, but{13}
+m00578	Yeah, I figured as much. Buying after the repairs are done comes to the same thing anyway.{13}
+m00579	Just as I thought. I figured you wouldn't buy one.{13}
+m00580	Once the repairs are done, we'll set sail right away. Don't be late, now.{12}
+m00581	Here you go. Don't lose it before you board the ship.{13}
+m00582	{16}Man{14}{n}This town's weapon shop only sells the same old weapons from way back, so no customers come and they're barely scraping by.{13}
+m00583	{16}Man{14}{n}The weapon shop here says it'll close for a while, but I wonder if they mean to start selling something new?{13}
+m00584	{16}Man{14}{n}The weapon shop in this town opened a new spell shop, and it looks like it's getting plenty of customers now.{13}
+m00585	{16}Man{14}{n}This town's spell shop was happy, saying that even with the monsters gone, they still get plenty of customers.{13}
+m00586	{16}Weaponsmith{14}{n}Welcome. The weapons are a bit old, but{13}
 m00587	{n}which one will you buy?
-m00588	{16}Weaponsmith{14}{n}Welcome.{13}{n}This is a weapon shop, but nobody buys what I sell.{13}{n}So there is nothing for it. I am thinking of closing for a while.{13}
-m00589	{16}Spell Seller{14}{n}Welcome, welcome. Care for the very latest spells?{13}
-m00590	{16}Shopkeeper{14}{n}Some thugs stole my goods, so I have nothing left to sell.{13}
-m00591	{16}Bartender{14}{n}I can't serve drink to a minor. Sorry, you'll have to do without.{13}
-m00592	{16}Bartender{14}{n}Ah! If it isn't Lando.{13}{n}I can't serve you. All you ever do is run up your tab, and you have never once paid it.{13}
-m00593	{1C:1}{n}Don't be like that. From now on I'll pay cash for my drinks, no more tabs.{13}{n}{16}Bartender{14}{n}Hmm, do you mean that? Then I'll forget what's past.{13}
-m00594	{16}Captain{14}{n}Blast this rust bucket! It needs fixing again.{13}
-m00595	Hello there. Sorry, but there are no sailings for a while again. I have to mend this rust bucket.{13}
+m00588	{16}Weaponsmith{14}{n}Welcome. This is a weapon shop, but nobody ever buys my wares.{13}{n}So there's nothing for it, I'm thinking of closing up for a while.{13}
+m00589	{16}Spell Seller{14}{n}Yes, welcome! How about our latest spells?{13}
+m00590	{16}Shopkeeper{14}{n}Some punks stole my goods, so I'm all sold out.{13}
+m00591	{16}Bartender{14}{n}Can't serve liquor to a minor. Sorry, but you'll have to give it up.{13}
+m00592	{16}Bartender{14}{n}Oh! If it isn't Rando.{13}{n}I can't serve you a drink. All you ever do is run up a tab and never pay it.{13}
+m00593	{1C:1}{n}Aw, don't say that. From now on I'll pay cash and drink, no more tabs.{13}{n}{16}Bartender{14}{n}Hmm, you really mean it? All right then, I'll forget about everything up to now.{13}
+m00594	{16}Captain{14}{n}Ugh, this piece of junk!! I gotta fix it again.{13}
+m00595	Hey there, friend. Sorry, but the ship's out of service again for a while. I've gotta go fix up this old wreck.{13}
 m00596	{10:0}{16}Dabar{14}{n}{10:3}Hey, kid,{11:30} haven't seen you around.{11:40}
 m00597	{10:0}{16}Jibar{14}{n}{10:3}Say, sonny,{11:40} us big boys{11:10}{n}could use{11:10} a drink, see,{11:30}{n}but we're{11:5} a little short.{11:30}
 m00598	{10:0}{16}Gobar{14}{n}{10:3}Ooh,{11:20}{n}he's even{11:10} got a ticket.{11:20}
@@ -56,235 +56,235 @@ m00601	{10:0}{1C:1}{n}{10:3}Hey,{11:20}{10:4} you lot!{11:35}{n}Quit{11:5} shaki
 m00602	{10:0}{16}Dabar{14}{n}{10:3}And who{11:15} are you?{11:25}{n}{10:0}{16}Jibar{14}{n}{10:4}Butt out, old man.{11:10}
 m00603	{10:0}{1C:1}{n}{10:3}O-{11:5}old man?{11:45}{n}...Who are you calling old?{11:15}
 m00604	{10:0}{16}Gobar{14}{n}{10:3}Wh-{11:30}what's with this guy?{11:10}{n}{10:4}Boss,{11:15}{n}let's get him.{11:25}
-m00605	{10:0}{18}Just then, Lando cast the Flam spell.{14}
+m00605	{10:0}{18}Just then, Rando cast the Flam spell.{14}
 m00606	{10:0}{16}Gobar{14}{n}{10:0}Waah!{11:25}{n}{10:0}{1C:1}{n}{10:3}Hey,{11:20} over here!{11:30}
 m00607	{16}Bartender{14}{n}It's 10 Gold a glass, but
 m00608	{12}{n}you don't have enough.{13}
-m00609	Will you have a drink?
-m00610	Here you are.{13}
-m00611	{16}Captain{14}{n}She shouldn't break down again. Come aboard and rest easy.{13}
-m00612	{16}Captain{14}{n}The new ship is a comfortable ride. Do give her a try.{13}
-m00613	You have no ticket. Go and buy one over there.{13}
+m00609	Want a drink?
+m00610	Here you go.{13}
+m00611	{16}Captain{14}{n}It shouldn't break down now, so rest easy and come aboard.{13}
+m00612	{16}Captain{14}{n}The new ship rides real smooth. You've gotta try it out.{13}
+m00613	You don't have a ticket! Go buy one over there first.{13}
 m00614	Board the ship?
-m00615	Don't worry. I told you, she's fine.{13}
-m00616	Port of Ralfa
-m00617	{16}Soldier{14}{n}The Tower of Guen had stood since ages past,{13}{n}and a mere earthquake brought it down.{13}{n}I only hope nothing bad comes of it...{13}
-m00618	{16}Soldier{14}{n}I hear the Dragon Festival in Ranula has been called off.{13}{n}They say that has never happened since the festival began.{13}{n}Well, in times as strange as these, it can't be helped.{13}
-m00619	{16}Soldier{14}{n}There seem to be far more monsters this time than twenty years ago.{13}{n}The proof is that Seris Castle was attacked and wiped off the map.{13}{n}That is how dangerous things are this time.{13}
-m00620	{16}Soldier{14}{n}Wonleek seems to have come through the worst somehow,{13}{n}but why did those things vanish so suddenly?{13}
-m00621	{16}Soldier{14}{n}When the monsters appeared, I thought it was the old days all over again,{13}{n}and that the evil god Agnija had returned.{12}{n}But it seems I was wrong.{13}
-m00622	{16}Soldier{14}{n}Anyone entering Ranula for the first time{13}{n}must register in their own country beforehand.{13}
-m00623	People of Farlayne and Wonleek register at Riesel Castle.{13}{n}Word comes back quickly once you do, so you may as well go now.{13}
-m00624	{16}Soldier{14}{n}The Dragon Festival is almost here, so more and more people are heading for Ranula.{13}
-m00625	{16}Soldier{14}{n}You had better board soon. It must be quite crowded inside.{13}
-m00626	{16}Soldier{14}{n}I hear things are bad in Ranula.{13}{n}Seris Castle was attacked by monsters.{13}{n}So they are handling entry and exit in Yord, but it is not going smoothly.{13}{n}With things as they are, there is even talk of dropping the formalities.{13}
-m00627	{16}Soldier{14}{n}I hear Ranula has its hands full rebuilding Seris Castle.{13}
-m00628	{16}Soldier{14}{n}Rumor has it that Boad of Boad Shipping used to be a pirate.{13}{n}Come to think of it, the pirates did disappear once that company was founded.{13}{n}But no, it couldn't be.{13}
-m00629	{16}Soldier{14}{n}You are off to see the Dragon Festival? I envy you.{13}{n}My child wants to go, but I can't get away, so we have to miss it.{13}{n}Enjoy it for us.{13}
-m00630	{16}Soldier{14}{n}My child wanted to go to the Dragon Festival,{13}{n}but I couldn't get away, so we missed it.{13}{n}I am glad we did.{13}{n}Had we gone, I would have been running for it with a child in tow.{13}
-m00631	{16}Soldier{14}{n}Monsters are coming out of Dragon's Eggs all over the world,{13}{n}and I hear several towns and villages have been attacked.{13}
-m00632	{16}Soldier{14}{n}The monsters are more numerous and more savage than ever.{13}{n}Take care on the road.{13}
-m00633	{16}Soldier{14}{n}The monsters have suddenly vanished,{13}{n}but they may come back, so take care on the road.{13}
-m00634	{16}Woman{14}{n}In the old days, taxes in Ranula were high and the people lived wretchedly.{13}{n}They say young people were even sold as slaves.{13}{n}But since the new king came to the throne,{13}{n}everyone who enters or leaves Ranula is recorded, so no one can get away with such things.{13}{n}You never hear those ugly rumors anymore.{13}
-m00635	{16}Woman{14}{n}Did you know Maskoon was attacked by monsters?{13}{n}They say the Dragon's Egg suddenly turned red and monsters came out.{13}{n}What on earth is a Dragon's Egg, I wonder?{13}
-m00636	{16}Woman{14}{n}Maskoon was attacked by monsters.{13}{n}I hope they don't come to this town, but I am worried.{13}
+m00615	Don't worry, I keep telling you it'll be fine.{13}
+m00616	Port Ralfa
+m00617	{16}Soldier{14}{n}To think the Tower of Guen, which had stood since ancient times, would fall from a mere quake like that...{13}{n}I only hope nothing bad comes of it...{13}
+m00618	{16}Soldier{14}{n}Heard the Dragon Festival in Ranura got canceled. First time that's happened since the festival began.{13}{n}Well, with times this strange, I guess it can't be helped.{13}
+m00619	{16}Soldier{14}{n}These monsters seem far more numerous than the ones twenty years ago.{13}{n}Proof is, Seris Castle was attacked and wiped out without a trace. That's how dangerous it is this time.{13}
+m00620	{16}Soldier{14}{n}Looks like we escaped the crisis at Wonleek somehow, but why did they all vanish so suddenly?{13}
+m00621	{16}Soldier{14}{n}When the monsters appeared, I thought the evil god Agnija had risen again, like long ago.{13}{n}But it seems that wasn't it after all.{13}
+m00622	{16}Soldier{14}{n}Anyone entering Ranura for the first time must file papers in advance with their own nation.{13}
+m00623	For folk of Farleyn and Wonleek, Liesel Castle handles it. File there and word comes back at once, so go on over now.{13}
+m00624	{16}Soldier{14}{n}The Dragon Festival's soon, so more folks are heading off to Ranura.{13}
+m00625	{16}Soldier{14}{n}Best board the ship soon. There should be quite a crowd inside.{13}
+m00626	{16}Soldier{14}{n}Ranura's in trouble, they say. Seris Castle was attacked by monsters.{13}{n}So they're handling border crossings at Yord, but it's not going as smoothly as they'd like.{13}{n}But with things like this, there's talk the procedures might be called off.{13}
+m00627	{16}Soldier{14}{n}In Ranura they're having a hard time rebuilding Seris Castle, I hear.{13}
+m00628	{16}Soldier{14}{n}Word is that Board of Board Shipping used to be a pirate.{13}{n}Come to think of it, ever since that was built, the pirates all vanished. But no, surely that can't be.{13}
+m00629	{16}Soldier{14}{n}You lot off to see the Dragon Festival? I'm jealous.{13}{n}My kid's dying to go to the Dragon Festival, but things came up and I can't take them. Have all the fun you can.{13}
+m00630	{16}Soldier{14}{n}My kid wanted to go to the Dragon Festival, but I was too busy to take 'em.{13}{n}Good thing we didn't go, though. If we had, I'd have had to flee with a kid in tow.{13}
+m00631	{16}Soldier{14}{n}Monsters are pouring out of dragon eggs all over the world, and some towns and villages have been attacked.{13}
+m00632	{16}Soldier{14}{n}The monsters have grown more numerous and more vicious than ever. Take care on your journey.{13}
+m00633	{16}Soldier{14}{n}The monsters vanished all of a sudden, but they may return, so take care on your journey.{13}
+m00634	{16}Woman{14}{n}Old Ranura had such high taxes, the people lived in misery.{13}{n}And young folk were being sold off as slaves, so I hear.{13}{n}But once the new king took the throne, they recorded everyone entering and leaving Ranura, so no one could do evil anymore.{13}{n}So nowadays you just don't hear those awful rumors.{13}
+m00635	{16}Woman{14}{n}Did you hear Maskoon got attacked by monsters?{13}{n}They say a dragon egg suddenly turned red and a monster came out. What are those eggs, anyway?{13}
+m00636	{16}Woman{14}{n}Maskoon was attacked by monsters.{13}{n}I just hope they don't come to this town. I'm worried.{13}
 m00637	{16}Woman{14}{n}Why does one thing after another keep happening like this?{13}
-m00638	{16}Woman{14}{n}For a while I wondered what would become of us, but I am so glad peace is back.{13}{n}We have Barbara to thank for that.{13}
-m00639	{16}Woman{14}{n}I was on my way back from Ralfa to Maskoon{13}{n}when I saw the Dragon's Egg turn red and monsters come out of it.{13}{n}My children were at home, so I tried to hurry to them,{13}{n}but the monsters chased me, and I ran all the way here without thinking.{13}{n}A soldier told me later that they had fled to Riesel with Mayor Fols.{13}{n}I can't wait to see them safe and sound.{13}
-m00640	{16}Man{14}{n}The ship is packed with people going to see the Dragon Festival. It looks like another lively year.{13}
-m00641	{16}Man{14}{n}Yord is full of people who fled from Seris.{13}{n}There are monsters over there too.{13}
-m00642	{16}Man{14}{n}No sooner were the monsters gone than more people started going to pray at the sanctuary in Yord.{13}
-m00643	{16}Man{14}{n}The spell seller here collects antiques as a hobby.{13}{n}If you have anything unusual, show it to him.{12}{n}He is sure to want it.{13}
-m00644	{16}Man{14}{n}The Tower of Guen held the stone tablet of the Silence spell, but when it fell, the tablet was lost.{13}{n}Now the only way to get the Silence spell is to buy it from the spell seller here.{13}{n}And what did the fellow do? He doubled the price.{13}
-m00645	It hardly sold for a while at that price,{13}{n}but since the monsters appeared it seems to be selling well.{13}
-m00646	{16}Man{14}{n}With the monsters gone, nobody comes to buy the Silence spell anymore.{13}{n}I expect that spell seller will start selling antiques before long.{13}
-m00647	{16}Woman{14}{n}Welcome. This is the ticket office. A ticket costs 100 Gold.{13}
-m00648	You don't have enough money, I'm afraid.{13}
+m00638	{16}Woman{14}{n}For a while I feared the worst, but I'm so glad it's peaceful now. It's all thanks to Lady Barbara.{13}
+m00639	{16}Woman{14}{n}On my way back from Ralfa to Maskoon, I saw a dragon egg turn red and a monster come out of it.{13}{n}My children were home, so I rushed to save them, but monsters chased me and I fled here in a panic.{13}{n}A soldier told me later they'd fled to Liesel with Mayor Fols. I want to see them safe soon.{13}
+m00640	{16}Man{14}{n}The ship's packed with Dragon Festival sightseers. Looks like another lively year.{13}
+m00641	{16}Man{14}{n}Yord's packed with people who fled from Seris. There are monsters over there too.{13}
+m00642	{16}Man{14}{n}The moment the monsters vanished, more and more people started going to pray at the Yord sanctuary.{13}
+m00643	{16}Man{14}{n}The spell shop here collects antiques as a hobby.{13}{n}If you've got anything rare, show it. I bet they'll want to buy it.{13}
+m00644	{16}Man{14}{n}There was a stone tablet with the Sailes spell at Gwen Tower, but it fell and is gone now.{13}{n}So now the only way to get the Sailes spell is to buy it at the spell shop here.{13}{n}And then that spell shop guy started selling it at double the price.{13}
+m00645	But the price was high for a while, so it didn't sell much. Since the monsters showed up, though, it's been selling pretty well.{13}
+m00646	{16}Man{14}{n}Since the monsters are gone, nobody comes to buy Sailes spells anymore.{13}{n}I bet that spell shop starts selling antiques before long.{13}
+m00647	{16}Woman{14}{n}Welcome. This is the ticket booth. They're 100 Gold each.{13}
+m00648	Sir, you're short on money.{13}
 m00649	It seems you can't carry any more.{13}
 m00650	Oh, I see...{13}
 m00651	Here you are. Thank you very much.{13}
-m00652	{16}Spell Seller{14}{n}Oh, welcome. Care for the Silence spell?{13}{n}It is 200 Gold apiece, but you don't seem to have enough.{13}{n}By the way, those weapons of yours look awfully old.{13}{n}What!? ...Th-that is the Holy set!{13}
-m00653	What do you say? I love collecting antiques. Would you part with them?{13}{n}{1C:0}{n}Sorry, but these mean a lot to me. I couldn't sell them.{13}{n}{16}Spell Seller{14}{n}Come now, I will pay you a good price...{13}{n}{1C:0}{n}Sorry, but I really can't sell them.{13}
-m00654	{16}Spell Seller{14}{n}I see... What a pity.{13}{n}Well, if you change your mind, come by at any time.{13}
-m00655	{16}Spell Seller{14}{n}Oh, welcome. Have you decided to part with the Holy set?{13}{n}{1C:0}{n}Sorry, but I really can't sell it.{13}{n}{16}Spell Seller{14}{n}I see... What a pity.{13}{n}Well, if you change your mind, come by at any time.{13}
+m00652	{16}Spell Seller{14}{n}Oh, welcome.{13}{n}How about a Sailes spell?{13}{n}It's 200 Gold each, but it seems you're a bit short on money.{13}{n}By the way, that weapon you're carrying looks awfully old.{13}{n}Oh my!! ... Th-that's... the Holy series!!{13}
+m00653	How about it? I'm fond of collecting antiques, you see. Won't you part with it?{13}{n}{1C:0}{n}Sorry, but this is an important weapon. I can't sell it.{13}{n}{16}Spell Seller{14}{n}Now don't say that. I'll pay you a high price for it...{13}{n}{1C:0}{n}Sorry, but I really can't sell it.{13}
+m00654	{16}Spell Seller{14}{n}I see... what a shame. Well, if you change your mind, come by anytime.{13}
+m00655	{16}Spell Seller{14}{n}Oh, welcome. Have you decided to part with the Holy set?{13}{n}{1C:0}{n}Sorry, but I really can't sell it.{13}{n}{16}Spell Seller{14}{n}I see... what a shame. Well, if you change your mind, come by anytime.{13}
 m00656	{16}Spell Seller{14}{n}Oh, welcome. Have you decided to part with the Holy set?{13}
-m00657	{1C:0}{n}I think I'd like you to buy it after all...{13}{n}{16}Spell Seller{14}{n}Is that so? You have come round at last.{13}{n}Now, as for the price,{13}{n}those weapons once went for something like 60000 to 100000 Gold.{13}{n}{1C:0}{n}I don't need that much. Enough for a ticket for the ship will do.{13}
-m00658	{16}Spell Seller{14}{n}I see. Then shall we say 150 Gold for the lot?{13}{n}{1C:0}{n}That's a relief. That will buy the ticket.{13}
-m00659	{16}Spell Seller{14}{n}And I am delighted to get my hands on something so rare.{13}{n}Well then, have a good journey.{13}
-m00660	{1C:1}{n}Atlas, how can you be such a soft touch?{13}{n}If you were selling anyway, you should've asked for more.{13}{n}{1C:0}{n}I thought, as long as we can get on the ship...{13}{n}{1C:1}{n}You really don't know the world...{12}{n}Ah, never mind. Let's go buy those tickets.{13}
-m00661	{1C:0}{n}Sorry, but I really can't sell it.{13}{n}{16}Spell Seller{14}{n}I see... What a pity.{13}{n}Well, if you change your mind, come by at any time.{13}
-m00662	{16}Spell Seller{14}{n}Oh, welcome. Care for the Silence spell?{13}{n}{1C:0}{n}Actually, I have a favor to ask...{13}{n}{16}Spell Seller{14}{n}No use haggling. I sell it for 200 Gold and not a coin less.{13}{n}{1C:1}{n}That's not it. Here, take a look at this. You don't see one of these every day.{13}
-m00663	{16}Spell Seller{14}{n}Hmm . . . . . . .{13}{n}This is very old indeed. Would you care to sell it?{13}{n}{1C:0}{n}That's a relief. How much will you give us?{13}{n}{16}Spell Seller{14}{n}10 Gold.{13}{n}{1C:1}{n}Don't talk rubbish.{13}{n}These used to go for 60000 to 100000 Gold.{13}
-m00664	{16}Spell Seller{14}{n}A-all right. F-fifty Gold apiece. That will do, won't it?{13}{n}{1C:1}{n}I guess it'll have to. All right, Atlas?{13}{n}{1C:0}{n}Sure.{13}
+m00657	{1C:0}{n}Actually, I was hoping you'd buy this...{13}{n}{16}Spell Seller{14}{n}I see, you've finally come around to it.{13}{n}Well then, about the price. That weapon used to go for around 60000 to 100000 Gold long ago.{13}{n}{1C:0}{n}I don't need that much. Just enough to buy a ticket for the ship.{13}
+m00658	{16}Spell Seller{14}{n}I see. How about 150 Gold for the lot, then?{13}{n}{1C:0}{n}That's a relief. That will buy the ticket.{13}
+m00659	{16}Spell Seller{14}{n}Well now, I'm glad to get my hands on something rare, too. Have a good trip.{13}
+m00660	{1C:1}{n}Atlas, why are you such a pushover?{13}{n}You were selling anyway, so you should've charged way more.{13}{n}{1C:0}{n}I just figured as long as we can board the ship...{13}{n}{1C:1}{n}What a naive guy...{12}{n}Well, whatever. Let's hurry and buy the tickets.{13}
+m00661	{1C:0}{n}Sorry, but I really can't sell it.{13}{n}{16}Spell Seller{14}{n}I see... what a shame. Well, if you change your mind, come by anytime.{13}
+m00662	{16}Spell Seller{14}{n}Oh, welcome. How about the Sailes spell?{13}{n}{1C:0}{n}I've got a bit of a favor to ask...{13}{n}{16}Spell Seller{14}{n}No use haggling. I sell it for 200 Gold and not a coin less.{13}{n}{1C:1}{n}No, no. Here, take a look at this. It's something you rarely get to see.{13}
+m00663	{16}Spell Seller{14}{n}Hmm......... This is quite an old piece. If you don't mind, won't you sell it to me?{13}{n}{1C:0}{n}That's a help. How much will you give me for it?{13}{n}{16}Spell Seller{14}{n}10 Gold.{13}{n}{1C:1}{n}Quit talking nonsense. It must've gone for around 60000 to 100000 Gold back in the day.{13}
+m00664	{16}Spell Seller{14}{n}A-all right. F-fifty Gold apiece. That will do, won't it?{13}{n}{1C:1}{n}Guess there's no helping it. That okay, Atlas?{13}{n}{1C:0}{n}Sure.{13}
 m00665	If you find anything else of interest, let me pay you well for it.{13}
-m00666	{16}Spell Seller{14}{n}Oh, welcome. I now sell weapons as well as the Silence spell.{13}{n}Antiques they may be, but they are weapons all the same, so I can't lower the price.{13}
-m00667	{n}Please come again.{13}
-m00668	{16}Spell Seller{14}{n}Oh, welcome. Care for the Silence spell?{13}{n}It is 200 Gold apiece.{12}{n}
-m00669	You don't seem to have enough money.{13}
-m00670	You don't seem able to carry any more.{13}
-m00671	Buy Silence?
+m00666	{16}Spell Seller{14}{n}Oh, welcome. We've started selling weapons now, not just Sailes spells.{13}{n}Antique or not, a weapon's a weapon, so I can't lower the price.{13}
+m00667	{n}Come again.{13}
+m00668	{16}Spell Seller{14}{n}Oh, welcome. How about the Sailes spell?{13}{n}One is 200 Gold.{12}{n}
+m00669	Looks like you're short on money.{13}
+m00670	Looks like you can't carry any more.{13}
+m00671	Buy Sailes?
 m00672	I see...{n}
-m00673	And there is nothing handier...{13}
-m00674	Please come again.{13}
-m00675	Why, thank you very much.{13}
+m00673	And such a handy thing, too...{13}
+m00674	Come again.{13}
+m00675	Why, thank you kindly.{13}
 m00676	{16}Holy Sword{18} handed over.
 m00677	{12}{n}{16}Holy Armor{18} handed over.
 m00678	{12}{n}{16}Holy Shield{18} handed over.{1A}
 m00679	{16}Spell Seller{14}{n}Yes, yes, thank you kindly.{13}{n}Here you are, then: 150 Gold.{13}
 m00680	{18}Received 150 Gold.{14}
-m00681	{16}Soldier{14}{n}Hold on. Have you registered to travel to Ranula?{13}
-m00682	{1C:0}{n}I'm Atlas. I just registered at Riesel Castle.{13}
-m00683	{16}Soldier{14}{n}Atlas, is it? One moment.{13}{n}Let me see, Atlas, Atlas...{13}{n}It doesn't seem to have come through yet. Why not go back to Riesel and check?{13}
-m00684	{1C:1}{n}Sure, of course we have.{13}{n}{16}Soldier{14}{n}Then write your names there.{13}{n}Lando and Atlas? Word came about Atlas a little while ago.{13}{n}Now, Lando...{13}{n}Here it is. Good, you may pass. Enjoy the Dragon Festival.{13}
-m00685	{1C:0}{n}Atlas and Lando.{13}{n}{16}Soldier{14}{n}Hm, here you are. Good, you may pass.{13}
-m00686	{16}Soldier{14}{n}Hold on.{12}{n}Have you registered to travel to Ranula?{13}{n}Anyone entering Ranula for the first time must register in their own country beforehand.{13}
-m00687	{16}Soldier{14}{n}Hold on. If you are going to Ranula, write your names in this.{13}
-m00688	{16}Soldier{14}{n}Also, do you happen to know a young lady named Flora? She is from Ranula.{13}{n}{1C:0}{n}So word has reached even here... It's no use. Let's give up.{13}{n}{1C:2}{n}I'm sorry. I've put you to all this trouble.{13}{n}{1C:1}{n}You sure have.{13}{n}{1C:0}{n}Lando, don't be so hard on her. It isn't fair.{13}
-m00689	{16}Soldier{14}{n}Good, you may pass.{13}
-m00690	{16}Soldier{14}{n}Hold on. If you are going to Ranula, write your names in this.{13}{n}Also, do you happen to know a young lady named Flora? She is from Ranula.{13}{n}{1C:1}{n}That dirty old man! He just won't give up.{13}{n}{1C:0}{n}Shall we try to talk Gerald round?{13}{n}{1C:1}{n}Forget him. He's not worth it.{13}
-m00691	{16}Man{14}{n}Your ticket, please.
-m00692	You don't seem to have a ticket.{13}
-m00693	Please hurry aboard. We are about to leave.{13}
-m00694	{1C:1}{n}Come to think of it, we've got no money for tickets.{13}{n}Hey, Atlas, you're a prince. How come you're broke?{13}{n}{1C:0}{n}What? You know why, Lando.{13}{n}Those thugs at the Port of Rondo took it all...{13}{n}{1C:1}{n}Right, so they did. Then we'll have to scrape some money together somehow.{13}
-m00695	{1C:1}{n}We'll have to scrape together the money for tickets somehow.{13}
+m00681	{16}Soldier{14}{n}Hold on a moment. Have you filed the papers to enter Ranura?{13}
+m00682	{1C:0}{n}I'm Atlas. I just filed a permit at Liesel Castle.{13}
+m00683	{16}Soldier{14}{n}Atlas, right? Hold on just a moment.{13}{n}Let's see, Atlas, Atlas...{13}{n}Doesn't look like you're on here yet. Why not head back to Liesel and check again?{13}
+m00684	{1C:1}{n}Yeah, of course we have.{13}{n}{16}Soldier{14}{n}Then write your name there, please.{13}{n}Rando and Atlas? Atlas checked in a bit ago. Rando, let's see...{13}{n}Here it is. All right, go on through. Enjoy the Dragon Festival.{13}
+m00685	{1C:0}{n}Atlas and Rando.{13}{n}{16}Soldier{14}{n}Hm, here it is. All right, go on through.{13}
+m00686	{16}Soldier{14}{n}Hold on a moment. Have you filed the papers to enter Ranura?{12}{n}Anyone entering Ranura for the first time must file papers in advance with their own nation.{13}
+m00687	{16}Soldier{14}{n}Hold on. If you're headed to Ranura, write your name here.{13}
+m00688	{16}Soldier{14}{n}Oh, and do you know a young lady named Flora? She's a girl from Ranura.{13}{n}{1C:0}{n}Word's reached even this far, huh. Nothing for it... I'll give up.{13}{n}{1C:2}{n}I'm sorry. Putting you through all this because of me.{13}{n}{1C:1}{n}You said it. Honestly.{13}{n}{1C:0}{n}Rando, don't be so hard on her. Have a heart.{13}
+m00689	{16}Soldier{14}{n}All right, you may pass.{13}
+m00690	{16}Soldier{14}{n}Hold on. If you're headed to Ranura, write your name here.{13}{n}All right, you may pass.{13}{n}Oh, and do you know a young lady named Flora? She's a girl from Ranura.{13}{n}{1C:1}{n}That lecherous old geezer!! He's quite the persistent one.{13}{n}{1C:0}{n}Shall we try to talk Gerald around?{13}{n}{1C:1}{n}Leave a guy like that alone.{13}
+m00691	{16}Man{14}{n}Your ticket, please, sir.
+m00692	Looks like you don't have a ticket.{13}
+m00693	Please board quickly. We're about to depart.{13}
+m00694	{1C:1}{n}Now that you mention it, we've no money for tickets. Hey Atlas, how come a prince like you is broke?{13}{n}{1C:0}{n}Huh? You know too, Rando. Some punk at Rondo harbor made off with it...{13}{n}{1C:1}{n}Oh, right, that's how it was. Then we'll have to scrape up some money somehow.{13}
+m00695	{1C:1}{n}We've got to come up with the money for a ticket somehow.{13}
 m00696	Silica Village
-m00697	{16}Ose{14}{n}I am the headman of this village of Silica.{13}{n}In the old days I taught spells only to those who played a game with me.{13}{n}But nowadays, play me all you like, I teach you nothing.{12}{n}Wa ha ha...{13}
-m00698	{16}Seora{14}{n}My, my, how unusual.{13}{n}Visitors, in a village of nothing but old folk like this.{13}
-m00699	{16}Selim{14}{n}If I play here, that goes like so, so I play there,{13}{n}and then... mutter, mutter...{13}
-m00700	{16}Orem{14}{n}Grr, grr, grr. How long are you going to sit there thinking? Honestly. Grr, grr, grr, grr.{13}
-m00701	{16}Abel{14}{n}After all that... days and days of it... and I had got so far...{13}
-m00702	{16}Abel{14}{n}Ha ha ha! How do you like that?{13}
-m00703	{16}Tabal{14}{n}Wa ha ha ha! The earthquake tipped the game board right over.{13}{n}I was about to lose, so it came just in time. Wa ha ha ha!{13}
-m00704	{16}Tabal{14}{n}Hmmm, I am about to lose again...{13}{n}I don't suppose we could have another earthquake...{13}
-m00705	{16}Rizon{14}{n}I am thinking of making a new game.{13}{n}Making a game is hard work, you know.{13}
-m00706	{16}Rizon{14}{n}Once this new game is finished, it is sure to be the talk of the land.{13}{n}Perhaps I should start thinking of a name.{13}
-m00707	{16}Gank{14}{n}Hmph. Games, indeed.{12}{n}Ask me all you like, I will not play.{13}{n}If I stay on here, it is not because I want to play games.{13}{n}It is because there is no telling when that fool son of mine will come home.{13}
-m00708	{16}Gank{14}{n}Hmph. Games, indeed.{12}{n}Just as I thought, there was no fun in it at all.{13}
-m00709	{16}Gank{14}{n}I must say, games are great fun after all.{13}
-m00710	{16}Hanna{14}{n}Honestly, my husband never will admit what he feels.{13}{n}He is dying to play, and yet he goes on being stubborn.{13}{n}He should just ask them to let him join in.{13}
-m00711	{16}Hanna{14}{n}It seems my husband rather took to the game after all.{13}{n}But he played once and lost, so he flew into a temper and says he will never play again.{13}{n}He should just have another go.{13}
-m00712	{16}Hanna{14}{n}My husband happened to win a game,{13}{n}and now he is so pleased with himself there is no living with him.{13}
-m00713	{16}Roderick{14}{n}I am working on a new spell called Transform,{13}{n}but it will not come right.{13}
+m00697	{16}Ose{14}{n}I'm the elder of this village of Silica. Long ago, I taught spells only to those who played a game with me.{13}{n}But these days, even if you play a game with me, I won't teach you a thing. Wa-ha-ha...{13}
+m00698	{16}Theola{14}{n}Well, well, how rare. A guest coming to a village of nothing but old folk like this.{13}
+m00699	{16}Selim{14}{n}Play here and that turns into this, so play over there, and then... mutter, mutter...{13}
+m00700	{16}Orem{14}{n}Grr, grr, grr. How long are you going to think about it? Honestly! Grr, grr, grr, grr.{13}
+m00701	{16}Abel{14}{n}After all that... so many days... and I'd gotten that far...{13}
+m00702	{16}Abel{14}{n}Hah-hah-hah! How about that, eh?{13}
+m00703	{16}Tabal{14}{n}Wah-hah-hah-hah! The earthquake flipped the whole game board over.{13}{n}I was about to lose, so the timing was just perfect. Wah-hah-hah-hah.{13}
+m00704	{16}Tabal{14}{n}Mmmm, I'm about to lose again... Won't another earthquake come along...?{13}
+m00705	{16}Rizon{14}{n}I'm thinking of making a new game next. Making a game is hard work, you know.{13}
+m00706	{16}Rizon{14}{n}When this new game is done, it's sure to be the talk of the town. Maybe I'll start dreaming up a name now.{13}
+m00707	{16}Gank{14}{n}Hmph. Game, my foot.{12}{n}No matter how much you tempt me, I won't play.{12}{n}The reason I stay here forever isn't that I want to play games. It's that I never know when that fool son of mine will come back.{13}
+m00708	{16}Gank{14}{n}Hmph, what kind of game is that. Wasn't the least bit fun after all.{13}
+m00709	{16}Gank{14}{n}Games really are wonderful things after all.{13}
+m00710	{16}Hannah{14}{n}Honestly, my grandfather is never straight with anyone.{13}{n}He really wants to play, but he keeps being stubborn about it. He should just hurry up and join in the game.{13}
+m00711	{16}Hannah{14}{n}It seems grandfather actually took quite a liking to the game.{13}{n}But he played once and lost, so he got angry and now says he'll never play again. He really should give it another try.{13}
+m00712	{16}Hannah{14}{n}Grandpa just happened to win a game, and now he's so thrilled it's a real handful.{13}
+m00713	{16}Roderick{14}{n}I'm working on a new spell called Change, but it just won't come together.{13}
 m00714	{16}Roderick{14}{n}
-m00715	Oho, if it isn't my half-baked fool of a son.{13}{n}Where have you been gadding about?{13}
-m00716	{1C:1}{n}Shut it, you senile old coot.{13}{n}{16}Roderick{14}{n}Fine words, coming from you.{13}{n}There do seem to be a great many red slimes about lately, hm?{13}
-m00717	{1C:1}{n}A-all right. I was wrong.{13}{n}{16}Roderick{14}{n}As long as you know it.{n}
-m00718	Be more careful the next time you use Flam.{13}
-m00719	{16}Roderick{14}{n}Ah, my fool son.{13}{n}Lucky for you, the monsters have driven off the red slimes.{13}{n}Mark my words, spells are tricky things, and not so easily made. Understood?{13}
-m00720	{1C:1}{n}Yeah, I know.{13}{n}You're the one who'd better not botch that Transform spell and make something weird, old man.{13}{n}{16}Roderick{14}{n}Do not mock me.{13}{n}I have been at this far longer than you.{13}{n}I do not make blunders like yours.{13}
-m00721	{16}Roderick{14}{n}Now then, you there, the biggest one.{13}{n}Do you happen to know me?{13}{n}{1C:3}{n}Cindy not know.{13}
-m00722	{16}Roderick{14}{n}I see. That is just as well.{13}{n}{1C:0}{n}Is something the matter?{13}{n}{16}Roderick{14}{n}No, nothing at all.{13}
-m00723	{16}Roderick{14}{n}Lando, what became of the big one who was with you?{13}{n}The truth is... that one turned up while I was working on the Transform spell.{13}{n}I tried the spell on them, it went wrong, and that body was the result.{13}
+m00715	Oh, if it isn't my half-baked fool of a son. Where have you been loafing about?{13}
+m00716	{1C:1}{n}Shut it, you senile geezer.{13}{n}{16}Roderick{14}{n}Fancy you saying a thing like that. Lately the red slimes have gotten awfully numerous, haven't they? Hm?{13}
+m00717	{1C:1}{n}A-all right. I was wrong, okay.{13}{n}{16}Roderick{14}{n}As long as you understand, that's fine.{n}
+m00718	Next time you use Flam, you'd best be careful.{13}
+m00719	{16}Roderick{14}{n}Oh, my foolish son. Lucky you, the monsters cleared out the red slimes for you.{13}{n}Listen here, spells are quite a tricky thing. You can't just whip them up so easily. Understand?{13}
+m00720	{1C:1}{n}Yeah, I get it. You're the one who'd better not botch that Change spell and make something weird, Pop.{13}{n}{16}Roderick{14}{n}Don't mock me. I've got far more years of experience than the likes of you.{13}{n}I won't make blunders like you do.{13}
+m00721	{16}Roderick{14}{n}Hey, you there, the big one. Don't you know who I am?{13}{n}{1C:3}{n}Cindy doesn't know.{13}
+m00722	{16}Roderick{14}{n}I see. That's good, then.{13}{n}{1C:0}{n}Is something the matter?{13}{n}{16}Roderick{14}{n}No, it's nothing.{13}
+m00723	{16}Roderick{14}{n}Rando, what became of the big one who was with you?{13}{n}The truth is... that one turned up while I was working on the Transform spell.{13}{n}I tried the spell on them, it went wrong, and that body was the result.{13}
 m00724	Tell them I will change them back once the spell is finished.{13}
-m00725	{1C:1}{n}Why, you senile old coot!{13}{n}You call me a fool, and then you go and botch a spell yourself!{13}
-m00726	{1C:1}{n}That one... isn't coming back. Poor thing...{13}
-m00727	{16}Roderick{14}{n}No, Lando, hear me out.{13}{n}It was after the monsters appeared and King Selios left this country on his dragon.{13}{n}One day that dragon came to me.{13}
-m00728	It seemed to want to tell me something, but it could not speak, and I was at a loss.{13}{n}In time I lost patience. I thought that if I turned it into a human, as an experiment too, I would learn what it wanted to say,{13}{n}so I tried the Transform spell on it.{13}
-m00729	Well, the result was not bad.{13}
-m00730	{1C:1}{n}What part of that is "not bad"?{13}{n}{16}Roderick{14}{n}Quite so... I had forgotten something important.{13}{n}The moment it transforms, it loses every memory it had.{13}
-m00731	In truth, it now thinks in human words, and so it simply cannot make sense of the memories from before.{13}{n}That is the problem I must solve next. Something must be done...{13}{n}{1C:1}{n}The old coot never learns.{13}
-m00732	{16}Orea{14}{n}Long ago we sages went out from a land called Rastaban to every corner of the world,{13}{n}and taught spells to the people.{13}{n}But then spellbooks came to be bought and sold, and there was nothing left for us to do.{13}{n}For want of anything better we took to playing games hereabouts, and little by little people gathered,{13}{n}until it grew into a village.{13}
-m00733	{16}Arnaud{14}{n}I mean to perfect a new spell{13}{n}and take everyone's breath away.{13}{n}The power of a spell depends on Wisdom, so if Wisdom could be raised,{13}{n}the effect should be all the greater.{13}
-m00734	{16}Arnaud{14}{n}My new spells are finished at last.{13}{n}They are called Stol and Ent, and they change Wisdom.{13}{n}The weaponsmith of Rondo came to me, saying he could not sell his old weapons or make a living, and wanted to open a spell shop,{13}{n}so I taught them to him.{12}{n}If you want them, go and see him.{13}
-m00735	{16}Arnaud{14}{n}The weaponsmith of Rondo is doing so well out of the spells{13}{n}that he says he will give me half of what he takes.{13}
-m00736	{16}Deem{14}{n}I am a specialist in Hyul,{13}{n}and I am working on an attack spell stronger than Hyul.{13}{n}Once it is finished, I shall be as sought after as I was in the old days.{13}
-m00737	{16}Deem{14}{n}I am a specialist in Hyul,{13}{n}and I am working on an attack spell stronger than Hyul.{13}
-m00738	I have managed to make it hit harder than Hyul, but I cannot get the arrows of ice to strike every enemy at once.{13}{n}If only I had something to give me a clue...{13}
-m00739	{1C:1}{n}That reminds me, old Deem.{13}{n}{16}Deem{14}{n}What is it, Lando?{13}{n}{1C:1}{n}Have a look at this staff. I bet it'll give you a clue.{13}
-m00740	{16}Staff Fragment{18} handed over.{1A}
-m00741	{16}Deem{14}{n}Hmmm!{13}{n}Wh-where did you get this?{13}{n}There is a spell on it stronger than Flam...{13}
-m00742	Why, this is Bramna!{13}{n}So Bramna was as simple a thing as this...{13}{n}Ah, of course. I must not dawdle.{12}{n}Wait a moment.{13}{n}{18}Deem is writing something down.{14}{13}{n}{16}Deem{14}{n}There, how is that? Bramna, complete.{13}
-m00743	And then, if I do this here...{13}{n}Hyudna, the spell I have dreamed of.{13}{n}Lando, you will test them for me, won't you?{13}{n}Never fear. Whatever goes wrong, no red slimes will come out.{13}{n}{1C:1}{n}Urk! How do you know about that?{13}
-m00744	{16}Deem{14}{n}Long ago, when I had only just begun my work on Hyudna,{13}{n}I made a mistake and brought out a great crowd of white slimes.{13}{n}One look at those red slimes, and I knew at once who was to blame.{13}
-m00745	Never mind that. You will test them, won't you?{13}{n}{1C:1}{n}All right, all right, I'll do it.{13}
-m00746	{16}Deem{14}{n}Which spellbook do you need?
-m00747	{13}{n}You cannot carry any more.{12}{n}Come back when you have fewer things.{13}
-m00748	{01}Book of Bramna{n}{01}Book of Hyudna
-m00749	{0C}You do not want one? Then come when you have need of it.{13}
+m00725	{1C:1}{n}Why, you senile old coot!! You mock everyone else, but your own spell failed too, didn't it?!{13}
+m00726	{1C:1}{n}He's never coming back now. Poor thing...{13}
+m00727	{16}Roderick{14}{n}No, Rando, won't you hear me out?{13}{n}It was after the monsters appeared and Lord Selios left this land riding a dragon.{13}{n}One day, that dragon came to me.{13}
+m00728	It seemed to want to say something, but it couldn't speak, so I was at a loss too.{13}{n}In time I grew impatient, and thinking I could learn what it wanted while running an experiment if I turned it human, I cast the transformation spell.{13}
+m00729	Well, the result was fair enough.{13}
+m00730	{1C:1}{n}What part of that is fair enough?!{13}{n}{16}Roderick{14}{n}That's just it... I'd forgotten something important.{13}{n}The moment it transformed, it lost all the memories it had up to then.{13}
+m00731	Well, in truth it now thinks in human words, so it just can't recall the memories from before.{13}{n}That's the challenge going forward. I have to do something about it...{13}{n}{1C:1}{n}What a stubborn old geezer.{13}
+m00732	{16}Olea{14}{n}Long ago, we sages scattered out from a land called Rastaban, teaching spells to people everywhere.{13}{n}But spell books came to be bought and sold, and so our role faded away.{13}{n}With nothing else for it, I took to playing games around here, and little by little folk gathered, until it grew into a whole village.{13}
+m00733	{16}Arnaud{14}{n}I mean to perfect a new spell and make the people gasp in wonder.{13}{n}A spell's potency is tied to wisdom, so if you can raise your wisdom, you ought to get a far greater effect.{13}
+m00734	{16}Arnaud{14}{n}At last a new spell is complete. It's called Stall and Ent, and it can change your wisdom.{13}{n}The weapon shop in Rondo couldn't sell its old wares or get by, so he came to me wanting to open a spell shop, and I taught him.{13}{n}If you'd like some, go and pay a visit.{13}
+m00735	{16}Arnaud{14}{n}The weapon shop in Rondo sells plenty of spells and makes good money, so they say they'll give me half their take.{13}
+m00736	{16}Deem{14}{n}I'm a specialist in Hur, but I'm researching an attack spell even stronger than Hur.{13}{n}Once this is finished, I'll be the toast of the town again, just like in the old days.{13}
+m00737	{16}Deem{14}{n}I'm a specialist in Hur, but I'm researching an attack spell even stronger than Hur.{13}
+m00738	I managed to raise its power above Hur's, but it won't fire ice arrows at all the foes, and that has me stumped.{13}{n}If only there were something to give me a clue...{13}
+m00739	{1C:1}{n}Come to think of it, old man Deem.{13}{n}{16}Deem{14}{n}What is it, Rando?{13}{n}{1C:1}{n}Take a look at this staff. I'll bet it's some kind of clue.{13}
+m00740	{16}Staff Shard{18} handed over.{1A}
+m00741	{16}Deem{14}{n}Hmmmm...{13}{n}Wh-where did you get this? There's a spell stronger than Flam cast on it...{13}
+m00742	What, isn't this Bramna?! So Bramna had such a simple mechanism after all...{13}{n}Oh, that's right! No time to dawdle.{13}{n}Hold on a moment.{13}{n}{18}Deem is writing something down.{14}{13}{n}{16}Deem{14}{n}There, how about that? Bramna is complete!{13}
+m00743	And then, if I do this here like so...{13}{n}It's Hydna, my long-cherished dream!{13}{n}Rando, you'll run the experiment, won't you?{13}{n}It'll be fine. Even by mistake, no red slimes will come out.{13}{n}{1C:1}{n}Ngh... How do you know about that?{13}
+m00744	{16}Deem{14}{n}It was long ago, right after I started my research on Hydna.{13}{n}I failed and let out a whole bunch of white slimes once.{13}{n}The moment I saw that red slime, I knew right away who the culprit was.{13}
+m00745	More to the point, you'll run the experiment, won't you?{13}{n}{1C:1}{n}All right, I'll do it. That's what you want, right?{13}
+m00746	{16}Deem{14}{n}Which spell book do you need?
+m00747	{13}{n}You can't carry any more than that. Come back after lightening your load.{13}
+m00748	{01}Book of Bramna{n}{01}Book of Hydna
+m00749	{0C}You don't need one? Then come back when you do.{13}
 m00750	{0C}{16}Book of Bramna{14}, then?
-m00751	{0C}{16}Book of Hyudna{14}, then?
-m00752	{16}Mark{14}{n}I am something of a guide. I tell folk which towns sell which spells.{12}
-m00753	{0C}Which spell do you wish to know about?{12}
+m00751	{0C}{16}Book of Hydna{14}, then?
+m00752	{16}Marc{14}{n}I'm a sort of guide who tells you which towns sell spells.{12}
+m00753	{0C}Which spell do you want to know about?{12}
 m00754	{0C}{1D}, is it...{12}{n}You will find that{n}on sale in {19}
-m00755	Bazunoon
-m00756	Riesel
+m00755	Baznoon
+m00756	Liesel
 m00757	Suel
 m00758	Corcus
 m00759	Rondo
 m00760	{n}Sedal in Soldis
 m00761	Ralfa
-m00762	Richelle
+m00762	Rishell
 m00763	{14}.{12}
 m00764	Maskoon Town
-m00765	{16}Fols{14}{n}Fo fo fo. A lively child is the best kind of child.{13}{n}I am Fols, mayor of this town of Maskoon.{13}{n}Now then...?{12}{n}I have a feeling I have seen you somewhere before, but where could it have been...{13}
-m00766	{16}Eric{14}{n}This scar on my right hand? I cut myself with a knife when I was young.{12}
-m00767	{16}Child{14}{n}Yay, yay! This house is fun. It has lots of places to hide.{13}
-m00768	{16}Child{14}{n}Oh, you scared me. I'm playing hide-and-seek.{13}
-m00769	{16}Man{14}{n}They say Lord Jeston's successor will be announced soon.{13}{n}Who on earth will it be?{13}
-m00770	{16}Woman{14}{n}Now where have those children of mine got to?{13}{n}Don't tell me they are playing hide-and-seek at Mayor Fols's house again...{13}{n}He is fond of children, and never scolds mine for running about his house.{13}{n}No doubt he is at it again,{12}{n}saying "Fo fo fo, a lively child is the best kind of child,"{13}{n}and enjoying every minute.{13}
-m00771	{16}Old Man{14}{n}North of here, east of Riesel, lies a place called the Cave of Trials.{13}{n}Weapons and such were once kept there, but at some point they all disappeared.{13}
-m00772	{16}Weaponsmith{14}{n}Hey there, welcome. Nothin' but fine weapons here.{13}
+m00765	{16}Fols{14}{n}Ho ho ho... Nothing better than a healthy, lively child.{13}{n}I'm Fols, mayor of this town of Maskoon.{13}{n}Hmm... I feel like I've seen you somewhere before, but where was it...?{13}
+m00766	{16}Eric{14}{n}This scar on my right hand, I got it in my youth from a slip of the knife.{12}
+m00767	{16}Child{14}{n}Yay, yay! This house has so many places to hide. It's so much fun!{13}
+m00768	{16}Child{14}{n}Ah, you startled me! I'm playing hide-and-seek.{13}
+m00769	{16}Man{14}{n}They say Lord Jeston's successor will be announced soon. I wonder who it'll be.{13}
+m00770	{16}Woman{14}{n}Where on earth have my children run off to?{13}{n}Don't tell me they're playing hide-and-seek at Fols's house again...{13}{n}Fols loves children, so he never gets mad even when my kids run all around his house.{13}{n}I bet he's just chuckling away, saying "Ho ho ho, nothing better than a lively child."{13}
+m00771	{16}Old Man{14}{n}North of here, east of Liesel, there's a place called the Cave of Trials.{13}{n}Long ago, weapons and such were stored there, but before anyone knew it, they'd all vanished.{13}
+m00772	{16}Weaponsmith{14}{n}Heya, welcome! We only carry fine weapons here.{13}
 m00773	{0C}Looks like you can't carry any more.{13}
-m00774	{n}What'll it be?
+m00774	{n}What'll you buy?
 m00775	{n}{1D}, eh? There you go. Much obliged!{13}
-m00776	{n}Come again, now.{13}
-m00777	{16}Shopkeeper in the Back{14}{n}Sorry, friend. I haven't decided what to sell yet.{13}{n}The Revealing Bells stopped selling altogether, you see...{12}{n}I keep wondering what might do in their place.{13}
-m00778	{16}Shopkeeper{14}{n}Welcome. What can I do for you?
-m00779	{n}That is a pity.{12}
-m00780	{n}Please come again.{12}
-m00781	Town of Riesel
-m00782	{16}Soldier{14}{n}Ah, Your Highness.{12}{n}Lord Jeston is on the second floor of the castle.{13}{n}Please, go in.{13}
+m00776	{n}Come again!{13}
+m00777	{16}Shopkeeper in the Back{14}{n}Sorry, customer. I haven't decided what to sell yet.{13}{n}My storm bells stopped selling at all... so I keep racking my brains for something good to sell instead.{13}
+m00778	{16}Shopkeeper{14}{n}Welcome. How may I help you?
+m00779	{n}That's a shame.{12}
+m00780	{n}Come again.{12}
+m00781	Liesel Town
+m00782	{16}Soldier{14}{n}Ah, the prince! Lord Jeston is up on the second floor of the castle. Please, go right in.{13}
 m00783	{16}Man{14}{n}When darkness covers the world, a crimson dragon shall hatch from the Dragon's Egg and burn away all evil.{13}{n}Do you know that old saying?{12}{n}
 m00784	My father used to say it all the time.{13}
 m00785	My father used to say it all the time,{13}{n}and I mean to go on saying it all my life, so that people will remember it.{13}
-m00786	{16}Man{14}{n}When darkness covers the world, a crimson dragon shall hatch from the Dragon's Egg and burn away all evil.{13}{n}Do you know that old saying? My father used to say it all the time, but it turned out nothing like that.{13}{n}Who would have thought monsters would come out?{13}
-m00787	{16}Man{14}{n}Listen to this. I saw them.{13}{n}The candidates to succeed Lord Jeston!{13}{n}Just between us, whichever of those three gets it, I fear for our future.{13}
-m00788	{16}Man{14}{n}Listen to this. I saw them, the candidates to succeed Lord Jeston!{13}{n}Just between us, whichever of that lot gets it, I fear for our future.{13}{n}And with monsters outside on top of that, what is to become of Wonleek?{13}
-m00789	{16}Man{14}{n}Listen to this.{13}{n}The candidates to succeed Lord Jeston have been thrown out.{13}{n}With them gone, what will he do for a successor?{13}
-m00790	{16}Man{14}{n}Listen to this.{13}{n}I thought it odd when Lord Jeston threw out his would-be successors.{13}{n}And now, would you believe it, the rumor is that he means to unite us with the Kingdom of Farlayne.{13}
-m00791	{16}Woman{14}{n}My boy keeps catching slimes and bringing them home. It is such a bother.{13}{n}The other day I stepped right on one without noticing. You cannot imagine how horrid it felt.{13}
-m00792	{16}Woman{14}{n}My boy has found some playmates.{13}{n}Two little boys who fled here from Maskoon.{13}
-m00793	But their mother seems to have fled to Ralfa, so they are apart for now. I hope they can be together again soon.{13}
-m00794	Look, that is their mother, right over there.{13}
-m00795	{16}Woman{14}{n}Now that the monsters are gone,{13}{n}my children are overjoyed and running about everywhere.{13}
-m00796	{16}Old Man{14}{n}That earthquake the other day must surely be a sign that the Dragon's Egg is about to hatch.{13}
-m00797	{16}Old Man{14}{n}I was sure that earthquake the other day was a sign that the Dragon's Egg would hatch.{13}{n}But I never dreamed monsters would be born from it.{13}
-m00798	{16}Old Man{14}{n}It is a long while now since King Selios went off to fight the monsters.{13}{n}What can have become of him?{13}
-m00799	{16}Old Man{14}{n}Good, good. The goddess Freya's anger seems to have passed at last.{13}{n}The trouble with young people today is that they do not believe in the gods.{13}
-m00800	{16}Child{14}{n}Hey, hey, mister. It's fun when you poke a slime.{13}{n}I love it. But Mama gets mad.{13}
-m00801	{16}Child{14}{n}Mama says I can't go outside the town.{13}
-m00802	She says there are scary monsters, so I'm not allowed.{13}
-m00803	But I made some friends, so it's fun in town too.{13}
-m00804	{16}Child{14}{n}The scary monsters are finally gone, so I can go outside the town now.{13}
+m00786	{16}Man{14}{n}When the world is wrapped in darkness, a crimson dragon will hatch from the dragon's egg and burn away all evil.{13}{n}Know that old legend? My father used to tell it, but it sure turned out different. Who'd have thought monsters would come out.{13}
+m00787	{16}Man{14}{n}Listen, listen, I saw 'em! The candidates to succeed Lord Jeston!!{13}{n}Just between us, though. With those three, whoever takes over, the future looks shaky.{13}
+m00788	{16}Man{14}{n}Listen, I saw him! Lord Jeston's candidate to be his heir!!{13}{n}Just between us, with that one as heir, the future looks shaky no matter who takes over. And monsters outside too. What'll become of Wonleek?{13}
+m00789	{16}Man{14}{n}Listen to this! Lord Jeston's heir candidates got thrown out.{13}{n}They threw those folks out, so what'll he do about an heir now?{13}
+m00790	{16}Man{14}{n}Listen to this. Lord Jeston drove out the other heirs, so I thought something was off.{13}{n}And now word is he's trying to merge with the Kingdom of Farleyn!{13}
+m00791	{16}Woman{14}{n}My kid keeps catching slimes and bringing them home. It's such a bother.{13}{n}The other day I stepped on one without noticing. So disgusting, I can't stand it.{13}
+m00792	{16}Woman{14}{n}My child made some playmates. Two boys who fled here from Maskoon, they say.{13}
+m00793	But their mother seems to have fled to Ralfa, so they're apart for now. I hope they can be together again soon.{13}
+m00794	See, that woman over there is those children's mother.{13}
+m00795	{16}Woman{14}{n}The monsters are gone, so my kids are overjoyed, running around playing all day.{13}
+m00796	{16}Old Man{14}{n}That quake the other day must be a sign the dragon's egg is about to hatch.{13}
+m00797	{16}Old Man{14}{n}I was sure that quake a while back was the sign the dragon's egg was about to hatch.{13}{n}But I never dreamed monsters would be born instead.{13}
+m00798	{16}Old Man{14}{n}It's been quite a while since Lord Selios set off to slay the monsters. I wonder how he's faring.{13}
+m00799	{16}Old Man{14}{n}Oh, thank goodness. The goddess Freya's anger has finally calmed.{13}{n}Young folk these days don't believe in the gods. That's the trouble.{13}
+m00800	{16}Child{14}{n}Hey, hey, mister. Pokin' slimes is really fun, y'know.{13}{n}I just love it. But mama gets mad, y'know.{13}
+m00801	{16}Child{14}{n}Mama tells me not to go outside the town.{13}
+m00802	She says it's no good 'cause there's scary monsters out there.{13}
+m00803	But I made some playmates, so it's fun even inside the town.{13}
+m00804	{16}Child{14}{n}The scary monsters are gone at last, so now we can go outside the town.{13}
 m00805	{16}Fols{14}{n}
-m00806	Fo fo fo. A lively child is the best kind of child.{13}{n}I fled all the way here with the children who were playing at my house.{13}
-m00807	Their mother is in Ralfa, I am told, so she will no doubt come here before long.{13}
-m00808	Now that the monsters are gone,{13}{n}I mean to go back to Maskoon and rebuild the town.{13}
-m00809	{16}Eric{14}{n}I lived in this town once, long ago.{13}{n}It takes me back...{13}
+m00806	Fo fo fo! Nothing better than healthy, lively children.{13}{n}I brought the children who were playing at my house and fled all the way here.{13}
+m00807	Their mother's said to be in Ralfa, so she'll come here before long.{13}
+m00808	The monsters are gone now, so I mean to go to Maskoon and rebuild the town.{13}
+m00809	{16}Eric{14}{n}I lived in this town long ago, you know. How it takes me back...{13}
 m00810	{16}Child{14}{n}
-m00811	They say my mother is in Ralfa.{12}{n}But I'm not lonely.{13}{n}I made a friend here.{13}
-m00812	We ran away from Maskoon.{13}{n}We were apart from our mother until the other day, but now we're together at last.{13}
-m00813	{16}Child{14}{n}There's lots of room outside the town, so playing tag is fun there.{13}
-m00814	{16}Child{14}{n}The two of us always played hide-and-seek together,{13}{n}but it was even more fun with three.{13}
-m00815	{16}Child{14}{n}We played hide-and-seek outside the town, but I could hardly find anyone, and I got fed up.{13}
-m00816	{16}Woman{14}{n}I had been apart from my children ever since the monsters appeared.{13}{n}But we are together again at last.{13}
-m00817	{16}Woman{14}{n}Mayor Fols of Maskoon{13}{n}has gone there with the soldiers to repair the ruined town.{13}
-m00818	{16}Weaponsmith{14}{n}Welcome. If it is weapons you want, a shipment is due from Ranula any day now.{13}{n}Ranula's rules are strict, so getting weapons out is no easy matter.{13}
+m00811	My mom's in Ralfa, they say, but I'm not lonely. I made friends here!{13}
+m00812	We fled here from Maskoon.{13}{n}Until recently I was apart from my mom, but we finally got to be together.{13}
+m00813	{16}Child{14}{n}It's wide open outside town, so tag is more fun out there.{13}
+m00814	{16}Child{14}{n}We two always played hide-and-seek, but with three it was even more fun.{13}
+m00815	{16}Child{14}{n}Played hide-and-seek outside town, but nobody could find anyone. Got sick of it.{13}
+m00816	{16}Woman{14}{n}Ever since the monsters appeared, I'd been apart from my child. But we finally got to be together.{13}
+m00817	{16}Woman{14}{n}Fols, the mayor of Maskoon, went with the soldiers to rebuild the ruined town.{13}
+m00818	{16}Weaponsmith{14}{n}Yes, welcome. If it's weapons, a shipment from Ranura should arrive soon.{13}{n}Ranura has strict rules, so hauling weapons is a real pain.{13}
 m00819	{16}Weaponsmith{14}{n}Welcome.{12}
-m00820	{n}Do come again.{12}
-m00821	{1C:1}{n}Hey, what's your business here? Come on, tell me.{13}{n}{1C:0}{n}Well, that's...{13}
-m00822	{16}Soldier{14}{n}The castle lies beyond here. Do you have business at the castle?{13}
-m00823	{1C:0}{n}I am Prince Atlas of the Kingdom of Farlayne.{13}{n}I would like to give this letter to Lord Jeston.{13}{n}{16}Soldier{14}{n}F-Farlayne!? Do forgive me.{13}{n}Lord Jeston is on the second floor.{13}
-m00824	{16}Soldier{14}{n}Lord Jeston is on the second floor. Please, go in.{13}
-m00825	{16}Soldier{14}{n}Y-Your Highness. It just slipped out.{12}{n}I am terribly sorry.{13}
-m00826	{16}Soldier{14}{n}It was the first time I had ever met Your Highness,{13}{n}and I was so pleased that I was simply bursting to tell someone.{13}
-m00827	{16}Soldier{14}{n}Your Highness,{13}{n}the truth is, he was bursting to tell someone himself.{13}{n}But I said it first, and now he is furious.{13}
-m00828	{16}Soldier{14}{n}You there, what is that sword? You cannot enter the castle carrying such a thing.{13}
-m00829	{1C:0}{n}My name is Atlas. I am the prince of the Kingdom of Farlayne.{13}{n}I have come with a letter from the King for Lord Jeston.{13}{n}{16}Soldier{14}{n}D-do forgive me.{13}{n}Lord Jeston is on the second floor of the castle. Please, go in.{13}
-m00830	{16}Soldier{14}{n}Lord Jeston is on the second floor of the castle. Please, go in.{13}
-m00831	{16}Soldier{14}{n}I told him not to, but he went and blabbed.{13}
-m00832	{16}Soldier{14}{n}I have never seen a man with such a loose tongue.{13}{n}He has no business being a gatekeeper.{13}
-m00833	I am a model gatekeeper. I would never do anything so careless.{13}{n}I am not like him, you see...{13}
+m00820	{n}Please come again.{12}
+m00821	{1C:1}{n}Come on, what kind of errand? Tell me.{13}{n}{1C:0}{n}That's... a bit...{13}
+m00822	{16}Soldier{14}{n}The castle lies ahead. Do you have some business at the castle?{13}
+m00823	{1C:0}{n}I am Prince Atlas of the Kingdom of Farleyn.{13}{n}I would like to deliver this letter to Lord Jeston.{13}{n}{16}Soldier{14}{n}O-of Farleyn!? My deepest apologies. Lord Jeston is on the second floor.{13}
+m00824	{16}Soldier{14}{n}Lord Jeston is on the second floor. Please, go on in.{13}
+m00825	{16}Soldier{14}{n}Y-Your Highness. I let my mouth run away with me. I'm terribly sorry.{13}
+m00826	{16}Soldier{14}{n}It's the first time I've met a prince, so I was so happy I just had to tell someone.{13}
+m00827	{16}Soldier{14}{n}Your Highness, the truth is, he was just dying to tell someone too.{13}{n}But since I was the one who said it, he's all sore about it.{13}
+m00828	{16}Soldier{14}{n}Hey, what's that sword? You can't go into the castle carryin' a thing like that.{13}
+m00829	{1C:0}{n}I am a prince of the Kingdom of Farleyn, and my name is Atlas.{13}{n}I've come bearing a letter from the king to Lord Jeston.{13}{n}{16}Soldier{14}{n}O-oh, my apologies!{13}{n}Lord Jeston is on the castle's second floor. Please, go on in.{13}
+m00830	{16}Soldier{14}{n}Lord Jeston is on the castle's second floor. Please, go on in.{13}
+m00831	{16}Soldier{14}{n}I told him to quit it, but he went and blabbed anyway.{13}
+m00832	{16}Soldier{14}{n}I've never seen anyone with such a loose tongue. He's got no business being a gatekeeper.{13}
+m00833	I am a model gatekeeper. I would never behave so carelessly.{13}{n}I'm nothing like that fellow, after all...{13}
 m00834	{10:0}{1C:1}{n}{10:3}Yo.{11:30} You still hanging around here? Never learn, do you?{11:25}
 m00835	{10:0}{1C:0}{n}{10:3}Oh, hello. Thanks for the other day.{11:28}
 m00836	{10:0}{1C:1}{n}{10:0}Hmph.{10:3}{11:26} Thanks to you, I got called an old man the other day.{11:31}
@@ -299,11 +299,11 @@ m00844	{10:3}So tell me,{11:27} how old do I look to you?{11:20}
 m00845	{10:0}{1C:0}{n}{10:3}Hmm...{11:15}{n}Twenty-one,{11:21} maybe twenty-two?{11:30}
 m00846	{10:0}{1C:1}{n}{10:3}Right, right, exactly.{11:20}
 m00847	{10:4}Ha ha ha ha...{11:17}
-m00848	{10:3}The name's Lando.{11:10}
+m00848	{10:3}The name's Rando.{11:10}
 m00849	{10:0}{1C:0}{n}{10:3}I'm Atlas.{11:20}
 m00850	{10:0}{1C:1}{n}{10:3}Atlas, huh?{11:40}{n}
 m00851	{10:3}So what are you{11:10} up to?{11:20}{n}You've been wandering around for days.{11:30}
-m00852	{10:0}{1C:0}{n}{10:4}I'm going to Riesel Castle.{11:30}
+m00852	{10:0}{1C:0}{n}{10:4}I'm going to Liesel Castle.{11:30}
 m00853	{10:0}{1C:1}{n}{10:3}The castle?{11:20}{n}Don't give me that, a kid like you.{11:30}
 m00854	{10:3}All right, then,{11:30}{n}what business have you got in a place like that?{11:40}
 m00855	{10:0}{1C:0}{n}{10:3}I have{11:25} something to do there.{11:10}
@@ -336,86 +336,86 @@ m00881	{10:0}{1C:1}{n}{10:0}Hm!?{10:3}{11:20} What?{11:25}
 m00882	{10:0}{1C:0}{n}{10:3}I'm Atlas,{11:10} a boy who lives in the town of Ludia.{11:15}
 m00883	{10:6}I'm no prince.{11:30}
 m00884	{10:0}{1C:1}{n}{10:3}Right, of course. My mistake.{11:35}{n}Then let's go, Atlas.{11:10}
-m00885	{18}Lando joined the party.{14}{11:65}
+m00885	{18}Rando joined the party.{14}{11:65}
 m00886	{10:0}{1C:1}{n}{10:3}By the way,{11:15} Atlas,{11:17}{n}can't you do something about that musty old gear?{11:35}
 m00887	{10:3}Those are antiques.{11:30}
 m00888	{10:4}Why not just sell the lot and be done with it?{11:20}
-m00889	Riesel Castle
-m00890	{16}Drant{14}{n}Where do you think you are!{12}{n}This is no place for bumpkins.{13}{n}Get out, and be quick about it!{13}
-m00891	{16}Drant{14}{n}Well, well, if it isn't Your Highness.{13}{n}When I succeed to the title, I hope I may count on your goodwill.{13}
-m00892	{16}Laurence{14}{n}What is it? I am a busy man.{13}{n}I have no time to bother with commoners like you.{13}
-m00893	{16}Laurence{14}{n}I am a very busy man,{13}{n}but for Your Highness I have all the time in the world.{13}
-m00894	{16}Marcey{14}{n}What is it? Looking for Lord Jeston?{13}{n}I regret to say I am not Lord Jeston.{13}{n}People are forever mistaking me for him. Such a nuisance. Ho ho ho ho.{13}
-m00895	{16}Marcey{14}{n}Why, Your Highness.{13}{n}Did Lord Jeston happen to say anything about me?{13}{n}It is settled that I am to succeed him, you see. Ho ho ho ho.{13}
-m00896	{16}Roel{14}{n}A castle never changes. So many people about, I can never feel at ease.{13}{n}Living alone suits me better after all.{13}
-m00897	{16}Roel{14}{n}Ah, you must be Prince Atlas.{13}{n}You look very like King Selios in his youth.{13}
+m00889	Liesel Castle
+m00890	{16}Drant{14}{n}Where do you think you are !! This is no place for country bumpkins. Get out, now !!{13}
+m00891	{16}Drant{14}{n}Oh my, if it isn't the prince! When I take over the post, do be good to me, won't you.{13}
+m00892	{16}Rolance{14}{n}What is it? I'm a busy man. I've no time to waste on commoners like you.{13}
+m00893	{16}Rolance{14}{n}I'm very busy, but for the prince I've all the time in the world.{13}
+m00894	{16}Marsay{14}{n}What is it, you thought I was Sir Jeston? Sorry to say, but I'm not Sir Jeston.{13}{n}People mix us up all the time, it's such a bother. Ho ho ho ho.{13}
+m00895	{16}Marsay{14}{n}Oh, the prince. Did Sir Jeston say anything about me, by any chance?{13}{n}I'm the one who's supposed to take over the post, you know. Ho ho ho ho.{13}
+m00896	{16}Roel{14}{n}But a castle is always so full of people, it never lets a man feel at ease.{13}{n}I suppose being on my own suits me better after all.{13}
+m00897	{16}Roel{14}{n}Oh, so you are Prince Atlas? You look just like King Selios did in his youth.{13}
 m00898	{16}Soldier{14}{n}That plague of red slimes may have been a sign that the great earthquake was coming, don't you think?{13}
-m00899	{16}Soldier{14}{n}So that plague of red slimes was a sign that the monsters were coming.{13}
-m00900	{16}Soldier{14}{n}Your Highness, what has become of King Selios since then?{13}
-m00901	Far from dwindling, the monsters have only grown in number.{13}
-m00902	{16}Soldier{14}{n}Rumor has it those monsters came because the goddess Freya was angered.{13}{n}I find that a little hard to believe...{13}
-m00903	{16}Soldier{14}{n}My old granny used to say{13}{n}that great earthquake was a sign the Dragon's Egg was about to hatch.{13}
-m00904	She was not wrong, it seems, but who would have thought monsters would come out?{13}
-m00905	{16}Soldier{14}{n}My old granny used to say{13}{n}that since the Dragon's Egg did not hatch in the great earthquake long ago,{13}{n}a far bigger one would come some day, and then it would.{13}
-m00906	{16}Soldier{14}{n}Our country's ship is now on its way to Jagri with a load of convicts.{13}{n}Jagri is the north of Wonleek, a place of exile hemmed in by rough seas and steep mountains.{13}{n}The nations run it together, and the convicts have built settlements and live there.{13}
-m00907	{16}Soldier{14}{n}Our country's ship is now on its way to Jagri with a load of convicts.{13}{n}There was a Dragon's Egg there too, as I recall. What has become of it, I wonder?{13}
-m00908	{16}Soldier{14}{n}The ship that went to Jagri has come back with a great many convicts.{13}{n}It seems monsters have appeared in numbers over there as well.{13}
-m00909	{16}Soldier{14}{n}Our country's ship has gone to Jagri to take back the convicts we were sheltering.{13}
-m00910	{16}Soldier{14}{n}Master Roel has long been Lord Jeston's adviser,{13}{n}and lived in a lone house northwest of the castle.{13}{n}But the earthquake the other day brought the house down.{13}{n}Badly hurt, he somehow crawled out of the wreckage and made his way here.{13}
-m00911	{16}Soldier{14}{n}Master Roel has long been Lord Jeston's adviser.{13}
-m00912	{16}Soldier{14}{n}Beyond here is the way down to the dungeon,{13}{n}but we sent the convicts to Jagri the other day, so you will find nobody inside.{13}
-m00913	{16}Soldier{14}{n}Beyond here is the way down to the dungeon.{13}{n}I worry that, under cover of all this commotion,{13}{n}more and more people will be up to no good.{13}
-m00914	{16}Soldier{14}{n}Beyond here is the way down to the dungeon.{13}{n}We have sheltered the convicts from Jagri down there, and the noise is unbearable.{13}
-m00915	{16}Soldier{14}{n}Beyond here is the way down to the dungeon.{13}{n}Now that the convicts sheltered from Jagri have gone,{13}{n}it is empty once again.{13}
-m00916	{16}Soldier{14}{n}The gentlemen in these three rooms are the candidates to succeed Lord Jeston.{13}
-m00917	{16}Soldier{14}{n}The candidates to succeed Lord Jeston?{13}{n}Those gentlemen have gone home.{13}{n}It seems Lord Jeston has a better idea.{13}
-m00918	{16}Soldier{14}{n}The candidates to succeed Lord Jeston?{13}{n}Those gentlemen have gone home.{13}
-m00919	{16}Maid{14}{n}There are red slimes simply everywhere these days, aren't there?{13}{n}They are so horrid I can hardly bear it.{13}
-m00920	{16}Maid{14}{n}Those horrid red slimes, or those frightful monsters...{13}{n}No, I can't stand either.{13}
-m00921	{16}Maid{14}{n}Just between us,{13}{n}it is a relief that the candidates to succeed Lord Jeston have gone.{13}{n}Those men ate so much that we were run off our feet.{13}
-m00922	{16}Maid{14}{n}Red slimes and monsters both gone. What a weight off my mind.{13}
-m00923	{16}Maid{14}{n}I am baking an apple pie for tea.{13}{n}I wish it would hurry up. Then I could have a taste...{13}
-m00924	Listen to me, chattering away without a care. What shall we do if the monsters attack?{13}
-m00925	{16}Maid{14}{n}The candidates to succeed Lord Jeston are gone, and good riddance.{13}{n}There was something odd about those men. They gave me the shivers.{13}
-m00926	{16}Jeston{14}{n}Welcome, Prince Atlas.{13}{n}{1C:0}{n}Lord Jeston, it is an honor to meet you for the first time.{13}{n}{16}Jeston{14}{n}No, Prince, not the first time.{13}{n}The second, I think... though that was long ago. No wonder you do not remember.{13}
-m00927	{1C:0}{n}Is that so? Please forgive me.{13}{n}Lord Jeston, I have brought you a letter from my father.{13}
+m00899	{16}Soldier{14}{n}So the red slimes breeding out of control was a sign the monsters were coming.{13}
+m00900	{16}Soldier{14}{n}Prince, how has Lord Selios been faring since then?{13}
+m00901	And here the monsters are growing in number, not shrinking.{13}
+m00902	{16}Soldier{14}{n}Rumor says that monster appeared because the goddess Freya grew angry.{13}{n}Hard to believe, but...{13}
+m00903	{16}Soldier{14}{n}My granny told me. That great earthquake was an omen of a dragon's egg hatching, she said.{13}
+m00904	Seems she wasn't wrong, but monsters coming out, imagine that.{13}
+m00905	{16}Soldier{14}{n}My old granny used to say so.{13}{n}Long ago a great quake kept the dragon's egg from hatching. One day a far bigger quake will come and hatch it, she said.{13}
+m00906	{16}Soldier{14}{n}Right now our nation's ship is bound for Jaguri to deliver the convicts.{13}{n}Jaguri is a region in northern Wonleek, a penal colony ringed by rough seas and rugged mountains.{13}{n}The nations manage it jointly, and the convicts build settlements there and live out their lives.{13}
+m00907	{16}Soldier{14}{n}Our nation's ship is sailing to Jaguri now to deliver the prisoners.{13}{n}There should be a dragon's egg over there too. I wonder what became of it?{13}
+m00908	{16}Soldier{14}{n}The ship that went to Jaguri came back carrying a great many prisoners.{13}{n}Sure enough, they say monsters are pouring out over there too.{13}
+m00909	{16}Soldier{14}{n}Our nation's ship is off to Jaguri to bring back the criminals we had evacuated.{13}
+m00910	{16}Soldier{14}{n}Lord Roel long served as Lord Jeston's advisor, and lived in a lone house northwest of the castle.{13}{n}But his house was crushed in the quake the other day.{13}{n}Gravely hurt, he somehow crawled out of the rubble and made it all the way here.{13}
+m00911	{16}Soldier{14}{n}Lord Roel was a man who long served as Lord Jeston's advisor.{13}
+m00912	{16}Soldier{14}{n}Ahead is the entrance to the dungeon, but we sent the convicts off to Jaguri the other day, so there's no one inside.{13}
+m00913	{16}Soldier{14}{n}Ahead is the entrance to the dungeon.{13}{n}I worry that, in all this chaos and confusion, more villains will crawl out to do their evil deeds.{13}
+m00914	{16}Soldier{14}{n}Beyond here is the way down to the dungeon.{13}{n}We have sheltered the convicts from Jaguri down there, and the noise is unbearable.{13}
+m00915	{16}Soldier{14}{n}Ahead lies the entrance to the dungeon.{13}{n}The criminals we evacuated from Jaguri are gone now, so once again there is no one left here.{13}
+m00916	{16}Soldier{14}{n}The people in these three rooms are the candidates to succeed Sir Jeston.{13}
+m00917	{16}Soldier{14}{n}Lord Jeston's heir candidates? Oh, they've all gone home.{13}{n}It seems Lord Jeston has some fine plan in mind.{13}
+m00918	{16}Soldier{14}{n}Lord Jeston's heir candidates? Oh, they've all gone home.{13}
+m00919	{16}Maid{14}{n}There are so many red slimes around lately, aren't there? They're so creepy, I can't stand it.{13}
+m00920	{16}Maid{14}{n}The creepiness of those red slimes and the terror of the monsters... Honestly, I hate them both.{13}
+m00921	{16}Maid{14}{n}Between us, it's a blessing Lord Jeston's heir candidates are gone.{13}{n}Those folks ate so much, it was hard on us.{13}
+m00922	{16}Maid{14}{n}The red slimes and the monsters are all gone now, what a relief.{13}
+m00923	{16}Maid{14}{n}I'm making an apple pie for a snack right now. I hope it's done soon... then I can have a taste...{13}
+m00924	Listen to me, being all carefree. What would I do if monsters came and attacked?{13}
+m00925	{16}Maid{14}{n}I feel such relief now that Lord Jeston's heir candidates are gone.{13}{n}Those folks had such odd ways about them, they gave me the creeps.{13}
+m00926	{16}Jeston{14}{n}Welcome, Prince Atlas.{13}{n}{1C:0}{n}Lord Jeston. This is our first meeting.{13}{n}{16}Jeston{14}{n}No, my prince, it is not our first.{13}{n}This is the second time... though it was very long ago. No wonder you don't remember it.{13}
+m00927	{1C:0}{n}Is that so? Forgive me. Lord Jeston, I bring a letter from my father.{13}
 m00928	{16}Letter for Canon{18} handed over.{1A}
-m00929	{16}Jeston{14}{1A}{n}You have my thanks. But where are your attendants, Prince?{13}{n}{1C:0}{n}I have none.{13}{n}My father ordered me to go alone, without an escort.{13}{n}{16}Jeston{14}{n}What, alone!? I see. Then you have done well to come so far.{13}
-m00930	And how will you return?{13}{n}{1C:0}{n}I am not going back just yet.{13}{n}I have letters for three other countries, and I cannot go home until I have delivered them all myself.{13}{n}I am also to visit many towns, so that the Warp Wing can take me to them.{13}
-m00931	{16}Jeston{14}{n}What, around the whole world alone!? That is no small task.{13}{n}But you, Prince Atlas, will surely see it through.{13}{n}So next is the Kingdom of Ranula...{13}{n}Do you know that Ranula controls who may enter and leave?{13}
-m00932	{1C:0}{n}Yes, I have heard as much.{13}{n}Lord Jeston, I have a favor to ask.{13}{n}Could you have it recorded that I am not a prince, but an ordinary boy?{13}{n}{16}Jeston{14}{n}True, under their rules you must declare who you are.{13}
-m00933	So you would rather they did not know you are a prince.{13}{n}Very well. I shall send word to the soldiers at Ralfa.{13}{n}Atlas, of the town of Ludia. Will that do?{13}{n}I must say, that rascal Selios has raised a fine son...{13}{n}I have no children of my own, and the matter of my successor is a great trouble to me.{13}{n}I have no fewer than three candidates, and yet...{13}
-m00934	{16}Jeston{14}{n}I have no children of my own, and the matter of my successor is a great trouble to me.{13}{n}I have no fewer than three candidates, and yet...{13}
-m00935	{16}Jeston{14}{n}Why, if it isn't Prince Atlas.{13}{n}Whatever is the matter?{13}
-m00936	{1C:0}{n}I heard that my father was on his way here...{13}
-m00937	{16}Jeston{14}{n}Ah, King Selios did indeed come to speak with me about these monsters.{13}{n}He believes monsters may be appearing all across Iselhasa.{13}{n}And he said he would go round the Dragon's Eggs throughout Iselhasa in search of a clue.{13}
-m00938	He left only a short while ago to see Lord Elion in Ranula. Did you need him for something?{13}{n}{1C:0}{n}Yes. I mean to join my father and act alongside him.{13}
-m00939	Lord Jeston, I shall follow my father to Ranula, then.{13}{n}{16}Jeston{14}{n}I see. To Ranula, is it?{13}{n}Be very wary of the monsters, and do not overreach yourself.{13}
-m00940	{16}Jeston{14}{n}Be very wary of the monsters, and do not overreach yourself.{13}
-m00941	{16}Jeston{14}{n}Ah, Prince Atlas. I have heard about King Selios.{13}{n}Prince Atlas, from now on it is you who must act.{13}{n}One might well say the world now rests on your shoulders. Set about it with care.{13}
-m00942	{16}Jeston{14}{n}Prince Atlas, thanks to you the monsters are gone.{13}{n}You have my heartfelt thanks.{12}{n}By the way, Prince, when is your coronation?{13}
-m00943	{1C:0}{n}Once my father's condition has improved.{13}{n}{16}Jeston{14}{n}I see...{13}{n}When the time comes, I should like you to send me word in good time.{13}{n}{1C:0}{n}Of course. I will be sure to let you know.{13}
-m00944	{16}Jeston{14}{n}Good. I am counting on you.{13}{n}There is something I must discuss with you and King Selios, the three of us alone,{13}{n}and it must be said before you are crowned.{13}
-m00945	{1C:0}{n}There is no need to worry. I will send word.{13}{n}{16}Jeston{14}{n}I see... I am counting on you.{13}
-m00946	{16}Owen{14}{n}I am Owen, His Lordship's aide. Prince Atlas, we are honored by your visit.{13}
-m00947	{16}Owen{14}{n}Phew... Perhaps I ought to tell Lord Jeston of the plan for union after all...{13}{n}Oh, no, I was only talking to myself.{13}
+m00929	{16}Jeston{14}{1A}{n}Well done. But tell me, where are your attendants, my prince?{13}{n}{1C:0}{n}I have none. My father ordered me to go alone, with no retinue.{13}{n}{16}Jeston{14}{n}What, alone!? I see. Then you have done well to come so far.{13}
+m00930	And how will you return?{13}{n}{1C:0}{n}I won't be going back soon. There are letters for three other realms, and I cannot return until all are delivered.{13}{n}I also mean to open Warp travel to many towns along the way. That, too, is my purpose.{13}
+m00931	{16}Jeston{14}{n}What, across the whole world, alone!? That is no small task.{13}{n}But if any can do it, surely Prince Atlas can.{13}{n}So next is the Kingdom of Ranura...{13}{n}Do you know that Ranura restricts all who enter or leave its borders?{13}
+m00932	{1C:0}{n}Yes, I have heard as much.{13}{n}Lord Jeston, I have a favor to ask.{13}{n}Could you let it be said that I am no prince, only an ordinary boy?{13}{n}{16}Jeston{14}{n}True, with such restrictions you would have to reveal your rank...{13}
+m00933	So you'd rather no one knew you are a prince.{13}{n}Very well. I'll send word to the soldiers at Ralfa. Atlas of the town of Ludia, yes?{13}{n}Still, that Selios has raised a fine boy indeed...{13}{n}I have no children of my own, so the matter of succession troubles me.{13}{n}There are three candidates, yet...{13}
+m00934	{16}Jeston{14}{n}I have no children of my own, so the matter of succession troubles me.{13}{n}There are three candidates, yet...{13}
+m00935	{16}Jeston{14}{n}Why, if it isn't Prince Atlas. Whatever brings you here?{13}
+m00936	{1C:0}{n}I heard my father had come this way...{13}
+m00937	{16}Jeston{14}{n}Ah, yes, Lord Selios did come to speak about these monsters that have been appearing.{13}{n}Lord Selios said monsters may be appearing all across Iselharsa.{13}{n}And to find a clue, he said he would go and inspect the dragon eggs found throughout Iselharsa.{13}
+m00938	He left just moments ago to meet Lord Elion of Ranura. Did you have some business with him?{13}{n}{1C:0}{n}Yes. I thought I would travel together with my father as well.{13}
+m00939	Lord Jeston, then I too will go after my father, on to Ranura.{13}{n}{16}Jeston{14}{n}I see. To Ranura, is it?{13}{n}Be very wary of the monsters, and do not overreach yourself.{13}
+m00940	{16}Jeston{14}{n}Take great care around monsters, and don't push yourself too hard.{13}
+m00941	{16}Jeston{14}{n}Oh, Prince Atlas. I've heard all about you from Lord Selios.{13}{n}Prince Atlas, from now on it falls to you to take action.{13}{n}You could say the whole world now rests on the prince's shoulders. Steel yourself for it.{13}
+m00942	{16}Jeston{14}{n}Prince Atlas, thanks to you the monsters are gone. I thank you from the bottom of my heart.{13}{n}By the way, Prince. When will the coronation be held?{13}
+m00943	{1C:0}{n}Once my father's condition improves.{13}{n}{16}Jeston{14}{n}I see...{13}{n}When that time comes, I'd ask that you send word to me early.{13}{n}{1C:0}{n}Understood. I'll be sure to send word.{13}
+m00944	{16}Jeston{14}{n}Good. I'm counting on it.{13}{n}There's a matter for just the three of us, you and Lord Selios. It must be discussed before you hold the coronation, by all means.{13}
+m00945	{1C:0}{n}No need to worry, I'll send word.{13}{n}{16}Jeston{14}{n}I see... I'm counting on you.{13}
+m00946	{16}Owen{14}{n}I am Owen, the king's aide. Prince Atlas, we are honored by your visit.{13}
+m00947	{16}Owen{14}{n}Whew... Perhaps I really should tell Lord Jeston about the merger plan...{13}{n}Ah, no, just talking to myself.{13}
 m00948	Please take care on your journey.{13}
 m00949	{16}Owen{14}{n}Phew... Perhaps I ought to tell Lord Jeston of the plan for union after all...{13}{n}Oh, no, I was only talking to myself.{13}{n}Please be very careful of the monsters.{13}
-m00950	{16}Owen{14}{n}Phew... I am glad I plucked up the courage to speak of the plan for union.{13}{n}Oh, no, I was only talking to myself. Please be very careful of the monsters.{13}
-m00951	{16}Owen{14}{n}Your Highness, King Selios too did great deeds long ago, when he was about your age.{13}{n}The age to come will surely be yours. We all expect great things of you.{13}
-m00952	{16}Owen{14}{n}The age to come is yours, Your Highness.{13}{n}I shall be cheering you on from the shadows.{13}
-m00953	{16}Soldier{14}{n}Lord Jeston never married, so he has no heir.{13}
-m00954	{16}Soldier{14}{n}This is only my hunch,{13}{n}but I think Lord Jeston means to unite us with the Kingdom of Farlayne.{13}{n}Ever since his sister, Lady Felicia, married into Farlayne, the two countries have been very close.{13}{n}And now that he has thrown out his would-be successors, union is only a matter of time.{13}
-m00955	{16}Soldier{14}{n}The successor is to be chosen from the candidates on the first floor,{13}{n}but the choice never seems to get made.{13}
-m00956	{16}Soldier{14}{n}In the end, those candidates were not up to it, so he threw them out.{13}{n}Quite right too, but he shows no sign of looking for another successor.{13}{n}What on earth does he intend to do?{13}
-m00957	{16}Soldier{14}{n}We have been expecting you. Prince Atlas, is it not? Lord Jeston is just ahead.{13}
-m00958	{16}Soldier{14}{n}Ah, if only our country had a fine successor like you...{13}
-m00959	{16}Soldier{14}{n}Your Highness, the gatekeeper has told me. Please, go in.{13}
-m00960	{16}Soldier{14}{n}Sigh...{13}{n}Just between us, those candidates are not fit to rule.{13}
-m00961	{16}Soldier{14}{n}Ah, Your Highness. I have seen one for the first time. A dragon, I mean.{13}{n}My, how fine it must feel to ride a thing like that through the sky.{13}
-m00962	{16}Soldier{14}{n}Oh! Prince Atlas.{13}{n}I am glad to see you looking so well.{13}
-m00963	{16}Soldier{14}{n}They are a strange lot. They said they were getting out of shape and asked for a rope.{13}{n}I wondered what they wanted it for, and this is all they do, all day long.{13}
-m00964	{16}Soldier{14}{n}These really are peculiar prisoners.{13}{n}I am told they have always settled their turf by tug-of-war.{13}{n}What wholesome prisoners they are.{13}
+m00950	{16}Owen{14}{n}Phew. I'm glad I worked up the nerve to tell you about the merger plan.{13}{n}Oh, no, just talking to myself. Please take great care around monsters.{13}
+m00951	{16}Owen{14}{n}My prince, long ago Lord Selios was just about your age when he did great deeds.{13}{n}Surely the age to come will be your age, my prince. We all have high hopes for you.{13}
+m00952	{16}Owen{14}{n}From now on it's your era, Prince. I'll be cheering you on from the shadows.{13}
+m00953	{16}Soldier{14}{n}Lord Jeston is unmarried, so he has no heir of his own.{13}
+m00954	{16}Soldier{14}{n}This is just my hunch, but I think Lord Jeston means to merge with the Kingdom of Farleyn.{13}{n}Ever since his sister Lady Felicia married in, the two nations have grown quite close.{13}{n}And since he drove out the heir candidates, the merger is only a matter of time.{13}
+m00955	{16}Soldier{14}{n}He means to choose an heir from the candidates downstairs, but it is never decided, no matter how long it takes.{13}
+m00956	{16}Soldier{14}{n}In the end those candidates were unreliable, so he drove them out.{13}{n}That's understandable, but he makes no move to find a new heir. What on earth will he do?{13}
+m00957	{16}Soldier{14}{n}We have been expecting you. You are Prince Atlas, yes? Lord Jeston is just ahead.{13}
+m00958	{16}Soldier{14}{n}Ah, if only our land had a fine heir like yourself...{13}
+m00959	{16}Soldier{14}{n}My prince, I have heard of you from the gatekeeper. Please, come inside.{13}
+m00960	{16}Soldier{14}{n}Sigh...{13}{n}Between us, those candidates are hardly fit to rule.{13}
+m00961	{16}Soldier{14}{n}Oh, it's you, my prince. It was my first time ever seeing one of those dragons.{13}{n}Ahh, riding a thing like that and flying through the sky... it must feel wonderful.{13}
+m00962	{16}Soldier{14}{n}Oh ho, it's Prince Atlas! Nothing gladdens me more than to see you well.{13}
+m00963	{16}Soldier{14}{n}These fellows are a strange bunch. They say their bodies go soft, so they begged me for a rope.{13}{n}And what do they do with it? They keep at this the whole time.{13}
+m00964	{16}Soldier{14}{n}These are truly odd prisoners. Seems they've always settled turf by tug-of-war.{13}{n}What wholesome prisoners they are.{13}
 m00965	Cave of Trials
 m00966	A Yolk Slime appeared!{12}
 m00967	Yolk Slime A

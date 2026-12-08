@@ -1,5 +1,5 @@
 m02323	Ishta - Izu
-m02324	{16}Old Man{14}{n}Keep going east. The Warrior's Flute is put away in the chest at the very back.{13}
+m02324	{16}Old Man{14}{n}Head far to the east. The Warrior Flute is in the treasure chest at the very back.{13}
 m02325	{10:0}{1C:1}{n}{11:30}{10:3}Hey, hold on!{11:30}{n}{10:3}What do you make of him?{11:30}
 m02326	{10:0}{1C:0}{n}{10:3}He seems{11:10}{n}{10:3}a little different from that last lot.{11:30}
 m02327	{10:0}{1C:3}{n}{10:2}Sure.{11:10} Good man.{11:30}
@@ -9,7 +9,7 @@ m02330	{10:4}Some plain old geezer{11:20} wouldn't be{n}{10:3}wandering about a 
 m02331	{10:3}Listen.{11:10}{n}Follow my lead!{11:15}
 m02332	{10:0}{1C:1}{n}{10:3}You!{11:10} Say your prayers!{11:30}
 m02333	{10:0}{16}Old Man{14}{n}{10:3}Wh-{11:10}what are you doing!{11:20}{n}{10:3}To an old man like me!{11:25}
-m02334	{10:0}{1C:0}{n}{10:4}Wait, Lando!{11:35}{n}{10:4}Something is not right here.{11:40}
+m02334	{10:0}{1C:0}{n}{10:4}Wait, Rando!{11:35}{n}{10:4}Something is not right here.{11:40}
 m02335	{10:0}{16}Old Man{14}{n}{10:3}I see.{11:20} Now I understand.{11:40}
 m02336	{10:3}You took me{11:20} for one of those{n}Guards from before,{n}did you not?{11:30}
 m02337	{10:3}Set your minds at rest.{11:40}{n}{10:3}I am{11:10} only an old man.{11:30}
@@ -17,35 +17,35 @@ m02338	{10:0}{1C:0}{n}{10:3}Sir.{11:30}
 m02339	{10:3}A few days ago,{11:20} did {1A}three{n}{10:3}men come this way,{n}{10:3}do you know?{11:20}
 m02340	{10:0}{16}Old Man{14}{n}{10:3}Oh,{11:30} I know,{11:10} I know.{11:40}
 m02341	{10:3}I can tell you all about it,{11:20}{n}{10:3}but first, would you do something{n}{10:3}for me?{11:80}
-m02342	{10:2}A good{11:8} way{11:6} east of here{11:10}{n}{10:2}there is a chest{11:40} that holds{n}{10:3}the Warrior's Flute.{11:25}
+m02342	{10:2}A good{11:8} way{11:6} east of here{11:10}{n}{10:2}there is a chest{11:40} that holds{n}{10:3}the Warrior Flute.{11:25}
 m02343	{10:2}But{11:25} in the pond{11:5} there are fearsome{n}fish,{11:50}{10:3} and an old man{n}like me{11:20} cannot easily{n}get near.{11:50}
-m02344	{10:3}Please,{11:30} would you fetch{n}the Warrior's Flute for me?{11:40}
+m02344	{10:3}Please,{11:30} would you fetch{n}the Warrior Flute for me?{11:40}
 m02345	{10:0}{1C:0}{n}{10:3}If we fetch the flute,{11:10}{n}{10:3}you will tell us{n}all about {10:4}it?{11:10}
-m02346	{10:0}{16}Old Man{14}{n}{10:3}You have my word.{11:30}{n}Fetch the Warrior's Flute{11:18}{n}and I shall tell you.{11:60}
-m02347	{16}Old Man{14}{n}Not that way. The Warrior's Flute
+m02346	{10:0}{16}Old Man{14}{n}{10:3}You have my word.{11:30}{n}Fetch the Warrior Flute{11:18}{n}and I shall tell you.{11:60}
+m02347	{16}Old Man{14}{n}Not that way. The Warrior Flute
 m02348	 is to the east of here.{12}
 m02349	{1C:1}{n}Huh?
 m02350	 Where's that old geezer got to?{13}{n}I knew it. There's something fishy about him.{13}
 m02351	Ishta - Aful
 m02352	Aful Castle
 m02353	Ishta Village
-m02354	{16}Child{14}{n}When I grow up, I'm going to beat the Guards.{13}{n}I hate them, they're such bullies.{13}
-m02355	{16}Child{14}{n}They say it's dangerous outside the village because of the monsters.{13}{n}Mister Boza and the others keep watch at the entrance.{13}
-m02356	{16}Man{14}{n}Those Guards! What are we supposed to have done?{13}{n}Taking it out on us for no reason at all!{13}
-m02357	{16}Man{14}{n}Where are those wretched monsters coming from?{13}{n}It's too dangerous even to step outside.{13}
-m02358	{16}Man{14}{n}So it was you who saved our boy?{13}{n}I ought to thank you,{13}{n}but now that you have struck down a Guard, other Guards are sure to come and take revenge.{13}{n}What have you done to us?{13}
-m02359	{16}Man{14}{n}This Empire is finished.{13}{n}First the Emperor makes himself a tyrant, and now there are even monsters...{13}{n}Soon the towns will be crushed, chaos will come, and it will all go to ruin.{13}
-m02360	{16}Woman{14}{n}If the Guards come, we can simply hide again,{13}{n}so pay no mind to what my husband says.{13}
-m02361	{16}Woman{14}{n}I'm sorry. My husband is a little timid,{13}{n}and he always looks on the dark side. Please don't let it trouble you.{13}
-m02362	{16}Woman{14}{n}Long ago, when drinking was still allowed, Grandfather was a great lover of liquor.{13}{n}There is a liquor seller in Aful Village named Harvey,{12}{n}and he loved the liquor that man made.{13}{n}But drinking is forbidden now,{12}{n}so Grandfather has lost his one pleasure.{13}
-m02363	{16}Old Man{14}{n}What a hard world to live in this has become.{13}
-m02364	Why is it that we have nothing but hardship, while those in the castle live so well?{13}
-m02365	{16}Man{14}{n}A little while ago,{13}{n}there was a cave-in in the cave between here and Izu, and a great rock blocked the way.{13}{n}But the Emperor makes no move to clear it, and so nobody can get through.{13}{n}What can the Emperor be thinking?{13}
-m02366	{16}Man{14}{n}They say the great rock between here and Izu is gone.{13}{n}But with those monsters about, getting to Izu is no easy matter.{12}{n}If only we had weapons.{13}
-m02367	{16}Man{14}{n}I don't know why, but there are no monsters on this side.{13}{n}Still, I am keeping watch to be safe.{13}
-m02368	{16}Man{14}{n}Thanks to the monsters showing up,{13}{n}the Resistance has had to put its work aside for a while.{13}
-m02369	{16}Boza{14}{n}Why do monsters have to turn up when we are as busy as this?{13}
-m02370	I'm sorry, but we can no longer spare men for the plan to rescue your father.{13}{n}We of the Resistance have decided to guard the villages.{13}
+m02354	{16}Child{14}{n}When I grow up, I'm gonna beat up those Guards!{13}{n}I hate those stuck-up jerks so much!{13}
+m02355	{16}Child{14}{n}They say it's dangerous outside the village 'cause of the monsters.{13}{n}Boza and the others are keeping watch at the entrance.{13}
+m02356	{16}Man{14}{n}That rotten Guard... what did we ever do to him?{13}{n}Taking his frustration out on us for no reason at all.{13}
+m02357	{16}Man{14}{n}Where the heck do those cursed monsters keep coming from? It's too dangerous to even step outside.{13}
+m02358	{16}Man{14}{n}You're the ones who saved my child, aren't you?{13}{n}I'd love to thank you, but now that you've beaten a Guard, other Guards are sure to come for revenge.{13}{n}What have you done?{13}
+m02359	{16}Man{14}{n}This empire is finished. First the Emperor's tyranny, and now even monsters have appeared...{13}{n}Soon the towns will be crushed, chaos will break out, and all will fall to ruin.{13}
+m02360	{16}Woman{14}{n}If the Guards come, we'll just hide again. Don't mind what my husband says.{13}
+m02361	{16}Woman{14}{n}I'm sorry, my husband is a bit timid and gloomy. Please don't take it to heart.{13}
+m02362	{16}Woman{14}{n}My grandpa loved his drink dearly, back when drinking was still allowed.{13}{n}There was a barkeep named Harvey in Aful village, and Grandpa loved the drinks he made.{13}{n}But now that drinking is banned, Grandpa's lost his one joy in life.{13}
+m02363	{16}Old Man{14}{n}What a hard world to live in it's become.{13}
+m02364	Why do we do nothing but toil while those in the castle live the good life?{13}
+m02365	{16}Man{14}{n}A while back, a cave-in happened in the cavern between here and Izu, and a huge boulder sealed it off.{13}{n}But the Emperor won't fix it, keeping anyone from getting through.{13}{n}What is the Emperor thinking?{13}
+m02366	{16}Man{14}{n}They say the big boulder between here and Izu is gone now.{13}{n}But with those monsters around, getting to Izu is rough. If only I had a weapon, at least.{13}
+m02367	{16}Man{14}{n}I don't quite get it, but there are no monsters over this way. Still, we keep watch just in case.{13}
+m02368	{16}Man{14}{n}Thanks to the monsters showing up, we've had to suspend Resistance activities for a while.{13}
+m02369	{16}Boza{14}{n}Why do monsters have to show up when we're this busy?{13}
+m02370	Sorry, but we can't spare anyone for your father's rescue mission anymore. We of the Resistance have decided to protect each village.{13}
 m02371	{10:0}{16}Child{14}{n}{11:40}{10:3}Help me!{11:36}{n}{10:3}What did{11:5} I do?{11:45}
 m02372	{10:0}{16}Guard{14}{n}{10:3}Quiet!{11:40} You{11:10} laughed{11:10}{n}when you looked at me just now.{11:60}
 m02373	{10:0}{16}Child{14}{n}{10:3}I didn't{11:5} do anything.{11:30}
@@ -56,52 +56,52 @@ m02377	{10:0}{1C:0}{n}{10:3}Stop!{11:42} Leave{n}the poor boy alone.{11:40}
 m02378	{10:0}{16}Guard{14}{n}{10:2}What?{11:100}
 m02379	{10:3}So there is{11:8}{n}still someone who dares{11:10}{n}to speak{11:5} to me like that.{11:50}
 m02380	{10:3}I will take the lot of you{11:10} to the camp{11:5}{n}{10:3}as well.{11:65}{n}{10:3}Come!{11:90}
-m02381	{16}Child{14}{n}Mister, Mister Boza might know something.{13}
-m02382	{16}Child{14}{n}Where did you come from? You're really strong.{13}{n}{1C:2}{n}Did you do something naughty?{13}{n}{16}Child{14}{n}Uh-uh. The Guards are always bullying people, so I hate them.{13}{n}{1C:1}{n}Nasty bunch. Isn't there anyone else strong around here?{13}{n}{16}Child{14}{n}They all got taken away to the camp at Pros. My big brother too...{13}{n}{1C:2}{n}Oh, you poor thing...{13}
-m02383	{1C:0}{n}Are you the only one here?{13}{n}{16}Child{14}{n}There was trouble with the Guards, so I think everyone is hiding somewhere.{13}{n}{1C:0}{n}I see. So they are somewhere nearby?{13}{n}We will look for them. Thank you. Take care from now on.{13}{n}{16}Child{14}{n}I will. Thank you.{13}
+m02381	{16}Child{14}{n}Mister, old man Boza might know something.{13}
+m02382	{16}Child{14}{n}Where'd you come from, misters? You're really strong!{13}{n}{1C:2}{n}Did you do something bad?{13}{n}{16}Child{14}{n}Nuh-uh. I hate the guards, they're always throwing their weight around.{13}{n}{1C:1}{n}What awful guys. Aren't there any other strong ones?{13}{n}{16}Child{14}{n}Everybody got taken off to the Pros camp. My big brother too...{13}{n}{1C:2}{n}Oh, you poor thing...{13}
+m02383	{1C:0}{n}Are you the only one here?{13}{n}{16}Child{14}{n}Probably had some run-in with the guards, so they're hiding somewhere.{13}{n}{1C:0}{n}I see, so they're around here? I'll look for them. Thanks. Take care of yourself now.{13}{n}{16}Child{14}{n}Yeah, thanks.{13}
 m02384	{10:0}{16}Boza{14}{n}{11:30}{10:3}Who are you people?{11:30}{n}{10:3}If you have no business here,{11:5} leave.{11:60}
 m02385	{10:0}{16}Old Man{14}{n}{11:20}{10:3}Now, wait,{11:5} Boza.{11:20} These guests{11:5}{n}are here{11:5} at my invitation.{11:30}
-m02386	{11:5}{10:3}It seems{11:5} you have brought{11:8}{n}{10:3}the Warrior's Flute{11:5} for me,{n}{10:3}have you not?{11:50}
+m02386	{11:5}{10:3}It seems{11:5} you have brought{11:8}{n}{10:3}the Warrior Flute{11:5} for me,{n}{10:3}have you not?{11:50}
 m02387	{1C:1}{n}{10:4}You're that{11:2} old geezer{n}from before!{11:20}
 m02388	{10:3}Where did you get to?{11:8} After we{n}{10:3}went and fetched your flute, too.{11:30}
 m02389	{16}Old Man{14}{n}{10:3}Well, here I am,{11:5}{n}am I not?{11:55}
-m02390	{16}Boza{14}{n}{10:3}I see.{11:8} So that's it...{11:60}{n}{10:3}Leicia,{11:8} that's enough.{11:2}{n}Show yourself as you are.{11:30}
-m02391	{16}Leicia{14}{n}{10:4}That's how it is,{11:4} Boza.{11:8}{n}{10:4}Show our guests{11:5} the way.{11:40}
+m02390	{16}Boza{14}{n}{10:3}I see.{11:8} So that's it...{11:60}{n}{10:3}Leisha,{11:8} that's enough.{11:2}{n}Show yourself as you are.{11:30}
+m02391	{16}Leisha{14}{n}{10:4}That's how it is,{11:4} Boza.{11:8}{n}{10:4}Show our guests{11:5} the way.{11:40}
 m02392	{1C:1}{n}{10:3}Whoa!{11:30} A woman!?{11:10} All along?{11:30}
 m02393	{1C:0}{n}{10:3}She fooled us completely.{11:60}
 m02394	{16}Boza{14}{n}{11:20}{10:3}Right,{11:5} this way.{11:30}{n}{10:3}Come on down.{11:30}
-m02395	{1C:2}{n}Oh... We are too late...{13}{n}{1C:0}{n}What is the meaning of this? What on earth happened here?{13}{n}{1C:1}{n}The place is a wreck.{13}{n}{1C:2}{n}I saw the Resistance being seized and taken away somewhere.{13}
-m02396	And then came a dazzling light, like nothing I have ever seen, and...{13}{n}{1C:0}{n}What can that mean?{13}{n}{1C:1}{n}Search me...{13}{n}{1C:3}{n}Go other town.{13}{n}{1C:0}{n}Yes, I suppose that is all we can do.{13}{n}There seems to be nobody here, so let's look for clues in another town.{13}
-m02397	{16}Man{14}{n}The Ishta region has three villages.{13}{n}But there has been a cave-in between Ishta and Izu.{13}
-m02398	The Emperor took his chance and closed the passage,{13}{n}so the only way left to the castle is by way of Aful.{13}
-m02399	Unless something is done about that, there is no getting to Izu.{13}
-m02400	{16}Man{14}{n}It was you who broke up that great rock, wasn't it?{13}{n}Well done. Thanks to you, we can get word to our comrades in Izu again.{13}
-m02401	{1C:0}{n}This Emperor, what sort of man is he?{13}{n}{16}Boza{14}{n}What!? You don't even know the Emperor? Is this "Surface" of yours such a backwater?{13}{n}The Emperor is the Emperor. The sovereign of this Fargesta Empire.{13}{n}Since the present Emperor took the throne, things have grown very harsh.{13}{n}That is why we do what we do.{13}
-m02402	{16}Boza{14}{n}The Warriors' Graves are the graveyard at the back of this town, on the right.{13}{n}Many comrades who have given their lives lie there.{13}
-m02403	{16}Boza{14}{n}The Emperor is afraid of our standing together.{13}{n}That is why he has cut Ishta off from Izu.{13}
-m02404	{16}Leicia{14}{n}Our scout should be back before long.{13}{n}The plan comes after that, but it will be very dangerous, so be careful.{13}
-m02405	{16}Leicia{14}{n}They say your father was taken to Grostos Castle.{13}
-m02406	{16}Leicia{14}{n}Right, we are setting out.{13}{n}Leave by the north exit of this town, and a little way on there is a village called Aful.{13}{n}We slip into the castle from there, so let's meet in that village.{13}
-m02407	{16}Leicia{14}{n}Congratulations. I hear you got your father out.{13}
-m02408	{16}Leicia{14}{n}You people take the most amazing things in your stride, don't you?{13}
-m02409	{16}Man{14}{n}So you lot are slipping into the castle?{13}{n}Well, just try not to get in Leicia's way.{13}
-m02410	{16}Man{14}{n}What's this? Want to back out after all?{13}{n}Leicia saw something in you, and look at you. A sorry lot.{13}
-m02411	{16}Man{14}{n}Don't take it so hard. Another chance will come along.{13}
+m02395	{1C:2}{n}Ahh... we were too late...{13}{n}{1C:0}{n}What's going on here? What on earth happened?{13}{n}{1C:1}{n}This place is wrecked.{13}{n}{1C:2}{n}I saw the Resistance get captured and dragged off somewhere.{13}
+m02396	Then, right after, a blinding light like nothing I'd ever seen flashed out...{13}{n}{1C:0}{n}What could that mean?{13}{n}{1C:1}{n}Beats me...{13}{n}{1C:3}{n}Let's go to another town.{13}{n}{1C:0}{n}Yeah, that's all we can do. Nobody seems to be here, so let's search another town for clues.{13}
+m02397	{16}Man{14}{n}There are three villages in the Ishta region. But a cave-in happened between Ishta and Izu.{13}
+m02398	The Emperor used that to close off the passage, so now the only way to the castle is through Aful.{13}
+m02399	Unless we do something about that, we won't be able to reach Izu.{13}
+m02400	{16}Man{14}{n}That great boulder, the one that got smashed, that was you, wasn't it?{13}{n}Well done. Thanks to you, we can get in touch with our comrades in Izu now.{13}
+m02401	{1C:0}{n}What kind of guy is this Emperor?{13}{n}{16}Boza{14}{n}What!? You don't even know the Emperor? Is the Surface really that much of a backwater?{13}{n}The Emperor's the Emperor. The ruler of this Fargesta Empire. Since the current one took the throne, things have gotten much harsher.{13}{n}That's why we're out here doing what we do.{13}
+m02402	{16}Boza{14}{n}The warriors' grave is the cemetery in the back right of this town.{13}{n}It's where the many comrades who've fallen so far lie at rest.{13}
+m02403	{16}Boza{14}{n}The Emperor fears us banding together.{13}{n}That's why he split Ishta and Izu apart.{13}
+m02404	{16}Leisha{14}{n}The scouts should be back before long.{13}{n}The operation starts after that, but it's quite dangerous, so be careful.{13}
+m02405	{16}Leisha{14}{n}They say your father was taken to Grostos Castle.{13}
+m02406	{16}Leisha{14}{n}Right, let's set out. Head out the north exit of this town and go a while, and you'll reach a village called Aful.{13}{n}We'll sneak into the castle from that village, so let's meet up there.{13}
+m02407	{16}Leisha{14}{n}Congratulations! I hear you rescued your father.{13}
+m02408	{16}Leisha{14}{n}You all just take the most amazing things in stride, don't you.{13}
+m02409	{16}Man{14}{n}You lot are going to sneak into the castle?{13}{n}Well, just try not to drag Leisha down.{13}
+m02410	{16}Man{14}{n}What, want to back out after all? Leisha saw promise in you, and yet, what a sorry bunch.{13}
+m02411	{16}Man{14}{n}Don't mope too much. Another chance will come soon enough.{13}
 m02412	{10:0}{16}Boza{14}{n}{11:23}{10:3}Leader,{11:5} we have guests.{11:50}
 m02413	{10:0}{16}Leader{14}{n}{10:3}I see.{11:30}{n}Our first{11:10} guests in a long while.{11:40}
 m02414	{10:0}{16}Boza{14}{n}{10:3}Go on,{11:8} step forward.{11:25}
-m02415	{10:0}{16}Leicia{14}{n}{11:15}{10:3}Leader,{11:8}{n}these are the people{n}who struck down that Guard.{11:20}
+m02415	{10:0}{16}Leisha{14}{n}{11:15}{10:3}Leader,{11:8}{n}these are the people{n}who struck down that Guard.{11:20}
 m02416	{10:3}I had{11:4} gone to look into{11:4}{n}what the {10:3}Guards were doing,{11:5} and came upon{n}them at that very moment.{11:40}
 m02417	{10:3}So,{11:5} to try their skill,{n}I sent them{11:5} to fetch the Warrior's{n}Flute,{11:5} and they fetched it{n}without the least trouble.{11:30}
 m02418	{10:3}What is more,{11:6} they even struck down{n}{10:4}the Guard{11:5} who came to take revenge{n}{10:4}on the village.{11:30}
-m02419	{10:0}{16}Leader{14}{n}{10:3}Oho.{11:50} Struck down{11:10} a Guard{11:50}{n}and fetched{11:10} the Warrior's Flute as well?{11:23}
+m02419	{10:0}{16}Leader{14}{n}{10:3}Oho.{11:50} Struck down{11:10} a Guard{11:50}{n}and fetched{11:10} the Warrior Flute as well?{11:23}
 m02420	{10:0}{1C:0}{n}{10:4}Wait a moment!{11:20}
 m02421	{10:4}What{11:10}{n}is all this?{11:30}{n}{10:4}Who are you people?{11:30}
 m02422	{10:0}{16}Leader{14}{n}{10:2}Forgive me,{11:8}{n}but first{11:5} would {10:3}you answer{11:8}{n}our questions{10:3}?{11:35}
 m02423	{10:2}We can talk{11:6} after that.{11:40}
-m02424	{10:0}{16}Leicia{14}{n}{10:3}What region{11:4} have you{n}{10:4}come from?{11:35}
+m02424	{10:0}{16}Leisha{14}{n}{10:3}What region{11:4} have you{n}{10:4}come from?{11:35}
 m02425	{10:0}{1C:0}{n}{10:3}The surface.{11:22} It lies beyond{n}{10:4}the place the Guards were watching.{11:45}
-m02426	{10:0}{16}Leicia{14}{n}{10:3}"Surface"?{11:90} I{11:5} have never heard of it.{11:50}
+m02426	{10:0}{16}Leisha{14}{n}{10:3}"Surface"?{11:90} I{11:5} have never heard of it.{11:50}
 m02427	{10:0}{16}Leader{14}{n}{11:30}{10:3}So{11:10} it is as I thought.{11:50}
 m02428	{10:0}{16}Boza{14}{n}{10:3}Leader,{11:10} what do you mean?{11:45}
 m02429	{10:0}{16}Leader{14}{n}{10:2}I{11:15} suspected that beyond that cave{11:10}{n}there {10:2}was another region,{11:15}
@@ -114,154 +114,154 @@ m02435	{10:0}{1C:0}{n}{10:4}So{11:6}{n}they did come this {10:3}way?{11:30}
 m02436	{10:0}{1C:1}{n}{10:3}Yeah, looks like it.{11:10}{n}{10:3}Your old man was here.{11:25}
 m02437	{10:0}{16}Boza{14}{n}{10:4}Old man?{11:30}
 m02438	{10:0}{1C:1}{n}{10:3}Yeah.{11:15}{n}Atlas here, it's his father.{11:30}
-m02439	{10:0}{16}Leicia{14}{n}{10:3}Then it is all quite simple.{11:10}{n}{10:3}Leader,{11:10} what do you say?{11:25}
+m02439	{10:0}{16}Leisha{14}{n}{10:3}Then it is all quite simple.{11:10}{n}{10:3}Leader,{11:10} what do you say?{11:25}
 m02440	{10:0}{16}Leader{14}{n}{10:3}Mm,{11:5} I think we may.{11:30}{n}{10:3}We are the Resistance{n}{10:3}of this Ishta region.{11:35}
 m02441	{10:3}To hear{11:10} about this Surface,{11:10}{n}we {10:3}were{11:50} making{11:20} er,{11:30}
 m02442	{10:3}Atlas, was it?{11:20}{n}We were making ready{11:8}{10:2} to rescue{n}your father.{11:5}
 m02443	{10:0}{1C:0}{n}{10:3}Then{11:10}{n}you know where{n}{10:4}he was taken?{11:30}
-m02444	{10:0}{16}Leicia{14}{n}{10:3}We are looking into it now,{11:6}{n}{10:4}but most likely Grostos Castle,{n}{10:3}I think.{11:65}
+m02444	{10:0}{16}Leisha{14}{n}{10:3}We are looking into it now,{11:6}{n}{10:4}but most likely Grostos Castle,{n}{10:3}I think.{11:65}
 m02445	{10:4}More to the point,{11:12} striking down{n}{10:4}a Guard inside this village{11:5}{n}{10:4}was not very wise,{n}{10:4}was it?{11:30}
 m02446	{10:0}{16}Leader{14}{n}{10:2}Mm.{11:20}{10:3} That is so...{n}They have their eye{n}on this {10:3}place as it is.{11:35}
 m02447	{10:3}All of you,{11:20}{n}try not{11:5} to draw {10:3}attention{11:10}{n}to yourselves.{11:40}
 m02448	{10:2}When the time comes to carry out the plan,{11:6}{n}{10:3}we shall want your help too,{n}{10:3}so be ready for it.{11:40}
-m02449	{10:0}{16}Leicia{14}{n}{10:3}Our scout{n}should be {10:3}back{n}before long.{11:30}
+m02449	{10:0}{16}Leisha{14}{n}{10:3}Our scout{n}should be {10:3}back{n}before long.{11:30}
 m02450	{10:3}The plan comes after that,{n}{10:3}but it will be very dangerous,{n}{10:3}so be careful.{11:30}
-m02451	{16}Leicia{14}{n}Oh, so this is where you were?{13}{n}You vanished so suddenly that I thought you had been caught, and I was worried.{13}{n}Well, never mind.{12}
-m02452	{16}Leader{14}{n}What is it? Why the long face?{13}{n}{16}Leicia{14}
+m02451	{16}Leisha{14}{n}Oh, so here's where you were? You vanished so suddenly I thought you'd been caught. I was worried.{13}{n}Well, never mind.{12}
+m02452	{16}Leader{14}{n}What's wrong? You look glum.{13}{n}{16}Leisha{14}
 m02453	{n}Leader, we failed...{13}
-m02454	{16}Leader{14}{n}What happened, Leicia? For one such as you to fail?{13}{n}{16}Leicia{14}{n}The Guards found us.{13}{n}I do not think we can get into the castle by the Aful waterway any more.{13}
-m02455	{1C:0}{n}Leader, the truth is that we...{13}{n}{16}Leicia{14}{n}It had nothing to do with you!{13}{n}{16}Leader{14}{n}Then there can be no rescue for some time.{13}{n}{16}Boza{14}{n}The Guards will be on the alert, too.{13}{n}And sooner or later they will come round on patrol.{13}
-m02456	{1C:0}{n}Leader, we will go by ourselves.{13}{n}{16}Leicia{14}{n}What are you saying? How do you even mean to get into the castle?{13}{n}{16}Leader{14}{n}In any case, for now we wait for the right moment. Lose patience and we lose.{13}
-m02457	{16}Boza{14}{n}Hey, Leicia!{13}{n}{16}Leader{14}{n}Boza, let her be.{13}{n}She will be going to the Warriors' Graves again, I expect.{13}
-m02458	{16}Leader{14}{n}If the rescue is to succeed, be humble with the Guards.{13}{n}Put them on their guard and it will most likely fail.{13}
-m02459	{16}Leader{14}{n}Ah, you come at just the right time. Your turn has come.{13}{n}Slip into the castle with Leicia and bring your father out.{13}
-m02460	{16}Leader{14}{n}Mind, the castle is closely watched, so keep your wits about you.{13}{n}Make no loud noises.{13}
-m02461	{16}Leader{14}{n}What is the matter? Have you lost Leicia?{13}{n}You would do well not to take Leicia lightly because she is a woman.{13}
-m02462	{16}Leader{14}{n}Leicia's father was a brave man.{13}{n}One day there was a great hunt for the Resistance,{12}{n}and he shielded us and let himself be taken alone.{13}{n}Ever since, whenever something happens, Leicia goes to the Warriors' Graves and tells her father of it.{13}
-m02463	{16}Leader{14}{n}What is the matter? Have you lost Leicia?{13}
-m02464	{16}Leader{14}{n}Atlas, I am sorry,{13}{n}but the plan to rescue your father cannot go ahead for some time.{13}{n}I have set our young people to keep watch so that no monsters get into the villages.{13}{n}So I must ask you to carry out the rescue by yourselves...{13}
-m02465	{1C:0}{n}That is all right. We will manage it by ourselves.{13}{n}{16}Leader{14}{n}I see. You will do that for us?{13}{n}Now, as to getting into the castle: the way from Aful that we used before is no good.{13}{n}It seems they found out we came in by that waterway, and the entrance has been shut so that it cannot be opened.{13}
-m02466	{16}Leader{14}{n}Somehow we must find a way into the castle from the Izu side.{13}{n}I wish you good luck.{13}
+m02454	{16}Leader{14}{n}What happened, Leisha? For someone like you to fail?{13}{n}{16}Leisha{14}{n}The guards spotted us. I don't think we can get into the castle through the Aful waterway anymore.{13}
+m02455	{1C:0}{n}Leader, the truth is that we...{13}{n}{16}Leisha{14}{n}It had nothing to do with you!{13}{n}{16}Leader{14}{n}In that case, we can't manage a rescue for a while.{13}{n}{16}Boza{14}{n}The guards are sure to be on alert. And before long they'll come patrolling too.{13}
+m02456	{1C:0}{n}Leader, we'll go on our own.{13}{n}{16}Leisha{14}{n}What are you saying? How do you even plan to get into the castle?{13}{n}{16}Leader{14}{n}Whatever the case, for now we wait for the right time. Rush it and you lose.{13}
+m02457	{16}Boza{14}{n}Hey, Leisha!!{13}{n}{16}Leader{14}{n}Boza, leave her be. She's off to the warriors' grave again, I'd wager.{13}
+m02458	{16}Leader{14}{n}For the rescue to succeed, stay humble toward the Guards. If they grow wary, we'll likely fail.{13}
+m02459	{16}Leader{14}{n}Ah, you've come at just the right time. Your moment has arrived.{13}{n}Sneak into the castle with Leisha and rescue your father.{13}
+m02460	{16}Leader{14}{n}Listen, security inside the castle is tight, so keep your guard up.{13}{n}And don't make any loud noises.{13}
+m02461	{16}Leader{14}{n}What's wrong? Did you get separated from Leisha?{13}{n}Don't underestimate Leisha just because she's a woman.{13}
+m02462	{16}Leader{14}{n}Leisha's father was a brave man.{13}{n}One day they held a sweeping hunt for the Resistance, but he covered for us and was taken, all on his own.{13}{n}Ever since, whenever something happens, Leisha goes to the warriors' grave to report to her father.{13}
+m02463	{16}Leader{14}{n}What's wrong? Did you get separated from Leisha?{13}
+m02464	{16}Leader{14}{n}Atlas, I'm sorry, but we can't carry out the plan to rescue your father for a while now.{13}{n}I've got the young ones standing watch to keep monsters from getting into the village.{13}{n}So I'd like you to handle the rescue on your own...{13}
+m02465	{1C:0}{n}It's fine. We'll pull it off ourselves.{13}{n}{16}Leader{14}{n}I see, you'll take it on. Now, as for getting into the castle - going through Aful like last time won't work.{13}{n}It seems they found out we slipped in through that waterway. The entrance was sealed and can't be opened now.{13}
+m02466	{16}Leader{14}{n}We'll have to find a way to sneak into the castle from the Izu side. Do your best.{13}
 m02467	{16}Leader{14}{n}
-m02468	{16}Leader{14}{n}Ah, Atlas. We were talking of you this very moment.{13}{n}It seems your rescue has succeeded.{13}{n}{1C:0}{n}Yes. A chance to slip into the castle came our way, and we managed to get him out.{13}{n}{16}Leader{14}{n}I am glad of it. And where is he now?{13}{n}{1C:0}{n}We took him to the surface as soon as he was out.{13}
-m02469	{16}Leader{14}{n}I see. That was well judged.{13}{n}Had you brought him here, the Guards would have found him.{13}{n}{1C:0}{n}By the way, Leader, there is something I would like to ask.{13}{n}{16}Leader{14}{n}Why so formal? You are our comrades in full now.{13}{n}Ask whatever you like.{13}
-m02470	{1C:0}{n}We want to stop the monsters from appearing.{13}{n}Do you know of anything that might give us a clue?{13}{n}{16}Leader{14}{n}Ah, that.{13}{n}They have us at our wits' end too, and there is nothing we can do...{13}{n}I am sorry, but we know nothing whatever about the monsters.{13}{n}For now, all we can do is keep watch so that they do not get into the villages.{13}{n}{1C:0}{n}I see...{12}{n}Then what about the Dragon's Eggs?{13}
-m02471	{16}Leader{14}{n}Dragon's Eggs?{12}{n}Now, what might those be? I have never heard of them.{13}{n}What are they?{12}{n}And where are they to be found?{13}
-m02472	{1C:0}{n}On the surface.{13}{n}{16}Leader{14}{n}Your region seems to have some very curious things in it.{13}{n}Even I have never heard of them.{13}{n}{1C:0}{n}I see... Then we will look into it a little further.{13}
-m02473	{16}Leader{14}{n}Atlas,{13}{n}what would you need to know to be rid of those monsters?{12}{n}I should like to help.{13}
-m02474	{1C:0}{n}Leader, do you know anything of some people called the Masters?{13}{n}{16}Leader{14}{n}Masters? No, I have never heard the name.{13}{n}{1C:0}{n}I see...{12}{n}Then is there any way to reach the camp at Pros?{13}{n}It seems that if we meet those people, we may find a clue to the monsters.{13}{n}I am told they are being held in the camp at Pros.{13}
-m02475	{16}Leader{14}{n}Pros...{12}{n}Very well. I shall tell you.{13}{n}I may have said so before, but these parts are divided into three great regions around the castle,{13}{n}and one of them is this Ishta region.{13}{n}The others are the regions of Cubera and Wil, and each region is cut off from the rest by a Yuisis,{13}{n}so that no one can pass between them.{13}
-m02476	But that holds only for the people. It does not hold for us of the Resistance.{13}{n}To keep the Resistance linked from region to region, we tried everything,{13}{n}and at long last we answered it by making secret ways through.{13}
-m02477	The three regions of the Empire can be reached by secret ways known only to us.{13}{n}The Cubera region is centered on Cubera: to the north it joins the castle, to the south the camp at Pros.{13}{n}Cross Lake Sapia, west of Izu, pass through the tower, and you are in the Cubera region.{13}
-m02478	But the flow of that lake changes back and forth month by month, so that in some months you can reach the far shore and in others you cannot.{13}{n}This is a month when you cannot, but the flow should change very soon.{13}{n}Cubera has a branch of the Resistance, and a friend of mine is there.{13}{n}Show the Warrior's Flute and give my name, and they will surely help you.{13}
-m02479	{16}Leader{14}{n}Ah, Atlas. We have had word that the flow of Lake Sapia has changed.{13}{n}Now you should be able to reach the camp at Pros.{13}
-m02480	{16}Leicia{14}{n}Oh, what is it?{13}{n}{1C:0}{n}I was wondering whether there is any way at all into the castle...{13}{n}{16}Leicia{14}{n}It is not that there is none...{12}{n}But you cannot get in from Aful.{13}{n}South of here there is a town called Izu,{13}{n}and some of the people there, I hear, are allowed in and out of the castle.{13}
-m02481	So if you could only reach Izu, I am sure someone would help you.{13}{n}But a great rock has fallen on the way from here to Izu, and nobody can get past.{13}{n}We cannot get word to our comrades in Izu or the other regions either, so we would like to do something about it,{13}
-m02482	{16}Leicia{14}{n}It is not as if we have done nothing,{13}
+m02468	{16}Leader{14}{n}Ah, Atlas my boy! We were just now talking about you.{13}{n}Seems you pulled off the rescue after all, eh?{13}{n}{1C:0}{n}Yes. We got a chance to slip into the castle, so somehow we managed it.{13}{n}{16}Leader{14}{n}Glad to hear it. And where are they now?{13}{n}{1C:0}{n}We took them up to the surface right after freeing them.{13}
+m02469	{16}Leader{14}{n}I see. A wise call. Had you brought them here, the guards would surely have found them.{13}{n}{1C:0}{n}By the way, Leader. There's something I'd like to ask you.{13}{n}{16}Leader{14}{n}What, so formal? You're fine comrades now. Ask me anything.{13}
+m02470	{1C:0}{n}We want to stop the monsters from appearing. Do you know anything that might be a clue?{13}{n}{16}Leader{14}{n}Aye, that. They've got us stumped too. There's not a thing we can do about it...{13}{n}Sad to say, we've no information at all on the monsters. All we can do now is keep watch so they don't get into the village.{13}{n}{1C:0}{n}I see...{12}{n}Then what about the dragon's egg?{13}
+m02471	{16}Leader{14}{n}The dragon's egg?{12}{n}Hmm? Never heard of it.{12}{n}What's that, then?{12}{n}Where on earth is such a thing?{13}
+m02472	{1C:0}{n}On the surface.{13}{n}{16}Leader{14}{n}Your part of the world seems to have some very strange things in it.{13}{n}Even I've never heard of it.{13}{n}{1C:0}{n}I see... Then we'll look into it a bit more.{13}
+m02473	{16}Leader{14}{n}Atlas my boy, what sort of information would you need to be rid of those monsters? I'd like to help.{13}
+m02474	{1C:0}{n}Leader, do you know of people called the Masters?{13}{n}{16}Leader{14}{n}Masters? No, that's the first I've heard of them.{13}{n}{1C:0}{n}I see...{12}{n}Then is there any way to reach the Pros prison camp?{12}{n}If we meet those people we may get a clue about the monsters, but they're locked up in the Pros prison camp right now, it seems.{13}
+m02475	{16}Leader{14}{n}Pros, eh...{12}{n}Very well, I'll tell you.{12}{n}I may have told you before, but these parts split into three great regions around the castle, and one of them is this Ishta region.{12}{n}There are also the regions of Kubera and Wil, but each region is cut off by the Yuisis, so no one can pass between them.{13}
+m02476	But that applies to the citizens. For us in the Resistance, it holds no sway.{13}{n}That's because, to link the Resistance cells together, we tried everything and at last made secret paths to get around it.{13}
+m02477	The three regions of the Fargesta Empire can be crossed by secret paths that only we in the Resistance know.{13}{n}The Kubera region centers on Kubera: the north side leads to the castle, the south to the Pros prison camp.{13}{n}Cross Lake Sapia, west of Izu, and through the tower lies the Kubera region.{13}
+m02478	But that lake's current shifts back and forth each month, so some months you can reach the far shore and some you can't.{13}{n}Right now it's a month you can't cross, but the current should change before long.{13}{n}Kubera has a Resistance branch, and a friend of mine is there. Show the Warrior Flute and tell him I sent you, and he'll lend you a hand.{13}
+m02479	{16}Leader{14}{n}Ah, Atlas my boy. Word has come that the current of Lake Sapia has changed.{13}{n}Now you should be able to reach the Pros prison camp.{13}
+m02480	{16}Leisha{14}{n}Oh, what's the matter?{13}{n}{1C:0}{n}I was wondering if there's some way to get into the castle...{13}{n}{16}Leisha{14}{n}There is a way... but you can't get in from Aful.{12}{n}Head south from here and there's a town called Izu. Some folks there can get in and out of the castle, I hear.{13}
+m02481	So if you can just reach Izu, I bet someone will lend a hand.{13}{n}But on the way from here to Izu, a huge boulder has fallen and blocks the path.{13}{n}We can't contact our comrades in Izu or other regions either, so we'd love to do something about it, but{13}
+m02482	{16}Leisha{14}{n}It's not that we've done nothing, but{13}
 m02483	but the rock is too big, and there is nothing to be done.{13}{n}If only we had explosives,{13}{n}but anything that might serve as a weapon in the slightest was taken from us...{13}
-m02484	{16}Leicia{14}{n}The Leader said he would leave{13}{n}your father's rescue to you yourselves.{13}{n}That suits you well, doesn't it? Good luck.{13}
+m02484	{16}Leisha{14}{n}The leader said he'd leave rescuing your father up to you yourselves.{13}{n}That worked out well. Good luck.{13}
 m02485	Aful Village
-m02486	{16}Harvey{14}{n}Now, now, there are precious things in there. Hands off.{13}
-m02487	{16}Man{14}{n}Now that we cannot get to Izu, I have lost touch with my friend.{13}{n}Why does the Emperor do such things?{13}
-m02488	{16}Man{14}{n}Monsters are roaming the passages.{13}{n}What on earth has happened?{13}
-m02489	{16}Man{14}{n}The people of Ishta were all taken away for treason.{13}{n}Because the Resistance had its hideout there, they say.{13}
-m02490	{16}Man{14}{n}They say the Emperor and the Guards in the castle live in great luxury.{13}{n}And they are the ones who tell us to do without...{13}
-m02491	{16}Man{14}{n}Sigh...{13}{n}Luxury is forbidden us, and we live as plainly as we can...{13}{n}And now even monsters have begun to roam the passages...{13}{n}What is to become of us?{13}
-m02492	{16}Man{14}{n}Now even our hope of freedom is gone...{13}{n}I have decided to help the Resistance no longer.{13}
-m02493	{16}Man{14}{n}We had a fine harvest this year and were so glad of it,{13}{n}and then nearly all of it was carried off by order of the Emperor.{13}
-m02494	{16}Man{14}{n}Hm!? You have the Warrior's Flute?{13}{n}See, I am one of you too.{13}{n}But I shall guard this village, so don't mind me. I can handle the monsters on my own.{13}
-m02495	{16}Man{14}{n}Phew...{12}{n}I am not lifting another finger.{13}{n}Defying the Emperor was never going to work...{13}
-m02496	{16}Man{14}{n}Ah, Atlas.{13}{n}The monsters are slow to disappear. Are they giving you trouble?{13}{n}The whole village is counting on you. Do your best.{13}
-m02497	{16}Woman{14}{n}Who are you people? Don't get in the way of my washing, will you?{13}
-m02498	{16}Woman{14}{n}My boy loves playing in water and is always in the waterway.{13}{n}The other day he said that waterway over there runs all the way to the castle. Can that be true?{13}
-m02499	{16}Woman{14}{n}Monsters have started roaming about outside the village.{13}{n}I must warn the children not to go outside.{13}
-m02500	{16}Woman{14}{n}You are with the Resistance, aren't you? I'm sorry, but please leave my house.{13}{n}In Ishta, even people who had nothing to do with it were taken.{13}{n}I do not want to be taken. Don't think badly of me.{13}
-m02501	{16}Woman{14}{n}You are with the Resistance, aren't you? I am sorry I was so hard on you before.{13}{n}But now nobody fears the Emperor, and we are all behind you. Do your best.{13}
-m02502	{16}Child{14}{n}Yay, yay! Mister, shall I take you to my secret base?{13}{n}No, I've changed my mind.{13}
+m02486	{16}Harvey{14}{n}Hey now, there's something important in there. Don't touch it.{13}
+m02487	{16}Man{14}{n}Since I can't get to Izu anymore, I've lost touch with my friend.{13}{n}Why does the Emperor do such things?{13}
+m02488	{16}Man{14}{n}Monsters are prowling the passages. What on earth has happened?{13}
+m02489	{16}Man{14}{n}The people of Ishta were all hauled off for treason.{13}{n}Seems the Resistance had a hideout there.{13}
+m02490	{16}Man{14}{n}They say the Emperor and the Guards up in the castle live pretty lavishly.{13}{n}And yet they're the ones telling us not to live it up...{13}
+m02491	{16}Man{14}{n}Haah...{13}{n}And here I am, living humbly, barred from any luxury...{13}{n}To think even monsters have started prowling the passages...{13}{n}What on earth is going to become of us...{13}
+m02492	{16}Man{14}{n}Now all hope of freedom is gone...{13}{n}I've decided to stop helping the Resistance.{13}
+m02493	{16}Man{14}{n}We finally had a good harvest this year and were so glad, but the Emperor's order carted off nearly all of it.{13}
+m02494	{16}Man{14}{n}Hm!? You've got a Warrior Flute? Look, I'm one of your allies too.{13}{n}But I'll protect this village, so don't you worry. I can handle a few monsters on my own.{13}
+m02495	{16}Man{14}{n}Phew...{12}{n}I'm not doing anything more.{12}{n}Defying the Emperor was impossible after all...{13}
+m02496	{16}Man{14}{n}Why, Atlas, the monsters just won't go away. Are you having trouble?{13}{n}The villagers are counting on you too. Do your best.{13}
+m02497	{16}Woman{14}{n}What, who are you lot? Don't get in the way of my washing, would you.{13}
+m02498	{16}Woman{14}{n}My little one loves splashing about, always getting into the waterway to play.{13}{n}The other day someone said that waterway over there connects all the way to the castle. I wonder if it's true?{13}
+m02499	{16}Woman{14}{n}Monsters have started prowling outside the village.{13}{n}I'd better warn the children not to leave the village.{13}
+m02500	{16}Woman{14}{n}You're the Resistance, aren't you? Sorry, but get out of my house.{13}{n}In Ishta even innocent people got arrested.{13}{n}I don't want to get arrested. Don't take it the wrong way.{13}
+m02501	{16}Woman{14}{n}You're the Resistance, right? I was harsh with you before. I'm sorry.{13}{n}But now everyone cheers you on without fearing the Emperor. Good luck!{13}
+m02502	{16}Child{14}{n}Yay, yay! Mister, want me to take you to my secret base?{13}{n}But... nah, never mind.{13}
 m02503	{16}Child{14}{n}Oh, Mister. Don't tell anyone about the secret base.{13}
-m02504	{16}Old Man{14}{n}Those were good days. A man could drink as he pleased, and nothing was so very strict.{13}{n}Now, defy the Emperor and you are off to the camp at once.{13}
-m02505	{16}Old Man{14}{n}No liquor, the camp if you defy the Emperor, and monsters on top of it all...{13}{n}This world is at its end...{13}
-m02506	{16}Old Man{14}{n}Hmph. You people, get out of my house!{13}{n}I do not want so much as a word with the likes of you.{13}
-m02507	{16}Old Man{14}{n}They say the Resistance has risen at last to bring down the Emperor.{13}
+m02504	{16}Old Man{14}{n}Times were good back then. You could drink freely, and things weren't so harsh.{13}{n}Now, cross the Emperor and you're hauled off to the camps at once.{13}
+m02505	{16}Old Man{14}{n}Can't drink, defy the Emperor and it's off to the camps, and monsters to boot... This world's done for...{13}
+m02506	{16}Old Man{14}{n}Hmph! You lot, get out of my house!!{13}{n}I don't even want to speak to the likes of you.{13}
+m02507	{16}Old Man{14}{n}At last, they say the Resistance has risen up to topple the Emperor.{13}
 m02508	{16}Shady Dealer{14}{n}What do you want?
 m02509	{0C}Looks like you can't carry any more.{13}
 m02510	{n}What do you want to buy?
 m02511	{n}{1D}, eh? Much obliged.{13}
 m02512	{0C}I'll take {1D} for {1E} Gold. All right?
-m02513	{n}What, you won't sell?{12}
-m02514	{n}Much obliged.{12}
-m02515	{16}Leicia{14}{n}This waterway runs right into the castle. Come on, let's go.{13}
-m02516	{16}Leicia{14}{n}You knew about it?{13}{n}We slip into the castle by this waterway.{12}{n}Well then, let's go.{13}
-m02517	{16}Harvey{14}{n}Those Guards...{13}{n}Are they standing in my way there because they have found out about my secret place?{13}
-m02518	{1C:1}{n}Hey, old-timer. I hear you used to be a liquor seller.{13}{n}{16}Harvey{14}{n}Oh, yes, I was.{13}{n}Those were good days. I did not have to make it in hiding as I do now.{13}{n}{1C:0}{n}In hiding!?{13}{n}{16}Harvey{14}{n}Oh! Oh dear, now I have done it. You will keep that from the Guards, won't you?{13}
-m02519	{1C:1}{n}For nothing?{13}{n}{1C:0}{n}Lando!{13}{n}{1C:2}{n}Lando, do leave him alone.{13}{n}{1C:1}{n}It's fine.{13}{n}Look, old-timer, I'm after some liquor. Couldn't you let me have a bottle?{13}
-m02520	{16}Harvey{14}{n}Now that is a pity. I have not one bottle of good liquor left.{13}{n}Only lately, my secret place, where the Mushroom King grows that I make it from,{13}{n}seems to have become known to the Guards.{13}{n}Whenever I go, there is a Guard watching the entrance, so I cannot get in to gather what I need.{13}
-m02521	I make my liquor from nothing but the Mushroom King, so of late I have made no good liquor at all.{13}{n}What I had made and put by is all gone too.{13}{n}For want of better I tried making some from the mushrooms that grow hereabouts, but it is poor stuff.{13}{n}So there it is. I am sorry, but you must give up the idea.{13}
-m02522	{1C:0}{n}Then if we fetched this Mushroom King, would you make some for us?{13}{n}{16}Harvey{14}{n}I do not mind, but have you friends among the Guards?{13}{n}There is a Guard watching the entrance to my secret place.{13}
-m02523	{1C:1}{n}Never mind that. Just tell us where this secret place is, and we'll have it for you in no time.{13}{n}{16}Harvey{14}{n}Hmm...{13}
-m02524	Not a word to anyone.{13}{n}Leave here and head toward Ishta, and you come to a crossroads.{13}{n}Go a long, long way east from there and you reach the Tower of Anes,{12}{n}and the very bottom of that tower is my secret place.{13}
-m02525	{16}Harvey{14}{n}Not a word to anyone.{13}{n}Leave here and head toward Ishta, and you come to a crossroads.{13}{n}A long, long way east from there is my secret place.{13}
-m02526	{16}Harvey{14}{n}Well? Did you find the Mushroom King?{13}{n}{1C:1}{n}Take a look. This is the one, right?{13}
-m02527	{16}Harvey{14}{n}Oh, what a splendid mushroom.{13}{n}So the Mushroom King really does grow only in my secret place.{13}{n}Very well. You may take the liquor from that chest there.{13}
-m02528	{1C:1}{n}Why, you old geezer! It was sitting there all along!{13}{n}{16}Harvey{14}{n}No, I only said I had no good liquor left.{13}{n}Of the bad, I still had some.{13}{n}That was not made from the Mushroom King, which is the only reason I do not care for it.{13}{n}The likes of you would never taste the fine difference.{13}{n}Take it and welcome.{13}
-m02529	{16}Harvey{14}{n}Take it from that chest. And not a word about the liquor.{13}
-m02530	{16}Harvey{14}{n}You are giving me the Mushroom King?{n}
-m02531	Good, good. Now I can make good liquor again and have it ready.{13}
-m02532	{1C:1}{n}What, you old geezer! No liquor for us?{13}{n}{16}Harvey{14}{n}Do not be so greedy.{13}{n}You still have some of my liquor, have you not?{13}{n}I will not have anyone keep a taste like this all to himself.{13}
-m02533	Well then, take the Moonshine from that chest there.{13}
+m02513	{n}What, you won't sell it after all?{12}
+m02514	{n}Thanks for your business.{12}
+m02515	{16}Leisha{14}{n}This waterway leads right into the castle. Come on, let's go.{13}
+m02516	{16}Leisha{14}{n}You knew about it? We sneak into the castle through this waterway. Alright, let's go.{13}
+m02517	{16}Harvey{14}{n}Those Guards found my secret place, so maybe that's why they're blocking the way over there?{13}
+m02518	{1C:1}{n}Say, old-timer. Weren't you a liquor seller back in the day?{13}{n}{16}Harvey{14}{n}Aye, that I was. Times were good then. No need to brew in hiding like now.{13}{n}{1C:0}{n}In hiding!?{13}{n}{16}Harvey{14}{n}Oh, b-blast it. You'll keep that from the Guards for me, won't you?{13}
+m02519	{1C:1}{n}For free?{13}{n}{1C:0}{n}Rando!!{13}{n}{1C:2}{n}Rando, leave him be, come on.{13}{n}{1C:1}{n}It's fine.{13}{n}Say, old-timer, I'm after some liquor. Couldn't you spare me just one bottle?{13}
+m02520	{16}Harvey{14}{n}Ah, a shame, that. I haven't a single bottle of the good stuff left.{13}{n}Not long ago, it seems the Guards found my secret place, where the Mushroom King grows, the ingredient for my liquor.{13}{n}Whenever I go, a Guard is watching the entrance. I can't get in, so I can't fetch the ingredients.{13}
+m02521	I won't brew without the Mushroom King, so lately I haven't made a drop of good liquor.{13}{n}The batch I made and set aside before is all gone now too.{13}{n}With no choice, I tried brewing with mushrooms from around here, but it just doesn't taste good.{13}{n}So that's how it is. Sorry, but the liquor,{13}{n}you'll have to give it up, won't you?{13}
+m02522	{1C:0}{n}Then, if we bring you that Mushroom King, will you brew it?{13}{n}{16}Harvey{14}{n}I don't mind, but have you got some connection with the Guards?{13}{n}A Guard is watching the entrance to the secret place, you know.{13}
+m02523	{1C:1}{n}Never mind that, just tell us where the secret place is. We'll fetch it in a flash.{13}{n}{16}Harvey{14}{n}Hmm...{13}
+m02524	Don't you tell a soul.{13}{n}Leave here and head toward Ishta, and you'll reach a crossroads.{13}{n}Go way, way east from there and you'll find the Tower of Anes. The very bottom of that tower is my secret place.{13}
+m02525	{16}Harvey{14}{n}Don't tell a soul, now.{13}{n}Head out of here toward Ishta and you'll come to a crossroads.{13}{n}Go waaay east from there, and that's my secret spot.{13}
+m02526	{16}Harvey{14}{n}Well? Did you find the Mushroom King?{13}{n}{1C:1}{n}Take a look. This is it, right?{13}
+m02527	{16}Harvey{14}{n}Oho, a splendid mushroom! Just as I thought, the Mushroom King only grows at my secret spot.{13}{n}Right then, go ahead and take the booze from that treasure chest there.{13}
+m02528	{1C:1}{n}Hey, old man!! It was sittin' right there the whole time!!{13}{n}{16}Harvey{14}{n}Now now, I only said I had no GOOD booze left. Of the bad stuff, I've still got plenty.{13}{n}It's not made from the Mushroom King, so it's not to my taste, that's all. A fellow like you couldn't tell the subtle difference anyway.{13}{n}Don't fret, just take it.{13}
+m02529	{16}Harvey{14}{n}Take it from that treasure chest. Keep the booze a secret, mind.{13}
+m02530	{16}Harvey{14}{n}You're giving me the Mushroom King?{n}
+m02531	Good, good. I'll brew up some fine booze with this.{13}
+m02532	{1C:1}{n}What's this, old man!! You won't give us booze?{13}{n}{16}Harvey{14}{n}Don't be so greedy. You've still got my booze on you, haven't you?{13}{n}I won't let you keep this fine taste all to yourself.{13}
+m02533	Then take the Moonshine from that treasure chest there.{13}
 m02534	{16}Harvey{14}{n}
-m02535	Liquor makes the world go round.{13}{n}Bring me the Mushroom King again and I will trade you liquor for it.{13}
-m02536	{16}Harvey{14}{n}Oh, welcome.{13}{n}Would you care for some Moonshine? 50000 Gold a bottle.{13}
-m02537	Will you buy the Moonshine?
-m02538	Thanks to you I have made a great deal of Moonshine, so I have gone into business.{13}
-m02539	Oh, you seem to be short of money.{13}{n}This is business, so no money, no liquor.{13}
-m02540	Do not be so greedy. Your hands are full.{13}
+m02535	Liquor's made to go round. Bring me another Mushroom King and I'll trade you more.{13}
+m02536	{16}Harvey{14}{n}Oh, welcome!{13}{n}Need some moonshine? 50000 Gold a bottle.{13}
+m02537	Buy moonshine?
+m02538	Thanks to you lot, I brewed up plenty of moonshine, so I went into business.{13}
+m02539	Oh, seems you're short on Gold. This is business, so no Gold means no moonshine.{13}
+m02540	Don't be so greedy. Your pack is full.{13}
 m02541	{16}Mushroom King{18} handed over.{1A}
 m02542	Town of Izu
-m02543	{16}Man{14}{n}Th-the Warrior's Flute! You are most welcome here.{13}{n}I am keeping watch so that no monsters get into this town.{13}
-m02544	{16}Man{14}{n}They say that in Ishta even people with no part in the Resistance were taken.{13}{n}When I heard that, I lost all wish to defy the Emperor.{13}
-m02545	{16}Man{14}{n}I too would rather not be standing here watching for monsters.{13}{n}I wanted to go to the castle and fight beside everyone else.{13}{n}But guarding the town matters too, so I shall obey my orders.{13}
-m02546	{16}Woman{14}{n}We keep an item shop.{13}{n}We have plenty of good things, so why not drop in?{13}
-m02547	{16}Woman{14}{n}We keep an item shop,{13}{n}but lately an odd person has settled in across from it, and it is a nuisance.{13}{n}He carries a strange pot about. What on earth is he doing?{13}
-m02548	{16}Woman{14}{n}The new mayor sometimes gives us food we have never seen before.{13}{n}People from the castle often call on the mayor, it seems, so I expect he brings it from there.{13}
-m02549	{16}Woman{14}{n}The new mayor and his servants were taken off toward the castle.{13}{n}They say there was a hunt for the Resistance in Ishta, so no doubt they had a hand in the Resistance as well.{13}
-m02550	{16}Woman{14}{n}Well now, you are with the Resistance, aren't you?{13}{n}Everyone is counting on you, so do your best.{13}
-m02551	{16}Old Man{14}{n}Until just the other day I was the mayor of this town.{13}{n}But I am getting on in years,{12}{n}so I had the newcomer at the back of town take my place.{13}
-m02552	{16}Old Man{14}{n}They say there is no one left in Ishta.{13}{n}Never mind the Resistance: women and children too were marched off for treason.{12}{n}The poor things...{13}
-m02553	{16}Old Man{14}{n}Freedom is coming soon.{13}{n}And I had given up hope of it long ago...{13}
-m02554	{16}Old Man{14}{n}If someone had to take over as mayor,{13}{n}would it not have been better to pick a younger man?{13}
-m02555	{16}Old Man{14}{n}What can the new mayor have done wrong?{13}
-m02556	{16}Old Man{14}{n}They say that once the Emperor has fallen, the new leader will make some grave announcement.{13}{n}What can it be about?{13}
-m02557	{16}Shady Dealer{14}{n}Heh heh heh. What can I do for you?
+m02543	{16}Man{14}{n}Th-the Warrior Flute!! Welcome, honored guest.{13}{n}I keep watch so no monsters get into this town.{13}
+m02544	{16}Man{14}{n}In Ishta they say even people with no ties to the Resistance were arrested.{13}{n}After hearing that, I lost any will to defy the Emperor.{13}
+m02545	{16}Man{14}{n}I'd rather go to the castle and fight alongside everyone than guard monsters in a place like this.{13}{n}But protecting the town matters too, so I'll follow my orders.{13}
+m02546	{16}Woman{14}{n}I run the item shop here. I've got lots of good stuff, so why not drop by sometime?{13}
+m02547	{16}Woman{14}{n}I run the item shop, but lately a strange person's moved in on the other side of the store and it's got me worried.{13}{n}He's got this weird jar... what on earth is he up to with it?{13}
+m02548	{16}Woman{14}{n}The new mayor sometimes gives me food I've never seen before.{13}{n}Folks from the castle come to the mayor's place a lot, so he must be bringing it from there.{13}
+m02549	{16}Woman{14}{n}The new mayor and the servants were hauled off toward the castle.{13}{n}They say there was a Resistance hunt in Ishta, so those people must have been mixed up with the Resistance too.{13}
+m02550	{16}Woman{14}{n}Oh my, are you the Resistance?{13}{n}Everyone's counting on you, so give it your all!{13}
+m02551	{16}Old Man{14}{n}Up until just recently, I was the mayor of this town.{13}{n}But I've gotten old, so I handed it over to the newcomer who moved in at the back of town.{13}
+m02552	{16}Old Man{14}{n}They say there's no one left in Ishta anymore.{13}{n}Resistance or not, even women and children were dragged off for treason. The poor things...{13}
+m02553	{16}Old Man{14}{n}Freedom will be here soon. And I'd given up on it all this time...{13}
+m02554	{16}Old Man{14}{n}If someone had to be mayor, might it not have been better to pick someone a bit younger?{13}
+m02555	{16}Old Man{14}{n}What terrible thing could the new mayor have done?{13}
+m02556	{16}Old Man{14}{n}They say once the Emperor falls, the new leader will make some big announcement. I wonder what it could be about?{13}
+m02557	{16}Shady Dealer{14}{n}Heh heh heh... what'll it be?
 m02558	{16}Shady Dealer{14}{n}Heh heh heh. I've got some good stuff.
 m02559	{0C}Oh? Looks like you can't carry any more.{13}
-m02560	{n}Which will you buy?
+m02560	{n}Which one you selling?
 m02561	{n}{1D}, right? Thank you.{13}
-m02562	{n}Which will you sell me?
+m02562	{n}Which one you selling?
 m02563	{0C}I can give you {1E} Gold for {1D}. Will that do?
 m02564	{n}That's a pity.{12}
 m02565	{n}Thanks.
 m02566	{n}Come again.{13}
-m02567	{16}Child{14}{n}I'm playing hide-and-seek, but nobody ever finds me.{13}{n}Are they really looking?{13}
-m02568	{16}Child{14}{n}I was playing hide-and-seek, but nobody found me, so I came home.{13}
-m02569	{16}Man{14}{n}Our Elisa is so hasty that she is always jumping to conclusions.{13}{n}If it weren't for that, she's a hard worker and a good sort.{13}
-m02570	{16}Man{14}{n}I hear our Elisa has jumped to conclusions again.{13}{n}If it weren't for that, she's a hard worker and a good sort.{13}
-m02571	{16}Man{14}{n}And who might you be? Looking for work here, are you?{13}
-m02572	{16}Man{14}{n}It will be hard at first, but bear with it and good things are sure to come.{13}{n}Well, do your best.{13}
-m02573	{16}Man{14}{n}Well? Have you been to the castle?{12}{n}The master has gone to the castle himself. I trust your errand is done?{13}
-m02574	{16}Man{14}{n}Hello, young people. Glad to see you looking so well.{13}{n}Life is full of ups and downs, and I dare say your time here taught you something.{13}{n}Don't trouble yourselves over the details. You are free now. Wa ha ha ha!{13}
-m02575	{16}Man{14}{n}Yeah, what is it!{12}{n}I'm tending this odd thing here.{13}
-m02576	{16}Man{14}{n}Yeah, what is it! This is called a "potted plant." Got a problem with that?{13}
-m02577	{16}Man{14}{n}The master's valuables are kept in here.{13}{n}As long as I'm around, nobody lays a finger on them.{13}
-m02578	{16}Elisa{14}{n}With a house as big as this, there is no end of work.{13}{n}You there, would you care to work here?{13}
-m02579	{16}Elisa{14}{n}What is it? You can't possibly have finished so soon.{13}{n}Get on with your work.{13}
-m02580	{16}Elisa{14}{n}You are going to the castle on the master's business?{13}{n}Oh dear, we have no uniforms. Whatever shall we do?{13}{n}Oh, you there.{13}{n}{1C:2}{n}Do you mean me?{13}{n}{16}Elisa{14}{n}Yes, yes. Your clothes look just like our uniform.{13}{n}When you get to the Guard at the Yuisis, you do the talking. I am sure it will be all right.{13}
-m02581	{16}Elisa{14}{n}Oh, is your errand done already? Then perhaps I shall have you sweep the garden again.{13}
-m02582	{16}Elisa{14}{n}Why, if it isn't you.{12}{n}I am so sorry about the other day.{13}{n}It seems I had it all wrong.{13}{n}I took you for the new people who were to start work here.{13}
-m02583	{16}Man{14}{n}Hello, I have met you somewhere.{13}{n}I know: you are those heartless people who walked right past me when I had lost my way.{13}
-m02584	{16}Man{14}{n}Hello, you are... I know your faces, but I can't place you.{13}
-m02585	{16}Man{14}{n}Hello, it's you from that time.{12}{n}I lost my way again and again after that, and only just made it to this town.{13}{n}It was dreadful.{13}
-m02586	{16}Woman{14}{n}Oh, it's you from that time. What brings you here?{13}{n}Have you been taken on to work here too?{13}
+m02567	{16}Child{14}{n}I'm playing hide-and-seek, but nobody ever finds me.{13}{n}I wonder if they're even looking.{13}
+m02568	{16}Child{14}{n}I was playing hide-and-seek, but nobody could find me, so I just came home.{13}
+m02569	{16}Man{14}{n}Our Elisa's the impatient sort, so she's always jumping to conclusions.{13}{n}If not for that, she's a hard worker and a good gal.{13}
+m02570	{16}Man{14}{n}Seems our Elisa jumped to conclusions again.{13}{n}If not for that, she'd be a hard worker and a good gal.{13}
+m02571	{16}Man{14}{n}What's this, now? You lot want to work here?{13}
+m02572	{16}Man{14}{n}It'll be hard at first, but stick with it and good things are sure to come your way.{13}{n}Well, do your best.{13}
+m02573	{16}Man{14}{n}What is it? Did you go to the castle? The master went there himself, but you've finished your errand, I trust?{13}
+m02574	{16}Man{14}{n}Hey there, youngsters! Glad to see you're well.{13}{n}Well, life's full of all sorts of things. Your time here was good learning too, I bet.{13}{n}Don't fret over the small stuff. You're free folk now. Wa-ha-ha-ha!{13}
+m02575	{16}Man{14}{n}Yeah, what is it?! I'm busy tending to this weird thing here.{13}
+m02576	{16}Man{14}{n}Hey, what's it to you!! This here's called a potted plant. Got a problem?{13}
+m02577	{16}Man{14}{n}The master's precious things are kept inside this.{13}{n}As long as I'm here, nobody's laying a finger on it.{13}
+m02578	{16}Elisa{14}{n}The manor's so big, it's no end of work. You lot feel like working here?{13}
+m02579	{16}Elisa{14}{n}What's wrong? There's{13}{n}no way you're done this fast. Hurry up and get to work.{13}
+m02580	{16}Elisa{14}{n}You're off to the castle on the master's errand? Oh dear, that's trouble-you've no uniform. What shall we do?{13}{n}Oh, you there.{13}{n}{1C:2}{n}Do you mean me?{13}{n}{16}Elisa{14}{n}Yes, yes-your clothes look just like the uniform here.{13}{n}When you reach the Yuisis guard, you do the talking. It'll surely be fine.{13}
+m02581	{16}Elisa{14}{n}Oh, done already? In that case, how about you clean the garden again?{13}
+m02582	{16}Elisa{14}{n}Oh my, if it isn't you! I'm sorry about last time. Seems I had you mixed up.{12}{n}I mistook you for the new person who was going to work here.{13}
+m02583	{16}Man{14}{n}Huh? We've met somewhere, you lot.{13}{n}Oh, I see. The heartless people who ignored me and walked off when I was lost. That was you.{13}
+m02584	{16}Man{14}{n}Huh, you... I know your faces, but I can't place you.{13}
+m02585	{16}Man{14}{n}Oh, you're from back then. I got lost again and again since, but I finally made it to this town.{12}{n}It was really rough, let me tell you.{13}
+m02586	{16}Woman{14}{n}Oh, from that time. What brings you to a place like this?{13}{n}Are you two going to be working here too?{13}
 m02587	{10:0}{16}Mayor{14}{n}{11:30}{10:2}I see.{11:60} So{11:25} if I rescue{n}Gale III{11:15}{10:2} and put him in my debt,{11:35}
 m02588	{10:2}getting him to take over from me{11:5}{n}will be all the {10:3}easier...{11:15}
 m02589	{10:2}Good.{11:50} That is what I shall do.{11:60}
@@ -276,47 +276,47 @@ m02597	{10:3}Old-ti...{11:15} I mean,{n}{10:3}er,{11:30} master,{n}{10:3}underst
 m02598	{10:0}{16}Mayor{14}{n}{10:2}Good.{11:30} Here is the jewel.{11:30}{n}{10:2}Mind{11:10}{n}you deliver it.{11:60}
 m02599	{16}Star of Gilmore{18} received.{1A}
 m02600	{16}Master Thief Gale{14}{n}
-m02601	So you have come at last. I have been waiting.{13}{n}There is something I managed, with no small trouble, to get out of Captain Naresa.{13}{n}From what the captain says, it seems safe to think, as I supposed, that the people from underground are behind the monsters.{13}{n}Among them, he says, there are some specially chosen people called Masters.{13}{n}They hold all manner of knowledge, and one of them, it seems, is able to make monsters.{13}
-m02602	But, I do not know why, they were stripped of their rank a good while ago,{13}{n}and are being held in the camp at Pros.{13}{n}Today, he says,{13}{n}there is only one such Master, who has taken every one of the several ranks for himself.{13}
-m02603	{1C:0}{n}So the monsters are the doing of the one who has taken them all?{13}{n}{1C:1}{n}I don't really follow, but it's got to be him.{13}{n}Why else would he grab every rank for himself?{13}
-m02604	{16}Master Thief Gale{14}{n}Just so.{13}{n}He will have had those who stood in his way carted off to the camp.{13}{n}{1C:1}{n}So where is he?{13}{n}{16}Master Thief Gale{14}{n}At the very back of the castle annex, I am told.{13}{n}It is watched far more closely than the place we got into before.{13}{n}{1C:1}{n}That's going to be a bit awkward.{13}{n}{1C:0}{n}The people in the camp might be easier to reach.{13}
-m02605	{16}Master Thief Gale{14}{n}I thought so too, and asked the captain where the camp is,{13}{n}but it may not be easy.{13}{n}Take the way out to the Cubera region, one of the four ways out of the Yuisis, and you come to Cubera Village.{13}{n}And farther in beyond that, it seems, is the camp at Pros.{13}{n}I asked Captain Naresa to get us a pass for Cubera somehow, but he said it could not be done.{13}
-m02606	Since that business of the rescue, the watch on the Yuisis has been tightened,{13}{n}and Naresa himself seems to be watched by someone, or so he made excuse.{13}{n}{1C:0}{n}At any rate, they are at Pros?{13}{n}We will ask the Resistance too.{13}{n}{16}Master Thief Gale{14}{n}Yes, that would be best.{13}{n}Even I can do no more than this.{13}
-m02607	I shall do what I can to get hold of a pass for Cubera,{13}{n}but do not count on it.{13}
-m02608	The age is calling for new heroes. Do your best, young ones.{13}
+m02601	So you've come at last. I've been waiting. I finally pried something out of Captain Naresa.{13}{n}From the captain's tale, just as I thought, it's safe to say the underground folk are behind the monsters.{13}{n}Among the underground folk are specially chosen people called Masters, it seems.{13}{n}They hold all kinds of knowledge, and among them are some who can create monsters, it seems.{13}
+m02602	But for reasons unknown, long ago that rank was stripped from them, and they're locked up in the Pros prison, it seems.{13}{n}Now there's said to be just one such Master, hogging every rank all to himself.{13}
+m02603	{1C:0}{n}So the monsters are the fault of that hog?{13}{n}{1C:1}{n}I don't quite get it, but it's gotta be that guy's fault.{13}{n}Otherwise he wouldn't hog every rank to himself, would he?{13}
+m02604	{16}Master Thief Gale{14}{n}Just so.{13}{n}He likely had the ones in his way hauled off to the prison for his own sake.{13}{n}{1C:1}{n}So where is this guy?{13}{n}{16}Master Thief Gale{14}{n}In the deepest part of the castle annex, they say. The watch is far tighter than where you went last time.{13}{n}{1C:1}{n}That's a bit of a nuisance.{13}{n}{1C:0}{n}The folk in the prison would be easier to reach, wouldn't they?{13}
+m02605	{16}Master Thief Gale{14}{n}I thought so too, so I asked the captain where the prison is. But it may be a bit tricky.{13}{n}Go out through the exit to the Kubera region, one of Yuisis's four exits, and you'll find the village of Kubera.{13}{n}And further in, they say, lies the Pros prison.{13}{n}I asked Captain Naresa to somehow get hold of a Kubera pass, but she said it's impossible.{13}
+m02606	She made excuses: after that rescue fuss the watch on Yuisis got tighter, and she herself seems to be watched by someone.{13}{n}{1C:0}{n}Anyway, they're in Pros, right? I'll ask the Resistance too.{13}{n}{16}Master Thief Gale{14}{n}Aye, that'd be best. This is as far as my power reaches.{13}
+m02607	I'll do my best to get a Kubera pass somehow, but don't count on it too much.{13}
+m02608	The age calls for new heroes. Give it your all, youngsters.{13}
 m02609	{16}Man{14}{n}Oh, so you're the ones?{n}
-m02610	The three men and one woman who were to come.{13}{n}You took your time.{13}{n}Hey, Elisa! The new people are here.{13}
+m02610	Oh, it's you, is it? The three men and one woman who were to come.{13}{n}You sure took your sweet time.{13}{n}Hey, Elisa!! The new folks are here.{13}
 m02611	{16}Elisa{14}{n}Well, so you have got here at last.
-m02612	{13}{n}How many hours do you think you have kept me waiting?{13}{n}Well, never mind. Come over here.{13}{n}I shall show you how the work is done.{13}{n}{1C:0}{n}Er, excuse me, what is this?{13}{n}{16}Elisa{14}{n}Never mind, never mind. Hurry up.{13}{n}{16}Man{14}{n}Hey, hold on!
-m02613	{13}{n}Hey, everyone, line up! The master is home.{13}{n}{16}Elisa{14}{n}Come on, you too, over here.{13}
-m02614	{16}Elisa{14}{n}Quick, stand beside me!{13}
+m02612	{13}{n}How many hours do you think you have kept me waiting?{13}{n}Well, never mind. Come over here.{13}{n}I shall show you how the work is done.{13}{n}{1C:0}{n}U-um, what's this?{13}{n}{16}Elisa{14}{n}Never you mind. Hurry up.{13}{n}{16}Man{14}{n}Hey! Wait just a second!!
+m02613	{13}{n}Hey, everyone, line up!! The master's home.{13}{n}{16}Elisa{14}{n}Come on, you lot get over here too.{13}
+m02614	{16}Elisa{14}{n}Quick, get to my side!!{13}
 m02615	{16}Elisa{14}{n}Welcome home, sir.{13}
-m02616	{16}Mayor{14}{n}Mm, well done, well done.{13}{n}What, new hands? Well, work hard.{13}{n}Captain Naresa is with me, so see that there are no blunders.{13}
+m02616	{16}Mayor{14}{n}Mm, good work, good work.{13}{n}What, a newcomer? Well, do your best.{13}{n}Captain Naresa is with me, so mind you make no blunders.{13}
 m02617	{16}Elisa{14}{n}Now then...{n}
 m02618	what shall I have you start with?{13}{n}{1C:0}{n}Excuse me, but why should we have to do this...{13}{n}{16}Elisa{14}{n}No complaining!{13}{n}You were the ones who said you wanted to work here, weren't you?{13}{n}Well then, I think I shall have you sweep the garden first.{13}
-m02619	{1C:0}{n}Excuse me, but we really are not the...{13}{n}{16}Elisa{14}{n}Oh, do stop going on!{13}{n}Keep complaining and you will be sorry!{13}{n}{1C:2}{n}Why not, Atlas? Doing something that pleases others is a pleasure too.{13}{n}{1C:1}{n}You really do take life easy, young lady.{13}{n}{16}Elisa{14}{n}Yes, yes, that is enough idle chatter. Now follow me.{13}
-m02620	{16}Elisa{14}{n}All of this is garden, so you won't be done in a hurry.{13}{n}Come and see me when you have finished.{13}
+m02619	{1C:0}{n}Um, we're really not who you think-{13}{n}{16}Elisa{14}{n}That's enough out of you!! Keep complaining and you'll be sorry!!{13}{n}{1C:2}{n}It's fine, Lord Atlas. Doing things that make others happy can be fun too.{13}{n}{1C:1}{n}What a carefree young lady she is.{13}{n}{16}Elisa{14}{n}Yes, yes, no more idle chatter. Come now, follow me.{13}
+m02620	{16}Elisa{14}{n}This is all garden, so it won't be done so easily.{13}{n}When you're finished, come to me, all right?{13}
 m02621	{10:0}{16}Captain Naresa{14}{n}{11:27}{10:3}Well then,{11:30}{n}think it over.{11:40}
 m02622	{10:0}{16}Mayor{14}{n}{10:2}If I hand over{11:10} that jewel,{11:20} you really{n}{10:2}will{11:10} let me inside?{11:25}
 m02623	{10:0}{16}Captain Naresa{14}{n}{10:3}Yes,{11:10} you have my word.{11:40}{n}
 m02624	{10:3}Then{11:15} I look forward{n}to a good answer.{11:40}
-m02625	{16}Mayor{14}{n}Captain Naresa is at the main gate. Go and deliver it, quickly.{13}
-m02626	{1C:0}{n}Lando! What are you doing here?{13}
-m02627	{1C:1}{n}Hey, Atlas. Keeping well?{13}{n}The young lady here kept saying she just had to see you.{13}{n}"I am so lonely without my Atlas...",{n}she says.{13}{n}{1C:2}{n}Oh, Lando, really! That is not true, Atlas.{13}{n}The fact is that afterward, before setting out to look for Freya, I thought I would pray,{13}{n}and so I went to the sanctuary in Yord.{13}
-m02628	And there I found the priestess Barbara.{13}{n}As we talked of one thing and another, I saw the goddess Freya once more.{13}{n}And I spoke aloud the words the goddess Freya said to me then.{13}
-m02629	Barbara heard them and seemed to think for a while,{13}{n}and then, as if she had made up her mind about something, she spoke to me.{13}{n}Even Barbara does not know where Freya is,{13}{n}but she says it is always inside the Dragon's Egg that she speaks with Freya.{13}{n}The other day, when Barbara went into the Dragon's Egg, she found that monsters were being sent there from somewhere{13}{n}and going out from there into the world.{13}
-m02630	So she said there may be some tie between Freya and the monsters.{13}{n}{1C:1}{n}Well, you'd better hear the details from Barbara herself.{13}{n}Anyway, it looks like whatever's behind the monsters has to do with Freya,{13}{n}so somewhere along the line we're all after the same thing.{13}{n}{1C:0}{n}Hm, so that's how it is.{13}{n}Then I can't stay here like this any longer.{13}{n}Let's go to the sanctuary in Yord and hear what she has to say.{13}
+m02625	{16}Mayor{14}{n}Captain Naresa is at the main gate. Hurry and deliver it.{13}
+m02626	{1C:0}{n}Rando!! Why are you here?{13}
+m02627	{1C:1}{n}Yo, Atlas. How you holding up?{13}{n}The young lady just wouldn't stop saying she had to see Atlas.{13}{n}"I'm so lonely without my dear Atlas..." she says.{13}{n}{1C:2}{n}Oh, Rando, honestly!! That's not it, Lord Atlas.{13}{n}Actually, before searching for Lady Freya, I went to the Yord Sanctuary to pray.{13}
+m02628	And there, Priestess Barbara happened to be present.{13}{n}As we talked about many things, the goddess Freya's form appeared to me once more.{13}{n}And in that moment, I blurted out what the goddess Freya had said to me.{13}
+m02629	Barbara heard this and seemed to ponder a while, then, as if resolved on something, told me:{13}{n}Even Barbara doesn't know where Freya dwells, but she always speaks with her inside the Dragon's Egg.{13}{n}The other day, when Barbara went into the Dragon's Egg, monsters were being sent from somewhere and coming out from there.{13}
+m02630	So she said there may be some connection between Lady Freya and the monsters.{13}{n}{1C:1}{n}Well, you're better off hearing the full story straight from Barbara herself.{13}{n}Anyway, the cause of the monsters seems tied to Lady Freya, so our goals must line up somewhere along the way.{13}{n}{1C:0}{n}Hmm, so that's how it was.{13}{n}Then we can't just keep standing around like this forever.{13}{n}Let's head to the Yord Sanctuary and hear what she has to say.{13}
 m02631	Warrior's Cave
 m02632	Rock Cave
-m02633	{18}The rock will not budge.{14}{13}
+m02633	{18}The rock won't budge at all.{14}{13}
 m02634	{1C:8} set the {16}Explosive{14} against the great rock.{13}
 m02635	Tower of Anes
 m02636	{16}Guard{14}{n}
-m02637	Who are you? This place is closed by order of His Imperial Majesty.{13}{n}Be off with you.{13}
-m02638	{1C:1}{n}Whatever. Just let us in for a moment, will you?{13}{n}{16}Guard{14}{n}Hm? You there, what do you think you are doing?{13}
-m02639	This is what happens to those who defy me!{13}
+m02637	Who are you? By His Majesty the Emperor's order, this area is off-limits. Get lost, now.{13}
+m02638	{1C:1}{n}Aw come on, just let us in there for a bit, huh?{13}{n}{16}Guard{14}{n}Nngh! You... what are you trying to do?{13}
+m02639	Anyone who crosses me gets this !!{13}
 m02640	{1C:8} found {1D}.
-m02641	{1C:3}{n}Shut door.{13}{n}{1C:0}{n}What? What did you say?{13}{n}{1C:3}{n}Monsters come out.{13}{n}{1C:1}{n}Hey, Cindy. We're here for the Mushroom King.{13}{n}Forget the monsters.{13}{n}{1C:2}{n}Lando, it is unkind to speak to Cindy like that.{13}{n}{1C:1}{n}It's fine. Come on, let's go!{13}
+m02641	{1C:3}{n}Door close.{13}{n}{1C:0}{n}Huh? What'd you say?{13}{n}{1C:3}{n}Monster come out.{13}{n}{1C:1}{n}Hey, Cindy. We came here to grab the Mushroom King, remember?{13}{n}Just leave the monsters be.{13}{n}{1C:2}{n}Rando, talking like that is too mean to Cindy.{13}{n}{1C:1}{n}It's fine. Come on, let's go !!{13}
 m02642	A Monster Fish appeared!{12}
 m02643	{n}{07}'s strange bubble burst.
 m02644	Monster Fish A

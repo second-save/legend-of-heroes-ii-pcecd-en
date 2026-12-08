@@ -148,26 +148,23 @@ Updated 2026-12-08.
 - All 135 English messages over 250 bytes carry dialogue codes (speaker label, page wait), so they should
   all go through the caller that now prints in parts. Only one (m00097) was seen on screen.
 
-- **PC-98 script import, IN PROGRESS, NOT APPLIED** (2026-12-08): Alammo (delacannon) agreed to the reuse of
-  his PC-98 script; the export is in `ref/pc98-script/` (ignored by git). `tools/pc98.py` aligns it with the
-  PC Engine messages by speaker turn (83-90% of the text matches) and `pc98.py apply` rewrites
-  `text/en/slot*.tsv`. `text/en` is still the old translation: every trial run was reverted.
-  Left to do before applying:
-  1. `fragment()` marks far too many messages as glued at runtime (1,800): `{=8148}` (the question mark) is
-     stripped as a code, and lists and banners count. Use the old English as the signal instead: an empty
-     line protects itself and the next two ids; a line that starts with a space or a lower-case letter
-     protects itself.
-  2. Run `apply`, then the review script idea: list turns whose new English is 1.8x longer or shorter than
-     the old (the first run flagged 137; real faults found were all in PROG/MON/NAMES rows, now skipped,
-     a doubled row in a run scored under 0.9, now refused, and " / " line marks, now removed).
-  3. Names: take his spellings in the lines that stay mine and in `glossary.md` (Rauel, Rando, Farleyn,
-     Iselharsa, Cruz, Berga, Kubera, Ranura, Board...; spells Hur, Saktas, Hydna, Sailes...), and his item
-     names in `text/en/main.tsv` except the ones only shortened for PC-98 (Gilm. Rainbow, Sleep Mush, place
-     squeezes like RoyalTmb). "Silence" the spell is renamed by hand (m01567, m02123).
-  4. Colours on names are lost in imported turns (cosmetic). Rebuild (all modules fitted in the trial:
-     slot 05 was the tightest, 32.9 of 34.6 KB), run the tests, cold-boot check, new CHD.
-  5. AGENTS.md still says "brand-new translation, PC-98 patch never copied": update it and
-     `docs/decisions.md`, and credit Alammo in the README.
+- **PC-98 script import APPLIED** (2026-12-08): Alammo (delacannon) agreed to the reuse of his PC-98 script
+  (export in `ref/pc98-script/`, ignored by git). `tools/pc98.py apply` put his English into 2,281 speaker
+  turns (1,765 of 3,767 messages changed); kept ours: 460 turns with working codes inside, 239 pieces the
+  game glues at runtime (told by our English: it opens with a space or lower case, or his row does), and
+  everything the PC-98 script does not match (about 17% of the text). `apply` is a one-time step: running it
+  again on the current `text/en` is harmless but pointless. The pre-import English is in `work/en_old/`.
+  `tools/pc98.py names` (table `NAMES`) gives every name one spelling across `text/en` and `glossary.md`:
+  his most common one, since his script spells some names up to five ways; item names in the menus are his.
+  Built and tested: every module fits (slot 05 tightest, 33.0 of 34.6 KB). Seen on screen (`work/emu/p1`,
+  `p4`): cold boot, the opening scene, the warp list with the new names, Rho's imported line in Cruz.
+  Not done: name colours are lost in imported turns (cosmetic); the imported lines were checked by length,
+  codes and character set against ours, not read one by one; the "?" marks in `glossary.md` are stale;
+  no README yet (it must credit Alammo); no CHD made.
+- `work/emu/menu.mss` was remade for this build (debug menu open, cursor on WARP, list not yet open):
+  cold boot, `run` at 900, `i` at 1100, `i` every 150 frames from 1500 to 9000, `TM2_POKE="9390:2086:80"`,
+  `run` 9400-9419, `run+select` 9420-9430, `TM2_SAVE` at 9610. `tools/run_emu.sh ""` boots the ORIGINAL
+  disc: pass the build's .cue.
 
 ## Next, in order
 0. Check on screen: a shop, an item use in battle, a level-up, the load screen, a chapter-end card (i73676F

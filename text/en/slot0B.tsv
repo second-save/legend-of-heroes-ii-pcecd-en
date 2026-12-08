@@ -1,36 +1,36 @@
 m02930	Wil - Castle
 m02931	Town of Wil
 m02932	{16}Kelly{14}{n}
-m02933	Oh, and you are...?{12}{n}I see. So you have had a change of heart.{13}{n}Boza was angry, you know.{13}{n}He said the young people had all turned timid{13}{n}and wanted no part in standing against the Emperor.{12}{n}But I am glad.{13}
-m02934	I was praying that as many comrades as possible would come back to us.{13}
-m02935	Leicia and the others have gone to Bern to rescue our comrades.{13}{n}She said that once everyone is back, they will plan how to bring down the Emperor.{13}
-m02936	{16}Man{14}{n}In the earthquake long ago, a huge hole opened up beyond the Nesa Borderland.{13}{n}Look into it and there is a bright light far inside, so dazzling you cannot look for long.{13}{n}That light must be the fire that rings this world so that no one can get out.{13}{n}I had heard the Nesa Borderland was the end of the world,{13}{n}but I never thought it was really so.{13}
-m02937	{16}Old Man{14}{n}Rumor has it that a captain of the Guards tried to raise a revolt, but it failed.{13}{n}To have turned not only the people but even the Guards against him!{13}{n}That Emperor is finished.{13}
-m02938	{16}Old Man{14}{n}They say the Resistance has made its move at last.{13}{n}I only hope they succeed...{13}
-m02939	{16}Shady Dealer{14}{n}Welcome. What do you want?
+m02933	Oh? Who are you?{12}{n}I see, so you've had a change of heart.{12}{n}Boza was furious. Said the young folks had all gone cowardly and hated the idea of defying the Emperor.{13}
+m02934	But I'm glad. I was praying for even one more comrade to come back to us.{13}
+m02935	Leisha and the others went to Bern to rescue our comrades.{13}{n}Said once everyone's back, we'd make a plan to bring down the Emperor.{13}
+m02936	{16}Man{14}{n}A while back, an earthquake opened a huge hole beyond the Nesa borderlands.{13}{n}Peek inside and the depths glow so bright it's blinding; you can't look for long.{13}{n}That light must be the flames walling this world in, to keep us from getting out.{13}{n}I'd heard Nesa's borderlands were the end of the world, and it's really true.{13}
+m02937	{16}Old Man{14}{n}Rumor is the Guard captain tried to raise a revolt, but it failed.{13}{n}Not just the people, now even the Guards resent him. That Emperor's finished.{13}
+m02938	{16}Old Man{14}{n}So the Resistance has finally made their move.{13}{n}I only hope they succeed...{13}
+m02939	{16}Shady Dealer{14}{n}Welcome. What do you need?
 m02940	{0C}Looks like you can't carry any more.{13}
 m02941	{n}What'll you buy?
 m02942	{0C}I'll buy it for {1E} Gold. That all right?
 m02943	{n}What, you won't sell?{12}
-m02944	{n}Right, I'll take it.
+m02944	{n}Alright, I'll buy it.
 m02945	{n}Come again.{12}
-m02946	{16}Woman{14}{n}They say the prisoner who escaped is still somewhere near Bern.{13}
-m02947	{16}Woman{14}{n}I hear the Resistance has rescued the people who were in Bern.{13}{n}And what is more, they are storming the castle now to bring down the Emperor.{13}{n}I do hope good news comes soon.{13}
-m02948	{16}Woman{14}{n}A prisoner has escaped, so the north gate of the town{13}{n}has to stay shut until he is caught, they say.{13}
-m02949	{16}Woman{14}{n}Now we shall surely be able to live freely again, as we did long ago.{13}
-m02950	{16}Leicia{14}{n}Well then, Boza and I will bring the Resistance over from Cubera,{13}{n}so you stay here.{13}{n}{16}Boza{14}{n}Keep a sharp watch.{13}{n}{16}Kelly{14}{n}Yes, I understand.{12}{n}Take care on your way.{13}
+m02946	{16}Woman{14}{n}That escaped prisoner's still over near Bern, I hear.{13}
+m02947	{16}Woman{14}{n}They say the Resistance rescued the folks who were held in Bern.{13}{n}And now they're storming the castle to bring down the Emperor. I can't wait for good news.{13}
+m02948	{16}Woman{14}{n}A prisoner escaped, so the town's north gate has to stay shut till he's caught.{13}
+m02949	{16}Woman{14}{n}Then surely we can live free again, just like the old days.{13}
+m02950	{16}Leisha{14}{n}Boza and I will go bring back the resistance over in Kubera, so you stay here, okay?{13}{n}{16}Boza{14}{n}Keep a sharp lookout, now.{13}{n}{16}Kelly{14}{n}Yes, understood. Take care out there.{13}
 m02951	Bern Camp
-m02952	{16}Boza{14}{n}Hey, who is that captain?{13}
-m02953	{16}Boza{14}{n}We shall go to Pros too once we have freed our comrades, so hurry on ahead.{13}
-m02954	{1C:0}{n}Where are the Masters?{13}{n}{16}Leicia{14}{n}That is just the trouble.{13}{n}The Masters seem to have been in this room, and a letter was left here.{13}{n}It says they were made to build a powerful new weapon by order of the Emperor.{13}
-m02955	As soon as it was finished they were shut up in here,{13}{n}but it says they are now to be put to death with that weapon, and are being taken to Pros.{13}{n}{1C:0}{n}What? We must save them quickly, or it will be too late.{13}{n}Leicia, Captain Naresa here is on our side.{13}
-m02956	He wants to take power from the Emperor and have the Masters as the new leaders.{13}{n}We are going to Pros. You, the captain and Boza free the rest of our comrades.{13}{n}{16}Leicia{14}{n}All right. I shall see to the rest. I leave the Masters to you.{13}
-m02957	{16}Leicia{14}{n}We are all right here. Hurry to Pros and get the Masters out.{13}
-m02958	{16}Guard{14}{n}That Resistance man we caught just now. That was a close thing.{13}{n}{16}Guard{14}{n}Yes. If you had not happened to be slacking off just there, he would have got in.{13}{n}{16}Guard{14}{n}Not slacking off. On patrol, if you please.{13}
-m02959	{16}Guard{14}{n}Well, we caught him before he got in, so I shall keep it quiet for you.{13}{n}If he had got in and freed the Resistance,{13}{n}we would not be alive by now.{13}{n}{16}Guard{14}{n}Yes. And since it did not come to that, not a word about the slacking.{13}
-m02960	{16}Guard{14}{n}Say, have you heard? About the one who got away while he was being brought here.{13}{n}{16}Guard{14}{n}No, I have not. Someone you know?{13}
-m02961	{16}Guard{14}{n}I only heard it myself,{13}{n}but he was a Captain Naresa, in charge of guarding the castle gate, it seems.{13}{n}He was planning a revolt, but word got out from somewhere and they caught him before he could act.{13}
-m02962	{16}Guard{14}{n}Is that so? But where can he be hiding?{13}{n}The gate of Wil has been kept shut, so he must be somewhere between here and Wil.{13}{n}{16}Guard{14}{n}They can be surprisingly hard to find.{13}{n}Still, it is only a matter of time. He will be caught before long.{13}
+m02952	{16}Boza{14}{n}Hey, just who is that captain?{13}
+m02953	{16}Boza{14}{n}Once we free our comrades we'll head to Pros too, so go on ahead, quick.{13}
+m02954	{1C:0}{n}Where are the Masters?{13}{n}{16}Leisha{14}{n}That is just the trouble.{13}{n}The Masters seem to have been in this room, and a letter was left here.{13}{n}It says they were made to build a powerful new weapon by order of the Emperor.{13}
+m02955	It said once it was done they were shut in here, and were to be disposed of with that weapon, then taken to Pros.{13}{n}{1C:0}{n}What?! We've got to help them fast, or there'll be trouble.{13}{n}Leisha, this Captain Naresa is on our side.{13}
+m02956	He wants to seize power from the emperor and welcome the masters as the new leaders.{13}{n}We're heading to Pros. You three, the captain included, free the other comrades.{13}{n}{16}Leisha{14}{n}Understood. I'll take it from here. I'm counting on you to save the masters.{13}
+m02957	{16}Leisha{14}{n}We'll be fine here. Hurry to Pros and get the masters out.{13}
+m02958	{16}Guard{14}{n}That resistance fighter we caught back there... that was a close one.{13}{n}{16}Guard{14}{n}Yeah. If you hadn't happened to be slacking off right there, they'd have slipped inside.{13}{n}{16}Guard{14}{n}Don't say I was slacking. Say I was on patrol, will you?{13}
+m02959	{16}Guard{14}{n}Well, we caught 'em before they got in, so I'll keep it a secret for ya.{13}{n}If they'd gotten in and freed the resistance, our lives wouldn't have been worth much right about now.{13}{n}{16}Guard{14}{n}Yeah, well, that didn't happen, so keep the slacking a secret, got it?{13}
+m02960	{16}Guard{14}{n}Hey, you hear about it? The guy who escaped while being brought here under guard.{13}{n}{16}Guard{14}{n}No, I don't know him. Friend of yours?{13}
+m02961	{16}Guard{14}{n}I only heard about it myself, but supposedly he was Captain Naresa, in charge of guarding the castle gate.{13}{n}He was plotting a rebellion, but the info leaked out somehow and they caught him before he could act.{13}
+m02962	{16}Guard{14}{n}Is that so. But where on earth could he be hiding?{13}{n}The Wil gate's still shut, so he's gotta be somewhere between here and Wil.{13}{n}{16}Guard{14}{n}Sure is hard to find him, though.{13}{n}But hey, it's only a matter of time. He'll get caught sooner or later.{13}
 m02963	{10:0}{16}Captain Naresa{14}{n}{10:3}Ah,{11:35} quicker than I expected.{11:10}{n}{10:4}Come,{11:10} let us go.{11:45}
 m02964	{10:0}{16}Captain Naresa{14}{n}{10:3}Hey,{11:10} you there!{11:30}{n}Open up.{11:40}
 m02965	{10:0}{16}Guard{14}{n}{10:3}What{11:10} is your business, sir?{11:20}
@@ -41,8 +41,8 @@ m02969	{10:0}{16}Captain Naresa{14}{n}{10:4}Good.{11:20} Now!{11:10}{n}I leave t
 m02970	{10:0}{16}Captain Naresa{14}{n}{10:4}Good.{11:35} I have the key!{11:10}{n}Follow me!{11:30}
 m02971	{10:0}{16}Captain Naresa{14}{n}{10:4}Quickly!{11:10} Get everyone out{n}before anyone comes.{11:30}
 m02972	{16}Captain Naresa{14}{n}Quickly! Get everyone out before anyone comes.{13}
-m02973	{16}Captain Naresa{14}{n}Go and rescue the Masters, quickly.{13}{n}No one is more fit to lead than the Masters.{13}
-m02974	Wil - Cubera
+m02973	{16}Captain Naresa{14}{n}Hurry, go help the masters. No one's better suited to lead than they are.{13}
+m02974	Wil - Kubera
 m02975	Wil Life Tower
 m02976	Nesa Borderland
 m02977	Wil - Bern
@@ -56,7 +56,7 @@ m02984	{10:3}I{11:60} asked myself whether there was{n}any way to change this or
 m02985	{10:3}And I judged{11:50} that the best way{11:40}{n}was to bring down the Emperor{n}and have the Masters{11:35}{n}become our new leaders.{11:45}
 m02986	{10:3}But{11:50} while I was{n}gathering allies,{11:40} I was betrayed{11:20}{n}and taken.{11:30}
 m02987	{10:0}{1C:1}{n}{10:3}Hey, Captain.{11:50}{n}All that,{n}do you really mean it?{11:20}
-m02988	{10:0}{1C:2}{n}{10:3}Lando.{11:40}{n}He means it.{11:40}{n}I can tell by his eyes.{11:40}
+m02988	{10:0}{1C:2}{n}{10:3}Rando.{11:40}{n}He means it.{11:40}{n}I can tell by his eyes.{11:40}
 m02989	{10:0}{1C:0}{n}{10:3}If that is so,{11:10}{n}we will help you.{11:40}
 m02990	{10:0}{16}Captain Naresa{14}{n}{10:3}Help, you say,{11:40} but so few{n}of us can do nothing.{11:10}
 m02991	{10:0}{1C:0}{n}{10:3}True,{11:25}{n}as things stand we are too few.{11:20}
@@ -66,7 +66,7 @@ m02994	{10:3}...I see...{11:20} Good.{11:20}{n}I have an idea.{11:20}{n}I shall 
 m02995	{10:3}First,{11:40}{n}I take you prisoner{11:30}{n}and march you to the camp.{11:30}
 m02996	{10:3}There{11:10} I need only tell the Guards{n}to let us in.{11:20}
 m02997	{10:0}{1C:1}{n}{10:3}This had better not be a trap.{11:20}
-m02998	{10:0}{1C:2}{n}{10:3}Let us trust him,{11:20} Lando.{11:20}
+m02998	{10:0}{1C:2}{n}{10:3}Let us trust him,{11:20} Rando.{11:20}
 m02999	{10:0}{16}Captain Naresa{14}{n}{10:3}Then{11:20} we meet at Bern.{11:30}
 m03000	A Gans appeared!{12}
 m03001	{07} swallowed the spell!{12}{n}

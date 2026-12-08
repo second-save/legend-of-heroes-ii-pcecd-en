@@ -1,76 +1,76 @@
-m02669	Cubera Village
-m02670	{16}Man{14}{n}Oh! Th-the Warrior's Flute! Y-you have come from Izu?{13}{n}Please, do come in.{13}
-m02671	{16}Man{14}{n}Now I think of it, it was about time for the flow of Lake Sapia to change.{13}{n}I had quite forgotten.{13}
-m02672	{16}Man{14}{n}Have you not brought down the Emperor yet? Do your best. Everyone is counting on you.{13}
-m02673	{16}Child{14}{n}Aw, this is boring. I'm all better now.{13}
-m02674	{16}Child{14}{n}When I grow up, I'm going to join the Resistance and beat the Emperor.{13}
-m02675	{16}Child{14}{n}If I was bigger, I could have gone with them to beat the Emperor.{13}
-m02676	{16}Woman{14}{n}This child has caught a cold.{13}{n}He is not over it yet, but he keeps wanting to go out and play, and I am at my wits' end.{13}
-m02677	{16}Woman{14}{n}Everyone is longing for the Emperor to fall and a new country to be born.{13}
-m02678	{16}Man{14}{n}This village used to be lively with people going to visit the camp at Pros.{13}{n}But the present Emperor took the throne and forbade travel to other regions, and the village was left cut off.{13}{n}Going to the Yuisis now and then and meeting a new face is about the only pleasure left.{13}
-m02679	{16}Woman{14}{n}There has been a camp at Pros for a long time,{13}{n}and they say nobody has ever escaped from it.{13}{n}It must be very closely guarded.{12}{n}It must.{13}
-m02680	{16}Woman{14}{n}I saw the people who were seized being taken toward the Yuisis.{13}{n}They must have been taken to the camp at Bern.{13}
-m02681	{16}Woman{14}{n}I should like to help bring down the Emperor too, but is there anything I can do?{13}
-m02682	{16}Shady Dealer{14}{n}Welcome! What'll it be?
-m02683	{0C}Oh? No joking now, friend. You can't carry any more than that.{13}
+m02669	Kubera Village
+m02670	{16}Man{14}{n}Oh !! Th-the Warrior Flute !! Did you come here from Izu?{13}{n}Please, do come in.{13}
+m02671	{16}Man{14}{n}Come to think of it, it's about time the current of Sapia Lake shifted. I'd completely forgotten.{13}
+m02672	{16}Man{14}{n}You still haven't beaten the Emperor? Keep at it! We're all counting on you.{13}
+m02673	{16}Child{14}{n}Aww, this is boring. I'm all better already.{13}
+m02674	{16}Child{14}{n}When I grow up, I'll join the Resistance and take down the Emperor!{13}
+m02675	{16}Child{14}{n}If only I were bigger, I'd go fight the Emperor alongside you.{13}
+m02676	{16}Woman{14}{n}This child caught a cold. Not well yet, but still itching to go out and play. Such a handful.{13}
+m02677	{16}Woman{14}{n}Everyone's just dying for you to beat the Emperor and build a new nation.{13}
+m02678	{16}Man{14}{n}This village once bustled with folk going to visit the Pros camp.{13}{n}But when the current Emperor took the throne, he banned travel to other regions, cutting us off.{13}{n}Only fun left is the odd trip to Yuisis to meet someone new.{13}
+m02679	{16}Woman{14}{n}Pros has had that prison camp forever, but they say no one's ever managed to escape from there.{13}{n}The security must be awfully tight, I bet.{13}
+m02680	{16}Woman{14}{n}I saw the captured folks being led off toward Yuisis.{13}{n}They must've taken them to the camp in Bern.{13}
+m02681	{16}Woman{14}{n}I'd love to help beat the Emperor too. Is there anything I can do?{13}
+m02682	{16}Shady Dealer{14}{n}Welcome !! What'll it be?
+m02683	{0C}No joking around, customer. You can't carry any more than that.{13}
 m02684	{n}What'll you buy?
 m02685	{n}{1D}, eh? Right, much obliged.{13}
-m02686	{n}Which will you sell?
+m02686	{n}What're you sellin'?
 m02687	{0C}{1D} makes {1E} Gold. All right?
-m02688	{n}Just looking is no good, you know.{12}
-m02689	{n}Sorry about that.
-m02690	{n}Much obliged!{12}
-m02691	{16}Man{14}{n}Hey, you lot, I'm surprised you made it in one piece.{13}{n}With all those monsters out there.{13}{n}Oh!? The Warrior's Flute!{13}{n}So that's it. Anyone fit to carry that would be all right.{13}{n}The Cubera branch is over to the left.{13}
-m02692	{16}Man{14}{n}Leave this place to me.{13}{n}I am a Resistance man of some name in these parts myself.{12}{n}Set your minds at rest.{13}
-m02693	{16}Man{14}{n}Let's stop defying the Emperor.{13}{n}Even a life like this is far easier than the camp, isn't it?{13}
+m02688	{n}No window-shoppin' now.{12}
+m02689	{n}Sorry, pal.
+m02690	{n}Thanks, come again!{12}
+m02691	{16}Man{14}{n}Hey, you lot made it okay? With all those monsters out there and all.{13}{n}Oh !? The Warrior Flute !! So that's it. If you can carry that, you'll be fine. The Kubera branch is to the left.{13}
+m02692	{16}Man{14}{n}Leave this to me.{13}{n}I'm a Resistance fighter with a name around these parts. Don't you worry.{13}
+m02693	{16}Man{14}{n}Let's quit defying the Emperor. Even a life like this beats the camps by a long shot, right?{13}
 m02694	{16}Man{14}
-m02695	{1C:0}{n}Have you seen Leicia and the others?{13}{n}{16}Man{14}{n}Well...{13}
-m02696	I have been here the whole time, and nobody has gone out.{13}
-m02697	{16}Woman{14}{n}There was a great hunt for the Resistance, and Grandfather and the others were marched away.{13}
-m02698	{16}Woman{14}{n}D-did you want something? If it is about the secret way to Wil, I cannot tell you.{13}{n}Leicia told me not to tell you.{13}{n}{1C:0}{n}Why would Leicia say that?{13}{n}{16}Woman{14}{n}Well... I do not know her reasons, but I was told not to tell you.{13}{n}Don't think badly of me.{13}
-m02699	{16}Woman{14}{n}In any case, I cannot tell you the secret way. Don't think badly of me.{13}
-m02700	{16}Woman{14}{n}I have seen nothing, so if you are going to Wil, go as you please.{13}
-m02701	Oh, now here are visitors one does not often see.{13}{n}{1C:0}{n}Forgive me, but do you happen to know someone in Ishta?{13}{n}{16}Old Man{14}{n}The Leader in Ishta, you mean? Know him? He and I go back a long way.{13}{n}I was in Ishta myself at first, but I came here to gather the young people of these parts and set up a branch.{13}
-m02702	{1C:0}{n}I see. The Leader told us the secret way here, and so we came.{13}{n}{16}Old Man{14}{n}I see. And what is your business?{13}{n}Has the plan been settled, is that it?{13}{n}{1C:0}{n}Plan? We know nothing of any...{13}{n}{16}Old Man{14}{n}I see. Then forget what I said.{13}
-m02703	Well, why have you taken the trouble to come here through all these monsters?{13}{n}{1C:0}{n}How do we get to the camp at Pros?{13}
-m02704	Pros lies southwest of here.{13}
-m02705	Forget about the plan.{12}{n}For you, that is still a long way off.{13}
-m02706	What is the matter? You seem deep in thought.{13}{n}{1C:0}{n}Is there no way to get into the camp at Pros?{13}{n}{16}Old Man{14}{n}
-m02707	The camp is not easily entered.{13}{n}It has a double gate,{13}{n}and even if you got the first one open, you would be caught while opening the second.{13}{n}Once, in a plan to rescue comrades who had been taken, I sent ten of our young people there,{13}{n}and not one has ever come back.{13}{n}Since then we have given up going in by the front.{13}
-m02708	{16}Leicia{14}{n}Oh, Atlas. You come at just the right time.{13}{n}I have something to tell you, so come with me.{13}
-m02709	{16}Man{14}{n}The secret ways for the Resistance were dug long ago, at our asking, by a stubborn old man named Morgan.{13}{n}But ever since, he has sworn that he will dig no more holes, come what may.{13}{n}He used to live in Cubera, but he wants nothing to do with us of the Resistance,{13}{n}and now, I hear, he lives near the entrance to the Yuisis with his one apprentice.{13}{n}A truly stubborn old man.{13}
-m02710	{16}Man{14}{n}Hello, I don't know your faces. Come from the town of Wil, have you?{13}{n}You came through the secret way from Wil to this town, I take it?{13}{n}What, no?{12}{n}Then you have come from Izu.{13}
-m02711	{16}Boza{14}{n}They say they will not stand against the Emperor any more.{13}{n}What a lot they are, honestly...{13}
-m02712	{16}Leicia{14}{n}The people you rescued have been taken again.{13}{n}I am sorry...{13}{n}{1C:0}{n}And the Master?{13}{n}{16}Leicia{14}{n}With them...{13}{n}After that there was a great hunt for the Resistance.{13}{n}While we were on our way to Ishta to fetch the Leader,{13}{n}Ishta had already been wiped out, they say.{13}
-m02713	So we hurried back here,{13}{n}only to find that here too the Resistance and the Master had just been taken away.{13}{n}{1C:0}{n}So that was it. What a blow...{13}{n}It seems the Emperor means to conquer the surface.{13}{n}To stop that as well, we needed to see the Master.{13}
-m02714	{16}Leicia{14}{n}If that is so, leave it to us.{13}{n}We are about to go to Bern and get our comrades out.{13}{n}{1C:0}{n}Then we will go with you.{13}
-m02715	{16}Leicia{14}{n}We can manage by ourselves.{13}{n}It is my fault that the Master was taken, after all.{13}{n}{1C:2}{n}That is not so at all.{13}{n}{1C:1}{n}Yeah, don't let it eat you. And the more of us there are, the better.{13}{n}{1C:3}{n}Yes. Go together.{13}{n}{16}Leicia{14}{n}All right. Then we leave tomorrow.{13}{n}Get a good rest until then.{13}
-m02716	{16}Leicia{14}{n}Boza, we are going.{13}{n}{16}Boza{14}{n}Are you sure we should say nothing?{13}{n}{16}Leicia{14}{n}It is our fault that the Master was taken.{13}{n}There is no need to put those people to any more trouble.{13}{n}Let's get to the secret way quickly, before they wake.{13}
+m02695	{1C:0}{n}Have you seen Leisha and the others?{13}{n}{16}Man{14}{n}Well...{13}
+m02696	I've been here the whole time, and nobody's gone outside.{13}
+m02697	{16}Woman{14}{n}There was a big Resistance roundup all at once, and Grandpa and the others got hauled off.{13}
+m02698	{16}Woman{14}{n}W-what do you want? If it's about the secret path to Wil, I can't tell you.{13}{n}Leisha told us not to tell you people.{13}{n}{1C:0}{n}Why would Leisha say a thing like that?{13}{n}{16}Woman{14}{n}Well... I don't know the reason, but she told us not to tell. No hard feelings.{13}
+m02699	{16}Woman{14}{n}Anyway, I can't tell you the secret path. No hard feelings.{13}
+m02700	{16}Woman{14}{n}I didn't see a thing, so if you want to go to Wil, go ahead on your own.{13}
+m02701	Oh my, what rare guests have come to see us.{13}{n}{1C:0}{n}Excuse me, but do you happen to know anyone in Ishta?{13}{n}{16}Old Man{14}{n}The leader of Ishta, right? Know him? He and I go way back.{13}{n}I was from Ishta myself, but I came to gather the young folk here and set up a branch.{13}
+m02702	{1C:0}{n}I see. The leader told us the secret path here, so we came.{13}{n}{16}Old Man{14}{n}I see. So what brings you? Has a plan been decided, perhaps?{13}{n}{1C:0}{n}A plan? No, nothing like that...{13}{n}{16}Old Man{14}{n}I see. Then forget what I said.{13}
+m02703	So why come all this way through all these monsters?{13}{n}{1C:0}{n}How do we get to the Pros prison camp?{13}
+m02704	Pros is southwest of here.{13}
+m02705	Forget about the plan. That's still far off for the likes of you.{13}
+m02706	What's wrong? You look to be deep in thought.{13}{n}{1C:0}{n}Is there no way into the Pros prison camp?{13}{n}{16}Old Man{14}{n}
+m02707	That camp is hard to get into.{13}{n}It has a double gate. Even if you open the first, you'll be caught while opening the second.{13}{n}Once, in a plan to save captured comrades, I sent ten young men there. Not one has come back since.{13}{n}Since then we've given up on going in the front way.{13}
+m02708	{16}Leisha{14}{n}Oh, Atlas. Good timing. There's something I need to say, so come along with me.{13}
+m02709	{16}Man{14}{n}Long ago we got a stubborn old geezer named Morgan to dig the resistance's secret passage for us.{13}{n}But ever since, he's sworn he won't dig another hole, no matter what.{13}{n}He used to live in Kubera, but he hated getting mixed up with us in the resistance. Now they say he lives near the entrance to Yuishis, just him and his apprentice.{13}{n}He really is one stubborn old man.{13}
+m02710	{16}Man{14}{n}Hey, I don't know your face. You come from the town of Wil?{13}{n}You came through the secret passage from this town to Wil, didn't you?{13}{n}Huh, you didn't? Then you must've come from Izu.{13}
+m02711	{16}Boza{14}{n}Seems they won't defy the Emperor anymore. What's wrong with them, honestly...{13}
+m02712	{16}Leisha{14}{n}The people you rescued have been captured again. I'm sorry...{13}{n}{1C:0}{n}What about the Master?{13}{n}{16}Leisha{14}{n}He was taken too...{13}{n}After that, they hunted the Resistance down all at once.{13}{n}When we were heading to Ishta to call the leader, they say Ishta had already been wiped out.{13}
+m02713	So we hurried back here, only to find the Resistance and the Master being taken away too.{13}{n}{1C:0}{n}I see... that's a shame...{13}{n}It seems the Emperor means to conquer the surface world.{13}{n}To stop that, we needed to meet with the Master.{13}
+m02714	{16}Leisha{14}{n}Then leave it to us. We're about to head to Bern and rescue our comrades.{13}{n}{1C:0}{n}Then we'll come along with you.{13}
+m02715	{16}Leisha{14}{n}We'll be fine on our own. It's my fault the Master was taken.{13}{n}{1C:2}{n}That's not true at all.{13}{n}{1C:1}{n}Ah, don't worry about it. Besides, the more of us there are, the better.{13}{n}{1C:3}{n}Right, we're coming.{13}{n}{16}Leisha{14}{n}All right then, we leave tomorrow. Rest up until then.{13}
+m02716	{16}Leisha{14}{n}Boza, let's go.{13}{n}{16}Boza{14}{n}You sure it's okay to say nothing?{13}{n}{16}Leisha{14}{n}It's our fault the Master was taken.{13}{n}No need to go troubling those people over this.{13}{n}Let's hurry to the secret passage before they wake up.{13}
 m02717	{1C:8} took {1D}.{n}
 m02718	{1C:8} took {1D}.{n}
-m02719	{16}Kazazoom{14}{n}Gwa ha ha ha! I have been waiting for you, last dregs of the Resistance.{13}{n}Now learn in your own flesh what comes of defying His Imperial Majesty.{13}
-m02720	{1C:1}{n}Hey, that Kazazoom,{13}{n}didn't he say flames that weak could never break the wall?{13}{n}{1C:0}{n}Yes. Does he mean our spells are too weak?{13}{n}{1C:1}{n}He probably means Bramna.{13}{n}{1C:0}{n}Bramna?{13}
-m02721	{1C:1}{n}Some of the monsters were using it, remember?{13}{n}It throws a stronger flame than Flam.{13}{n}{1C:2}{n}Lando, you know a great deal about that spell.{13}{n}{1C:0}{n}Is it to be had somewhere?{13}
-m02722	{1C:1}{n}No, I doubt there's a spellbook for it.{13}{n}But old Deem in Silica{13}{n}was working on a spell called Hyudna or something, that strengthens Hyul and throws arrows of ice at every enemy.{13}{n}And this Staff Fragment is from the staff of one that used Bramna,{13}{n}so I figure if we show it to the old man, he might know something.{13}
+m02719	{16}Kazazoom{14}{n}Gwa ha ha ha! I've been waiting, you Resistance stragglers.{13}{n}You'll learn firsthand what happens when you defy His Majesty the Emperor.{13}
+m02720	{1C:1}{n}Hey, that Kazazoom guy... didn't he say flames that weak can't break the wall?{13}{n}{1C:0}{n}Yeah, meaning his spell power is low?{13}{n}{1C:1}{n}He probably meant Bramna.{13}{n}{1C:0}{n}Bramna?{13}
+m02721	{1C:1}{n}One of the monsters was using it, remember? It shoots out flames stronger than Flam.{13}{n}{1C:2}{n}Rando, you sure know a lot about that spell.{13}{n}{1C:0}{n}Is there one somewhere?{13}
+m02722	{1C:1}{n}No, there's probably no spellbook for it.{13}{n}But old man Deem in Silica was researching a spell called Hydna or something that strengthens Hur and shoots ice arrows at all enemies.{13}{n}Besides, this staff shard belonged to the guy who used Bramna, so if we show it to that old man, I figure he might know something.{13}
 m02723	Pros Camp
-m02724	{16}Sammy{14}{n}The old man's really something. Still as good as ever he was.{13}
-m02725	{16}Morgan{14}{n}Now, in with you, quickly. This is my last job.{13}
-m02726	{1C:0}{n}Those Guards never look this way at all.{13}{n}{1C:1}{n}You get that a lot. Gatekeepers are all like that.{13}
-m02727	Never mind them. We're not getting in this way.{13}
-m02728	{16}Sammy{14}{n}Ahh, I'm worn out. The rock's too hard, I can't dig any farther.{13}{n}{16}Morgan{14}{n}What did I tell you, you half-trained whelp?{13}
-m02729	{16}Sammy{14}{n}Old man!{13}{n}{16}Morgan{14}{n}A spot like that is nothing but hard. Of course it cannot be dug.{13}{n}Watch closely. If you mean to dig a hole, this is the sort of place to dig.{13}
-m02730	{16}Morgan{14}{n}How is that, Sammy?{13}{n}{16}Sammy{14}{n}Wow, that's my master for you. Amazing.{13}{n}{16}Morgan{14}{n}Now, young ones, go and rescue your comrades.{13}
-m02731	{16}Guard{14}{n}Who are you? How did you get in here? The Resistance, I'll be bound.{13}
-m02732	{16}Man{14}{n}What is this? Are you saying you will get us out?{13}
-m02733	{16}Man{14}{n}You saved us, comrade.{12}{n}That Warrior's Flute is not just for show, I see.{13}
-m02734	{16}Man{14}{n}Oh, thank you.{12}{n}How can I ever thank you enough?{13}
-m02735	{16}Man{14}{n}This is not a trap, is it?{13}{n}You would not be the Emperor's men, would you?{13}
-m02736	{16}Old Man{14}{n}I am most thankful. Now I can help everyone in the work again.{13}
-m02737	{16}Old Man{14}{n}Thank you for getting us out, young one.{13}{n}I shall lead everyone to Cubera.{13}
-m02738	{16}Master of Joshua{14}{n}When you enter a Dragon's Egg, you will find a console.{13}{n}At the very back of it there should be a silver lever.{13}{n}First move that lever to the side marked "LOCAL", to free the Dragon's Egg from Freya's control.{13}{n}Then press the red button at the upper left, and the Dragon's Egg should stop accepting monsters sent to it.{13}
-m02739	Touch no button other than the ones I have named, whatever you do. Is that understood?{13}
-m02740	{16}Master of Histora{14}{n}Only a few know that we Masters exist.{13}{n}And what each Master knew could be taught only to the other Masters and their apprentices.{13}
-m02741	But to stop the Emperor's plan, the people underground,{13}{n}the Resistance above all, will have to be taught our history.{13}{n}Before that, you must put a stop to the sending of monsters.{13}{n}We too shall help in every way we can.{13}
+m02724	{16}Sammy{14}{n}The old man's really something. Still got it!{13}
+m02725	{16}Morgan{14}{n}Now, hurry inside. This is my last job.{13}
+m02726	{1C:0}{n}Those guards aren't looking over here at all.{13}{n}{1C:1}{n}Yeah, gatekeepers are all like that. Typical.{13}
+m02727	Anyway, looks like we can't get inside this way.{13}
+m02728	{16}Sammy{14}{n}Agh, I'm beat. The rock's too hard, I can't dig any further.{13}{n}{16}Morgan{14}{n}I told you so, ya half-baked fool.{13}
+m02729	{16}Sammy{14}{n}Old man!!{13}{n}{16}Morgan{14}{n}That spot's just plain hard. No way you could ever dig through it.{13}{n}Watch close. If you're gonna dig a hole, this is where you dig.{13}
+m02730	{16}Morgan{14}{n}How's that, Sammy?{13}{n}{16}Sammy{14}{n}Wow, that's my master all right! Amazing!{13}{n}{16}Morgan{14}{n}Go now, young one, and save your friends.{13}
+m02731	{16}Guard{14}{n}Who are you lot? How did you sneak in? So, the Resistance, are you?{13}
+m02732	{16}Man{14}{n}What's with you lot? You mean you'll help us?{13}
+m02733	{16}Man{14}{n}You saved me, comrade. The Warrior Flute's no bluff after all.{13}
+m02734	{16}Man{14}{n}Oh, thank you. I don't know how to thank you enough.{13}
+m02735	{16}Man{14}{n}This isn't a trap, is it? You aren't the Emperor's lackeys, are you?{13}
+m02736	{16}Old Man{14}{n}How grateful I am. Now I can help everyone's cause again.{13}
+m02737	{16}Old Man{14}{n}Thank you for saving us, young ones. I'll take everyone as far as Kubera.{13}
+m02738	{16}Master of Joshua{14}{n}Inside the Dragon Egg there's a console. At the very back there should be a silver lever.{13}{n}First, move that lever to the side marked "LOCAL" to free the Dragon Egg from Freya's control.{13}{n}Then press the red button at the upper left, and the Dragon Egg will stop accepting monster transfers.{13}
+m02739	Never touch any button but the ones I just named. Understood?{13}
+m02740	{16}Master of Histra{14}{n}Only a few know that we Masters exist.{13}{n}And each Master's knowledge could only be taught to the other Masters and their disciples.{13}
+m02741	But to stop the Emperor's plan, we'll have to teach our history to the underground folk, especially the Resistance.{13}{n}Before that, you must stop the transfer of Monster. We'll help all we can too.{13}
 m02742	{10:0}{16}Man in Blue Cloak{14}{n}{10:3}And what if it is!{11:30}
 m02743	{10:3}Why should I{11:30}{n}have to give a thought{n}to the likes of them!?{11:50}
 m02744	{10:3}You know as well as I{n}what they did!{11:20}{n}{11:50}
@@ -102,22 +102,22 @@ m02769	{10:0}{1C:1}{n}{10:3}Could just be{n}someone with the same name.{11:50}
 m02770	{10:0}{1C:3}{n}{10:3}Cindy{11:40} not know.{11:30}
 m02771	{10:0}{1C:2}{n}{10:3}Perhaps those people{11:30} know{n}Freya too.{11:30}
 m02772	{10:0}{1C:0}{n}{10:3}Anyway,{11:20} let's go and see,{n}without being seen.{11:40}
-m02773	{1C:0}{n}Can we get this open?{13}{n}{1C:1}{n}Sure we can. Leave it to me.{13}
-m02774	{1C:1}{n}Ah, no good. Right, Cindy, go!{13}{n}{1C:3}{n}Cindy break.{13}
+m02773	{1C:0}{n}Think we can get this open?{13}{n}{1C:1}{n}Sure can. Leave it to me.{13}
+m02774	{1C:1}{n}Agh, no good. Okay, Cindy, go for it!!{13}{n}{1C:3}{n}Cindy break.{13}
 m02775	{1C:1}{n}That's our Cindy.{13}
-m02776	{1C:2}{n}What? I could never do such a thing.{13}
-m02777	{16}Nearer Old Man{14}{n}What is the meaning of this?{13}{n}{1C:0}{n}You spoke just now of "Freya,"{13}{n}Who did you mean?{13}{n}{16}Nearer Old Man{14}{n}Freya... That is nothing you need to know.{13}
-m02778	{1C:2}{n}We heard that someone here is able to make monsters.{13}{n}Please, tell us. People are suffering because of the monsters.{13}{n}{16}Farther Old Man{14}{n}Suffering because of monsters? Can it be that you are from the surface...?{13}
-m02779	{1C:0}{n}Yes. We have come from the surface.{13}{n}You are the first people we have met in this world who know of it.{13}{n}How is it that you know about the surface?{13}{n}{16}Farther Old Man{14}{n}Because our ancestors once lived there.{13}{n}Long before your ancestors were born, ours had built a very advanced civilization.{13}
-m02780	But that civilization was destroyed in an instant by the evil god Agnija, and it perished.{13}{n}A few people, however, were able to take refuge below ground, as Freya directed.{13}{n}They chose to live underground until the surface was fit to live on again.{13}{n}Those were our ancestors.{13}{n}{1C:1}{n}Is that for real!?{13}
-m02781	Then how come you never came up, when we've been living up there just fine?{13}{n}{16}Farther Old Man{14}{n}That is...{12}{n}The moment...{12}{n}We let the moment pass.{13}{n}{16}Nearer Old Man{14}{n}Say no more than that.{13}{n}{1C:0}{n}On the surface, monsters are coming out of the Dragon's Eggs, and we are in trouble.{13}{n}Please tell us how to stop them.{13}{n}{16}Nearer Old Man{14}{n}Dragon's Eggs? Do you know of them?{13}
-m02782	{16}Farther Old Man{14}{n}He must mean those Shelters.{13}{n}{16}Nearer Old Man{14}{n}I see. So that is where the monsters are coming out.{13}{n}Listen well, all of you.{13}{n}There are five in all who hold rank such as ours,{13}{n}and each had charge of a field of his own.{13}{n}I am called the Master of Joshua, and I have charge of the artificial satellite Joshua.{13}{n}{1C:0}{n}"Artificial satellite"?{13}{n}{1C:1}{n}Some title of Lord Joshua's, I bet.{13}
-m02783	{16}Farther Old Man{14}{n}I am the Master of Histora. Or rather, I was.{13}{n}I had charge of our history, from before our ancestors perished.{13}{n}{16}Master of Joshua{14}{n}Now, to the matter in hand.{13}{n}The monsters must be being made with the power of Freya.{13}
-m02784	{1C:2}{n}Why? Why would Freya make monsters?{13}{n}{16}Master of Histora{14}{n}Ah... Now I remember!{13}{n}They worship Freya as a goddess.{13}{n}{16}Master of Joshua{14}{n}Ought we to tell them how things really are?{13}{n}{16}Master of Histora{14}{n}No, it is too soon. In any case, we had better tell them about the Shelters.{13}
-m02785	{16}Master of Joshua{14}{n}In any case, a young man named Flood, who was apprentice to the Master of Freya,{13}{n}is making the monsters.{13}{n}To put a stop to it, you would have to go deep into the castle.{13}{n}But if you are able to enter the Dragon's Eggs, they can also be set so that no monsters are sent to them.{13}
-m02786	{1C:2}{n}We can enter with this Dragon's Tear. Please come with us and stop them.{13}{n}{16}Master of Histora{14}{n}No, you had better go by yourselves.{13}{n}We should only be a burden to you.{12}{n}The surface is best left to you alone.{13}{n}{16}Master of Joshua{14}{n}Just so.{13}{n}We shall tell you how to shut off the sending, so do it with your own hands.{13}{n}{16}Leicia{14}{n}Hmm, so that is how it is...{13}{n}I am sorry, but I heard every word.{13}
-m02787	{16}Leicia{14}{n}Leave these people to me,{13}{n}and do something about the monsters.{13}{n}And let me say one more thing.{13}{n}If you go on striking down Guards as openly as this, the Emperor will soon hear of it.{13}{n}We have plans of our own, so would you try not to make such a show of yourselves?{13}{n}{1C:0}{n}Yes, Leicia. I am sorry.{13}
-m02788	{16}Leicia{14}{n}You go and stop the sending. I shall see to things here.{13}
+m02776	{1C:2}{n}Huh? I could never do such a thing.{13}
+m02777	{16}Nearer Old Man{14}{n}What on earth is going on here?{13}{n}{1C:0}{n}You all said Freya just now. Who are you talking about?{13}{n}{16}Nearer Old Man{14}{n}Freya... That's something you needn't know.{13}
+m02778	{1C:2}{n}We heard that someone who can make Monster is here.{13}{n}Please, tell us. People are suffering because of Monster.{13}{n}{16}Farther Old Man{14}{n}Suffering from Monster? Don't tell me you're from the surface...{13}
+m02779	{1C:0}{n}That's right, we came from the surface. You're the first person we've met in this world who knows of it.{13}{n}Why do you know about the surface?{13}{n}{16}Farther Old Man{14}{n}Because our ancestors originally lived on the surface.{13}{n}Long before your ancestors were born, ours had built a highly advanced civilization.{13}
+m02780	But that civilization too was destroyed in an instant by the evil god Agnija, and perished.{13}{n}Yet a few people managed to take refuge underground, by Freya's command.{13}{n}They chose to live beneath the earth until the surface became livable again. Those are our ancestors.{13}{n}{1C:1}{n}Is that for real?!{13}
+m02781	Then why, when we live up there just fine, did you never come out to the surface?{13}{n}{16}Farther Old Man{14}{n}That is...{12}{n}The time...{12}{n}Because we missed our chance.{13}{n}{16}Nearer Old Man{14}{n}Stop. Say no more than that.{13}{n}{1C:0}{n}On the surface, Monster are coming out of the Dragon Egg and it's terrible. Please tell us how to stop it.{13}{n}{16}Nearer Old Man{14}{n}The Dragon Egg? Do you know it?{13}
+m02782	{16}Farther Old Man{14}{n}Probably that shelter he means.{13}{n}{16}Nearer Old Man{14}{n}I see... So Monster are coming out of there.{13}{n}Listen closely, all of you.{13}{n}There are five of us who hold a rank like ours, each in charge of a different field.{13}{n}I am the Joshua Master, in charge of the satellite Joshua.{13}{n}{1C:0}{n}A sat-e-lite?{13}{n}{1C:1}{n}Must be Lord Joshua's rank, I bet.{13}
+m02783	{16}Farther Old Man{14}{n}I am the Histra Master. No... I was the Master.{13}{n}I was in charge of our history, from before our ancestors perished.{13}{n}{16}Master of Joshua{14}{n}Now, to the point. Monster must be made using the power of Freya.{13}
+m02784	{1C:2}{n}Why? Why would Lord Freya make Monster?{13}{n}{16}Master of Histra{14}{n}I see... now I remember. They worship Freya as a goddess.{13}{n}{16}Master of Joshua{14}{n}Should I tell them the truth?{13}{n}{16}Master of Histra{14}{n}No, it's still too soon. Better to speak of the shelter for now.{13}
+m02785	{16}Master of Joshua{14}{n}In any case, a young man named Flood, a disciple of the Freya Master, is making Monster.{13}{n}To stop it, you must go to the depths of the castle.{13}{n}But if you can get inside the Dragon Egg, you can also set it so Monster aren't transferred in.{13}
+m02786	{1C:2}{n}This Dragon Tear lets you in. Come with us and stop it.{13}{n}{16}Master of Histra{14}{n}No, better you go alone. We'd only be a burden.{13}{n}The surface is best left to you alone.{13}{n}{16}Master of Joshua{14}{n}Just so. I'll teach you how to forbid the transfers, so do it with your own hands.{13}{n}{16}Leisha{14}{n}Hmm, so that's how it was... Sorry, but I heard the whole thing.{13}
+m02787	{16}Leisha{14}{n}Leave these people to me, and do something about Monster.{13}{n}And one more thing. If you keep beating guards out in the open like this, the Emperor will know in no time.{13}{n}We have our own plans, so would you mind holding back on such flashy stunts?{13}{n}{1C:0}{n}Ah, Leisha, sorry about that.{13}
+m02788	{16}Leisha{14}{n}You go stop the transfers. I'll handle things here.{13}
 m02789	{10:0}{1C:1}{n}{10:3}Hey,{11:20} look at that.{11:30}
 m02790	{10:0}{1C:2}{n}{10:3}It is the Masters.{11:30}
 m02791	{10:0}{1C:3}{n}{10:3}Masters.{11:25} Save.{11:10}
@@ -129,41 +129,41 @@ m02796	{10:0}{1C:0}{n}{10:3}Stop!{11:15}
 m02797	{10:0}{1C:1}{n}{10:3}You're not having it all your own way.{11:30}
 m02798	{10:0}{16}Digens{14}{n}{10:3}Who{11:20} are you!?{11:60}{n}{10:2}Ah,{n}the last dregs of the Resistance.{11:80}
 m02799	{10:2}Very well.{11:60} Then{n}I shall{11:40} deal with you{n}first.{11:70}{n}Prepare yourselves!{11:30}
-m02800	Chapter 4: The Ruler of Darkness{n}{n}        The End{12}
-m02801	Cubera - Wil
-m02802	Cubera - Castle
-m02803	Cubera - Pros
+m02800	Chapter 4: The Dark Ruler The End{12}
+m02801	Kubera - Wil
+m02802	Kubera - Castle
+m02803	Kubera - Pros
 m02804	Lake Sapia
-m02805	{16}Ralph{14}{n}I am Ralph, an archaeologist.{13}{n}I heard word of an ancient tower on the far shore, and I am trying to think of a way to reach it.{13}{n}If the flow of the water would change a little, I could get across...{13}
+m02805	{16}Ralph{14}{n}I'm Ralph, an archaeologist.{13}{n}I heard there's an ancient tower on the far shore, so I'm trying to figure out a way across.{13}{n}If the current shifts a bit more, I could make it across...{13}
 m02806	{16}Pom{14}{n}
-m02807	I'm Pom, adventurer, and Professor Ralph's first apprentice.{13}{n}Professor, I get almost all the way there, but it's still no good.{13}{n}{16}Ralph{14}{n}I see...{13}{n}We shall keep at it a little longer, and if it is still no good, we give up for this time.{13}
-m02808	If only the flow of the water would change, we could get to the far shore.{13}
+m02807	I'm Pom, an adventurer. Professor Ralph's top pupil.{13}{n}Professor, I get almost all the way there, but no luck.{13}{n}{16}Ralph{14}{n}I see... Let's hang on a little longer. If it still won't work, we give up for now.{13}
+m02808	If only the current would change, I could reach the far shore.{13}
 m02809	Izu Life Tower
-m02810	Izu - Cubera
+m02810	Izu - Kubera
 m02811	Morgan's House
-m02812	{16}Morgan{14}{n}I am doing nothing more.{13}{n}Whenever I dig a hole, no good comes of it.{13}
-m02813	{16}Morgan{14}{n}Where has that fool Sammy got to?{13}{n}He went to Harvey's to fetch liquor, and that is the last I saw of him.{13}{n}Off like a shot and never back... When he does come home, he will catch it from me.{13}
-m02814	{16}Sammy{14}{n}The old man thinks the hunt for the Resistance happened{13}{n}because he dug the secret ways.{13}
+m02812	{16}Morgan{14}{n}I ain't doin' nothin' no more.{13}{n}Whenever I dig a hole, nothin' good comes of it.{13}
+m02813	{16}Morgan{14}{n}Where in the world has that fool Sammy run off to?{13}{n}He went to Harvey's to fetch the booze and never came back.{13}{n}When that loose cannon gets back... he'll get what's coming to him.{13}
+m02814	{16}Sammy{14}{n}I reckon it's 'cause that old man dug the escape tunnel that the Resistance hunts started.{13}
 m02815	{16}Sammy{14}{n}What do you lot want?{13}
-m02816	{16}Sammy{14}{n}The old man gave up digging holes for my sake.{13}{n}The Guards thought my parents had dug a secret way that he dug, and took them away by mistake.{13}{n}I was only little then, and the old man found me crying and brought me up all this time.{13}
-m02817	{16}Sammy{14}{n}Once I'm a proper digger, I'll dig you a secret way without telling the old man.{13}
-m02818	{16}Morgan{14}{n}Wa ha ha ha!{13}{n}There is no liquor to touch Harvey's, and that is a fact.{13}{n}{16}Sammy{14}{n}I'd sooner have food than liquor.{13}
-m02819	{16}Morgan{14}{n}Hey, Sammy. I fancy some fish. Go and catch me some, will you?{13}{n}{16}Sammy{14}{n}Old man, never mind fish. Why not eat meat for once?{13}
-m02820	{16}Morgan{14}{n}I do not care for meat, as a rule. How many times must I tell you?{13}{n}{16}Sammy{14}{n}Honestly, a man who can't eat meat. What a joke.{13}
-m02821	{16}Morgan{14}{n}It is not that I cannot eat meat.{13}{n}Costly meat I can eat perfectly well.{13}{n}{16}Sammy{14}{n}You're just spoiled, old man.{13}
-m02822	{16}Morgan{14}{n}By the way, Sammy. Your liquor has not gone down at all this while. What is the matter?{13}{n}{16}Sammy{14}{n}Aw, I can't drink any more.{13}
-m02823	{16}Morgan{14}{n}Sammy, what use are you if you cannot hold this much?{13}{n}You will never make a proper man at that rate. Come on, drink up, drink up.{13}{n}{16}Sammy{14}{n}Give it a rest, old man. You drunk.{13}
-m02824	{16}Morgan{14}{n}Ahh, the room is going round and round.{13}
-m02825	{16}Morgan{14}{n}Hey, Sammy. There is somebody outside.{13}{n}{16}Sammy{14}{n}Who is it now? Just leave them.{13}{n}{16}Morgan{14}{n}Fool, that is no way to talk. Go and open the door at once.{13}{n}{16}Sammy{14}{n}Oh, what a bother.{13}
+m02816	{16}Sammy{14}{n}The old man quit digging holes for my sake.{13}{n}The guards mistook a tunnel the old man dug for one my parents dug, and hauled them off by mistake.{13}{n}The old man found me crying, just a little kid back then, and raised me all this way.{13}
+m02817	{16}Sammy{14}{n}Once I'm a grown man, I'll dig a tunnel myself, without telling the old man.{13}
+m02818	{16}Morgan{14}{n}Bwahaha. Nothing beats the drink from Harvey's place, that's for sure.{13}{n}{16}Sammy{14}{n}I'd take food over drink any day.{13}
+m02819	{16}Morgan{14}{n}Hey, Sammy. I fancy some fish, go catch me some, would you?{13}{n}{16}Sammy{14}{n}Old man, forget the fish, eat some meat for once.{13}
+m02820	{16}Morgan{14}{n}I don't care for meat, as a rule. How many times must I tell you?{13}{n}{16}Sammy{14}{n}Sheesh, can't even eat meat. What a laugh.{13}
+m02821	{16}Morgan{14}{n}It's not that I can't eat meat. Fine meat I'll eat just fine.{13}{n}{16}Sammy{14}{n}You're a snob, old man.{13}
+m02822	{16}Morgan{14}{n}By the way, Sammy. Your drink hasn't gone down a drop. What's the matter?{13}{n}{16}Sammy{14}{n}Ugh, I can't drink any more.{13}
+m02823	{16}Morgan{14}{n}Sammy, what good are you if you can't hold this much drink?{13}{n}Carry on like that and you'll never be a grown man. Come on, drink up, drink up.{13}{n}{16}Sammy{14}{n}Old man, knock it off. You're drunk.{13}
+m02824	{16}Morgan{14}{n}Ahh... the room's spinning.{13}
+m02825	{16}Morgan{14}{n}Hey, Sammy. Someone's come to the door.{13}{n}{16}Sammy{14}{n}Who is it, honestly. Just leave 'em be.{13}{n}{16}Morgan{14}{n}Fool, don't say such things. Go on, open the door, quick.{13}{n}{16}Sammy{14}{n}What a pain.{13}
 m02826	{16}Morgan{14}{n}
-m02827	Hm, the Warrior's Flute... So you people want me to dig a hole again?{13}
-m02828	How many times must I say it? I dig no more holes...{13}{n}I have had my fill of strife.{12}{n}It only brings misery on everyone...{13}
-m02829	{1C:0}{n}Morgan.{13}{n}We are not doing this to bring misery on anyone.{13}{n}We are doing all we can to make a world at peace.{13}{n}To stop the monsters from appearing, we must have it. Please help us.{13}{n}{16}Morgan{14}{n}I have had my fill.{13}
-m02830	It is my doing that Sammy lost his parents, too.{12}{n}If only I had not dug that hole...{13}{n}{1C:2}{n}Morgan, I understand how you feel.{13}{n}But there is no one but you.{13}{n}We are told that someone who can make monsters is held in the camp at Pros.{13}{n}I believe that person will know how to stop the monsters from appearing.{13}
-m02831	To be rid of the monsters that are making people suffer, we must meet that person.{13}{n}Please. Make us a secret way into the camp at Pros.{13}{n}Things will surely be far more peaceful than they are now.{12}{n}Peace is what we wish for.{13}{n}{16}Sammy{14}{n}Oh, so that's how it is. You lot aren't half bad. Go on, old man, do it for them.{13}{n}{16}Morgan{14}{n}No. Say what you like, I will not dig.{13}
-m02832	{16}Sammy{14}{n}Honestly, you stubborn old man. Right, I'll do it myself.{13}{n}Let's go to Pros.{13}{n}{16}Morgan{14}{n}Fool! Sammy, stop.{13}{n}Wait, I say! Will you not do as I tell you?{13}
-m02833	That fool! And him not yet fit to be called a proper digger...{13}
-m02834	What is it? I dig no more holes, I tell you.{13}
+m02827	Hmph, the Warrior Flute... You lot want me to dig another hole, do you?{13}
+m02828	How many times must I say it? I'm done digging holes...{13}{n}I've had enough of fighting. It only makes everyone miserable...{13}
+m02829	{1C:0}{n}Morgan, we aren't doing this to make people miserable.{13}{n}We're trying our hardest to make the world a peaceful place.{13}{n}To stop the monsters from appearing, we truly need your help. Please.{13}{n}{16}Morgan{14}{n}I've had enough, I tell you.{13}
+m02830	Sammy's parents vanished because of me. If only I'd never dug that hole...{13}{n}{1C:2}{n}Morgan. I understand how you feel. But you're the only one who can do it.{13}{n}They say the Pros camp holds someone who can create monsters. That person must know how to stop the monsters from appearing.{13}
+m02831	To rid the people of the monsters tormenting them, we simply must meet that person.{13}{n}Please. Dig us a tunnel into the Pros camp.{13}{n}Things are sure to be far more peaceful than now. All we want is peace.{13}{n}{16}Sammy{14}{n}Oh, so that's how it is. You lot aren't half bad. Go on, old man, do it for 'em.{13}{n}{16}Morgan{14}{n}No. Say what you like, I will never dig again.{13}
+m02832	{16}Sammy{14}{n}Sheesh, stubborn old geezer. Fine, I'll do it myself.{13}{n}Let's head to Pros.{13}{n}{16}Morgan{14}{n}Fool!! Stop it, Sammy. Hold on, won't you listen to me?{13}
+m02833	That fool!! And he's not even a grown man yet...{13}
+m02834	What is it? I told you, I'm done digging holes.{13}
 m02835	A De Octo and a Branna appeared!{12}
 m02836	The mist around {07} cleared, and it can be seen again.{n}
 m02837	De Octo A

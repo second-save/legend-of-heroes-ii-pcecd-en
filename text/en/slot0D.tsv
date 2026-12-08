@@ -1,56 +1,56 @@
 m03100	Annex 2F
 m03101	Grostos Castle
-m03102	{16}Guard{14}{n}What is this?{12}{n}What are you doing here?{13}{n}Come with me!{13}
-m03103	{16}Guard{14}{n}Hm!? How did you come to be in a place like this?{13}{n}Ah, Captain Naresa. The captain is just ahead.{13}
-m03104	{16}Guard{14}{n}One odd move and it is the camp at Pros for you.{13}
+m03102	{16}Guard{14}{n}What?{12}{n}Why are you lot in here?{12}{n}Come here a sec!!{13}
+m03103	{16}Guard{14}{n}Huh!? How'd you kids get into a place like this?{13}{n}Oh, Captain Naresa? The captain's up ahead.{13}
+m03104	{16}Guard{14}{n}One funny move and it's off to the Pros camp for you.{13}
 m03105	{18}The Guard seems to be out cold.{14}{13}
-m03106	{16}Guard{14}{n}The captain's orders are to let you no farther than this.{13}{n}You of the producing class should be thankful to have come even this far.{13}
-m03107	{16}Guard{14}{n}I know a place like this is a rare sight for you, but stop gawking about.{13}
-m03108	{16}Captain Naresa{14}{n}Ah, so he has made up his mind at last. Give me what you were entrusted with.{13}
+m03106	{16}Guard{14}{n}The captain told me no one else gets through.{13}{n}You lot from the laborer class should be grateful you even made it this far.{13}
+m03107	{16}Guard{14}{n}I get that it's rare to see a place like this, but quit gawking around.{13}
+m03108	{16}Captain Naresa{14}{n}Oh, so you've finally made up your mind. Hand over what you're holding.{13}
 m03109	{16}Star of Gilmore{18} handed over.{1A}
-m03110	{13}{n}Good, well done. You may go home now.{13}
-m03111	You there!
-m03112	{13}{n}{16}Guard{14}{n}Yes, Captain.{13}{n}{16}Captain Naresa{14}{n}Come with me a moment.{13}{n}{16}Guard{14}{n}Yes, sir.{13}
-m03113	{1C:1}{n}Hey, the lookout's gone.{13}{n}{1C:0}{n}Isn't this going a little too easily?{13}{n}{1C:2}{n}Could it be a trap?{13}{n}{1C:3}{n}Not trap... Chance.{13}{n}{1C:1}{n}That's right, Cindy. Come on, Atlas, let's go and get your old man.{13}
-m03114	{16}Child{14}{n}Hey, what are you doing here?{13}{n}How did you find my secret base?{13}{n}{1C:0}{n}Secret base? You mean inside this castle?{13}{n}{16}Child{14}{n}Yes, that's right. But don't tell anyone.{13}
-m03115	{1C:2}{n}It is dangerous to play in here.{13}{n}{16}Child{14}{n}It's fine as long as they don't see me.{13}{n}I know. If you promise not to tell anyone, I'll let you in.{13}{n}You won't tell anyone?{13}
-m03116	{1C:0}{n}Hmm, well, we will not tell anyone, but the castle really is dangerous.{13}{n}{16}Child{14}{n}I told you, it's fine.{12}{n}Come on, then, follow me.{13}{n}As long as they don't see you, there's nothing to be scared of.{13}
-m03117	{1C:1}{n}Trust a kid. He slipped right through a gap that narrow.{13}{n}{16}Child{14}{n}Wait a moment. If I push this, the bars go up.{13}
-m03118	{16}Child{14}{n}See? Nothing to it.{13}{n}My secret base is a little farther on,{13}{n}but if I don't get back to Aful soon my mother will be cross, so you can go in and play by yourselves.{13}{n}See you. Bye-bye.{13}
-m03119	{1C:2}{n}Thank you, little one. Take care going home.{13}{n}{16}Child{14}{n}I will, don't worry. And this place is a secret, remember.{13}
+m03110	{13}{n}Good, well done. You can go home now.{13}
+m03111	Hey!!
+m03112	{13}{n}{16}Guard{14}{n}Yes, Captain.{13}{n}{16}Captain Naresa{14}{n}Come with me a sec.{13}{n}{16}Guard{14}{n}Yes, sir.{13}
+m03113	{1C:1}{n}Hey, the guard's gone!{13}{n}{1C:0}{n}Isn't this a little too easy?{13}{n}{1C:2}{n}Could it be a trap?{13}{n}{1C:3}{n}Not trap... chance.{13}{n}{1C:1}{n}You said it, Cindy. Come on, Atlas, let's go save your old man.{13}
+m03114	{16}Child{14}{n}Huh? What's up, misters? How'd you find my secret base?{13}{n}{1C:0}{n}Secret base? You mean inside this castle?{13}{n}{16}Child{14}{n}Yeah, that's right. But don't tell anyone, okay?{13}
+m03115	{1C:2}{n}It's dangerous playing in here.{13}{n}{16}Child{14}{n}It's fine as long as I don't get caught.{13}{n}Oh! If you promise not to tell anyone, I'll let you inside. Won't you tell?{13}
+m03116	{1C:0}{n}Hmm, well, we won't tell anyone, but it's really dangerous inside the castle.{13}{n}{16}Child{14}{n}I told you, it's fine. Come on, follow me.{12}{n}As long as nobody finds us, there's nothing to be scared of.{13}
+m03117	{1C:1}{n}Just like a kid. Slipped right through that tiny gap.{13}{n}{16}Child{14}{n}Wait here a sec. Push this and the gate goes up.{13}
+m03118	{16}Child{14}{n}See? Nothing to it, right?{13}{n}The secret base is a bit further, but I gotta hurry home to Aful or Mom'll be mad, so you misters go play on your own.{13}{n}See you later! Bye-bye.{13}
+m03119	{1C:2}{n}Thanks, kid. Take care getting home.{13}{n}{16}Child{14}{n}Yeah, I'll be fine. This place is a secret, remember.{13}
 m03120	{10:0}{1C:0}{n}{10:3}Where is everyone else?{11:10}
-m03121	{10:0}{16}Leicia{14}{n}{10:3}They should be here very soon.{11:20}
+m03121	{10:0}{16}Leisha{14}{n}{10:3}They should be here very soon.{11:20}
 m03122	{10:0}{16}Boza{14}{n}{10:3}Leader,{11:10} everyone is here.{11:45}
 m03123	{10:0}{16}Leader{14}{n}{10:3}Mm.{11:10} Well done.{11:45}
 m03124	{10:3}All of you,{11:20} are you ready?{11:50}{n}Once the gate is down,{11:20} take your own{11:30}{n}targets, as planned.{11:60}
 m03125	{10:3}Now,{11:30} Captain Naresa.{11:40}
 m03126	{10:0}{16}Leader{14}{n}{10:3}Come,{11:35}{n}we go{11:10} in as well.{11:30}
-m03127	{16}Sammy{14}{n}Hey, hey, what's this? Odd-looking thing...{13}
+m03127	{16}Sammy{14}{n}Hey, hey, what's this? Sure is strange...{13}
 m03128	Annex 1F
-m03129	{10:0}{16}Leicia{14}{n}{10:4}Oh!{11:20} We were so nearly there!{11:30}{n}Why{11:10} did you have to make{n}such a great noise!{11:50}
+m03129	{10:0}{16}Leisha{14}{n}{10:4}Oh!{11:20} We were so nearly there!{11:30}{n}Why{11:10} did you have to make{n}such a great noise!{11:50}
 m03130	{10:3}The plan is off.{11:30}{n}We are going back to Ishta.{11:30}
 m03131	{10:0}{16}Guard{14}{n}{10:4}Intruders!{11:20} Seize them!{11:30}
-m03132	{16}Guard{14}{n}Hey, did you hear something?{13}{n}{16}Guard{14}{n}No, nothing. Perhaps you heard Lord Daris at his torturing?{13}{n}With a guard as heavy as this, the Resistance will not get in so easily.{13}{n}{16}Guard{14}{n}True. I must have imagined it.{13}
-m03133	{1C:1}{n}Right, Cindy, you're up.{13}{n}{1C:3}{n}Cindy break.{13}
-m03134	{16}Guard{14}{n}Hm!? What was that noise?{13}{n}{16}Guard{14}{n}Who knows... Someone thrashing about inside, I expect.{13}{n}Hey, keep it down in there. Quiet!{13}
-m03135	{16}Guard{14}{n}A b-breakout! Catch them, quick!{13}
-m03136	{16}Man{14}{n}Go on, please, quickly.{13}
-m03137	{16}Man{14}{n}It is dangerous ahead. Please be careful.{13}
-m03138	{16}Man{14}{n}We hold this place now. Please hurry on.{13}
-m03139	{16}Captain Naresa{14}{n}Ngh, I am busy just now. Keep out of my way.{13}
-m03140	{16}Leicia{14}{n}
-m03141	Leave the Freya room to us, and take the Technica room, quickly.{13}
-m03142	If you have taken the Technica room, don't you know what you have to do next?{13}
-m03143	{16}Man{14}{n}We shall break through here before long, so we are all right.{13}
-m03144	{16}Master of Histora{14}{n}
-m03145	Unless something is done about the Technica room, no new weapons can be made.{13}{n}Go, quickly.{13}
-m03146	{16}Master of Histora{14}{n}In that case,
+m03132	{16}Guard{14}{n}Hey, did you hear something?{13}{n}{16}Guard{14}{n}Nah, I didn't hear a thing. Maybe you heard Lord Dalis torturing someone again?{13}{n}The guard's this heavy. No way the Resistance gets in that easy.{13}{n}{16}Guard{14}{n}Yeah, must be hearing things.{13}
+m03133	{1C:1}{n}Okay Cindy, you're up.{13}{n}{1C:3}{n}Cindy break.{13}
+m03134	{16}Guard{14}{n}Huh !? What's that noise?{13}{n}{16}Guard{14}{n}Well... Someone's raising a ruckus in there, no doubt.{13}{n}Hey! Pipe down in there, keep it quiet !!{13}
+m03135	{16}Guard{14}{n}A-A breakout !! Catch them, quick !!{13}
+m03136	{16}Man{14}{n}Now, hurry on ahead.{13}
+m03137	{16}Man{14}{n}It's dangerous up ahead. Please be careful.{13}
+m03138	{16}Man{14}{n}This area's secured now. Hurry on ahead.{13}
+m03139	{16}Captain Naresa{14}{n}Ngh, I'm busy right now. Don't get in my way.{13}
+m03140	{16}Leisha{14}{n}
+m03141	Leave Freya's room to us. Hurry and seize Technica's room.{13}
+m03142	Now that you've taken Technica's room, don't you know what to do next?{13}
+m03143	{16}Man{14}{n}We'll break through here any moment now. Don't worry.{13}
+m03144	{16}Master of Histra{14}{n}
+m03145	If you don't deal with Technica's room, we can't make new weapons. Hurry along now.{13}
+m03146	{16}Master of Histra{14}{n}In that case...
 m03147	 all that remains is to go after the Emperor. Go, quickly.{13}
-m03148	{16}Master of Freya{14}{n}If only I could work Freya, every Guard in the castle{13}{n}could be wiped away...{13}
-m03149	{1C:1}{n}Heh. We've taken ours already, so we came along to give you a hand.{13}
-m03150	{16}Gale III{14}{n}If you lot know of any chests that haven't been opened yet, tell me, will you?{13}
-m03151	{16}Gale III{14}{n}What, pipe down. I'm nearly there, so keep quiet.{13}
-m03152	{16}Gale III{14}{n}Oh, if it isn't Prince Atlas.{13}{n}I see a chest and my fingers start to itch, you know.{13}{n}I know, want something good?{13}{n}Seems you can't open the red doors without one of these.{13}{n}I've just found a second, so you can have one.{13}
+m03148	{16}Master of Freya{14}{n}If only we could control Freya, we could wipe out every guard in the castle, but...{13}
+m03149	{1C:1}{n}Heh, we'd already taken it, so I came figurin' I'd lend you a hand.{13}
+m03150	{16}Gale III{14}{n}If ya know a chest that's still unopened, tell me, would ya?{13}
+m03151	{16}Gale III{14}{n}What? Pipe down, willya. I'm almost done, so keep it quiet.{13}
+m03152	{16}Gale III{14}{n}Oh, hey, if it ain't Prince Atlas.{13}{n}Sorry. I see a treasure chest an' my fingers start itchin'.{13}{n}Say, want somethin' nice?{13}{n}Seems ya can't open the red doors without one o' these. I just found my second one, so I'll give ya one.{13}
 m03153	{16}Silver Plate{18} received.{1A}
 m03154	Torture Room
 m03155	{10:0}{16}Daris{14}{n}{11:30}{10:2}A stubborn one.{11:30}{n}{10:3}Do you not{11:10}{n}understand what I {10:3}am saying?{11:30}
@@ -67,7 +67,7 @@ m03165	{10:0}{1C:0}{n}{11:20}{10:3}Mr. Mayor.{11:60}{n}{10:3}What{11:20} does th
 m03166	{10:0}{16}Mayor{14}{n}{11:30}{10:3}I am{11:20} by rights{11:10} a man of the surface,{11:30}{n}{10:3}and my name is Gale.{11:30}{n}
 m03167	{10:3}That one{11:30} is my{11:10} grandson.{11:40}
 m03168	{10:3}Well,{11:30} all that can wait.{11:30}{n}{10:3}Quick,{11:10} let us get out of here.{11:60}
-m03169	Chapter 2: The Fate of the Heroes{n}{n}        The End{12}
+m03169	Chapter 2: Where Heroes Went The End{12}
 m03170	Annex B1
 m03171	Converter Room
 m03172	{18}The main power is already off.{14}{13}
@@ -112,14 +112,14 @@ m03210	{10:0}{16}Flood{14}{n}{10:2}But, Your Majesty,{11:40}{n}is it true{n}that
 m03211	{10:0}{16}Emperor Godwin II{14}{n}{10:2}Flood,{11:40} listen{11:20} well.{11:60}{n}We have{11:50} a great purpose:{n}to take back the surface.{11:140}
 m03212	{10:2}Such a thing is never done{11:50}{n}without some sacrifice.{11:110}{n}If we fret{11:50} over small matters,{11:20}{n}we shall never achieve it.{11:180}
 m03213	{10:2}I shall show you{n}something good.{11:70}{n}Come with me.{11:20}
-m03214	{16}Master Thief Gale{14}{n}What is it? I am nearly done, so wait.{13}
-m03215	Phew, I wondered who it was, and it is only you.{13}{n}The Emperor seems to have finished a monstrous weapon.{13}{n}With it the village of Ishta was wiped out in an instant. If he brings a thing like that up to the surface, we are in for it.{13}{n}{1C:0}{n}Where have the Masters and the Resistance been taken?{13}{n}{16}Master Thief Gale{14}{n}The camp at Bern. It lies beyond the town of Wil.{13}
-m03216	If you are going to Bern, take this.{13}
+m03214	{16}Master Thief Gale{14}{n}What? Just a bit longer, wait there.{13}
+m03215	Phew, and who might this be... it's you lot.{13}{n}Looks like the Emperor's finished some outrageous weapon.{13}{n}With it, Ishta village was wiped out in an instant. If a thing like that reaches the surface, we're in trouble.{13}{n}{1C:0}{n}Where did the Masters and the Resistance go?{13}{n}{16}Master Thief Gale{14}{n}The Bern prison camp. It's past the town of Wil.{13}
+m03216	If you're headed to Bern, take this.{13}
 m03217	{16}Wil Pass{18} received.{14}
-m03218	I have something good for you, so go and lighten your load.{13}
-m03219	If you know of any chests that have not been opened yet, tell me, will you?{13}
-m03220	What, you want another pass?{13}
-m03221	Then go and lighten your load, and I shall give it to you.{13}
+m03218	I've got something good for you, so go lighten your load first.{13}
+m03219	If you know of any treasure chests still unopened, tell me, would you?{13}
+m03220	What? You want a pass again?{13}
+m03221	Then once you've lightened your load, I'll hand it over.{13}
 m03222	Courtyard
 m03223	{07} dodged the attack!{12}{n}
 m03224	{1B} raised his sword overhead.{12}{n}

@@ -1,141 +1,141 @@
 m01612	Soldis
-m01613	{10:0}Port of Richelle{11:30}
+m01613	{10:0}Port of Rishell{11:30}
 m01614	{10:0}Port of Rudra{11:30}
-m01615	{10:0}Kaul Village{11:30}
-m01616	{10:0}Town of Bazunoon{11:30}
-m01617	Port of Rudra
-m01618	{16}Captain{14}{n}This ship is bound for Richelle, in the Republic of Moreston.{12}{n}If you are coming, come aboard quickly.{13}
-m01619	{16}Man{14}{n}Mind where you step, if you please.{13}{n}This is the house of Harry, the famous inventor.{13}{n}Harry is a friend of mine, but he never leaves his laboratory at the castle.{13}{n}So I look after the place for him.{13}
-m01620	{16}Woman{14}{n}The ferry here keeps very strict time,{13}{n}so quite a few people miss it.{13}
-m01621	{16}Woman{14}{n}Harry the inventor has been making all sorts of things for years.{13}{n}They built him a laboratory at the castle and he works there now, so he hardly ever comes home.{13}
-m01622	{16}Old Man{14}{n}We were so pleased when a Dragon's Egg appeared by the oasis of Eme,{13}{n}and then monsters came out of it.{13}{n}What on earth is a Dragon's Egg?{13}
-m01623	{16}Old Man{14}{n}I saw it with my own eyes.{13}{n}Barbara, the priestess of Ranula, stopped the monsters from appearing.{13}
-m01624	{16}Man{14}{n}Yes, welcome. Here is ticket office. One ticket, 100 Gold.{13}
-m01625	Money not enough.{13}
-m01626	Cannot carry more.{13}
-m01627	Truly not want?{13}
-m01628	Thank you, thank you.{13}
-m01629	{16}Captain{14}{n}Got your ticket?{13}
-m01630	Tickets are sold right there.{13}
+m01615	{10:0}Caul Village{11:30}
+m01616	{10:0}Town of Baznoon{11:30}
+m01617	Port Rudra
+m01618	{16}Captain{14}{n}This ship sails to Rishell in the Moreston Republic. If you're coming aboard, hurry up.{13}
+m01619	{16}Man{14}{n}Hey, you lot, watch your step.{13}{n}This is the home of the famous inventor Harry. He's a friend of mine, but he's holed up in the castle lab.{13}{n}So I'm looking after the place for him.{13}
+m01620	{16}Woman{14}{n}The ferry here runs real strict on time, so plenty of folks end up missing it.{13}
+m01621	{16}Woman{14}{n}The inventor Harry has been making all sorts of things for ages.{13}{n}These days he has a lab in the castle and does his research there, so he hardly ever comes home.{13}
+m01622	{16}Old Man{14}{n}We were glad a dragon egg had formed by the Eme Oasis, but monsters came out of it.{13}{n}What on earth is a dragon egg?{13}
+m01623	{16}Old Man{14}{n}I saw it myself. Priestess Barbara of Ranura stopped the monsters from appearing.{13}
+m01624	{16}Man{14}{n}Yes, welcome. Ticket shop here. One ticket 100 Gold.{13}
+m01625	You no have enough money, yes.{13}
+m01626	You carry no more, yes.{13}
+m01627	You sure you no want it?{13}
+m01628	Thank you kindly!{13}
+m01629	{16}Captain{14}{n}Got a ticket, passenger?{13}
+m01630	They sell tickets over there.{13}
 m01631	Board the ship?{n}
-m01632	If you are not coming aboard, keep clear. You are in the way.{13}
-m01633	{16}Boad{14}{n}Whew, I pushed her a bit hard there.{13}{n}We nearly hit something.{13}{n}Well, Your Highness, this is the Port of Rudra.{13}{n}{1C:0}{n}Thank you. What do I owe you?{13}
-m01634	{16}Boad{14}{n}I don't want your money. If you insist, bring me some rare liquor or a jewel.{13}{n}More to the point, you get along with that girl. I won't breathe a word to her folks.{13}{n}{1C:0}{n}Huh? What do you mean?{13}{n}{16}Boad{14}{n}Don't play dumb. I know how it is.{13}{n}So long. Come and see me again. And bring a bottle! Ha ha ha.{13}
-m01635	Kaul Village
+m01632	Hey, if you're not sailing, don't crowd the dock. You're in the way.{13}
+m01633	{16}Board{14}{n}Whoa, I came in a bit too fast there. Nearly ran us aground!{13}{n}There you go, Prince. This is the port of Rudra.{13}{n}{1C:0}{n}Thanks. What do I owe you?{13}
+m01634	{16}Board{14}{n}Nah, forget it. If you really insist, bring me some rare booze or a jewel sometime.{13}{n}More importantly, treat that young lady right. I won't say a word to her folks.{13}{n}{1C:0}{n}Huh? What are you talking about?{13}{n}{16}Board{14}{n}Don't play dumb. I know what's going on.{13}{n}See you around. Come visit again, and bring booze! Ha ha ha!{13}
+m01635	Caul Village
 m01636	{16}Boyle{14}{n}In my young days I was master of the dragon ranch.{13}{n}Dragons are proud beasts and do not take easily to people,{13}
-m01637	but King Selios of Farlayne is the one exception.{13}{n}He was the first thing a young dragon saw when it hatched, so it takes him for its parent.{13}{n}That is why it carries him on its back and flies him through the sky.{13}{n}It has not been at the ranch of late,{13}{n}so no doubt it has gone off to Farlayne again to play.{13}
-m01638	{16}Boyle{14}{n}You there, do not go poking into other people's belongings.{13}
-m01639	{16}Jean{14}{n}I am the only man in the world who runs a dragon ranch.{13}{n}The dragons of Soldis lay an egg only once in a hundred years.{13}{n}My grandfather says the next one is eighty years off.{13}{n}It is sad that it will not come in my lifetime,{13}{n}but there is nothing to be done about that. I raise the dragons with care for the sake of my descendants.{13}
-m01640	{16}Jean{14}{n}Care for some weapons made by Harry of Bazunoon Castle?{13}
-m01641	{n}They are dear because the money goes on feed for the dragons.{13}{n}Raising dragons costs a great deal.{12}
-m01642	{16}Norma{14}{n}We have left the ranch to our son Jean{13}{n}and live here in retirement.{13}
-m01643	{16}Merchant{14}{n}I fled here from Eme.{13}{n}If you feel sorry for me, do buy something.{13}
-m01644	Bazunoon Town
-m01645	{16}Soldier{14}{n}We are keeping watch so that no monsters get into the town.{13}
-m01646	{16}Soldier{14}{n}Rumor has it that the priestess of Ranula's Dragon Festival{13}{n}went into the Dragon's Egg near Eme.{13}{n}And a little while later, they say, the monsters stopped coming out.{13}
-m01647	{16}Soldier{14}{n}Your Highness, I have heard.{13}{n}They say it was you and your companions who set the Dragon's Egg right.{13}
-m01648	{16}Soldier{14}{n}Out in the middle of this country's desert there was an oasis called Eme.{13}
-m01649	But a few days ago monsters attacked it and the people fled,{13}{n}and now there is nothing there but monsters.{13}
-m01650	Monsters attacked it, and now there is no one left.{13}{n}The monsters are gone for the moment, but they may come back, so nobody has returned yet.{13}
-m01651	{16}Soldier{14}{n}Our young soldiers have gone out to restore the oasis of Eme.{13}{n}But in the old days that place was a den of bad characters.{13}{n}I only hope it does not go back to what it was...{13}
-m01652	{16}Soldier{14}{n}Say, did you know? A dragon can be ridden.{13}{n}It was the young one from Kaul Village, I think.{12}{n}King Selios came riding on it.{13}{n}You could have knocked me down with a feather.{13}
-m01653	It is a good while now since King Selios and the others set out,{13}{n}but the monsters show no sign of going away.{13}
-m01654	They say the monsters are gone{13}{n}thanks to a priestess of Ranula called Barbara.{13}{n}Was it not King Selios and the others we have to thank?{13}
-m01655	{16}Soldier{14}{n}Your Highness,{13}{n}do tell me how on earth you got rid of those monsters.{13}
-m01656	{16}Soldier{14}{n}Phew, that gave me a real turn.{13}{n}That great big dragon came dropping out of the sky all of a sudden.{13}
-m01657	Well, leave it to them,{13}{n}and it is only a matter of time before the monsters are gone.{13}
-m01658	Priestess or no priestess, did she really get rid of the monsters?{13}{n}I wonder if it was not just chance...{13}
-m01659	{16}Soldier{14}{n}Until now I never believed in Freya.{13}{n}But after all this, I have decided to. I mean to go and pray in Yord once a week.{13}
-m01660	{16}Man{14}{n}I keep an item shop,{13}{n}but I leave the shop to my wife, so all I need do is go and fetch the stock.{13}
-m01661	{16}Man{14}{n}There was an old tower near here called the Tower of Kazami,{13}{n}but it sank in the great earthquake long ago.{13}{n}Harry the inventor was terribly downcast when he saw it, so I asked him why,{13}{n}and he said that tower held memories for him.{13}{n}Come to think of it, he was always flying from it on a great kite in the old days.{13}
-m01662	{16}Woman{14}{n}King Artos{13}{n}built a laboratory in the castle to help Harry with his inventions.{13}
-m01663	{16}Woman{14}{n}The princess of this country, Princess Dina,{13}{n}married King Selios of Farlayne.{13}{n}I was still young then,{13}{n}and they made such a handsome couple that everyone was talking about them.{13}
+m01637	but King Selios of Farleyn is the one exception.{13}{n}He was the first thing a young dragon saw when it hatched, so it takes him for its parent.{13}{n}That is why it carries him on its back and flies him through the sky.{13}{n}It has not been at the ranch of late,{13}{n}so no doubt it has gone off to Farleyn again to play.{13}
+m01638	{16}Boyle{14}{n}You there! Don't go peeking into other folks' belongings without asking.{13}
+m01639	{16}Jean{14}{n}I'm the only man in the world who runs a dragon ranch.{13}{n}Soldis dragons lay an egg only once every 100 years. Grandpa says the next one won't be for another 80 years.{13}{n}It's sad one won't be laid while I'm still alive, but there's nothing to be done about it.{13}{n}So I'm raising the dragons with care, for my descendants' sake.{13}
+m01640	{16}Jean{14}{n}How about one of the weapons Harry made, over in Baznoon Castle?{13}
+m01641	{n}The prices are high because the money from selling weapons goes to feeding the dragons.{13}{n}Raising dragons costs a lot of money.{12}
+m01642	{16}Norma{14}{n}We've left the ranch to our son Jean and retired here.{13}
+m01643	{16}Merchant{14}{n}I fled here from Eme. If you feel sorry for me, please buy something.{13}
+m01644	Baznoon Town
+m01645	{16}Soldier{14}{n}We stand watch so no monsters can slip into the town.{13}
+m01646	{16}Soldier{14}{n}Word is, the priest of Ranura's Dragon Festival went into the dragon egg near Eme.{13}{n}And after a while, they say the monsters stopped coming out.{13}
+m01647	{16}Soldier{14}{n}Prince! I heard the news. They say it was you and your friends who returned the dragon's egg!{13}
+m01648	{16}Soldier{14}{n}Right in the middle of this land's desert, there was an oasis called Eme.{13}
+m01649	But a few days ago monsters attacked, the people fled, and now nothing's left but monsters.{13}
+m01650	But monsters attacked it, and everyone vanished.{13}{n}There are no monsters now, but they might come back, so nobody has returned yet.{13}
+m01651	{16}Soldier{14}{n}Young soldiers have set out to restore the Eme Oasis.{13}{n}But long ago that place was a haunt for wicked folk. I just hope it doesn't turn out like it used to...{13}
+m01652	{16}Soldier{14}{n}Hey, did you folks know? You can ride a dragon!{13}{n}I figure it's the baby dragon from Caul village. Lord Selios rode in on it. Gave me quite a shock!{13}
+m01653	It's been quite a while since Lord Selios and the others set out, but the monsters just won't go away.{13}
+m01654	They say the monsters are gone thanks to a priest named Barbara, from Ranura.{13}{n}But wasn't it really thanks to Lord Selios and the others?{13}
+m01655	{16}Soldier{14}{n}Prince, how on earth did you drive off that monster? Please, you must tell me.{13}
+m01656	{16}Soldier{14}{n}Man, it really startled me. That huge dragon came swooping down out of the sky all of a sudden.{13}
+m01657	Well, if we leave it to those folks, the monsters going away is only a matter of time.{13}
+m01658	Priest or not, did she really make the monsters go away? Maybe it was just a coincidence...{13}
+m01659	{16}Soldier{14}{n}Until now, I never believed in Lady Freya.{13}{n}But this whole affair changed my mind, and now I believe. I mean to go pray at Yord once a week.{13}
+m01660	{16}Man{14}{n}I run the item shop, but my wife tends the store, so all I do is go to buy the stock.{13}
+m01661	{16}Man{14}{n}There was an old tower near here called Kazami Tower, but a great quake long ago sank it.{13}{n}Harry the inventor saw it and looked so crushed. When I asked, he said that tower held memories for him.{13}{n}Come to think of it, long ago we often flew the skies on big kites from that tower.{13}
+m01662	{16}Woman{14}{n}King Artos built a research lab inside the castle to help with Harry's inventions.{13}
+m01663	{16}Woman{14}{n}Princess Dina of this land married King Selios of Farleyn.{13}{n}This was back when I was still young, but they made such a lovely couple, it was quite the talk of the town.{13}
 m01664	{16}Spell Seller{14}{n}Welcome.{13}
-m01665	{16}Shopkeeper{14}{n}Oh, welcome. What can I do for you?
-m01666	{0C}Oh?{n}Dear me, you can't carry any more.{13}
+m01665	{16}Shopkeeper{14}{n}Oh, welcome! What can I do for you?
+m01666	{0C}Oh my, you can't carry any more.{13}
 m01667	{n}Which will you buy?
 m01668	{n}{1D}? Thank you very much.{13}
 m01669	{n}What will you sell me?
 m01670	{0C}For {1D} I can give you {1E} Gold. Will that do?
-m01671	{n}Oh, that is a pity.{12}
-m01672	{n}Thank you very much.
-m01673	Hello. Going to Ranula? Then write your names here.{13}
-m01674	That reminds me, Lord Gerald's daughter has gone missing, I hear.{13}{n}You have not seen her, have you? Look, this is her face.{13}{n}Why, you look a good deal like her... No, I must be imagining it.{13}{n}{1C:2}{n}Let's hurry back before he notices.{13}
-m01675	Right, right, thank you.{13}
-m01676	Oh, I nearly forgot to say:{n}
-m01677	there are monsters in Ranula too, so be careful.{13}
-m01678	there are still monsters in Ranula, so be careful.{13}
-m01679	Welcome to Soldis. Though I am a soldier of Ranula myself.{13}
-m01680	Watch out for monsters, and have a good journey.{13}
-m01681	The monsters are gone from Soldis now, so you should have a good journey.{13}
-m01682	Have a good journey.{13}
-m01683	See how fast this river runs?{13}{n}That makes it rather dangerous, but it is better than the Border Cave.{13}
-m01684	Hm, wait a moment. I will put the bridge out for you.{13}
-m01685	The current is strong, so mind you don't fall in as you cross.{13}
-m01686	Welcome to Soldis. Though I am a soldier of Ranula myself.{13}
-m01687	{16}Man{14}{n}Don't you think nothing but bad things have been happening lately?{13}{n}The Tower of Kazami sinks,{12}{n}monsters appear...{12}{n}
-m01688	What will happen next, I wonder?{13}
-m01689	A great fire next, I'll be bound.{13}
-m01690	{16}Man{14}{n}We have had one bad thing after another lately. What will it be this time?{13}
-m01691	{16}Man{14}{n}I used to live at the oasis of Eme.{13}
-m01692	I don't know what happened, but all at once monsters came out of the Dragon's Egg.{13}{n}I saw things were bad and ran all the way here.{13}{n}So I thought I would flee to Ranula, and now they tell me monsters have come out there too.{13}{n}Where am I supposed to go?{13}
-m01693	The monsters are gone, but there is no telling when they will be back,{13}{n}so I have decided to stay here for a while.{13}
-m01694	{16}Woman{14}{n}Say, have you heard?{13}
-m01695	The rumor is that the heroes who saved the world have set out to deal with the monsters.{13}
-m01696	They say the priestess Barbara stopped the monsters appearing in Soldis and Moreston.{13}
-m01697	Bazunoon Castle
-m01698	Ah, Your Highness.{13}{n}There are all sorts of rumors about, but I believe in King Selios.{13}{n}It is thanks to King Selios that the monsters are gone, is it not?{13}
-m01699	What!? ...Prince Atlas?{13}{n}Welcome to Bazunoon Castle.{13}
-m01700	According to an old man in Rudra, a priestess named Barbara{13}{n}walked into the Dragon's Egg right before his eyes.{13}{n}And a little later, he says, the Egg turned blue again and the monsters stopped coming out.{13}
-m01701	Prince Atlas, to come all this way at a time like this!{13}{n}If King Selios were to find out, there would be trouble.{13}
-m01702	Ah, that reminds me. King Selios was here the other day,{13}{n}but you were not with him, were you?{13}
-m01703	The other day King Selios and Lord Elion arrived here together.{13}{n}Both were heavily armed, so no doubt they have gone to fight the monsters.{13}
-m01704	I thought it was thanks to King Selios and the others{13}{n}that the monsters stopped coming.{13}{n}But then I heard that a priestess of Ranula had stopped them.{13}{n}Can something have happened to King Selios and the others?{13}
-m01705	The other day King Selios and Lord Elion arrived here together{13}{n}and set out to fight the monsters.{13}{n}That was a good while ago, and I fear they must be having a hard time of it.{13}
-m01706	{16}Maid{14}{n}Why, Prince Atlas.{13}{n}Since Your Highness is here, shall I make beef stew today?{13}
-m01707	{16}Maid{14}{n}Harry the inventor, up on the roof, can't abide chestnuts.{13}{n}Odd, isn't it?{13}
+m01671	{n}Oh, that's a shame.{12}
+m01672	{n}Thank you very much
+m01673	Hey, heading to Ranura? Then write your name here.{13}
+m01674	Come to think of it, I hear Gerald's daughter has gone missing. You kids know anything?{13}{n}Here, this is what she looks like.{13}{n}Huh? You look a lot like... no, must be my imagination.{13}{n}{1C:2}{n}Let's hurry back before he notices.{13}
+m01675	Yes, yes. Good work.{13}
+m01676	Oh right, I forgot to mention something.{n}
+m01677	there are monsters in Ranura too, so be careful.{13}
+m01678	there are still monsters in Ranura, so be careful.{13}
+m01679	Welcome to Soldis. Though I'm actually a soldier of Ranura.{13}
+m01680	Watch out for monsters, and have a good trip.{13}
+m01681	The monsters are gone from Soldis now. So you'll have a good trip.{13}
+m01682	Have a good trip.{13}
+m01683	See, this river flows fast, so it's pretty dangerous. Still better than the border cave, though.{13}
+m01684	Oh, hold on a sec. I'll put out the bridge for you right away.{13}
+m01685	The current's swift, so be careful not to fall as you cross.{13}
+m01686	Welcome to Soldis. Though I'm actually a soldier of Ranura.{13}
+m01687	{16}Man{14}{n}Don't you think lately it's been nothing but bad things happening?{13}{n}The Tower of Kazami sank, monsters are crawling out...{12}{n}
+m01688	What's going to happen next, I wonder?{13}
+m01689	Next it'll be a great fire, I bet.{13}
+m01690	{16}Man{14}{n}Bad things keep happening lately... I wonder what'll come next?{13}
+m01691	{16}Man{14}{n}I used to live at the Eme Oasis.{13}
+m01692	I dunno what happened, but all of a sudden monsters came out of a dragon egg.{13}{n}I figured this was real bad, so I ran all the way here.{13}{n}Then when I tried to flee to Ranura, they say monsters showed up over there too!{13}{n}Where am I supposed to go?{13}
+m01693	The monsters are gone now, but there's no telling when they'll come back, so I decided to stay here a while.{13}
+m01694	{16}Woman{14}{n}Hey, did you hear?{13}
+m01695	They say the heroes who saved the world set out to go and destroy the monsters.{13}
+m01696	I hear Priestess Barbara stopped the monsters from appearing in Soldis and Moreston.{13}
+m01697	Baznoon Castle
+m01698	Oh, it's you, my Prince. All sorts of rumors are going around, but I believe in King Selios.{13}{n}It's thanks to Selios that the monsters are gone, isn't it?{13}
+m01699	Oh !? ... Prince Atlas? Welcome to Baznoon Castle, do come in.{13}
+m01700	The old man in Rudora says a priest named Barbara walked right into the dragon egg before his eyes.{13}{n}And after a while the dragon egg turned blue again, and the monsters stopped coming out, they say.{13}
+m01701	Prince Atlas, to think you'd come all this way at a time like this.{13}{n}If Selios ever found out, there'd be real trouble.{13}
+m01702	Oh, that reminds me, Lord Selios seemed to stop by the other day. You weren't with him?{13}
+m01703	The other day, Lord Selios and Lord Elion came by together.{13}{n}Both were in heavy armor, so surely they went off to hunt monsters.{13}
+m01704	I thought it was thanks to Selios and the others that the monsters stopped appearing.{13}{n}But then I heard it was the priest of Ranura who stopped the monsters.{13}{n}Could something have happened to Selios and the others?{13}
+m01705	The other day Selios and Elion both came and set out to slay the monsters.{13}{n}A good while has passed since then, so I fear they're having a hard fight. I'm worried.{13}
+m01706	{16}Maid{14}{n}Oh my, Prince Atlas.{13}{n}Since you've come, my Prince, shall I make some beef stew today?{13}
+m01707	{16}Maid{14}{n}Harry the inventor, up on the roof, he hates chestnuts. Odd, isn't he?{13}
 m01708	{16}King Artos{14}{n}
-m01709	Oho, if it isn't Atlas!{n}I look away for a while, and you have grown finer still...{13}
-m01710	{1C:0}{n}It has been a long time, Your Majesty. Has my father been here?{13}{n}{16}King Artos{14}{n}Selios came, yes, together with Elion.{13}{n}The two of them are looking into why the monsters are appearing.{13}{n}He asked me how things stand in this country and said they would go on to Moreston next...{13}
-m01711	Don't tell me you are looking into it too?{13}{n}{1C:0}{n}No. I want to help my father, so I am following him, but I can never quite catch up.{13}{n}{16}King Artos{14}{n}There is no call for you to go courting danger as well, Atlas...{13}{n}Still, they do say a beloved grandson should be sent out into the world.{13}
-m01712	And knowing you, Atlas, you would not listen however hard I tried to stop you.{13}{n}Go carefully.{13}
-m01713	{1C:2}{n}Um...{13}{n}{1C:1}{n}What's up, young lady?{13}{n}{1C:2}{n}I have been wondering for some time now. Who exactly are you two...?{13}
-m01714	{1C:0}{n}Come to think of it, I may never have told you properly.{13}{n}I am the prince of Farlayne. But I would rather not say so if I can help it.{13}{n}If that one word changed how everyone behaved, I would never see things as they really are.{13}{n}Put simply, I am travelling in secret.{13}{n}{1C:1}{n}So there you have it. Nothing to do with me, though.{13}
-m01715	I was studying spells in a village called Silica, in Wonleek.{13}{n}{1C:2}{n}Oh, I see.{13}{n}I did not know, but even so, I have been very rude to you in all sorts of ways...{13}{n}{1C:1}{n}Who cares? I just call him Atlas. Right, Atlas?{13}
-m01716	{1C:0}{n}Right. You need not make anything of my being a prince.{13}{n}{1C:2}{n}Very well, I understand. But what should I do now?{13}{n}{1C:0}{n}My father and the others have gone to the Republic of Moreston, I am told.{13}{n}Why not come with us?{13}{n}{1C:2}{n}Yes, please.{13}
-m01717	Atlas, do nothing too dangerous. I would not have Dina worried.{13}
-m01718	{16}King Artos{14}{n}Atlas, did you catch up with Selios?{13}
-m01719	It seems the monsters have stopped coming out of the Dragon's Egg at Eme.{13}{n}Rumor says Barbara of Ranula stopped them, but then what has become of Selios?{13}
-m01720	Join him soon, or we shall be worried too.{13}
-m01721	{16}King Artos{14}{n}Ah, Atlas. Well done, finding Selios.{13}{n}You are my grandson indeed.{12}{n}Wherever did you find him?{13}
-m01722	{16}King Artos{14}{n}Atlas, well done, stopping the monsters.{13}{n}Did the cause have something to do with Freya, as the people say?{13}{n}No, that cannot be.{13}
-m01723	{16}Queen Claire{14}{n}
-m01724	My, Prince Atlas, who was nothing but mischief as a little boy,{13}{n}grown so fine...{13}
-m01725	You are our grandson too, you know, so do come and see us more often.{13}
-m01726	Atlas, it is good that you do so much,{13}{n}but take care that you do not get hurt.{13}
-m01727	Prince Atlas, I hear it was you who calmed all this trouble.{13}{n}I look forward to all you will do in the days to come.{13}
-m01728	Prince Atlas, I hear King Selios has gone off again.{13}{n}Is something so very serious happening?{13}
-m01729	{16}Soldier{14}{n}Your Highness, have you still not joined King Selios and the others?{13}
-m01730	{16}Soldier{14}{n}Your Highness, where have King Selios and the others gone?{13}
-m01731	{16}Soldier{14}{n}The young soldiers have gone to restore Eme,{13}{n}so the castle guard is stretched thin.{13}
-m01732	{16}Soldier{14}{n}Monsters! It has been twenty years.{13}{n}That was a terrible time, now I think of it.{13}{n}Princess Dina was kidnapped, and no one knew where she was.{13}{n}We new recruits searched that vast desert from end to end,{13}{n}and in the end it was King Selios and his companions who found her.{13}
-m01733	The monsters have stopped coming{13}{n}in only two countries, I hear: Soldis and Moreston.{13}{n}In the others there are still plenty of them, it seems.{13}
-m01734	Your Highness, I hear the Dragon's Eggs all over the world are back as they were.{13}{n}I do not really understand the cause,{13}{n}but now that they are back, perhaps it no longer matters.{13}
-m01735	Ah, Prince Atlas.{13}{n}Soldis has no heir, so they say it is to be united with some other country.{13}{n}I only happened to overhear Their Majesties talking, so I cannot say whether it is true...{13}
-m01736	Hmm, has the god of destruction risen again, as he did long ago?{13}
-m01737	{16}Soldier{14}{n}What, you are Princess Dina's son!?{13}{n}It is an honor to meet you.{13}{n}I have not been a soldier long, so I had never yet seen Your Highness.{13}
-m01738	{16}Soldier{14}{n}Ah, Prince Atlas. I am glad to see you looking so well.{13}
-m01739	{16}Soldier{14}{n}Soldis never used to have a Dragon's Egg at all.{13}{n}It came up out of the ground in the great earthquake long ago.{13}
-m01740	The whole country rejoiced, and now it has come to this...{13}
+m01709	Oho, if it isn't Atlas!! I haven't seen you in a while, and you've grown so fine...{13}
+m01710	{1C:0}{n}It's been a while, Your Majesty. Has my father come this way?{13}{n}{16}King Artos{14}{n}Selios came with Elion, the two of them together. They're looking into why the monsters are appearing, I hear.{13}{n}He asked me about things here, then said he'd go check Moreston next...{13}
+m01711	Don't tell me you're looking into it too?{13}{n}{1C:0}{n}No, I want to help my father, so I've been following him. But I just can't catch up.{13}{n}{16}King Artos{14}{n}You needn't go putting yourself in danger too, Atlas...{13}{n}But they do say to let a dear grandson travel.{13}
+m01712	Besides, knowing Atlas, no matter how I tried to stop him, he'd never listen.{13}{n}Take care on your way, now.{13}
+m01713	{1C:2}{n}Um...{13}{n}{1C:1}{n}What is it, young lady?{13}{n}{1C:2}{n}I've been wondering all this time... just who are you all?{13}
+m01714	{1C:0}{n}Come to think of it, I may not have told you the whole story.{13}{n}I'm the prince of Farleyn. But I'd rather not say that I'm a prince.{13}{n}If just those words change how everyone treats me, I can't see what people are really like.{13}{n}To put it simply, I'm traveling incognito.{13}{n}{1C:1}{n}So that's the deal. But me, I've got nothing to do with it.{13}
+m01715	I was studying spells in a village called Silica in Wonlyk.{13}{n}{1C:2}{n}Oh my, is that so.{13}{n}Even if I didn't know, I've been so terribly rude to you...{13}{n}{1C:1}{n}Doesn't matter. Why, I call Atlas by his name, plain and simple. Right, Atlas?{13}
+m01716	{1C:0}{n}That's right. You don't have to make a fuss over the prince thing.{13}{n}{1C:2}{n}Yes, I understand. So, what should I do from here on?{13}{n}{1C:0}{n}My father and the others headed to the Republic of Moreston. Won't you come along?{13}{n}{1C:2}{n}Yes, please.{13}
+m01717	Atlas, don't do anything too dangerous and make Dina worry.{13}
+m01718	{16}King Artos{14}{n}Atlas, did you manage to catch up with Lord Selios?{13}
+m01719	Seems the monsters from Eme's dragon egg have stopped coming out.{13}{n}Rumor says Lady Barbara of Ranura stopped it, but what's become of Lord Selios?{13}
+m01720	We worry too, you know. Do join up with him soon.{13}
+m01721	{16}King Artos{14}{n}Oh, Atlas! Well done tracking down Lord Selios. You truly are my grandson.{13}{n}Just where did you find him?{13}
+m01722	{16}King Artos{14}{n}Atlas, well done putting a stop to the monsters appearing.{13}{n}Is the cause tied to Lady Freya, like the people are saying?{13}{n}No, that can't be.{13}
+m01723	{16}Queen Clair{14}{n}
+m01724	My, Prince Atlas got up to nothing but mischief as a little one, and now he's grown so fine...{13}
+m01725	You're our grandson too, so do come and visit us more often.{13}
+m01726	Atlas, it's fine that you keep busy, but take care not to get hurt.{13}
+m01727	Prince Atlas, I hear you're the one who quelled this uproar.{13}{n}I'll be expecting great things from you from here on.{13}
+m01728	Prince Atlas, I hear King Selios has gone off again. Is something truly terrible going on?{13}
+m01729	{16}Soldier{14}{n}Prince, haven't you joined up with Lord Selios and the others yet?{13}
+m01730	{16}Soldier{14}{n}Prince, where have King Selios and the others gone?{13}
+m01731	{16}Soldier{14}{n}The young soldiers have gone to repair Eme, so the castle guard is spread thin.{13}
+m01732	{16}Soldier{14}{n}Monsters, after 20 years! Come to think of it, that time was a real ordeal.{13}{n}Lady Dina was kidnapped and went missing, you know.{13}{n}We newcomers searched all over that vast desert, but in the end Lord Selios and the others found her.{13}
+m01733	They say the monsters have stopped only in the two nations of Soldis and Moreston.{13}{n}In other countries there are still plenty of monsters, it seems.{13}
+m01734	Prince, I hear the dragon eggs all over the world have gone back to normal?{13}{n}The cause is still unclear, but since things are back to normal, I suppose none of that matters now.{13}
+m01735	Oh, if it isn't Prince Atlas. Soldis has no heir, so it seems it will merge with some other nation.{13}{n}I only happened to overhear the kings talking, so I can't say if it's true or not...{13}
+m01736	Hmm... has the god of destruction been revived, just like in the old days?{13}
+m01737	{16}Soldier{14}{n}Eh, you're Lady Dina's...!? It's an honor to meet you.{13}{n}I've only just become a soldier, so I hadn't met the prince yet.{13}
+m01738	{16}Soldier{14}{n}Why, if it isn't Prince Atlas. Good to see you looking well.{13}
+m01739	{16}Soldier{14}{n}Soldis never had any dragon eggs to begin with.{13}{n}They came up out of the ground during that great earthquake long ago.{13}
+m01740	The whole country was overjoyed, and then it came to this...{13}
 m01741	{16}Soldier{1A}{n}Ahh, another fine day.{13}{n}And here I am, having to work on a day like this...{13}
 m01742	{16}Harry{1A}{n}Hey, you there. Mind where you step.{13}{n}I am Harry, the inventor. I have built a great kite, an airship and more.{13}
-m01743	Just now I am trying to make powerful weapons and armor out of dragon cloth.{13}
-m01744	The shield is already finished,{12}{n}but it is worth nothing unless I can sell weapon and armor together as a set.{13}
-m01745	The armor and shield are already finished,{12}{n}but they are worth nothing unless I can sell weapon and armor together as a set.{13}
-m01746	If you ever need a powerful weapon, be sure to come back here.{13}{n}I think you will not be disappointed.{13}
-m01747	Only lately I developed a full set of arms called the Dragon set.{13}{n}As far as I know, there are no finer weapons anywhere.{13}
-m01748	Oh, I see. You have already bought them.{13}{n}Well, how are they? Rather powerful, don't you think?{13}
-m01749	If you want the weapons I make, Jean sells them,{13}{n}so go to the dragon ranch in Kaul.{13}
+m01743	Right now I'm trying to make powerful weapons and armor from dragon cloth.{13}
+m01744	The shield's done, but it's worthless unless I sell weapon and armor as a full set.{13}
+m01745	The armor and shield are done, but they're worthless unless I sell them as a full set with the weapon.{13}
+m01746	If you ever need a powerful weapon, don't forget to come here. I'm sure I can live up to your hopes.{13}
+m01747	Just lately I developed a whole set of weapons called the Dragon series. Far as I know, they're the finest weapons there are.{13}
+m01748	Oh, what's this? You've already bought them?{13}{n}How are those weapons? Pretty powerful, don't you think?{13}
+m01749	If you want weapons I made, Jean sells them. Head to the Dragon Ranch in Cowl and take a look.{13}
 m01750	An Earthworm appeared!{12}
 m01751	Earthworm C
 m01752	Earthworm A

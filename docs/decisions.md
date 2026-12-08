@@ -3,6 +3,12 @@
 ## Made
 - 2026-12-08: brand-new English translation. delacannon's PC-98 English patch exists but its author did not
   answer the request to reuse it, so nothing is copied from it (kept in `ref/` for comparison only).
+- 2026-12-08, later: Alammo (delacannon) agreed to the reuse of his PC-98 English script. This replaces the
+  ruling above: dialogue that matches a PC-98 row takes his English (`tools/pc98.py apply`, 2,281 speaker
+  turns), the rest stays ours. Names follow his most common spelling (`NAMES` in `tools/pc98.py`: Rauel,
+  Rando, Farleyn, Cruz, Ranura...), which also replaces the name ruling below; kept from ours: Wonleek,
+  Fargesta, Priestess Barbara, Captain Naresa, full place names where he only cut them to fit PC-98.
+  He must be credited in the README and the release notes.
 - Publish under the second-save organisation when the time comes (user's standing preference); never push or
   release without the user's say-so.
 

@@ -1,18 +1,18 @@
 m03427	Battle Test 0-1
 m03428	Town of Elasta
 m03429	{01}000     {01}001     {01}002     {01}003     {01}004{n}{01}005     {01}006     {01}007     {01}008     {01}009{n}{01}010     {01}011     {01}012     {01}013     {01}014{n}{01}015     {01}016     {01}017     {01}018     {01}019{n}{01}020     {01}021     {01}022     {01}023     {01}024{n}{01}025     {01}026     {01}027     {01}028     {01}029
-m03430	{0C}Add Lando to the party?{n}{01}Yes {01}No
+m03430	{0C}Add Rando to the party?{n}{01}Yes {01}No
 m03431	{0C}Add Flora to the party?{n}{01}Yes {01}No
 m03432	{0C}Add Cindy to the party?{n}{01}Yes {01}No
 m03433	{0C}Power up Atlas?{n}{01}Yes {01}No
-m03434	{0C}Power up Lando?{n}{01}Yes {01}No
+m03434	{0C}Power up Rando?{n}{01}Yes {01}No
 m03435	{0C}Power up Flora?{n}{01}Yes {01}No
 m03436	{0C}Power up Cindy?{n}{01}Yes {01}No
 m03437	{01}Warning {01}Peace   {01}Slime   {01}Castle  {01}SfcTown{n}{01}Surface {01}Undergr {01}Battle  {01}UCastle {01}UCastl2{n}{01}UTown   {01}Ruins   {01}Ship    {01}Boss    {01}Throne  {n}{01}Godwin  {01}Ch0Demo {01}Selios  {01}Uty     {01}OP1{n}{01}OP2     {01}END     {01}STF
 m03438	{01}Prol 1  {01}Prol 2  {01}Prol 3  {01}Prol 4{n}{01}Ch1-1   {01}Ch1-2   {01}Ch1-3   {01}Ch1-4{n}{01}Ch2-1   {01}Ch2-2   {01}Ch2-3   {01}Ch2-4{n}{01}Ch3-1   {01}Ch3-2   {01}Ch3-3   {01}Ch3-4{n}{01}Ch4-1   {01}Ch4-2   {01}Ch4-3   {01}Ch4-4{n}{01}Final 1 {01}Final 2 {01}Final 3 {01}Final 4
 m03439	Right after the start, Atlas alone{12}
 m03440	After receiving the Holy set{12}
-m03441	After Lando joins{12}
+m03441	After Rando joins{12}
 m03442	After selling the Holy set{12}
 m03443	First half of chapter 1{12}
 m03444	Just before rescuing Flora{12}
@@ -55,18 +55,18 @@ m03480	Even I....
 m03481	Uguoooooh!
 m03482	{0C}{16}Emperor Godwin II{1A}{n}{10:2}Ha ha ha ha ha!{11:50}{n}Now learn{11:30}{n}what my true power{11:45} is!{11:30}{n}
 m03483	{0C}{16}Emperor Godwin II{1A}{n}I-impossible... Mere flesh and blood, like you...
-m03484	Garby appeared!{12}
-m03485	{16}Leicia{1A} used {16}Moonshine{1A} on {07}.{12}{n}
-m03486	{0C}{16}Leicia{1A}{n}We are nearly there, so no whining. Keep going!{12}{n}
-m03487	Leicia
-m03488	{16}Leicia{1A} appeared!{13}
-m03489	{10:0}{16}Leicia{1A}{n}{10:3}Atlas,{11:30} sorry to keep you.{11:35}{n}{10:4}This is the sword{n}the Masters made{11:5} for you.{11:45}
-m03490	{10:0}Leicia held out{n}the {16}Holy Sun Sword{1A}.{n}
-m03491	{16}Holy Sun Sword{1A} received.{11:73}
-m03492	{0C}{10:0}{16}Leicia{1A}{n}{10:3}Now,{11:40} let us fight{11:7} together!{11:33}{n}
+m03484	Garvey appeared!{12}
+m03485	{16}Leisha{1A} used {16}Moonshine{1A} on {07}.{12}{n}
+m03486	{0C}{16}Leisha{1A}{n}We are nearly there, so no whining. Keep going!{12}{n}
+m03487	Leisha
+m03488	{16}Leisha{1A} appeared!{13}
+m03489	{10:0}{16}Leisha{1A}{n}{10:3}Atlas,{11:30} sorry to keep you.{11:35}{n}{10:4}This is the sword{n}the Masters made{11:5} for you.{11:45}
+m03490	{10:0}Leisha held out{n}the {16}Solar Blade{1A}.{n}
+m03491	{16}Solar Blade{1A} received.{11:73}
+m03492	{0C}{10:0}{16}Leisha{1A}{n}{10:3}Now,{11:40} let us fight{11:7} together!{11:33}{n}
 m03493	{1B} used {16}Moonshine{1A} on {07}.{12}{n}
 m03494	{0C}{1B} attacks!{n}
-m03495	Garby
+m03495	Garvey
 m03496	{1B} attacks three times!{12}{n}
 m03497	{1B} attacks twice!{12}{n}
 m03498	{1B} breathed fire!{n}

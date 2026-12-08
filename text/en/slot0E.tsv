@@ -1,26 +1,26 @@
 m03278	Main Wing 1F
-m03279	{16}Leader{14}{n}Ah, Atlas.{12}{n}Unless we break through here quickly, we cannot take the Emperor by surprise.{13}{n}Can you do something about it with your strength?{13}
+m03279	{16}Leader{14}{n}Ah, Atlas. If we don't break through soon, we can't catch the Emperor off guard.{12}{n}Could you lend us your strength and do something?{13}
 m03280	{16}Master of Joshua{14}{n}
 m03281	{16}Master of Biora{14}{n}
 m03282	{16}Master of Technica{14}{n}
-m03283	{16}Master of Freya{14}{n}I shall put Freya back as it was, without fail.{13}{n}For Flood's sake too, go after the Emperor and bring him down.{13}
-m03284	{16}Boza{14}{n}Let me rest a moment.{13}
-m03285	{16}Kelly{14}{n}We have been trying hard all this while, but we cannot break through.{13}
-m03286	{16}Man{14}{n}The Master of Histora and Captain Naresa{13}{n}have taken Flood somewhere else to rest.{13}
+m03283	{16}Master of Freya{14}{n}I will restore Freya to her old self, without fail.{13}{n}For Flood's sake too, chase the Emperor down and defeat him.{13}
+m03284	{16}Boza{14}{n}Let me rest a bit.{13}
+m03285	{16}Kelly{14}{n}I've been trying for a while now, but I just can't break through.{13}
+m03286	{16}Man{14}{n}The Histra Master and Captain Naresa have taken Flood somewhere else to rest.{13}
 m03287	{16}Man{14}{n}Leave this room to us and go after the Emperor.{13}
-m03288	{16}Man{14}{n}We shall never bring down the Emperor if we are held up in a place like this. Something must be done.{13}
+m03288	{16}Man{14}{n}If we get stuck here, we'll never beat the Emperor. We've got to do something.{13}
 m03289	{16}Flood{14}{n}. . . . . . . . . .{13}
-m03290	Ah, it is you.{13}{n}Can you not do something, and quickly?{13}{n}The Technica room is close by.{13}
-m03291	{16}Boza{14}{n}Here at last. Sorry, but would you take over?{12}{n}Let me rest a moment.{13}
+m03290	Ah, it's you. Could you do something quick? Technica's room is just nearby.{13}
+m03291	{16}Boza{14}{n}You finally made it. Sorry, but could you take over for me?{12}{n}Let me rest a bit.{13}
 m03292	{10:0}{16}Atlas{14}{n}{10:3}Come on, everyone,{11:20} let's go.{11:32}
 m03293	{10:0}{16}Boza{14}{n}{10:3}Wh-what is this!?{11:50}
 m03294	{10:0}{16}Master of Technica{1A}{n}{10:3}Curse it!{11:50} An electromagnetic beam.{11:20}
-m03295	{10:0}{16}Lando{14}{n}{10:3}Electro-what beam?{11:20} What's that?{11:50}
+m03295	{10:0}{16}Rando{14}{n}{10:3}Electro-what beam?{11:20} What's that?{11:50}
 m03296	{10:0}{16}Master of Technica{14}{n}{10:3}An electromagnetic beam is{11:60}
 m03297	{10:3}put simply,{11:70} electricity{11:20} and magnetism{n}act{11:30} on each other to give{11:50}{n}a force, which is applied to...{11:20}
 m03298	{10:2}. . . . . . . . . .{n}. . . . . . . . . .{n}{10:3}And there you have it.{n}Do you follow?{11:25}
 m03299	{10:0}{16}Atlas{14}{n}{10:3}Well... er...
-m03300	{10:0}{16}Lando{14}{n}{10:3}Not a word of it.{11:30}{n}{10:3}Anyway, this thing's in the way{n}and we can't get past, right?{11:30}
+m03300	{10:0}{16}Rando{14}{n}{10:3}Not a word of it.{11:30}{n}{10:3}Anyway, this thing's in the way{n}and we can't get past, right?{11:30}
 m03301	{10:0}{16}Master of Technica{14}{n}{10:3}Mm.{11:50} But{11:30} to keep up{n}power like this{11:40} must take{n}a great deal of energy.{11:110}
 m03302	{10:3}As I recall,{11:30} the Energy Converter{11:40}{n}was under the annex.{11:90}{n}Stop that,{11:30} and this beam{n}can be put out.{11:20}
 m03303	{10:0}{16}Master of Joshua{1A}{n}{10:3}But{11:20} stop the main{n}converter{11:30} and the emergency one{11:30}{n}will surely start up.{11:50}
@@ -32,7 +32,7 @@ m03308	{10:3}In any case,{11:30} that is where{n}the power is coming from.{11:80
 m03309	{10:3}Hurry{n}to the cellar of the annex.{11:40}{n}Stop the converter!{11:30}
 m03310	{1C:1}{n}We're never going to break through this "electro-thingy beam."{13}{n}Didn't the Master say{n}"go under the annex and stop it"?{13}
 m03311	{10:0}{16}Flood{14}{n}{10:2}It is you...{11:25}
-m03312	{10:0}{16}Lando{14}{n}{10:3}This is nasty...{11:50}{n}What do you have to use{11:10}{n}to leave a wound like this?{11:20}
+m03312	{10:0}{16}Rando{14}{n}{10:3}This is nasty...{11:50}{n}What do you have to use{11:10}{n}to leave a wound like this?{11:20}
 m03313	{10:0}{16}Atlas{14}{n}{10:3}Hold on!{11:10}{n}The Emperor did this to you?{11:70}
 m03314	{10:2}Forgive me...{11:40} I...{n}{11:20}misjudged... you...{n}{11:40}That was...{11:30} an unhappy...{n}{11:20}accident...
 m03315	{10:0}{16}Atlas{14}{n}{10:3}Accident?{11:40}
@@ -42,15 +42,15 @@ m03318	{10:2}Forgive me...{11:20} I...{n}{11:40}was... wrong...{n}{11:40}
 m03319	{10:0}{16}Master of Freya{14}{n}{10:3}It is all right,{11:5} Flood.{11:55}
 m03320	{10:3}I failed{11:30}{n}to understand your grief,{11:40}{n}and the blame is mine too.{11:40}
 m03321	{10:0}{16}Flood{14}{n}{10:2}No...{11:40} They killed{n}those I studied beside...{11:30} and I...{n}{11:10}
-m03322	{10:0}{16}Lando{14}{n}{10:3}Killed?{11:40} What's he talking about?{11:40}
+m03322	{10:0}{16}Rando{14}{n}{10:3}Killed?{11:40} What's he talking about?{11:40}
 m03323	{10:0}{16}Master of Freya{14}{n}{10:3}...If it could be helped,{11:40}{n}I would rather{n}you had never known...{11:60}
 m03324	{10:3}After{11:40} that great earthquake,{11:60}{n}we sent the apprentices of the five Masters{11:40}{n}to look{11:40} at the surface.{11:50}
 m03325	{10:3}Each Master{11:50} has one apprentice{11:50}{n}as his successor,{11:40}{n}and mine{11:50} was{11:10} Flood{n}here.{11:80}
 m03326	{10:3}And{11:10} when the apprentices{11:10} came out{n}on the surface,{11:60} two men fell{n}upon them.{11:70}
 m03327	{10:3}Startled{11:10} by the strange look of them,{11:10}{n}perhaps,{11:60} or taking them{n}for monsters...{11:10}
-m03328	{10:0}{16}Lando{14}{n}{10:4}Hold on...{11:20}{n}I think{11:20} I've heard{n}this story before...{11:60}
+m03328	{10:0}{16}Rando{14}{n}{10:4}Hold on...{11:20}{n}I think{11:20} I've heard{n}this story before...{11:60}
 m03329	{10:0}{16}Cindy{14}{n}{10:3}Drake.{11:40}
-m03330	{10:0}{16}Lando{14}{n}{10:3}That's it!{11:30}
+m03330	{10:0}{16}Rando{14}{n}{10:3}That's it!{11:30}
 m03331	{10:4}The monsters{n}Drake saw were Flood{n}and the others.{11:50}
 m03332	{10:0}{16}Cindy{14}{n}{10:3}Cindy{11:40} clever.{11:40}
 m03333	{10:0}{16}Flood{14}{n}{10:2}I...{11:40} thought the people{n}of the surface...{11:30} attacked us...{n}because they were evil...{11:10}
@@ -69,30 +69,30 @@ m03345	{10:0}{16}Man{1A}{n}{10:3}Hah, hah...{11:50}{n}W-{11:30}we lost him.{11:3
 m03346	{10:0}{16}Atlas{14}{n}{10:4}Right.{11:20} We will go after him!{11:30}{n}We leave things here to you.{11:30}
 m03347	Main Wing 2F
 m03348	Main Wing 3F
-m03349	{16}Kelly{14}{n}The enemy up ahead is terribly strong, and we can do nothing against him.{13}{n}Please do something.{13}
-m03350	{16}Boza{14}{n}Take down the one up ahead. I have hurt my arm and cannot fight for a while.{13}{n}The rest is up to you.{13}
+m03349	{16}Kelly{14}{n}The enemy up ahead is insanely strong. There's nothing we can do against it.{13}{n}Please, do something!{13}
+m03350	{16}Boza{14}{n}Beat the one up ahead for me. I hurt my arm, so I can't fight for a while.{13}{n}The rest is up to you guys.{13}
 m03351	{16}Man{1A}{n}Boza has been hurt, and we can go no farther than this.{13}
-m03352	{16}Leader{14}{n}With Boza as you see him, it seems we must rely on you.{13}{n}Will you break through here for us somehow?{13}
-m03353	{16}Master of Technica{14}{n}The Technica room is only a little way on.{13}{n}Bring that one down somehow.{13}
-m03354	{16}Master of Joshua{14}{n}The Master of Biora has left us in a fine fix.{13}{n}An enemy with no weakness at all...{13}
-m03355	{16}Master of Biora{14}{n}Why did I ever make such a monster...?{13}
-m03356	{16}Kelly{14}{n}Come, quickly! Let us go together.{13}{n}{1C:0}{n}Right. Leave the rear to us and go on ahead!{13}
+m03352	{16}Leader{14}{n}With Boza like that, we've no choice but to count on you. Can't you break through here somehow?{13}
+m03353	{16}Master of Technica{14}{n}The Technica room is just a bit farther. Take that thing down somehow, please.{13}
+m03354	{16}Master of Joshua{14}{n}The Viola Master is such a problem. To think that enemy has no weakness...{13}
+m03355	{16}Master of Biora{14}{n}Why on earth did I ever make such a monster...?{13}
+m03356	{16}Kelly{14}{n}Come on, hurry!! Let's go together.{13}{n}{1C:0}{n}Right, leave the rear to us and go on ahead!!{13}
 m03357	Main Wing 4F
 m03358	{16}Kelly{1A}{n}Never mind this place. Hurry and find the Emperor.{13}
-m03359	The Leader and the others have gone on to bring down the Emperor.{13}
+m03359	Leader and the others went off to defeat the Emperor.{13}
 m03360	Main Wing 5F
 m03361	Main Wing 6F
 m03362	Main Wing 7F
 m03363	Technica Room
-m03364	{16}Boza{14}{n}We shall hold this place until the weapons are made, so you go on ahead.{13}
+m03364	{16}Boza{14}{n}We'll hold this place till the weapon's ready, so you go on ahead.{13}
 m03365	{16}Master of Technica{1A}{n}With this, we should be able to make powerful weapons.{13}
 m03366	{16}Master of Joshua{1A}{n}Leave the weapons to us, and go on ahead.{13}
 m03367	{16}Master of Biora{1A}{n}The Guards I created attack in strange ways, so be ready for that when you fight them.{13}
-m03368	{16}Leader{14}{n}We shall follow as soon as the weapons are made,{13}{n}so find the Emperor before then.{13}
-m03369	{16}Man{14}{n}This, I am told, is the Technica room. It is wholly in our hands now.{13}
+m03368	{16}Leader{14}{n}Leader Once the weapon's done we'll follow after you, so find the Emperor before then.{13}
+m03369	{16}Man{14}{n}They say this is Technica's room. We've taken it completely now.{13}
 m03370	Great Hall
 m03371	{10:0}{16}Atlas{14}{n}{10:3}Phew,{11:30} that was close...{11:30}
-m03372	{10:0}{16}Lando{14}{n}{10:3}Why did they just vanish?{11:50}
+m03372	{10:0}{16}Rando{14}{n}{10:3}Why did they just vanish?{11:50}
 m03373	{10:0}{16}Cindy{14}{n}{10:3}Master.{11:30} Saved us.{11:30}
 m03374	{10:0}{16}Flora{14}{n}{10:3}Yes.{11:40} I am sure{n}the Master of Freya{n}came to our aid.{11:50}
 m03375	{10:0}{16}Master of Freya{1A}{n}{10:3}Atlas,{11:30}{n}can you hear me?{11:70}
@@ -100,7 +100,7 @@ m03376	{10:3}I have managed{11:20}{n}to break into{11:40} a part of Freya.{11:40
 m03377	{10:3}But{11:45} its core...{11:35}{n}is still in Flood's hands.{11:60}
 m03378	{10:3}It is only a matter of time{n}before the monsters{11:45} appear again.{11:75}
 m03379	{10:3}Mind, now.{11:30} Be very{11:10}{n}careful.{11:40}
-m03380	{10:0}{16}Lando{14}{n}{10:3}Hey,{11:30} that was{n}the Master of Freya's voice,{n}right?{11:25}
+m03380	{10:0}{16}Rando{14}{n}{10:3}Hey,{11:30} that was{n}the Master of Freya's voice,{n}right?{11:25}
 m03381	{10:3}Where on earth{n}is he talking from?{11:25}
 m03382	{10:0}{16}Atlas{14}{n}{10:3}It seems to carry{n}all through the castle...{11:30}
 m03383	{10:3}In any case,{11:20}{n}more enemies are coming.{11:15}{n}Let's be careful.{11:40}
@@ -109,7 +109,7 @@ m03385	{10:0}{16}Atlas{14}{n}{10:3}Father!{11:60}
 m03386	{10:0}{16}King Selios{14}{n}{10:3}Gale has told me{11:5}{n}the whole story.{11:25}
 m03387	{10:3}Find the Emperor{11:20}{n}without a moment's delay.{11:30}{n}We shall be close behind you.{11:25}
 m03388	{10:3}{11:10}Atlas,{11:40} stay on your guard.{11:30}
-m03389	{10:3}And, Atlas.{11:45} If{11:5}{n}you need powerful weapons,{11:30}{n}go to Harry{11:10}{n}at Bazunoon Castle.{11:10}
+m03389	{10:3}And, Atlas.{11:45} If{11:5}{n}you need powerful weapons,{11:30}{n}go to Harry{11:10}{n}at Baznoon Castle.{11:10}
 m03390	{10:4}I hear the gear{n}called the Dragon set{11:20} is finished.{11:40}{n}Remember:{11:50} stay on your guard.{11:30}
 m03391	Joshua Room
 m03392	Lava Furnace
@@ -117,11 +117,11 @@ m03393	{1C:8} opened the strange chest.{13}{n}But there was nothing inside.{13}
 m03394	{1C:8} opened the strange chest.{13}{n}Inside was {1D}.{n}
 m03395	Biora Room
 m03396	Biora Room
-m03397	. . . . . . . . . .{13}{n}{1C:2}{n}This person has a Warrior's Flute.{13}{n}{1C:1}{n}You call this a person?{13}{n}{1C:3}{n}Blow flute.{13}{n}{1C:2}{n}Yes, let us try it.{13}
-m03398	{18}Atlas and the others blew the Warrior's Flute.{1A}{13}
-m03399	{16}Man{14}{n}Mm... what is that... the sound of a flute...{13}{n}I see. You are of the Resistance.{13}{n}I too was of the Resistance.{13}{n}But the Guards took me and used me in some experiment, and left me with this hideous body.{13}
-m03400	After that they brought in Garby, said to be the bravest in all the Resistance.{13}{n}They made Garby a monster that obeys none but the Emperor, and set him to guard these parts.{13}
-m03401	Garby and I are the only ones they made into monsters.{13}{n}Whatever they have done to his body, something of his old heart must remain.{13}{n}I beg you, save him too.{13}
+m03397	. . . . . . . . . .{13}{n}{1C:2}{n}This one's got the Warrior Flute!{13}{n}{1C:1}{n}This thing is a person?{13}{n}{1C:3}{n}Play the flute.{13}{n}{1C:2}{n}Right, let's give it a try.{13}
+m03398	{18}Atlas and the others played the Warrior Flute.{1A}{13}
+m03399	{16}Man{14}{n}Hm... what is that... this flute's sound...?{13}{n}I see... you're with the Resistance, aren't you?{13}{n}I was in the Resistance too.{13}{n}But the Guards caught me and did some kind of experiment on me, and turned me into this hideous body.{13}
+m03400	After that, they brought in Garvey, said to be the bravest of all the Resistance.{13}{n}They turned Garvey into a monster that obeys only the Emperor's orders, and made him patrol this area.{13}
+m03401	The only ones they turned into monsters are me and Garvey.{13}{n}No matter what they did to his body, somewhere his old heart must still remain.{13}{n}Please, save him too.{13}
 m03402	A Silent Lord appeared!{12}
 m03403	Silent Lord A
 m03404	{1B} hurled a ring of light!{n}

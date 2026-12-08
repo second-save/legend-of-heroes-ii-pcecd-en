@@ -8,7 +8,8 @@ letters, and a turn matches the run of consecutive PC-98 rows whose joined keys 
 
 python3 -X utf8 tools/pc98.py          counts, work/pc98_match.tsv (message, turn, PC-98 ids or -, score)
 python3 -X utf8 tools/pc98.py apply    rewrite text/en/slot*.tsv: a matched turn takes the PC-98 English and
-                                       keeps the codes around it; anything else keeps the line that was there"""
+                                       keeps the codes around it; anything else keeps the line that was there
+python3 -X utf8 tools/pc98.py names    one spelling per name (NAMES) in text/en and glossary.md"""
 import difflib
 import json
 import re
@@ -20,10 +21,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "ref" / "pc98-script" / "LoH2-PC98-JP-EN" / "script.json"
 RATIO = 0.9
+KEEP = {"m00174"}       # an ending glued at runtime that the lower-case test does not see (pair of m00173)
 # Not dialogue: battle and system fragments glued to a name the PC-98 way, name lists, the PC-98 launcher.
 # Their English was cut to PC-98 field sizes and does not join the way this engine joins pieces.
 SKIP_FILES = {"PROG", "MON", "NAMES", "UTY", "ENDING"}
-ENDS = "。！？!?…・」.)）"
 CUT = re.compile(r"(\{13\}|\{12\})")
 LABEL = re.compile(r"^(?:\{n\})*(?:(?:\{16\}.*?\{14\}|\{1C:[0-9A-F]\}|\{18\})(?:\{n\})*(?:\{0F\})?)?", re.S)
 SPEAKER = re.compile(r"\{16\}|\{1C:|\{18\}")
@@ -151,12 +152,6 @@ def working(code_run):
     return re.sub(r"\{(?:0E|0F|06|04)\}", "", code_run)
 
 
-def fragment(jp):
-    """A message that stops in mid-sentence: the game glues the next piece to it at runtime."""
-    t = re.sub(r"\{[^}]*\}", "", CUT.sub("", jp)).strip()
-    return bool(t) and not CUT.search(jp) and t[-1] not in ENDS
-
-
 def align():
     """{message id: [(turn, run or None)]}"""
     ix = Index(rows())
@@ -164,7 +159,45 @@ def align():
                 for mid, text in game_messages().items()}
 
 
+# One spelling per name, Alammo's most common one, in his lines and in mine (his script has up to five for a
+# name). Kept from the old English: Wonleek, Fargesta, Priestess, Captain, and names he only cut to fit PC-98.
+NAMES = {
+    "Rowel": "Rauel", "Lando": "Rando", "Seora": "Theola", "Hanna": "Hannah", "Orea": "Olea", "Mark": "Marc",
+    "Laurence": "Rolance", "Marcey": "Marsay", "Pawel": "Pauel", "Claire": "Clair", "Garry": "Gary",
+    "Boad": "Board", "Curs": "Cruz", "Belga": "Berga", "Ranula": "Ranura", "Lanura": "Ranura",
+    "Bazunoon": "Baznoon", "Richelle": "Rishell", "Sele": "Sere", "Kaul": "Caul", "Nasur": "Nasool",
+    "Nasuul": "Nasool", "Hyul": "Hur", "Hyur": "Hur", "Hyudna": "Hydna", "Stol": "Stall",
+    "Farlayne": "Farleyn", "Cubera": "Kubera", "Iselhasa": "Iselharsa", "Jagri": "Jaguri", "Liston": "Riston",
+    "Fagesta": "Fargesta", "Nilkid": "Nilgid", "Yold": "Yord", "Celis": "Seris", "Leicia": "Leisha",
+    "Garby": "Garvey", "Histora": "Histra", "Riesel": "Liesel", "Liezel": "Liesel", "Sheelas": "Shilas",
+    "seerus": "Shilas", "Wonleak": "Wonleek", "Wonreek": "Wonleek", "Wonrique": "Wonleek",
+    "Wonriik": "Wonleek", "Wonlik": "Wonleek", "Priest Barbara": "Priestess Barbara",
+    "Capt. Naresa": "Captain Naresa", "cast Silence": "cast Sailes",
+    # items (list A of text/en/main.tsv, 16 letters): his names, so the menus match the dialogue
+    "Small Sword": "Short Sword", "Iron Ball Club": "Iron Mace", "Mighty Spear": "Champion Spear",
+    "Deadly Sword": "Lethal Sword", "Warrior's Sword": "Warrior Sword", "Knight's Spear": "Knight Spear",
+    "Smiting Sword": "Breaker Sword", "Sword of Justice": "Justice Sword", "Holy Sun Sword": "Solar Blade",
+    "Cloth Tunic": "Cloth Robe", "Peerless Shield": "Aegis Shield", "Shield of Hope": "Hope Shield",
+    "Staff of Light": "Light Staff", "Warrior's Flute": "Warrior Flute", "Lucky Ring": "Luck Ring",
+    "Sage's Ring": "Sage Ring", "Dragon's Tear": "Dragon Tear", "Staff Fragment": "Staff Shard",
+    "Broadsword": "Broad Sword",
+}
+
+
+def names():
+    """Apply NAMES, whole words, to text/en and the glossary. Safe to run again."""
+    pat = re.compile(r"(?<![A-Za-z])(%s)(?![A-Za-z])" % "|".join(map(re.escape, sorted(NAMES, key=len, reverse=True))))
+    for f in sorted((ROOT / "text/en").iterdir()) + [ROOT / "glossary.md"]:
+        old = f.read_text(encoding="utf-8")
+        new, n = pat.subn(lambda m: NAMES[m.group()], old)
+        if n:
+            f.write_text(new, encoding="utf-8")
+            print("%s: %d" % (f.name, n))
+
+
 def main():
+    if sys.argv[1:] == ["names"]:
+        return names()
     ix, al = align()
     out, n, hit, chars, got = [], 0, 0, 0, 0
     for mid, ts in al.items():
@@ -188,11 +221,20 @@ def apply(ix, al):
     done = kept_codes = kept_shape = kept_glue = 0
     jp_text = game_messages()
     ids = sorted(jp_text)
-    glued = set()           # a piece that stops in mid-sentence, and the two messages after it (its endings)
+    files = sorted((ROOT / "text/en").glob("slot*.tsv"))
+    old_en = dict(line.split("\t", 1) for f in files for line in f.read_text(encoding="utf-8").splitlines()
+                  if "\t" in line)
+    # Pieces the game glues at runtime, told by the English that was written for them: an empty line (its
+    # words moved to a neighbour) keeps itself and the two ids after it, a line whose words open with a
+    # space or a lower-case letter keeps itself.
+    glued = set()
     for i, mid in enumerate(ids):
-        if fragment(jp_text[mid]):
+        words = re.sub(r"\{[^}]*\}", "", old_en.get(mid, "x"))
+        if not words.strip():
             glued.update(ids[i:i + 3])
-    for f in sorted((ROOT / "text/en").glob("slot*.tsv")):
+        elif words[0] == " " or words[0].islower():
+            glued.add(mid)
+    for f in files:
         lines = f.read_text(encoding="utf-8").splitlines()
         for n, line in enumerate(lines):
             mid, _, text = line.partition("\t")
@@ -222,6 +264,9 @@ def apply(ix, al):
                 cut = CUT.search(jp[1])
                 new = ((cut.group() + "{n}") if cut else " ").join(pages)
                 # a space next to an insert code is part of the sentence ("{1B} cast")
+                if new[0].islower() or mid in KEEP:
+                    kept_glue += 1          # the PC-98 row is the end of a sentence the game glues together
+                    continue
                 new = " " * (old[0] == " ") + new + " " * (old[-1] == " ")
                 my[1] = working(head) + new + working(foot)
                 done += 1

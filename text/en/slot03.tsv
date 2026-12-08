@@ -1,67 +1,67 @@
-m00008	Farlayne
+m00008	Farleyn
 m00009	{10:0}Town of Elasta{11:30}
 m00010	{10:0}Ludia Castle{11:30}
 m00011	{10:0}Town of Ludia{11:30}
-m00012	{10:0}Curs Village{11:30}
-m00013	{10:0}Belga Mine{11:30}
+m00012	{10:0}Cruz Village{11:30}
+m00013	{10:0}Berga Mine{11:30}
 m00014	{10:0}Port of Neria{11:30}
 m00015	{10:0}Cape Cave{11:30}
 m00016	{10:0}Port of Rondo{11:30}
-m00017	Chapter 3: The Dragon's Egg{n}{n}        The End{12}
-m00018	Town of Elasta
-m00019	{16}Maid{14}{n}Tonight's supper is your favorite, Your Highness: beef stew.{13}
-m00020	{16}Maid{14}{n}Since Your Highness left for the castle, making supper just hasn't felt the same.{13}
+m00017	Chapter 3: The Dragon's Egg The End{12}
+m00018	Elasta Town
+m00019	{16}Maid{14}{n}Tonight's supper is your favorite, Prince: beef stew!{13}
+m00020	{16}Maid{14}{n}Ever since you left for the castle, Prince, fixing meals just feels like something's missing.{13}
 m00021	{16}Maid{14}{n}Oh, Your Highness. Something about you seems different from before.{13}
-m00022	{16}Maid{14}{n}Oh, Your Highness. Are your lessons over already?{13}
-m00023	{16}Maid{14}{n}My, Your Highness. Whatever is the matter? Coming all the way out here.{13}
-m00024	{16}Maid{14}{n}My, Your Highness. Whatever is the matter?{13}{n}There are monsters outside, and still you came all the way out here.{13}
-m00025	{16}Maid{14}{n}My, Your Highness. I am so glad to see you well.{13}
-m00026	{16}Soldier{14}{n}Going out, Your Highness? Please come home before it gets dark.{13}
-m00027	{16}Soldier{14}{n}The townsfolk have been told that Your Highness{13}{n}will be studying at the castle for a while, so you need not worry.{13}
-m00028	{16}Soldier{14}{n}Your Highness, please do not go outside the town.{13}
-m00029	{16}Soldier{14}{n}Your Highness, please stay out of danger and have a good journey.{13}
-m00030	{16}Soldier{14}{n}Your Highness, we will defend Elasta whatever happens.{13}{n}You may rest easy.{13}
-m00031	{16}Soldier{14}{n}Your Highness, we will defend Elasta whatever happens.{13}{n}You may rest easy.{13}
-m00032	{16}Soldier{14}{n}Why did the monsters vanish all of a sudden, I wonder?{13}
-m00033	{16}Soldier{14}{n}Your Highness, are the monsters really gone for good?{13}
-m00034	{16}Weaponsmith{14}{n}Why, if it isn't Prince Atlas.{13}{n}Now that the world is at peace, I can't sell a single weapon.{13}{n}There's no living in it, so I'm thinking of opening a bakery next.{13}
-m00035	{16}Weaponsmith{14}{n}Thanks to the monsters, my weapons sold out in no time.{13}{n}I've never sold this many, and I suppose I should be glad,{13}{n}but somehow I can't quite bring myself to cheer.{13}
-m00036	{16}Weaponsmith{14}{n}Your Highness, peace really is the best.{13}{n}They say the Dragon's Egg is back to normal too. We can finally live without fear.{13}
-m00037	{16}Shopkeeper{14}{n}Why, Your Highness. Off slime bashing again?{13}
-m00038	{16}Shopkeeper{14}{n}Why, Your Highness. Have you come all this way to bash slimes?{13}
-m00039	{16}Shopkeeper{14}{n}Why on earth did monsters appear?{13}{n}To think we must live in fear of them once more...{13}
-m00040	{16}Shopkeeper{14}{n}Oh, Your Highness.{13}{n}Why would so many monsters vanish all of a sudden?{13}
-m00041	{16}Shopkeeper{14}{n}Oh, Your Highness.{13}{n}Who knew we could feel this safe without monsters around...{13}{n}Peace is a fine thing indeed.{13}
-m00042	{16}Parker{14}{n}Y-Yer Highness! Don't go tramplin' where I just pulled the weeds!{13}
-m00043	{16}Parker{14}{n}Y-Yer Highness! Run for it, quick!{13}
-m00044	{16}Rowel{14}{n}Prince!
+m00022	{16}Maid{14}{n}Oh, Prince. Are your studies done already?{13}
+m00023	{16}Maid{14}{n}Oh my, Prince! What brings you here?{13}{n}To think you'd come all the way out here.{13}
+m00024	{16}Maid{14}{n}Why, Prince!{13}{n}Whatever is the matter?{13}{n}With monsters out there, to think you'd come all the way to a place like this...{13}
+m00025	{16}Maid{14}{n}Why, Prince! Good to see you looking so well.{13}
+m00026	{16}Soldier{14}{n}Going out, Prince? Please come home before dark.{13}
+m00027	{16}Soldier{14}{n}As far as the townsfolk know, you're away at the castle studying for a while, so you can rest easy.{13}
+m00028	{16}Soldier{14}{n}Prince, please don't go outside the town.{13}
+m00029	{16}Soldier{14}{n}Prince, please don't do anything dangerous. Have a safe journey.{13}
+m00030	{16}Soldier{14}{n}Prince, I'll protect Elasta no matter what happens. Please, don't worry.{13}
+m00031	{16}Soldier{14}{n}Prince, I'll protect Elasta no matter what happens. Please, don't worry.{13}
+m00032	{16}Soldier{14}{n}Why did the monsters suddenly disappear, I wonder?{13}
+m00033	{16}Soldier{14}{n}Prince, do you think the monsters won't come out anymore?{13}
+m00034	{16}Weaponsmith{14}{n}Why, if it isn't Prince Atlas!{13}{n}The world's grown so peaceful that I can't sell a single weapon anymore.{13}{n}There's no business in it like this, so I'm thinking of opening a bakery instead.{13}
+m00035	{16}Weaponsmith{14}{n}Thanks to the monsters, my weapons sold out in no time at all.{13}{n}I've never sold this much before, so I ought to be glad... but somehow I just can't bring myself to feel happy about it.{13}
+m00036	{16}Weaponsmith{14}{n}Peace sure is nice, Prince. The dragon eggs seem back to normal too. At last we can live without worry.{13}
+m00037	{16}Shopkeeper{14}{n}Why, Prince. Off to bully slimes again?{13}
+m00038	{16}Shopkeeper{14}{n}Why, Prince! Have you come all the way out here to bash slimes?{13}
+m00039	{16}Shopkeeper{14}{n}Why on earth did monsters appear, I wonder?{13}{n}To think we must live in fear of those things once more...{13}
+m00040	{16}Shopkeeper{14}{n}Well now, if it isn't the Prince. Why would all those monsters suddenly disappear, I wonder?{13}
+m00041	{16}Shopkeeper{14}{n}Well now, Prince! To think we could feel this safe once the monsters are gone...{13}{n}Peace truly is a wonderful thing.{13}
+m00042	{16}Parker{14}{n}Oh, Prince!! Don't go trampin' the patch I just weeded, please.{13}
+m00043	{16}Parker{14}{n}Oh, Prince!! Run, quick!{13}
+m00044	{16}Rauel{14}{n}Prince,
 m00045	Stop right there!{13}
-m00046	{16}Parker{14}{n}Yer Highness, I ain't diggin' no more secret holes.{13}
-m00047	{16}Parker{14}{n}Yer Highness, how come them monsters up and vanished?{13}
-m00048	{16}Rowel{14}{n}Prince, sit properly in your chair and wait.{13}{n}I shall be with you shortly...{13}
-m00049	{16}Rowel{14}{n}You shall not escape this time!{13}{n}Now, come back with me.{13}
-m00050	{16}Man{14}{n}Ah, welcome, Your Highness. Don't tell old Rowel, but...{13}{n}they say slime bashing is actually very good for building stamina.{13}{n}Old Rowel insists it's a waste of time, though...{13}
-m00051	{16}Man{14}{n}Ah, welcome, Your Highness.{12}{n}I hear you'll be studying at Ludia Castle for a while?{13}
-m00052	{16}Man{14}{n}Ah, welcome, Your Highness.{13}{n}It looks like the slimes disappeared once the monsters showed up.{13}
-m00053	{16}Man{14}{n}Ah, welcome, Your Highness.{13}{n}It looks like the slimes disappeared once the monsters showed up.{13}
-m00054	{16}Man{14}{n}With Your Highness gone, it has grown lonely around here.{13}
-m00055	{16}Man{14}{n}Ah, welcome, Your Highness.{13}{n}With Your Highness gone, it has grown lonely around here.{13}
-m00056	{16}Man{14}{n}The earthquake threw everything in my house about. Cleaning it all up is hard work.{13}
-m00057	{16}Man{14}{n}Oh, Your Highness. Have you come from the castle for a visit?{13}
-m00058	{16}Man{14}{n}Oh, Your Highness.{13}{n}These are dangerous times. Why would monsters...{13}
-m00059	{16}Man{14}{n}Oh, Your Highness. These are dangerous times.{13}{n}Why would monsters...{13}
-m00060	{16}Man{14}{n}The monsters may be gone, but we can't relax just yet.{13}{n}There's no telling when they might come back.{13}
-m00061	{16}Man{14}{n}I hope the monsters never show up again. Peace is best, after all.{13}
-m00062	{16}Child{14}{n}Oh, Your Highness! Take me slime bashing again, okay?{13}
-m00063	{16}Child{14}{n}Your Highness, when are you going to take me slime bashing?{13}
-m00064	{16}Child{14}{n}They say there are scary monsters outside, so we can't leave town.{13}{n}Aww, that's no fun.{13}
-m00065	{16}Child{14}{n}They say the monsters might come back, so we still can't go outside the town.{13}
-m00066	{16}Woman{14}{n}My, Your Highness. I trust you are in good spirits.{13}
-m00067	{16}Woman{14}{n}My, Your Highness. It has been a long time.{13}
-m00068	{16}Woman{14}{n}My, Your Highness, your clothes are rather dirty.{13}{n}Have you been exploring a cave?{13}
-m00069	{10:0}{1C:0}{n}{10:3}Hey, Rowel.{11:10} Good morning.
-m00070	{10:0}{16}Tutor Rowel{14}{n}{10:3}Ah, Prince Atlas.{11:30} A rather late greeting, is it not?
-m00071	{10:0}{16}Rowel{14}{n}{10:3}Prince,{11:10} listen to me carefully.
+m00046	{16}Parker{14}{n}Prince, I ain't gonna dig no more secret tunnels, I promise.{13}
+m00047	{16}Parker{14}{n}Prince, how come the monsters all went away?{13}
+m00048	{16}Rauel{14}{n}Prince, sit in your chair and wait, please. I'll be back shortly...{13}
+m00049	{16}Rauel{14}{n}You won't escape this time!! Come, let's go back together.{13}
+m00050	{16}Man{14}{n}Ah, Prince, welcome. This is a secret from gramps Rauel, but...{13}{n}Truth is, they say bullying slimes is quite good for building up your stamina.{13}{n}Gramps Rauel writes it off as foolish, but...{13}
+m00051	{16}Man{14}{n}Ah, welcome, Prince.{12}{n}I hear you'll be studying at Ludia Castle for a while?{13}
+m00052	{16}Man{14}{n}Ah, welcome, Prince!{13}{n}When the monsters showed up, it was like the slimes all vanished.{13}
+m00053	{16}Man{14}{n}Ah, welcome, Prince!{13}{n}When the monsters showed up, it was like the slimes all vanished.{13}
+m00054	{16}Man{14}{n}With you gone, Prince, this place has grown lonely too.{13}
+m00055	{16}Man{14}{n}Ah, welcome, Prince. With you gone, this place got so lonely.{13}
+m00056	{16}Man{14}{n}The quake left everything in the house a mess. Cleaning up is such a chore.{13}
+m00057	{16}Man{14}{n}Well now, Prince.{13}{n}Have you come from the castle to visit?{13}
+m00058	{16}Man{14}{n}Oh, Prince. Things have gotten dangerous, haven't they? Why would monsters ever...{13}
+m00059	{16}Man{14}{n}Oh, Prince. Things have gotten dangerous, haven't they? Why would monsters ever...{13}
+m00060	{16}Man{14}{n}Just because the monsters are gone doesn't mean we can relax yet.{13}{n}There's no telling when those things will show up again, after all.{13}
+m00061	{16}Man{14}{n}I never want monsters to show up again. Peace really is the best.{13}
+m00062	{16}Child{14}{n}Oh, Prince! Take me slime-bullying again sometime, okay?{13}
+m00063	{16}Child{14}{n}Prince, when are you gonna take me slime-bashing?{13}
+m00064	{16}Child{14}{n}They say there are scary monsters outside, so I can't leave town. Aw, how boring.{13}
+m00065	{16}Child{14}{n}They say monsters might still come out, so we're not allowed outside town yet.{13}
+m00066	{16}Woman{14}{n}My, Prince. You look in fine spirits today.{13}
+m00067	{16}Woman{14}{n}Oh, Prince! It's been such a long time.{13}
+m00068	{16}Woman{14}{n}My, Prince, your clothes look awfully dirty. Have you been exploring caves or something?{13}
+m00069	{10:0}{1C:0}{n}{10:3}Hey, Rauel.{11:10} Good morning.
+m00070	{10:0}{16}Tutor Rauel{14}{n}{10:3}Ah, Prince Atlas.{11:30} A rather late greeting, is it not?
+m00071	{10:0}{16}Rauel{14}{n}{10:3}Prince,{11:10} listen to me carefully.
 m00072	{10:3}While we were busy{11:25} cleaning up{11:25} after the great earthquake,{11:40} you slipped out of town{11:20} to go slime bashing, did you not?
 m00073	{10:3}It is high time you gave up such foolish games.
 m00074	{10:3}We have had no time{11:40} for your studies of late,{11:60} so from today{11:20} you will make up{11:10} for every hour of it.
@@ -77,340 +77,340 @@ m00083	{10:0}{16}Parker{14}{n}{10:3}Yer Highness,{11:20} here it is.
 m00084	{10:0}{1C:0}{n}{10:3}It must have been hard work?
 m00085	{16}Parker{14}{n}{10:3}No, no, no.{11:20} Looks like{11:20} there used to be a hole here that got filled in,
 m00086	{10:3}so it weren't all that much trouble.
-m00087	{10:3}Never mind that, Yer Highness.{11:30}{n}Get goin' quick, afore old Rowel catches ye.
+m00087	{10:3}Never mind that, Yer Highness.{11:30}{n}Get goin' quick, afore old Rauel catches ye.
 m00088	{1C:0}{n}{10:3}Thanks, Parker.
-m00089	{10:0}{16}Rowel{14}{n}{10:4}Prince!
+m00089	{10:0}{16}Rauel{14}{n}{10:4}Prince!
 m00090	{10:3}{11:20} Stop right there!
-m00091	{16}Rowel{14}{n}Prince, listen to me carefully.{13}{n}While we were busy cleaning up after the great earthquake, you slipped out of town to go slime bashing, did you not?{13}{n}It is high time you gave up such foolish games.{13}{n}We have had no time for your studies of late, so from today you will make up for every hour of it.{13}{n}Now then, I am going to fetch some books.{13}
-m00092	And do not even think of slipping away again. Wait here like a good prince.{13}{n}Is that understood?{13}
-m00093	{16}Rowel{14}{n}Prince Atlas, you will soon be sixteen years old.{13}{n}And at sixteen, you are to succeed to the throne and...{13}{n}{1C:0}{n}Yes, yes, I know, I know.{13}{n}I've heard that speech many times already.{13}{n}{16}Rowel{14}{n}Have you? Then all is well.{13}
-m00094	Parker, I trust you understand as well?{13}{n}{16}Parker{14}{n}Aye, I won't never do nothin' like this again.{13}
-m00095	{16}Rowel{14}{n}Now then, let us go and see His Majesty.{13}{n}{1C:0}{n}To my father!?{13}{n}{16}Rowel{14}{n}Just so. King Selios has summoned you.{13}{n}Come, we shall be on our way.{13}{n}{1C:0}{n}You're coming with me, old man?{13}{n}{16}Rowel{14}{n}What are you so surprised about? There is a handy thing in this world called a Warp Wing.{13}{n}{18}Rowel used a Warp Wing.{14}{13}
-m00096	{16}Soldier{14}{n}Please wait, Your Highness.
-m00097	{13}{n}Master Rowel has told us not to let you outside.{13}{n}{1C:0}{n}Don't say that. Can't you let me out for just a little while?{13}{n}{16}Soldier{14}{n}Ask all you like, but no means no.{13}{n}Besides, have you finished your lessons? Master Rowel said you would be studying all day today.{13}
-m00098	{13}{n}{1C:0}{n}Old Rowel will never know if you keep quiet. Come on, let me go outside for a bit.{13}{n}{16}Soldier{14}{n}Prince, that is enough. Please go back to the manor.{13}
+m00091	{16}Rauel{14}{n}Prince, listen well.{13}{n}While we were cleaning up after the great quake, you slipped out of town to go bully slimes, didn't you?{13}{n}Please, give up these foolish games already.{13}{n}We've had no time for study of late, so from today you'll make up for it with hard lessons.{13}{n}Now then, I'll go fetch a book.{13}
+m00092	Don't even think of sneaking off again. Wait right here. Understood?{13}
+m00093	{16}Rauel{14}{n}Prince Atlas, you'll soon be sixteen. And at sixteen you inherit the throne...{13}{n}{1C:0}{n}Yes, yes, I know. I've heard it a hundred times.{13}{n}{16}Rauel{14}{n}Is that so? Then it's fine.{13}
+m00094	Parker, you understand too, yes?{13}{n}{16}Parker{14}{n}Yessir, won't never do this again.{13}
+m00095	{16}Rauel{14}{n}Now then, let us go to His Majesty.{13}{n}{1C:0}{n}To Father's chambers?!{13}{n}{16}Rauel{14}{n}Indeed. King Selios has summoned you. Come now, let's be off.{13}{n}{1C:0}{n}You're coming too, gramps?{13}{n}{16}Rauel{14}{n}Why so surprised? There's a handy thing in this world called a Warp Wing.{13}{n}{18}Rauel used a Warp Wing.{14}{13}
+m00096	{16}Soldier{14}{n}Please wait, Prince.
+m00097	{13}{n}Master Rauel told us not to let you outside.{13}{n}{1C:0}{n}Don't say that--just let me out for a little while, won't you?{13}{n}{16}Soldier{14}{n}Even so, no means no.{13}{n}Besides, are your studies even finished? Master Rauel said today was to be study all day long.{13}
+m00098	{13}{n}{1C:0}{n}If I keep quiet, gramps Rauel won't know. Just let me out for a bit.{13}{n}{16}Soldier{14}{n}Prince,{13}{n}Enough now. Please return to the manor.{13}
 m00099	{16}Soldier{14}{n}Please wait, Your Highness.{12}{n}That is enough. Please go back to the manor.{13}
-m00100	Town of Ludia
-m00101	{16}Man{14}{n}Your Highness, that great earthquake the other day was something, wasn't it?{13}{n}I dove straight under my desk.{13}
-m00102	{16}Man{14}{n}Your Highness, is the Dragon's Egg an ill omen?{13}{n}And we were all so happy about it...{13}
-m00103	{16}Man{14}{n}I heard Your Highness put the Dragon's Egg back as it was. Is that true?{13}
-m00104	{16}Man{14}{n}Oh, Your Highness. When did you arrive at the castle?{13}
-m00105	{16}Man{14}{n}If this is what comes of it, I wish the Dragon's Egg had never appeared.{13}
-m00106	{16}Man{14}{n}Ah, what a relief. Now we can sleep soundly again, just like before.{13}
-m00107	{16}Man{14}{n}Oh, Your Highness. That earthquake the other day was huge, wasn't it?{13}{n}And then a Dragon's Egg turns up near Curs. What was that quake all about?{13}
-m00108	{16}Man{14}{n}Oh, Your Highness. Monsters attacked Curs Village and wiped it out.{13}
-m00109	{16}Man{14}{n}Oh, Your Highness. They say there are more monsters than ever, and they've grown vicious.{13}
-m00110	{16}Man{14}{n}First the monsters multiply, and now they suddenly vanish.{13}{n}What on earth is going on?{13}
-m00111	{16}Man{14}{n}I hear the soldiers are rebuilding Curs Village,{13}{n}but are the monsters truly gone for good?{13}
-m00112	{16}Man{14}{n}Your Highness, Scott the weaponsmith has been in bed ever since the earthquake.{13}{n}He doesn't look hurt at all. What could be wrong with him?{13}
-m00113	{16}Man{14}{n}Your Highness, Scott the weaponsmith has been in bed ever since the earthquake.{13}{n}What does he mean to do if the monsters attack?{13}
-m00114	{16}Man{14}{n}He says he's quitting weapons to open a fish shop.{13}
-m00115	{16}Man{14}{n}Your Highness, Scott the weaponsmith has decided to quit and open a fish shop.{13}
-m00116	{16}Man{14}{n}Your Highness, that earthquake brought a Dragon's Egg up near Curs.{13}{n}Why don't we start a Dragon Festival one of these days?{13}
-m00117	{16}Man{14}{n}However many monsters show up,{13}{n}as long as we have King Selios, he will surely beat them all.{13}
-m00118	{16}Man{14}{n}I heard the monsters are gone from Moreston and Soldis.{13}{n}Could it be true?{13}
-m00119	{16}Man{14}{n}Farlayne's monsters are gone,{13}{n}but I wonder how things are over in Wonleek.{13}
-m00120	{16}Woman{14}{n}Oh, good day, Your Highness.{13}{n}You will be sixteen soon, won't you? Congratulations.{13}
-m00121	{16}Woman{14}{n}I hear Curs was destroyed.{13}{n}Some of its people fled here. It's a wonder they weren't hurt.{13}
-m00122	{16}Woman{14}{n}If the monsters keep multiplying like this,{13}{n}will this town be destroyed like Curs?{13}
-m00123	{16}Woman{14}{n}I was so worried about what would happen if the monsters kept multiplying.{13}{n}Thank goodness.{13}
-m00124	{16}Woman{14}{n}A soldier told me we have Your Highness to thank for this peace. Is it true?{13}
-m00125	{16}Woman{14}{n}Oh, Your Highness. Out for a walk on your own today? How unusual.{13}
-m00126	{16}Woman{14}{n}Oh, Your Highness. I am so glad to see you well.{13}
-m00127	{16}Woman{14}{n}I thought the Dragon's Egg appearing was a sign of good things to come.{13}{n}How did it come to this...{13}
-m00128	{16}Woman{14}{n}Oh, Your Highness. I heard it was you who put the Dragon's Egg back.{13}{n}If so, what is King Selios doing?{13}{n}He rode off on his dragon and no one has seen him since...{13}
-m00129	{16}Woman{14}{n}Oh, Your Highness. I heard it was you who put the Dragon's Egg back.{13}
-m00130	{16}Old Man{14}{n}Well, well, Your Highness. What is that outfit you are wearing?{13}{n}It suits you rather well.{13}{n}If Elder Aron of Curs saw you looking so gallant, he would surely weep for joy.{13}
-m00131	{16}Old Man{14}{n}With Your Highness turning sixteen soon,{13}{n}I hear Aron went to pay his respects.{13}
-m00132	{16}Old Man{14}{n}Aron was delighted that Your Highness went all the way to Curs to see him.{13}
-m00133	{16}Old Man{14}{n}With Curs Village destroyed, Aron has quite lost heart.{13}
-m00134	{16}Old Man{14}{n}Ah, Your Highness. Peace is the best thing of all, is it not?{13}
-m00135	{16}Soldier{14}{n}Your Highness,{13}{n}please say nothing of your journey to the townsfolk.{13}
-m00136	{16}Soldier{14}{n}Your Highness,{13}{n}please say nothing to the townsfolk of your traveling alone.{13}
-m00137	{16}Soldier{14}{n}Monsters have appeared, yet somehow the people show no sense of danger.{13}{n}I suppose they think King Selios will take care of everything?{13}
-m00138	{16}Soldier{14}{n}Your Highness, have no fear for Ludia.{13}
-m00139	We will defend it without fail.{13}
-m00140	We are staying ready, so that we can face them whenever they come back.{13}
-m00141	{16}Soldier{14}{n}Your Highness, the townsfolk seem to be living at ease again.{13}{n}But we soldiers must think of the worst, so we cannot relax just yet.{13}
-m00142	{16}Soldier{14}{n}Your Highness, today is not like other days: you are free to leave the town.{13}{n}Please take care and have a good journey.{13}
-m00143	{16}Soldier{14}{n}Oh, Your Highness! Have you been to every country already?{13}
-m00144	{16}Soldier{14}{n}Rest easy, Your Highness.{13}{n}If the monsters come, we will deal with them.{13}
-m00145	{16}Soldier{14}{n}However many monsters there are, not one of them will set foot in this town.{13}{n}Rest easy.{13}
-m00146	{16}Soldier{14}{n}Rest easy, Your Highness.{13}{n}Even if the monsters come back, we will deal with them.{13}
-m00147	{16}Soldier{14}{n}Ah, Your Highness.{13}{n}Standing here like this, one truly learns the worth of peace.{13}
-m00148	{16}Shopkeeper{14}{n}Oh, Your Highness. Out for a walk?{13}
-m00149	{16}Shopkeeper{14}{n}Oh, welcome, Your Highness. What can I do for you?
-m00150	{0C}Oh? It seems you can't carry any more.{13}
-m00151	{n}What would you like to buy?
+m00100	Ludia Town
+m00101	{16}Man{14}{n}Prince, that big quake the other day was really something, wasn't it?{13}{n}Me, I dove right under my desk.{13}
+m00102	{16}Man{14}{n}Prince, is the dragon egg an ill omen? And we were all so happy about it...{13}
+m00103	{16}Man{14}{n}I heard the prince put the dragon's egg back. Is that true?{13}
+m00104	{16}Man{14}{n}Oh, Prince! When did you come to the castle?{13}
+m00105	{16}Man{14}{n}If it was going to come to this, I wish that dragon egg had never turned up at all.{13}
+m00106	{16}Man{14}{n}Oh, thank goodness, thank goodness. Now I can sleep soundly again, just like before.{13}
+m00107	{16}Man{14}{n}Ah, Prince, that quake the other day was awfully big, wasn't it?{13}{n}Dragon eggs turning up in Cruz, and then that quake... what on earth was it all about?{13}
+m00108	{16}Man{14}{n}Ah, Prince! The monsters attacked the village of Cruz and crushed it flat!{13}
+m00109	{16}Man{14}{n}Ah, my prince! They say the monsters keep growing in number and turning more savage.{13}
+m00110	{16}Man{14}{n}Just when I thought the monsters had multiplied, now they've suddenly vanished. What on earth is going on?{13}
+m00111	{16}Man{14}{n}I hear the soldiers are rebuilding the village of Cruz, but is it really true no more monsters will come out?{13}
+m00112	{16}Man{14}{n}Prince, Scott from the weapon shop has been asleep ever since the quake hit.{13}{n}He doesn't look hurt or anything... I wonder what's wrong with him.{13}
+m00113	{16}Man{14}{n}Prince, Scott the weapon shop owner has been asleep ever since the earthquake struck.{13}{n}What on earth will he do if the monsters come to attack?{13}
+m00114	{16}Man{14}{n}He keeps saying he'll quit the weapon shop and open a fish shop instead.{13}
+m00115	{16}Man{14}{n}Prince, I hear Scott the weapon smith is quitting the weapon shop to start a fish shop.{13}
+m00116	{16}Man{14}{n}Prince. That quake brought dragon eggs out near Cruz. Maybe we should start a dragon festival soon?{13}
+m00117	{16}Man{14}{n}No matter how many monsters show up, as long as we have Lord Selios he'll surely beat them.{13}
+m00118	{16}Man{14}{n}I heard the monsters have vanished from Moreston and Soldis. Is that really true?{13}
+m00119	{16}Man{14}{n}The monsters in Farleyn are gone, but I wonder how things are over in Wonliik.{13}
+m00120	{16}Woman{14}{n}Oh, hello, Prince.{13}{n}You'll be turning 16 soon, Prince. Congratulations!{13}
+m00121	{16}Woman{14}{n}I hear Cruz was crushed. A few folks fled here, and it's a wonder none of them got hurt.{13}
+m00122	{16}Woman{14}{n}If the monsters keep multiplying like this, I wonder if this town will be crushed like Cruz too.{13}
+m00123	{16}Woman{14}{n}I was so worried about what would happen if the monsters kept breeding like that. What a relief.{13}
+m00124	{16}Woman{14}{n}A soldier said that peace came thanks to you, Prince. Is that true?{13}
+m00125	{16}Woman{14}{n}Oh, Prince, out for a walk all alone today? How unusual.{13}
+m00126	{16}Woman{14}{n}Oh, Prince, nothing pleases me more than seeing you so well.{13}
+m00127	{16}Woman{14}{n}I thought the dragon egg was a sign of good things to come. How did it turn out like this...?{13}
+m00128	{16}Woman{14}{n}Oh, if it isn't the Prince. I heard it was you who put the dragon's egg back.{13}{n}If so, then what is King Selios doing? He rode off on the dragon and hasn't been seen since...{13}
+m00129	{16}Woman{14}{n}Oh, if it isn't the Prince. I heard it was you who put the dragon's egg back.{13}
+m00130	{16}Old Man{14}{n}My my, Prince, what's with that outfit? It suits you rather well.{13}{n}If Elder Aron of Cruz saw how brave you look, Prince, he'd surely weep for joy.{13}
+m00131	{16}Old Man{14}{n}I hear Lord Aron came to give his best wishes, since you'll be turning 16 soon, Prince.{13}
+m00132	{16}Old Man{14}{n}Lord Aron was overjoyed that you went all the way to Cruz to see him, Prince.{13}
+m00133	{16}Old Man{14}{n}Lord Aron is utterly crushed in spirit, for the village of Cruz has been destroyed.{13}
+m00134	{16}Old Man{14}{n}If it isn't the Prince. Peace really is best of all.{13}
+m00135	{16}Soldier{14}{n}Prince, please don't tell the townsfolk about your{13}{n}solo journey - please keep it quiet.{13}
+m00136	{16}Soldier{14}{n}Prince, please don't tell the townsfolk about your{13}{n}solo journey - please keep it quiet.{13}
+m00137	{16}Soldier{14}{n}The monsters have appeared, yet somehow the people feel no sense of crisis at all.{13}{n}It's because they think Lord Selios will take care of it all, isn't it?{13}
+m00138	{16}Soldier{14}{n}My prince, please set your mind at ease about Ludia.{13}
+m00139	We will protect it without fail.{13}
+m00140	We stand ready, so whenever those creatures show up again, we'll be prepared.{13}
+m00141	{16}Soldier{14}{n}Prince, the townsfolk seem to be living with easy minds now.{13}{n}But we still can't rest easy, thinking of what might happen in an emergency.{13}
+m00142	{16}Soldier{14}{n}Prince, unlike other days, today you may leave town freely.{13}{n}Please take care, and have a good journey.{13}
+m00143	{16}Soldier{14}{n}Oh, Prince, have you already been to every country?{13}
+m00144	{16}Soldier{14}{n}Rest easy, Prince. If the monsters come, we'll beat them for you.{13}
+m00145	{16}Soldier{14}{n}No matter how many monsters there are, we won't let a single one into this town. Rest easy.{13}
+m00146	{16}Soldier{14}{n}Rest easy, my prince. Even if the monsters come out again, we'll beat them for you.{13}
+m00147	{16}Soldier{14}{n}If it isn't the Prince. Times like these make you see just how precious peace is.{13}
+m00148	{16}Shopkeeper{14}{n}Oh, Prince, out for a walk?{13}
+m00149	{16}Shopkeeper{14}{n}Oh, welcome, Prince. What can I do for you?
+m00150	{0C}Oh? Looks like you can't carry any more.{13}
+m00151	{n}Which one would you like to buy?
 m00152	{n}{1D}, then. Thank you very much.{13}
-m00153	{n}What would you like to sell?
+m00153	{n}Which one would you like to sell?
 m00154	{0C}{1D} will fetch {1E} Gold. Is that all right?
-m00155	{n}That is a pity.{13}
+m00155	{n}That's a shame.{13}
 m00156	{n}Thank you very much.
 m00157	{n}Please come again.{13}
-m00158	{16}Bartender{14}{n}Welcome, Your Highness.{13}{n}I can't serve you a drink, but do make yourself at home.{13}
-m00159	{16}Scott{14}{n}Aaagh!{12}{n}H-Help me!{12}{n}I've had enough of being a weaponsmith!{12}
-m00160	{16}Scott{14}{n}Oh, Your Highness. During the earthquake the weapons in my house came falling right at me.{13}{n}Even now I can't stop shaking whenever I see a weapon.{13}
-m00161	{16}Scott{14}{n}Oh, Your Highness. During the earthquake the weapons in my house came falling right at me.{13}{n}Even now I can't stop shaking whenever I see a weapon.{13}{n}So I'm thinking of giving up weapons and opening a fish shop.{13}
-m00162	{16}Scott{14}{n}Oh, Your Highness. I've decided to give up weapons and open a fish shop.{13}
-m00163	{16}Aron{14}{n}Oh, Your Highness. Whatever is the matter?{13}{n}{1C:0}{n}Aron, I've been looking for you.{13}{n}There was a cave-in at Belga Mine, and they're short of hands for the repairs.{13}
-m00164	So they'd like a few people from Curs Village to come and help.{13}{n}Pete, the man in charge of the work, asked me.{13}{n}{16}Aron{14}{n}Oh, that is serious.{13}{n}I would tell everyone at once, but the walk from Curs to Ludia has quite worn me out.{13}
-m00165	So I have been resting here, chatting with this old fellow.{13}{n}Your Highness, I am sorry to ask, but would you go to Curs Village and tell everyone?{13}{n}{1C:0}{n}Sure. You stay here and rest a while, Aron.{13}
-m00166	{16}Aron{14}{n}Prince Atlas, forgive me for troubling you.{13}
-m00167	{16}Aron{14}{n}Prince Atlas, forgive me for troubling you.{13}{n}Were you able to tell the people of Curs?{13}{n}{1C:0}{n}Yes, don't worry. It looks like they all set off right away.{13}{n}{16}Aron{14}{n}That is good to hear. Thank you so much, Your Highness.{13}
-m00168	{16}Aron{14}{n}I shall be heading back to Curs soon.{13}{n}Do come and visit me there once in a while.{13}
-m00169	{16}Aron{14}{n}Oh, Prince Atlas.{13}{n}Curs, the place of all my memories, has been destroyed.{13}{n}And I was living there so peacefully...{13}
-m00170	{16}Aron{14}{n}Oh, Prince Atlas. I hear the soldiers have gone to rebuild Curs.{13}{n}I look forward to the day I can return to that place of memories.{13}
-m00171	{16}Woman from Curs{14}{n}When the monsters attacked, only Aron and I were in the village.{13}{n}The others had gone to help at the mine, so just the two of us went through that horror.{13}
-m00172	{16}Woman from Curs{14}{n}
-m00173	I only hope this town doesn't end up like Curs.{13}
-m00174	I'm so glad this town didn't end up like Curs.{13}
-m00175	{08}{08}Curs Village
-m00176	Bwaaak!?{13}
-m00177	{1C:0}{n}Hello, Aron. You look well.{13}{n}{16}Aron{14}{n}Oh! Prince Atlas. It has been a long time. And that outfit...{13}{n}Why, King Selios himself once wore it. How gallant you look...{13}
-m00178	You are the very image of King Selios in his youth. To think Your Highness has grown so much...{13}{n}This old man...{n}This old man is overjoyed.{13}
-m00179	{16}Aron{14}{n}So Your Highness will be sixteen before long...{13}
-m00180	{16}Aron{14}{n}Prince, go and take a good long look at all the world has to show you, so that you may become a fine king.{13}
-m00181	{16}Woman{14}{n}Do you know Aron, the elder of this village?{13}{n}He was King Selios's adviser for many years.{13}{n}But a few years back he left the castle to live alone over there, and all he ever does is bask in the sun.{13}{n}You would never guess he was such a man.{13}
-m00182	{16}Woman{14}{n}Aron? He said he was going to the town of Ludia.{13}
-m00183	{16}Woman{14}{n}My, Pete is in trouble?{13}{n}Then go and tell the man in the field out back.{13}
-m00184	{16}Woman{14}{n}Poor Pete has his hands full. I hope the mine is back in order soon.{13}
-m00185	{16}Man{14}{n}The great earthquake brought up a Dragon's Egg.{13}{n}It must have been buried underground all this time.{13}
-m00186	{16}Man{14}{n}Hm, I don't know your face, boy. Where are you from?{13}{n}{1C:0}{n}Oh, um... from Ludia.{13}{n}{16}Man{14}{n}I see.{12}
-m00187	{16}Man{14}{n}I see. Ludia... then you know Scott the weaponsmith.{13}{n}In that quake the other day, every weapon hanging on his wall came down right at him,{13}{n}and he didn't get so much as a scratch.{13}{n}Last time I was there he was still in bed from the shock. He's opened his shop again by now, hasn't he?{13}
-m00188	I had no idea a Dragon's Egg was buried in a place like that.{13}{n}Maybe the goddess Freya herself will appear one of these days.{13}
-m00189	What, Pete wants us to come and help with the repairs? That quake was a big one, after all...{13}{n}All right, I'll take the villagers and go lend a hand.{13}{n}Thanks for coming all this way, lad.{13}
-m00190	{16}Man{14}{n}Them slimes keep tearin' up the fields. It's a real bother.{13}
-m00191	{16}Rho{14}{n}Hm!?{13}{n}Hey, pipsqueak. You wouldn't happen to be Prince Atlas, would you?{13}{n}{1C:0}{n}Huh? N-No way.{12}{n}I'm no prince.{13}{n}{16}Rho{14}{n}Don't try to fool me. One look at that face tells me. You're the spitting image of Selios.{13}
-m00192	{1C:0}{n}H-How do you know my father!?{13}{n}{16}Rho{14}{n}He and I traveled together, a long time ago.{13}{n}I saved his life more times than I can count...{13}
-m00193	{1C:0}{n}Then you saved my father's life?{13}{n}{16}Rho{14}{n}You bet I did. But don't go spreading it around.{13}
-m00194	{16}Rho{14}{n}Hey, pipsqueak.{12}{n}Don't go spreading word about me.{13}
-m00195	Belga Mine
-m00196	{16}Pete{14}{n}Phew. The earthquake caused a cave-in.{13}
-m00197	{16}Pete{14}{n}Say, where did you come from?{13}{n}{1C:0}{n}From Ludia.{13}{n}{16}Pete{14}{n}Would you happen to know Elder Aron of Curs Village?{13}{n}{1C:0}{n}I do. I just saw him.{13}
-m00198	{16}Pete{14}{n}Well, that's perfect.{13}{n}Sorry to ask, but I need you to take a message to Elder Aron.{13}{n}As you can see, clearing this cave-in is slow going, and we're badly short of hands.{13}{n}So I'd like him to send a few villagers over to help.{13}
-m00199	I'm Pete, the man in charge of the work at this mine. Elder Aron and I know each other well.{13}{n}Give them my name and the villagers are sure to help.{13}{n}{1C:0}{n}All right. I'll go right away.{13}
-m00200	{16}Pete{14}{n}We're badly short of hands here.{13}{n}Tell Elder Aron of Curs for me.{13}
-m00201	{16}Pete{14}{n}Thanks to you, the folks from Curs came to help. You really saved us.{13}
-m00202	{16}Pete{14}{n}Why does one bad thing keep following another?{13}{n}First a cave-in, and now monsters...{13}
-m00203	{16}Pete{14}{n}Why does one bad thing keep following another?{13}{n}First a cave-in, and now monsters...{13}
-m00204	{16}Pete{14}{n}Phew...{13}{n}It's good the mine is back in order, but weaponsmiths keep coming one after another. I don't get a moment's rest.{13}
-m00205	{16}Pete{14}{n}Whew... I'm worn out...{13}{n}We're shoring up the tunnels while we can. There's no telling when another quake will hit.{13}
-m00206	{16}Man{14}{n}There's been a cave-in and everyone is busy. Don't get in the way of the work.{13}
-m00207	{16}Man{14}{n}Hey now, everyone is busy. Don't get in the way of the work.{13}
-m00208	{16}Man{14}{n}Everyone is busy, so don't get in the way of the work.{13}
-m00209	{16}Man{14}{n}Busy, busy...{13}
-m00210	{16}Man{14}{n}Dig and dig, and there's still no end to it. Ah, I'm worn out...{13}
-m00211	{16}Man{14}{n}Ah, I'm worn out...{13}
-m00212	{16}Man{14}{n}Phew, what a mess.{13}{n}While I was helping to repair the mine, Curs was wiped off the map.{13}{n}I'm helping here until the work is done anyway, so it makes no difference for now,{13}{n}but what do I do after that? Maybe I'll plow a field here.{13}
-m00213	{16}Man{14}{n}Phew, what a mess.{13}{n}While I was helping to repair the mine, Curs was wiped off the map.{13}
-m00214	{16}Man{14}{n}How much digging will it take before they're satisfied?{13}{n}I wish they'd call it a day.{13}
-m00215	{16}Man{14}{n}One of the miners is an old man who just loves to talk.{13}{n}Once he gets going, there's no stopping him.{13}{n}He's been here forever, they say. He's something of a local legend.{13}
-m00216	{16}Weaponsmith{14}{n}Welcome, welcome.{13}
+m00158	{16}Bartender{14}{n}Ah, Prince, welcome. I can't offer you any drink, but please take your time.{13}
+m00159	{16}Scott{14}{n}Waaah !!{12}{n}H-help me !!{12}{n}I've had it with the weapon shop !!{12}
+m00160	{16}Scott{14}{n}Ah, if it isn't the Prince! During the quake a weapon in my house came falling right at me.{13}{n}Even now, the sight of a weapon sets my whole body trembling and won't stop.{13}
+m00161	{16}Scott{14}{n}Ah, if it isn't my prince. During the earthquake a weapon in my house came falling right down at me.{13}{n}Even now, the moment I see a weapon my whole body won't stop trembling.{13}{n}So I'm thinking of quitting the weapon shop and starting up a fish shop instead.{13}
+m00162	{16}Scott{14}{n}Ah, if it isn't the Prince. I've quit the weapon shop and decided to start a fish shop.{13}
+m00163	{16}Aron{14}{n}Oh, Prince. What's the matter?{13}{n}{1C:0}{n}Aron, I've been looking for you.{13}{n}There was a cave-in at the Berga mine, and they're short on hands for the repair work.{13}
+m00164	So they want a few folk from Cruz sent over to help. The foreman, a man named Pete, asked me himself.{13}{n}{16}Aron{14}{n}Oh, that's dreadful.{13}{n}I'd like to tell everyone right away, but just coming from Cruz to Ludia has worn me right out.{13}
+m00165	So I've been resting here, chatting a while with this old fellow.{13}{n}Prince, I'm terribly sorry, but could you go to Cruz village and pass this on to everyone?{13}{n}{1C:0}{n}Sure, no problem.{13}{n}Then you rest here a while, Aron.{13}
+m00166	{16}Aron{14}{n}Prince Atlas, I'm so sorry to trouble you.{13}
+m00167	{16}Aron{14}{n}Prince Atlas, I'm so sorry to trouble you.{13}{n}Did you manage to tell the folk of Cruz village?{13}{n}{1C:0}{n}Yeah, it's all fine. Looks like everyone set off right away.{13}{n}{16}Aron{14}{n}That's a relief. Thank you so much, Prince.{13}
+m00168	{16}Aron{14}{n}I'll be heading back to Cruz soon. Do come visit me now and then.{13}
+m00169	{16}Aron{14}{n}Oh, if it isn't Lord Atlas. Cruz, a place full of my memories, has been destroyed.{13}{n}And we were living there so peacefully too...{13}
+m00170	{16}Aron{14}{n}Oh, Prince Atlas! I hear the soldiers have gone to help rebuild Cruz.{13}{n}I'm looking forward to the day I can return to that place of memories.{13}
+m00171	{16}Woman from Cruz{14}{n}When the monsters attacked, only Aron and I were left in the village.{13}{n}Everyone else had gone to help at the mine, so just the two of us lived through that terror.{13}
+m00172	{16}Woman from Cruz{14}{n}
+m00173	I only hope this town doesn't end up like Cruz.{13}
+m00174	I'm so glad this town didn't end up like Cruz.{13}
+m00175	{08}{08}Cruz Village
+m00176	Cluck~! !?{13}
+m00177	{1C:0}{n}Hey Aron, you're looking well.{13}{n}{16}Aron{14}{n}Ah !! Prince Atlas. It has been too long. And that attire...{13}{n}That is what King Selios himself once wore. What a valiant sight...{13}
+m00178	You look just like Lord Selios in his youth. To think the prince has grown so...{13}{n}This old man... this old man is overjoyed.{13}
+m00179	{16}Aron{14}{n}The prince will soon be sixteen, won't he...{13}
+m00180	{16}Aron{14}{n}Prince, to become a fine king, go and take a good long look at all the many things of this world.{13}
+m00181	{16}Woman{14}{n}Do you know the elder of this village, old Aron?{13}{n}He was the sort of man who served as King Selios's advisor for ages.{13}{n}But some years back he left the castle to live alone out there, always basking in the sun. You'd never guess he was such a man.{13}
+m00182	{16}Woman{14}{n}Aron said he was heading to the town of Ludia.{13}
+m00183	{16}Woman{14}{n}Oh my, Pete's in trouble? Then go tell the man out in the back field.{13}
+m00184	{16}Woman{14}{n}Poor Pete has it rough too. I hope the mine gets repaired soon.{13}
+m00185	{16}Man{14}{n}The big earthquake turned up a dragon egg. Must've been buried underground all this time.{13}
+m00186	{16}Man{14}{n}Oh, I don't know your face. Where are you from?{13}{n}{1C:0}{n}Oh, um... from Ludia.{13}{n}{16}Man{14}{n}I see,{12}
+m00187	{16}Man{14}{n}I see,{13}{n}Speaking of Ludia, there's Scott at the weapon shop, right?{13}{n}You know, during that last quake, every weapon hung on his wall came crashing down right at him, and he didn't get a single scratch.{13}{n}Last time I went, he was still laid up from the shock, but he's running the shop again now, right?{13}
+m00188	I had no idea a dragon egg was buried in a place like that.{13}{n}Maybe the goddess Freya herself will come out one of these days.{13}
+m00189	What, Pete wants me to come help with the repair work? That quake really was something...{13}{n}All right, I'll bring the villagers and go help. Thanks for coming all this way, kid.{13}
+m00190	{16}Man{14}{n}Slimes are wrecking the fields and it's a real bother.{13}
+m00191	{16}Rho{14}{n}Hm !?{13}{n}Hey, squirt. You're not Prince Atlas by any chance, are you?{13}{n}{1C:0}{n}Huh? N-no way. I'm no prince.{13}{n}{16}Rho{14}{n}Don't play dumb, I can tell from that face. You're the spitting image of Selios.{13}
+m00192	{1C:0}{n}H-how do you know about my father !?{13}{n}{16}Rho{14}{n}Long ago I used to travel together with him.{13}{n}I saved his neck more times than I can count...{13}
+m00193	{1C:0}{n}Then you saved my father's life?{13}{n}{16}Rho{14}{n}Sure did. But don't go spreading it around.{13}
+m00194	{16}Rho{14}{n}Hey, squirt. Don't go spreading word about me around.{13}
+m00195	Berga Mine
+m00196	{16}Pete{14}{n}Whew. The quake set off a cave-in down here.{13}
+m00197	{16}Pete{14}{n}Say, where are you from?{13}{n}{1C:0}{n}We're from Ludia.{13}{n}{16}Pete{14}{n}Do you happen to know Elder Aron, over in the village of Cruz?{13}{n}{1C:0}{n}Sure do. We just met with him a little while ago.{13}
+m00198	{16}Pete{14}{n}Oh? Then this is perfect timing. Sorry to ask, but there's something I'd like you to pass on to Elder Aron.{13}{n}As you can see, clearing the cave-in is slow going, and we're badly short of hands.{13}{n}So I'd like him to send a few of the villagers over to help out.{13}
+m00199	I'm Pete, the work foreman here at the mine. Elder Aron and I go way back.{13}{n}Mention my name and I'm sure the villagers will lend a hand.{13}{n}{1C:0}{n}Got it. We'll head right over.{13}
+m00200	{16}Pete{14}{n}We're just so short of hands it's crippling us. Please tell Elder Aron in Cruz.{13}
+m00201	{16}Pete{14}{n}Thanks to you, folks from Cruz came to help out. You really saved us.{13}
+m00202	{16}Pete{14}{n}Why does one bad thing after another keep happening? First the cave-in, now monsters...{13}
+m00203	{16}Pete{14}{n}Why does one bad thing after another keep happening? First the cave-in, now monsters...{13}
+m00204	{16}Pete{14}{n}Phew.....{13}{n}The mine's back up, which is great, but weapon shops keep coming one after another, so I don't even get a break.{13}
+m00205	{16}Pete{14}{n}Phew... I'm beat...{13}{n}We're reinforcing the tunnels while we can. No telling when the next quake will hit.{13}
+m00206	{16}Man{14}{n}We're all swamped with this cave-in. Don't get in the way of the work.{13}
+m00207	{16}Man{14}{n}Hey, hey, everyone's busy here. Don't get in the way of the work.{13}
+m00208	{16}Man{14}{n}Everyone's busy here, so don't get in the way of the work.{13}
+m00209	{16}Man{14}{n}Busy, so busy...{13}
+m00210	{16}Man{14}{n}Dig and dig, and there's no end to it. Ah, I'm beat...{13}
+m00211	{16}Man{14}{n}Ahh, I'm worn out...{13}
+m00212	{16}Man{14}{n}Whew, what rotten luck. While I was off helping fix the mine, Cruz got wiped out.{13}{n}I'll keep helping here till it's all repaired anyway, so I don't mind. But after that, what'll I do? Maybe I'll start a field right here.{13}
+m00213	{16}Man{14}{n}Whew, what rotten luck. While I was off helping fix the mine, Cruz got wiped out.{13}
+m00214	{16}Man{14}{n}How much do I have to dig to be satisfied? I wish they'd give it a rest already.{13}
+m00215	{16}Man{14}{n}There's an old miner who loves to talk. Once he gets going, he just won't stop.{13}{n}Seems he's been here forever. They say he's the local legend around here.{13}
+m00216	{16}Weaponsmith{14}{n}Yes, welcome!{13}
 m00217	{n}Come again.{13}
 m00218	{16}Shopkeeper{14}{n}Welcome. What can I do for you?
-m00219	{16}Old Man{14}{n}That great earthquake the other day caused a cave-in.{13}{n}It's a mercy no one was hurt,{12}{n}but who knows when the mine will be back in order.{13}
-m00220	{16}Old Man{14}{n}The repairs to the mine are dragging on, and it still isn't back in order.{13}{n}And just when the monsters have shown up and we need so much ore for making weapons...{13}
-m00221	{16}Old Man{14}{n}The repairs to the mine are dragging on, and it still isn't back in order.{13}{n}And just when the monsters have shown up and we need so much ore for making weapons...{13}
-m00222	{16}Old Man{14}{n}The mine is back in order at last.{13}{n}Right now we're digging out all the ore we can for making weapons.{13}
-m00223	{16}Old Man{14}{n}The mine is working again and the monsters are gone. What a relief.{13}
-m00224	{16}Man{14}{n}Hey, hey! The tunnels are dangerous. You can't go in there.{13}
-m00225	{08}{08}Port of Neria
-m00226	{16}Child{14}{n}I always watch the ships from here. I wish one would come soon.{13}
-m00227	{16}Child{14}{n}When I grow up, I'm going to ride that ship all the way to the next country.{13}
-m00228	{16}Child{14}{n}Hey, monsters are scary, aren't they?{13}{n}How long will they be around? We can't leave town, and it's no fun.{13}
-m00229	{16}Child{14}{n}The monsters are gone, so why can't we go outside?{13}
-m00230	{16}Child{14}{n}The monsters are gone now, so they say we can play outside the town.{13}{n}Hooray!{13}
-m00231	{16}Man{14}{n}Honestly, the ferry here is forever being repaired.{13}{n}I'm a trader, and with no ship coming in I can't do any business.{13}{n}They should stop patching up that old tub and get a new ship already.{13}
-m00232	{16}Man{14}{n}I'm a trader, so my work takes me to places like Wonleek.{13}{n}Monsters have shown up over there too, and the whole place is in an uproar.{13}{n}What is to become of us?{13}
-m00233	{16}Man{14}{n}I'm a trader, so my work takes me to all sorts of countries.{13}
-m00234	Rumor has it King Selios and his companions have set out to hunt down the monsters.{13}
-m00235	I'd heard a rumor that King Selios and his companions set out to hunt down the monsters. So it was true.{13}
-m00236	{16}Man{14}{n}I'm a trader, so my work takes me to all sorts of countries.{13}{n}They say there isn't a single monster left in any of them.{13}
-m00237	{16}Man{14}{n}Hey, are you here to buy a Disaster Charm too?{13}{n}I bought two at first, but then I thought the more the better, and ended up with seven.{13}{n}Now I can rest easy whatever disaster strikes.{13}
-m00238	{16}Man{14}{n}The other day I went all the way out toward Curs to get a look at the monsters.{13}{n}I had my seven Disaster Charms, so I felt perfectly safe.{13}{n}And then, for some reason, the monsters attacked me.{13}{n}I ran for my life, tripped on a stone and hurt myself.{13}{n}Seven of them, and they were no use at all.{13}{n}That merchant swindled me.{13}
-m00239	{16}Man{14}{n}Has your Disaster Charm brought you any luck?{13}
-m00240	{16}Man{14}{n}Hey, want to buy a Disaster Charm?{13}{n}It's my last one, so how about 100 Gold?{13}
-m00241	Oh, my mistake. I didn't know you were short of money.{13}
-m00242	Oh, you can't carry any more?{13}{n}Come back if you feel like buying it.{13}
-m00243	Buy the Disaster Charm?
-m00244	I see. That's a shame. It might have come in handy, you know...{13}
-m00245	You're a lifesaver. I bought seven of them and had no idea what to do with them all.
+m00219	{16}Old Man{14}{n}That big earthquake the other day caused a cave-in here.{13}{n}Lucky no one got hurt, but there's no telling when we'll get it cleared and running again.{13}
+m00220	{16}Old Man{14}{n}Repairs on the mine are taking forever. It's still not back in working order.{13}{n}And now monsters have shown up, so we need loads of material to make weapons... just our luck.{13}
+m00221	{16}Old Man{14}{n}Repairs on the mine are taking forever. It's still not back in working order.{13}{n}And now monsters have shown up, so we need loads of material to make weapons... just our luck.{13}
+m00222	{16}Old Man{14}{n}The mine's finally back up and running. Right now we're digging out heaps of material for making weapons.{13}
+m00223	{16}Old Man{14}{n}We managed to get the mine working again, and the monsters are gone too. What a relief.{13}
+m00224	{16}Man{14}{n}Now now, the tunnels are dangerous. You mustn't go in.{13}
+m00225	{08}{08}Port Neria
+m00226	{16}Child{14}{n}I always watch the ships here. I wonder when it'll come.{13}
+m00227	{16}Child{14}{n}When I grow up, I'm gonna ride that ship to the next country.{13}
+m00228	{16}Child{14}{n}Hey, monsters are scary, right? How long will they be here? It's no fun being stuck in town, unable to leave.{13}
+m00229	{16}Child{14}{n}There aren't any monsters, so why can't we go outside?{13}
+m00230	{16}Child{14}{n}The monsters are all gone, so they say we can play outside town now! I'm so happy.{13}
+m00231	{16}Man{14}{n}Honestly, the ferry here is always off getting repaired.{13}{n}I'm a trader, but with no ship coming I can't do business.{13}{n}They should quit using that old ship and get a new one already.{13}
+m00232	{16}Man{14}{n}I'm a trader, so my work takes me to places like Wonleek.{13}{n}Over there, sure enough, monsters have shown up too, and everyone's in a panic. What on earth is going on?{13}
+m00233	{16}Man{14}{n}I'm a trader, so my work takes me to all kinds of countries.{13}
+m00234	Rumor is, King Selios and the others set out to slay the monsters.{13}
+m00235	I heard a rumor that Selios and the others went off to slay the monsters. So it was true after all.{13}
+m00236	{16}Man{14}{n}I'm a trader, so my work takes me to all sorts of countries.{13}{n}They say there's not a single monster left in any country.{13}
+m00237	{16}Man{14}{n}Hey, did you come to buy a disaster charm too?{13}{n}I bought 2 at first, but figured more's better, so I bought 7 in all.{13}{n}Now whatever disaster strikes, I can rest easy.{13}
+m00238	{16}Man{14}{n}The other day I wanted to see a monster, so I went all the way out toward Cruz.{13}{n}I had seven disaster charms on me, so I felt perfectly safe.{13}{n}Then, for some reason I don't know, a monster attacked me! I fled in a panic, tripped on a rock, and got hurt.{13}{n}I went and bought seven, and they were no use at all. That merchant cheated me.{13}
+m00239	{16}Man{14}{n}Did anything good happen thanks to the disaster charm?{13}
+m00240	{16}Man{14}{n}Hey, want to buy a disaster charm? I've just one left. How about 100 GOLD?{13}
+m00241	Oh, my mistake. I didn't realize you were short on money.{13}
+m00242	What, you can't carry any more? Come back if you feel like buying.{13}
+m00243	Buy a disaster charm?
+m00244	I see, too bad. It might've been a little bit of use...{13}
+m00245	Thanks, that helps! I bought seven and didn't know what to do with them all.
 m00246	{12}
 m00247	{16}Woman{14}{n}Do those Disaster Charms really work, I wonder?{13}{n}There's something shady about that merchant...{13}
 m00248	{16}Woman{14}{n}I hear the Disaster Charms were a sham.{12}{n}I'm glad I didn't buy one.{13}
-m00249	{16}Woman{14}{n}What has become of King Selios?{13}{n}He could wipe out these monsters in no time.{13}
-m00250	{16}Woman{14}{n}That's King Selios for you. It must be thanks to him that the monsters are gone.{13}
-m00251	{16}Woman{14}{n}If the monsters are gone,{13}{n}it must be because King Selios hunted them down. I'm sure of it.{13}
-m00252	{16}Woman{14}{n}I heard we have Prince Atlas to thank for the monsters being gone.{13}{n}What a dependable prince we have.{13}
-m00253	{16}Old Man{14}{n}Honestly, young people these days. They carry a charm and think they're safe...{13}{n}Those Disaster Charms are a sham, mark my words.{12}{n}Ridiculous.{13}
-m00254	{16}Old Man{14}{n}Hmph. So the Disaster Charms were a sham after all.{13}{n}Just as I said.{13}
-m00255	{16}Old Man{14}{n}King Selios is a brave man.{13}
-m00256	He will surely do something about this trouble too.{13}
-m00257	It seems he hunted down the monsters after all.{13}
-m00258	{16}Old Man{14}{n}It was Prince Atlas who hunted down the monsters,{13}{n}or so the rumor goes...{13}
-m00259	{16}Man{14}{n}Sir, you can wait here all you like, but the ship won't be coming for a while.{13}{n}It's being repaired in Rondo. It's an old ship, so it's quite a job.{13}
-m00260	{16}Man{14}{n}They say the repairs to the ship are finally done.{13}{n}Please wait a little longer.{13}
-m00261	{16}Man{14}{n}The ship for Rondo will be leaving shortly.{13}{n}Passengers, please board soon.{13}
-m00262	Sir, you can wait here all you like, but the ship won't be coming for a while.{13}{n}It has broken down again. It's an old ship, so it's quite a job.{13}
-m00263	{16}Man{14}{n}The ship for Rondo will be leaving shortly.{13}{n}Passengers, please board soon.{13}{n}There are no monsters out at sea...{12} or there shouldn't be, so you can rest easy.{13}
-m00264	There are no monsters out at sea...{12} or there shouldn't be, so you can rest easy.{13}
-m00265	{16}Woman{14}{n}Welcome. If you want to board the ship, please buy a ticket.{13}{n}They are 100 Gold each.{13}
-m00266	You don't have enough money, dear.{13}
-m00267	It looks as though you can't carry any more...{13}
+m00249	{16}Woman{14}{n}I wonder what's keeping Selios. If it were him, he'd slay those monsters in no time.{13}
+m00250	{16}Woman{14}{n}That's Selios for you. The monsters are gone thanks to him, surely.{13}
+m00251	{16}Woman{14}{n}The monsters are gone because Lord Selios defeated them, I'm sure of it.{13}
+m00252	{16}Woman{14}{n}I heard the monsters vanished thanks to Prince Atlas.{13}{n}What a dependable prince he is!{13}
+m00253	{16}Old Man{14}{n}Honestly, kids these days feel safe just holding a charm...{13}{n}A disaster charm's got to be a scam. Ridiculous.{13}
+m00254	{16}Old Man{14}{n}Hmph, so those Disaster Charms were a fraud after all. Just like I said they'd be.{13}
+m00255	{16}Old Man{14}{n}King Selios is a brave man indeed.{13}
+m00256	Surely he'll sort out this uproar too.{13}
+m00257	Just as I thought, it seems he slew the monsters for us.{13}
+m00258	{16}Old Man{14}{n}I heard a rumor that it was Prince Atlas who defeated the monsters...{13}
+m00259	{16}Man{14}{n}Sir, even if you wait here, no ship's coming for a while.{13}{n}It's being repaired in Rondo now. It's an old ship, so it's a lot of work.{13}
+m00260	{16}Man{14}{n}They say the ship's repairs are finally done. Please wait a little longer.{13}
+m00261	{16}Man{14}{n}The ship to Rondo departs soon. Passengers, please board early.{13}
+m00262	Sir, even if you wait here, no ship's coming for a while.{13}{n}It broke down again. It's an old ship, so it's a lot of work.{13}
+m00263	{16}Man{14}{n}The ship for Rondo departs shortly. Passengers, please board early.{13}{n}Out on the sea there shouldn't be any monsters... so please, rest easy.{13}
+m00264	Out on the sea there shouldn't be any monsters... so please, rest easy.{13}
+m00265	{16}Woman{14}{n}Welcome. If you want to board, buy a ticket. They're 100 Gold each.{13}
+m00266	Sir, you're short on money.{13}
+m00267	Sir, looks like you can't carry any more...{13}
 m00268	Buy a ticket?
-m00269	Oh, I see...{13}{n}You can't board the ship without a ticket. You do know that, don't you?{13}
-m00270	They won't let you aboard unless you show this ticket, so take care not to drop it or lose it.{12}
-m00271	{16}Innkeeper{14}{n}His Majesty the King himself once stayed at this inn, you know.{13}
-m00272	{16}Innkeeper{14}{n}His Majesty the King himself once stayed at this inn, you know.{13}{n}That is why a night costs 100 Gold.{13}
-m00273	Oh, it seems you don't have enough money. Please come again.{13}
-m00274	Will that be all right?
-m00275	I see. And even His Majesty the King has stayed here...{13}
-m00276	Thank you very much. Have a good rest.{13}
-m00277	{16}Weaponsmith{14}{n}There was a cave-in at Belga Mine, so no ore is coming in.{13}{n}Come back once the mine is working again. I promise to have strong weapons for sale.{13}
-m00278	{16}Weaponsmith{14}{n}Once Belga Mine is working again, I'll be able to get the ore for making weapons.{13}{n}I promise to have strong weapons for sale then, so look forward to it.{13}
-m00279	{16}Weaponsmith{14}{n}Belga Mine is working again, so I can finally get ore.{13}{n}I'm making weapons as fast as I can. Please wait a little longer.{13}
+m00269	Oh, is that so... You can't board without a ticket. You do know that, right?{13}
+m00270	You can't board without showing this ticket, so don't drop it or lose it, okay?{12}
+m00271	{16}Innkeeper{14}{n}The King himself has stayed at this inn before, you know.{13}
+m00272	{16}Innkeeper{14}{n}The King himself has stayed at this inn. So it's 100 Gold a night.{13}
+m00273	Oh my, looks like you're short on money. Please come again.{13}
+m00274	Is that all right?
+m00275	I see... and to think the King himself once stayed here...{13}
+m00276	Thank you kindly. Please rest well.{13}
+m00277	{16}Weaponsmith{14}{n}There was a cave-in at the Berga mine, so no materials are coming in.{13}{n}Come back once the mine's running again. I'll be selling strong weapons for sure.{13}
+m00278	{16}Weaponsmith{14}{n}Once the Berga mine is restored, we'll be able to get the materials to forge weapons.{13}{n}When that happens, I'll be sure to put strong weapons up for sale, so look forward to it.{13}
+m00279	{16}Weaponsmith{14}{n}The Berga mine is restored, so at last we can get materials again.{13}{n}We're forging weapons as fast as we can right now, so please wait a little longer.{13}
 m00280	{16}Weaponsmith{14}{n}Welcome.{13}
-m00281	{16}Shopkeeper{14}{n}Welcome. I'm terribly sorry, but...{13}{n}my goods from Rondo haven't arrived, so I'm out of stock.{13}
+m00281	{16}Shopkeeper{14}{n}Welcome. Sir, I'm terribly sorry, but...{13}{n}No goods have arrived from Rondo, so we're out of stock.{13}
 m00282	{16}Shady Dealer{14}{n}Carry one of these and you'll be safe even if another great earthquake hits.{13}{n}Heh heh heh. How about a Disaster Charm?{13}{n}Just 300 Gold apiece!{12}
-m00283	You ain't got the cash. Come back when you've saved some up.{13}
-m00284	What, you can't carry any more? Come back later.{13}
-m00285	If you ain't buying, move along.{13}
-m00286	Here you go, that's my last charm. Pleasure doing business.{13}
-m00287	{16}Shady Dealer{14}{n}The Disaster Charms are all sold out.{13}{n}They made me a tidy profit, so I'm getting more ready to sell.{13}{n}Just wait till then.{13}
-m00288	{16}Rho{14}{n}Well, what's this? Coming all the way out here on your own?{13}{n}Say, Prince. You didn't go and buy one of those Disaster Charms, did you?{13}
-m00289	{1C:0}{n}Oh, that? Yes, I bought one.{13}{n}{16}Rho{14}{n}Aw, those things ain't good for anything at all.{13}{n}That's the trouble with folks who don't know the world.{13}{n}Well, no use saying so now.{13}{n}Prince, there are all kinds of people out there.{12}{n}You'd better watch yourself.{13}
-m00290	{1C:0}{n}No, I didn't buy anything like that.{13}{n}{16}Rho{14}{n}Good, then...{12}{n}Don't you go buying useless junk like that.{13}
-m00291	{16}Rho{14}{n}Don't go wandering around too much and worrying Selios.{13}
-m00292	{16}Man{14}{n}Your ticket, please.
+m00283	You're short on cash. Come back once you've saved up.{13}
+m00284	What, you can't carry any more. Come back later.{13}
+m00285	If you're not buying, move along over there.{13}
+m00286	Here you go, that's my last charm. Thank you kindly!{13}
+m00287	{16}Shady Dealer{14}{n}The disaster charms are all sold out.{13}{n}I made a tidy profit, so I'm stocking up to sell again. Wait till then.{13}
+m00288	{16}Rho{14}{n}Oh? What brings you all the way out here alone?{13}{n}Say, Prince. You didn't go and buy a disaster charm, did you?{13}
+m00289	{1C:0}{n}Oh, that? Yes, I bought one.{13}{n}{16}Rho{14}{n}Aw, that thing's no use at all. That's the trouble with being naive.{13}{n}Well, no use saying it now. Prince, there's all kinds of folks in this world.{13}{n}You'd better watch yourself.{13}
+m00290	{1C:0}{n}No, I didn't buy anything like that.{13}{n}{16}Rho{14}{n}Good then... but don't go buying useless junk like that.{13}
+m00291	{16}Rho{14}{n}Don't go wandering off playing and worry Selios.{13}
+m00292	{16}Man{14}{n}Your ticket, please, sir.
 m00293	{13}
 m00294	Without one, I can't let you aboard.{13}{n}Please go and buy one over there.{13}
 m00295	Board the ship?
-m00296	I see...{n}Just between us, this ship is a very old one.{13}{n}So once she gets to Rondo, I expect something will go wrong again and she'll be in for repairs.{13}{n}Then she won't be back here for quite a while, so you may want to think it over.{13}
+m00296	I see... Between us, this ship is pretty old.{13}{n}So once this thing reaches Rondo, I bet something'll act up again and they'll start repairing it.{13}{n}And then it won't come back this way for a while, so I'd think it over carefully.{13}
 m00297	Handed over the {16}ticket{14}.
 m00298	{08}{08}Ludia Castle
-m00299	{16}Soldier{14}{n}Ah, Your Highness.{n}
-m00300	Are you going to Elasta?{13}
-m00301	Welcome back.{13}
+m00299	{16}Soldier{14}{n}Why, if it isn't the prince.{n}
+m00300	Are you heading to Elasta?{13}
+m00301	Welcome home, sir.{13}
 m00302	{16}Soldier{14}{n}Ah, Your Highness.{13}{n}It is dangerous, so please stay away from the Dragon's Egg.{13}
-m00303	{16}Soldier{14}{n}Ah, Your Highness. Welcome back.{13}
-m00304	{16}Soldier{14}{n}Ah, Your Highness. Please take care on your way.{13}
+m00303	{16}Soldier{14}{n}Ah, Prince. Welcome back home.{13}
+m00304	{16}Soldier{14}{n}Why, it's the young prince!{13}{n}Do take care, Your Highness.{13}
 m00305	{16}Soldier{14}{n}Ah, Your Highness.{13}{n}It is still dangerous, so please stay away from the Dragon's Egg.{13}
-m00306	Please take care on your way.{13}
-m00307	{16}Tutor Rowel{14}{n}Well, Prince? How do you like that?{13}
-m00308	{16}Tutor Rowel{14}{n}I have brought Prince Atlas.{13}{n}{16}Soldier{14}{n}Master Rowel! Thank you for your trouble, sir.{13}
-m00309	{1C:0}{n}Rowel! When did you get ahead of me?{13}{n}{16}Tutor Rowel{14}{n}Listen, Prince.{13}{n}There is a handy thing in this world called a Warp Wing.{13}
-m00310	More to the point, why did you slip away again?{12}{n}I told you to wait where you were.{13}{n}Well, I shall overlook it this once. We are going to see His Majesty now.{13}{n}{1C:0}{n}To my father!?{13}{n}{16}Tutor Rowel{14}{n}Just so. King Selios has summoned you.{13}
-m00311	{16}Old Man{14}{n}Ah, Prince. Spells, you see, were once taught to the people by us sages.{13}{n}But before we knew it, spellbooks were being bought and sold.{13}{n}And so most sages were left with nothing to do.{13}
-m00312	{16}Old Man{14}{n}Ah, Prince Atlas. Whatever you do, take care not to lose your Book of Res.{13}
+m00306	Take care, and have a safe trip.{13}
+m00307	{16}Tutor Rauel{14}{n}How are you faring, my prince?{13}
+m00308	{16}Tutor Rauel{14}{n}I have brought Lord Atlas.{13}{n}{16}Soldier{14}{n}Ah, Lord Rauel! Thank you for your trouble.{13}
+m00309	{1C:0}{n}Rauel!! How did you get ahead of me?{13}{n}{16}Tutor Rauel{14}{n}Listen, my prince. In this world there is a handy thing called a Warp Wing.{13}
+m00310	More to the point, why did you slip away again? I distinctly told you to wait patiently.{12}{n}Well, I'll let it slide this time. Now, we're off to see His Majesty the King.{13}{n}{1C:0}{n}To Father's chambers?!{13}{n}{16}Tutor Rauel{14}{n}Just so. King Selios is calling for you, my prince.{13}
+m00311	{16}Old Man{14}{n}Ah, my prince. Spells were a thing we sages once taught to the people, long ago.{13}{n}But before we knew it, spell books began to be bought and sold. And so most of us sages lost our purpose.{13}
+m00312	{16}Old Man{14}{n}Ah, Prince Atlas. Just take care never to lose your Res Book.{13}
 m00313	{16}Old Man{14}{n}Ah, Prince Atlas. Do you not have a Book of Res?{13}{n}That must be a great bother.{12}{n}Here, take this.{12}{n}{16}Book of Res{18} received.{14}
-m00314	{16}Maid{14}{n}Your Highness, once you set off on a journey, you won't be able to enjoy fine meals anymore.{13}
-m00315	{16}Maid{14}{n}Your Highness, haven't you grown a little thin?{13}
-m00316	{16}Maid{14}{n}Oh, so busy...{n}My, Your Highness. Whatever is the matter?{13}
-m00317	{16}Soldier{14}{n}Oh, Your Highness! Have you been to every country already?{13}
-m00318	{16}Soldier{14}{n}Ah, Your Highness. Please take care on your way.{13}
-m00319	{16}Soldier{14}{n}Oh, Your Highness! Are you not with His Majesty?{13}
-m00320	{16}Soldier{14}{n}Ah, Your Highness. Welcome back.{13}
-m00321	{16}Soldier{14}{n}Hey! No playing inside the castle!{13}{n}I am practicing how to pretend I don't know Your Highness if we meet in town.{13}{n}Is that about right?{13}
+m00314	{16}Maid{14}{n}My prince, once you set out on your journey, you won't get fine meals like this anymore.{13}
+m00315	{16}Maid{14}{n}My prince, haven't you lost a bit of weight?{13}
+m00316	{16}Maid{14}{n}Oh, so busy... why, my prince! Whatever is the matter?{13}
+m00317	{16}Soldier{14}{n}Oh, Prince, have you already been to every country?{13}
+m00318	{16}Soldier{14}{n}Why, it's the young prince!{13}{n}Do take care, Your Highness.{13}
+m00319	{16}Soldier{14}{n}Oh my, prince, aren't you with the king?{13}
+m00320	{16}Soldier{14}{n}Ah, Prince. Welcome back home.{13}
+m00321	{16}Soldier{14}{n}Hey! No playing inside the castle!!{13}{n}I'm practicing pretending not to know you if we meet in town, my prince. Like this, right?{13}
 m00322	{16}Soldier{14}{n}Hey! No playing inside the castle!{12}{n}Oh! Forgive me, Your Highness.{13}{n}It has become a habit of mine...{13}
-m00323	{16}Soldier{14}{n}Ah, Your Highness. I am glad to see you well.{13}
-m00324	{16}Soldier{14}{n}Oh, Your Highness. Do you have business in the treasury?{13}
-m00325	{16}Soldier{14}{n}Your Highness, they say the strongest weapon in the world is kept in this armory.{13}{n}The story goes that King Selios wielded it twenty years ago,{13}{n}when he saved the world.{13}
-m00326	{16}Soldier{14}{n}Your Highness, I saw it! The strongest weapon, the one I told you about.{13}{n}It is called the Sword of Light, I hear.{13}{n}King Selios came to fetch it before he set out.{13}
-m00327	{16}Soldier{14}{n}What can have become of King Selios's Sword of Light?{13}
-m00328	{16}Soldier{14}{n}King Selios has armed himself and set out again.{13}{n}I am worried the monsters may be about to return.{13}
-m00329	{16}Selios{14}{n}Atlas, see the many countries of the world as you deliver the four letters.{13}
-m00330	{16}Selios{14}{n}Hm!? And who is this...{13}{n}{1C:0}{n}Oh! I'm sorry, Father. I didn't travel all on my own...{13}{n}{1C:1}{n}Pleased to meet you, Your Majesty. My name is Lando.{13}{n}{16}Selios{14}{n}No, I am not angry at all.{13}{n}Finding companions you can trust is one of the aims of this journey.{13}
-m00331	But I have one request, Lando. As far as you can,{13}{n}let Atlas do things his own way.{12}{n}That is all.{13}{n}{1C:1}{n}Of course, Your Majesty.{13}{n}I'm only tagging along behind Prince Atlas.{13}
-m00332	{16}Selios{14}{n}Lando, I know it is selfish of me to ask,{13}{n}but should the worst happen, please look after him.{13}
+m00323	{16}Soldier{14}{n}Ah, Prince, you look well. Nothing could please me more.{13}
+m00324	{16}Soldier{14}{n}Oh, my prince. Have you some business in the treasury?{13}
+m00325	{16}Soldier{14}{n}My prince, they say this armory holds the strongest weapons in all the world.{13}{n}They say these are the very weapons King Selios used when he saved the world 20 years ago.{13}
+m00326	{16}Soldier{14}{n}My prince, I saw it!! That famous strongest weapon.{13}{n}It's called the Sword of Light, they say. King Selios came to fetch it when he set out.{13}
+m00327	{16}Soldier{14}{n}Whatever became of Lord Selios's Light Sword?{13}
+m00328	{16}Soldier{14}{n}Lord Selios has gone out in his armor again.{13}{n}I'm worried some monster might come out again.{13}
+m00329	{16}Selios{14}{n}Atlas, deliver the four letters and see many lands as you go.{13}
+m00330	{16}Selios{14}{n}Hm !? And who is this...?{13}{n}{1C:0}{n}Oh, I'm sorry, Father. I won't be traveling alone...{13}{n}{1C:1}{n}Ah, greetings, Your Majesty. The name's Rando.{13}{n}{16}Selios{14}{n}No, I'd never be angry. Finding comrades you can trust is one aim of this journey too.{13}
+m00331	But Sir Rando, I have a request. Please let Atlas be as free as you can. That is all.{13}{n}{1C:1}{n}Of course, Your Majesty. I'm only tagging along behind Prince Atlas.{13}
+m00332	{16}Selios{14}{n}Sir Rando, forgive me for asking, but when the moment comes, please look after him.{13}
 m00333	{16}Selios{14}{n}. . . . . . . . . .{13}
-m00334	{16}Selios{14}{n}You fiends...{n}The surface...{13}
-m00335	{16}Dina{14}{n}Atlas, do not go near dangerous places. And do not stay up late.{13}
-m00336	{16}Dina{14}{n}My, Atlas, and who is this?{13}{n}{1C:0}{n}Oh! I'm sorry, Mother.{12}{n}I didn't travel all on my own...{13}{n}{1C:1}{n}Pleased to meet you, Your Majesty. My name is Lando.{13}
-m00337	{16}Dina{14}{n}No, I am not angry at all.{13}{n}This journey has many aims, and finding companions you can trust was one of them.{13}{n}Lando, please take good care of Atlas.{13}
-m00338	And try not to be too much trouble to Lando.{13}
-m00339	{16}Dina{14}{n}Atlas, there should be weapons left in the dungeon. Take them with you.{13}{n}And if you go to the armory, they will look after your belongings.{13}
-m00340	{16}Dina{14}{n}Join His Majesty as quickly as you can.{13}{n}And take care not to be a burden to him.{13}
-m00341	{16}Dina{14}{n}Atlas, I expect you already know,{13}{n}but His Majesty and his companions have gone missing.{13}{n}{1C:0}{n}Yes, President Hans told me.{13}{n}But I have an idea where they might be.{13}
-m00342	I'm about to go and find out, so please keep what happened to Father and the others a secret.{13}{n}{16}Dina{14}{n}My! What do you mean?{13}{n}{1C:0}{n}Please wait a little longer. I can't say much just yet.{13}
-m00343	{16}Dina{14}{n}I see...{n}Atlas, you have grown into a fine young man.{13}{n}I will stop telling you what to do.{12}{n}Do as you think best.{13}{n}Only promise me you will value your life.{13}
-m00344	{16}Queen Dina{14}{n}You are our only hope now. Please find out quickly what has become of His Majesty and the others.{13}
+m00334	{16}Selios{14}{n}You wretches... the surface world...{13}
+m00335	{16}Dina{14}{n}Atlas, don't go near dangerous places. And don't stay up too late, now.{13}
+m00336	{16}Dina{14}{n}Oh my, Atlas, and who is this?{13}{n}{1C:0}{n}Oh, I'm sorry, Mother. I won't be traveling alone...{13}{n}{1C:1}{n}Ah, greetings, Your Majesty. The name's Rando.{13}
+m00337	{16}Dina{14}{n}No, no, I'd never be angry.{13}{n}This journey has many aims, but finding comrades you can trust was one of them.{13}{n}Mr. Rando, please take good care of Atlas.{13}
+m00338	And try not to be too much trouble to Rando.{13}
+m00339	{16}Dina{14}{n}Atlas, there should be weapons left in the dungeon. Take them with you.{13}{n}And if you go to the armory, they'll hold your belongings for you.{13}
+m00340	{16}Dina{14}{n}Join His Majesty as fast as you can. Take care not to become a burden to him.{13}
+m00341	{16}Dina{14}{n}Atlas, as you know, Their Majesties have gone missing. No one knows where they are.{13}{n}{1C:0}{n}Yes, President Hans told me. But I do have one idea where to look.{13}
+m00342	I'm about to go investigate, so please keep what's happened to Father and the others a secret.{13}{n}{16}Dina{14}{n}Oh !! What do you mean by that?{13}{n}{1C:0}{n}Please wait just a little longer. I can't say much more right now.{13}
+m00343	{16}Dina{14}{n}I see... You've grown into quite a fine young man, Atlas.{13}{n}I'll stop telling you what to do. Act as you see fit.{13}{n}But above all, take care of your life.{13}
+m00344	{16}Queen Dina{14}{n}Right now you're all we can rely on. Please find out where Their Majesties have gone, and quickly.{13}
 m00345	{16}Queen Dina{14}{n}
-m00346	As you surely know,{13}{n}the Dragon's Eggs in Moreston and Soldis are said to be back to normal.{13}{n}Yet here, far from returning to normal,{13}{n}the monsters only grow in number. I cannot understand it.{13}
-m00347	Atlas, there is no one left but you.{13}{n}For the sake of the people suffering from the monsters, find the cause as soon as you can and make the world as peaceful as it once was.{13}{n}I am sure His Majesty wishes the same.{13}
-m00348	Atlas, you have done well.{13}{n}I am told every Dragon's Egg is back as it was before.{13}{n}Now, as soon as His Majesty and the others have recovered, we shall hold your coronation.{13}{n}{1C:1}{n}Whoa, that's something, Atlas!{13}
-m00349	But there's one more job to do first, right?{13}{n}{1C:0}{n}That's right, Mother.{13}
-m00350	I can't tell you the details for a little while yet, but we still have to clear up what the trouble with the Dragon's Eggs left behind.{13}{n}{16}Queen Dina{14}{n}My, is there still more...{13}{n}But after everything you have accomplished, I have no need to worry now, have I?{13}
-m00351	I shall pray that you all return safely.{13}
+m00346	As you know, the dragon eggs in Moreston and Soldis have returned to normal.{13}{n}Yet here, far from settling, the monsters only keep growing in number. I can't make sense of it.{13}
+m00347	Atlas, now you are all we have left.{13}{n}For the people who suffer from the monsters, find the cause quickly and make the world peaceful again, as it once was.{13}{n}The King surely wishes the same.{13}
+m00348	Well done, Atlas. By all reports, every one of the dragon eggs has gone back to how it was before.{13}{n}Once the King and the others are well again, let us hold the coronation ceremony.{13}{n}{1C:1}{n}Whoa, not bad at all, Atlas!{13}
+m00349	But there's one more job to do first.{13}{n}{1C:0}{n}That's right, Mother.{13}
+m00350	I can't tell you the details just yet, but we still have to clean up after the dragon egg trouble.{13}{n}{16}Queen Dina{14}{n}Oh my, there's still more to do...?{13}{n}But after all you've accomplished, there's surely nothing left to worry about now.{13}
+m00351	I'll be praying for you all to come back safely.{13}
 m00352	{16}Queen Dina{14}{n}Please save the people suffering underground as soon as you can.{13}
-m00353	{16}Felicia{14}{n}Oh, Atlas. Do you have any money?{13}{n}Don't tell your father and the others.{13}{n}{18}Received 5000 Gold.{14}
-m00354	{16}Felicia{14}{n}Try not to waste it.{13}
-m00355	{16}Felicia{14}{n}Atlas, have you added more towns to your Warp list?{13}
-m00356	{16}Felicia{14}{n}Atlas, try not to waste your money.{13}
-m00357	{16}Felicia{14}{n}Listen, Atlas. Courage and recklessness are not the same thing. Think well before you act.{13}
-m00358	{16}Felicia{14}{n}Is there still something you have to do?{13}{n}I am glad you are so quick to act, but do be careful not to do anything reckless.{13}
-m00359	{16}Felicia{14}{n}Why can neither you nor Selios ever sit still?{13}{n}Even so, I can well imagine that something very serious is happening.{13}{n}Be sure not to push yourself too hard.{13}
-m00360	{16}Soldier{14}{n}Ah, Your Highness. I hear you are setting out on a journey to see the world.{13}{n}Please look after yourself.{13}
-m00361	{16}Soldier{14}{n}I hear you are to go around with King Selios and see how the world fares. Please take care.{13}
-m00362	{16}Soldier{14}{n}Your Highness, have you still not joined King Selios?{13}
-m00363	{16}Soldier{14}{n}The monsters may have multiplied, but we are a long way from the Dragon's Egg here.{13}{n}Have no fear for the castle.{13}
-m00364	{16}Soldier{14}{n}Why did those monsters vanish, I wonder?{13}
-m00365	{16}Soldier{14}{n}Thanks to Your Highness, the Dragon's Egg is back as it was and the monsters are gone.{13}
-m00366	{16}Soldier{14}{n}Prince Atlas,{13}{n}why not pay your respects to Lady Felicia as well before you set out?{13}
-m00367	{16}Soldier{14}{n}I look forward to the day Your Highness returns.{13}
-m00368	{16}Soldier{14}{n}There are many monsters near the Dragon's Egg,{13}{n}so please keep away from it.{13}
-m00369	{16}Soldier{14}{n}There are more monsters than ever near the Dragon's Egg,{13}{n}so please be careful.{13}
-m00370	{16}Soldier{14}{n}Could it be a sign that their numbers are about to grow,{13}{n}the way the monsters vanished for a while?{13}
-m00371	{16}Soldier{14}{n}Your Highness, what on earth were those monsters?{13}{n}Did they have something to do with Agnija, that god of destruction who caused such an uproar years ago?{13}
-m00372	{16}Soldier{14}{n}Ah, Your Highness. Please take care on your journey.{13}
-m00373	{16}Soldier{14}{n}Far from the Dragon's Egg, one seldom sees a monster.{13}{n}It would be wise to avoid the Egg.{13}
-m00374	{16}Soldier{14}{n}Far from the Dragon's Egg, one seldom sees a monster.{13}{n}You would do well to avoid the Egg.{13}
-m00375	{16}Soldier{14}{n}To think King Selios and his companions could be so badly wounded...{13}{n}Please be careful too, Your Highness.{13}
-m00376	{16}Soldier{14}{n}Your Highness, how did you put the Dragon's Egg back as it was?{13}{n}I had heard that only Barbara, the priestess of Ranula, could enter a Dragon's Egg...{13}
-m00377	{16}Soldier{14}{n}Your Highness, have you ever tried slime bashing?{13}{n}It does more for your stamina than you would think.{13}
-m00378	{16}Soldier{14}{n}Since the monsters appeared, the slimes are nowhere to be seen.{13}{n}Now I can't keep up my training, and it is a real nuisance.{13}
-m00379	{16}Soldier{14}{n}King Selios and his companions have gone off somewhere again.{13}
-m00380	{16}Soldier{14}{n}Your Highness, you are free to travel as you please,{13}{n}so do enjoy it to the full.{13}
-m00381	{16}Soldier{14}{n}Your Highness, you may get to ride that dragon. I envy you.{13}
-m00382	{16}Soldier{14}{n}Your Highness, have you ridden that dragon yet?{13}
-m00383	{16}Soldier{14}{n}In Soldis, the rumor is spreading{13}{n}that the priestess Barbara set the Dragon's Egg right.{13}
-m00384	{16}Soldier{14}{n}Master Rowel looks lonely.{13}{n}Your Highness, do study hard while you are away.{13}
-m00385	{16}Soldier{14}{n}For the moment, few monsters are seen near Ludia.{13}{n}Have no fear for the castle.{13}
-m00386	{16}Soldier{14}{n}Your Highness, where did King Selios and his companions come by such wounds?{13}
-m00387	{16}Soldier{14}{n}Your Highness.{13}{n}Why did King Selios and his companions set out again, wounded as they were?{13}
-m00388	{16}Soldier{14}{n}Your Highness, please begin by seeing how our own country fares.{13}{n}Outside the town of Ludia, no one should guess who you are.{13}
-m00389	{16}Soldier{14}{n}Until King Selios returns, we are not to fight the monsters unless they attack first.{13}{n}Those are our orders.{13}
-m00390	{16}Soldier{14}{n}In some places the Dragon's Egg is back to normal, and in others the monsters have multiplied.{13}{n}I can make no sense of it at all.{13}
-m00391	{16}Soldier{14}{n}Your Highness, what on earth was behind all that trouble?{13}{n}The rumor going around is that the goddess Freya was angered...{13}
-m00392	{16}Soldier{14}{n}Your Highness, free as you are, please do not push yourself too hard.{13}
-m00393	{16}Soldier{14}{n}Please do not push yourself too hard before you have joined King Selios.{13}
-m00394	{16}Soldier{14}{n}Your Highness, please do not push yourself too hard.{13}
+m00353	{16}Felicia{14}{n}Oh my, Atlas. Do you have any money?{13}{n}Don't tell your father, now.{13}{n}{18}Received 5000 Gold.{14}
+m00354	{16}Felicia{14}{n}Don't go wasting it, now.{13}
+m00355	{16}Felicia{14}{n}Atlas, have you registered more towns for Warp?{13}
+m00356	{16}Felicia{14}{n}Atlas, don't go wasting your money, now.{13}
+m00357	{16}Felicia{14}{n}Listen well, Atlas. Courage and recklessness are not the same. Think hard before you act.{13}
+m00358	{16}Felicia{14}{n}Is there still something you have to do?{13}{n}That drive of yours is a fine thing, but please, do take care not to do anything reckless.{13}
+m00359	{16}Felicia{14}{n}Why can't you, or Selios, ever just stay still?{13}{n}But I can at least imagine that something terrible is happening.{13}{n}Please, whatever you do, don't push yourselves too hard.{13}
+m00360	{16}Soldier{14}{n}Ah, Prince, I hear you're off to see the world. Please take care of yourself.{13}
+m00361	{16}Soldier{14}{n}So you'll travel with Lord Selios, surveying the state of the world. Please take care.{13}
+m00362	{16}Soldier{14}{n}Prince, have you still not joined up with Lord Selios?{13}
+m00363	{16}Soldier{14}{n}Even if the monsters have grown, this place is far from the dragon egg. Rest easy about the castle.{13}
+m00364	{16}Soldier{14}{n}Why have all the monsters vanished?{13}
+m00365	{16}Soldier{14}{n}Thanks to you, Prince, the dragon eggs are back to normal and the monsters are gone too.{13}
+m00366	{16}Soldier{14}{n}Prince Atlas, why not greet Lady Felicia too before you set out?{13}
+m00367	{16}Soldier{14}{n}I look forward to the day you return, Prince.{13}
+m00368	{16}Soldier{14}{n}There are many monsters near the dragon eggs, so please don't go near them.{13}
+m00369	{16}Soldier{14}{n}There are more monsters than ever near the dragon egg, so please take care.{13}
+m00370	{16}Soldier{14}{n}Perhaps the monsters vanished for a time as a sign that their numbers were about to swell.{13}
+m00371	{16}Soldier{14}{n}Prince, what on earth was that monster?{13}{n}Does it have anything to do with that destroyer god, Agnija, that caused such an uproar before?{13}
+m00372	{16}Soldier{14}{n}Ah, Prince, please take great care on your travels.{13}
+m00373	{16}Soldier{14}{n}In places far from the dragon eggs, you rarely see monsters. Best to avoid the eggs.{13}
+m00374	{16}Soldier{14}{n}Far from the dragon egg you hardly see monsters. You'd best avoid the dragon egg.{13}
+m00375	{16}Soldier{14}{n}To think Lord Selios and the others were so badly hurt... Please take care too, my prince.{13}
+m00376	{16}Soldier{14}{n}Prince, how did you set the dragon's egg right again?{13}{n}I hear only Priestess Barbara of Ranura can enter the dragon's egg...{13}
+m00377	{16}Soldier{14}{n}Prince, have you ever bullied a slime? It works wonders for building stamina.{13}
+m00378	{16}Soldier{14}{n}Ever since the monsters appeared, I haven't seen any slimes.{13}{n}So now I can't train up my strength, and it's got me worried.{13}
+m00379	{16}Soldier{14}{n}Lord Selios and the others have gone off somewhere again.{13}
+m00380	{16}Soldier{14}{n}Prince, since you've a free journey ahead, do enjoy it to the fullest.{13}
+m00381	{16}Soldier{14}{n}Prince, you might just get to ride that dragon. I'm so envious.{13}
+m00382	{16}Soldier{14}{n}Prince, have you ridden that dragon yet?{13}
+m00383	{16}Soldier{14}{n}In Soldis, rumor spreads that Priestess Barbara set the dragon egg right.{13}
+m00384	{16}Soldier{14}{n}Sir Rauel looks a bit lonely. Prince, do apply yourself to your studies.{13}
+m00385	{16}Soldier{14}{n}For now, we rarely see monsters near Ludia. Please rest easy about the castle.{13}
+m00386	{16}Soldier{14}{n}My prince, where did Lord Selios and the others suffer such wounds?{13}
+m00387	{16}Soldier{14}{n}Prince, why did Lord Selios and the others leave when they were so badly hurt?{13}
+m00388	{16}Soldier{14}{n}Prince, first take a look at how our own kingdom fares.{13}{n}Outside the town of Ludia, no one should see through who Prince really is.{13}
+m00389	{16}Soldier{14}{n}Until Lord Selios returns, we're told not to fight back unless the monsters attack first.{13}
+m00390	{16}Soldier{14}{n}Some places the dragon egg is normal again, others the monsters have grown. I can't make any sense of it.{13}
+m00391	{16}Soldier{14}{n}Prince, what was the cause of all that uproar?{13}{n}A rumor seems to be spreading that the goddess Freya was angered...{13}
+m00392	{16}Soldier{14}{n}Prince, free as you are, please don't push yourself too hard.{13}
+m00393	{16}Soldier{14}{n}Until you join Lord Selios, please don't push yourselves too hard.{13}
+m00394	{16}Soldier{14}{n}Prince, please don't push yourself too hard.{13}
 m00395	{16}Elion{14}{n}. . . . . . . . . .{13}
-m00396	{16}Elion{14}{n}You will... never... rule...{13}
+m00396	{16}Elion{14}{n}I won't... let you... rule it...{13}
 m00397	{16}Gale III{14}{n}. . . . . . . . . .{13}
-m00398	{16}Gale III{14}{n}You scum... I won't forget this...{13}
-m00399	{16}Tutor Rowel{14}{n}Prince, the world is full of curious and wonderful things.{13}{n}See and hear all you can, and come back a more cultured man.{13}
-m00400	{16}Tutor Rowel{14}{n}Ah, of course. That letter no longer serves much purpose, it seems.{13}{n}I shall keep it for you.{13}
+m00398	{16}Gale III{14}{n}You'll... pay for this...{13}
+m00399	{16}Tutor Rauel{14}{n}Prince, the world holds all manner of curious and rare things.{13}{n}See and hear much, and come back the wiser for it.{13}
+m00400	{16}Tutor Rauel{14}{n}Oh, so it is. That letter seems to have lost most of its meaning now.{13}{n}Let me hold onto it for you.{13}
 m00401	{16}Letter for Harpa{18} handed over.{1A}
 m00402	{12}{n}
 m00403	{16}Letter for Mariska{18} handed over.{1A}
-m00404	{16}Tutor Rowel{14}{n}Your Highness, join King Selios as quickly as you can and lend him your aid.{13}
-m00405	{16}Tutor Rowel{14}{n}Your Highness, find King Selios as quickly as you can.{13}
-m00406	{16}Tutor Rowel{14}{n}Your Highness, please do not push yourself, and come home safe and sound.{13}
-m00407	{16}Tutor Rowel{14}{n}King Selios and his companions have set out once more.{13}{n}Lord Gale arrived, they spoke of something, and at once all three armed themselves for battle and left.{13}{n}Their wounds have not fully healed. I am sick with worry.{13}
-m00408	{10:0}{16}Tutor Rowel{14}{n}{10:3}King Selios,{11:50} I have brought{11:20} the prince.
+m00404	{16}Tutor Rauel{14}{n}Your Highness, join King Selios as quickly as you can and lend him your aid.{13}
+m00405	{16}Tutor Rauel{14}{n}Prince, please find Lord Selios as soon as you can.{13}
+m00406	{16}Tutor Rauel{14}{n}My prince, please don't overdo it, and come back to us safe and well.{13}
+m00407	{16}Tutor Rauel{14}{n}Lord Selios and the others have gone off again.{13}{n}Lord Gale came, and after they spoke of something, all three put on battle gear and went out.{13}{n}Their wounds still aren't fully healed, so I can't help but worry.{13}
+m00408	{10:0}{16}Tutor Rauel{14}{n}{10:3}King Selios,{11:50} I have brought{11:20} the prince.
 m00409	{10:0}{16}Selios{14}{n}{10:3}Good.{11:10} Thank you.{n}{11:60}Atlas,{11:20} come here.
 m00410	{10:0}{16}Selios{14}{n}{10:3}Atlas,{11:20}{n}you too{11:5} will soon be sixteen.{11:30}
 m00411	{10:3}In our kingdom,{11:20} at sixteen{11:30} one gains the right{11:30} to succeed to the throne.
 m00412	{10:3}To become king,{11:20}{n}you must master the arts of war{11:25} and gain knowledge of many things.
-m00413	{10:3}It would do you good{11:15} to see other countries,{11:10} and not only this Kingdom of Farlayne.
-m00414	{10:3}The great earthquake{11:25} that struck all of Iselhasa{11:10} the other day{11:25} must have done damage{11:20} in every country.
+m00413	{10:3}It would do you good{11:15} to see other countries,{11:10} and not only this Kingdom of Farleyn.
+m00414	{10:3}The great earthquake{11:25} that struck all of Iselharsa{11:10} the other day{11:25} must have done damage{11:20} in every country.
 m00415	{10:3}So{11:30} I have decided to send letters of sympathy{11:40} to the leaders of each country,{11:30} who are also{11:20} old friends of mine.
 m00416	{10:3}You shall carry them,{11:20} pay your respects to the leaders,{11:30} and for your own education{11:20} see how other countries live.
 m00417	{10:3}But{11:20} if you go{11:20} as the prince of our kingdom,{11:20} you will never see those countries as they truly are.
 m00418	{10:3}Therefore{11:25} you will not reveal{11:25} that you are a prince.{11:25} You will travel{11:20} in secret.
 m00419	{10:3}There are{11:20} four letters in all.
-m00420	{10:3}The Duchy of Wonleek,{11:40}{n}the Kingdom of Ranula,{11:45}{n}the Kingdom of Soldis,{11:45}{n}the Republic of Moreston.{11:40}
+m00420	{10:3}The Duchy of Wonleek,{11:40}{n}the Kingdom of Ranura,{11:45}{n}the Kingdom of Soldis,{11:45}{n}the Republic of Moreston.{11:40}
 m00421	{10:3}Deliver{11:30} my letters{11:20} to the leaders{11:30}{n}of those{11:20} four countries.
 m00422	{10:3}And your journey{n}has one more{11:20} purpose.
 m00423	{10:3}As you deliver the letters,{11:20} stop at as many towns as you can,{11:40} so that your Warp Wing{11:20} can take you to them.
@@ -422,8 +422,8 @@ m00428	{10:3}Lose it,{11:18}{n}and you will be in serious trouble.
 m00429	{10:0}{1C:0}{n}{10:3}Yes,{11:30} I understand,{11:18} Father.
 m00430	{10:0}{16}Selios{14}{n}{10:3}Very good.{11:30}
 m00431	{10:3}For today,{11:5}{n}rest well,{11:25} and tomorrow morning{11:20}{n}you shall set out.{11:5}
-m00432	{10:0}{16}Selios{14}{n}{10:3}Atlas,{11:30} the time has come.{11:30}{n}Rowel,{11:25} if you would...
-m00433	{10:0}{16}Tutor Rowel{14}{n}{10:3}Yes, sire.
+m00432	{10:0}{16}Selios{14}{n}{10:3}Atlas,{11:30} the time has come.{11:30}{n}Rauel,{11:25} if you would...
+m00433	{10:0}{16}Tutor Rauel{14}{n}{10:3}Yes, sire.
 m00434	{10:3}Prince,{11:28} please take these.{11:90}
 m00435	{10:0}{16}Holy Sword{18} equipped.{n}{16}Holy Armor{14} equipped.{n}{16}Holy Shield{14} equipped.{1A}
 m00436	{10:0}{16}Warp Wing{18} received.{n}Four letters received.{n}3000 Gold received.{1A}
@@ -432,58 +432,58 @@ m00438	{10:0}{16}Selios{14}{n}{10:3}What are you saying?{11:20}{n}I{11:5} kept t
 m00439	{10:3}Peace or no peace,{11:12} it is the least{11:12} a hero should wear.
 m00440	{10:0}{16}Dina{14}{n}{10:3}Atlas,{11:30} look after yourself.{11:30}{n}And do not do anything dangerous.
 m00441	{10:0}{1C:0}{n}{10:3}Oh,{11:20}{n}Mother, you always worry so.{11:30}{n}Well then,{11:5} I'm off.{11:50}
-m00442	{16}Dina{14}{n}Atlas, thank goodness...{13}{n}With monsters coming out of the Dragon's Egg, I was so worried about you.{13}
-m00443	{16}Dina{14}{n}And who is this...?{13}{n}{1C:0}{n}Oh! I'm sorry, Mother.{12}{n}I didn't travel all on my own...{13}{n}{1C:1}{n}Pleased to meet you, Your Majesty. My name is Lando.{13}
-m00444	{16}Dina{14}{n}No, I am not angry at all.{13}{n}This journey has many aims, and finding companions you can trust was one of them.{13}{n}Lando, please take good care of Atlas.{13}
-m00445	{1C:0}{n}Mother, how are things here?{13}{n}{16}Dina{14}{n}Curs...{12}{n}has been attacked.{13}{n}{1C:0}{n}I knew it... Seris in Ranula was attacked too, so I hurried home.{13}
-m00446	Where is Father?{13}{n}{16}Dina{14}{n}His Majesty has flown to Wonleek on his dragon.{13}{n}This may be happening all over the world, so he means to learn how things stand and decide what to do.{13}
-m00447	{1C:0}{n}I see...{n}On the dragon...{13}{n}Mother, I'm going too.{13}{n}{16}Dina{14}{n}Atlas!? What are you saying?{13}{n}{1C:0}{n}I want to find out, together with Father, what is happening to this world.{13}
-m00448	{16}Dina{14}{n}You must not do anything so dangerous.{13}{n}Not when you have only just come home safe.{13}{n}{1C:0}{n}I understood something, watching Lord Elion...{13}{n}When the monsters appeared in Ranula, his first thought was for the safety of his people.{13}
-m00449	Father is the same. Right now he must be thinking of the safety not only of our people, but of everyone in the world.{13}{n}{16}Tutor Rowel{14}{n}Prince Atlas!{12}{n}What noble words! This old man is overjoyed.{13}{n}Lady Dina, I, Rowel, beg you as well. Please give the prince your leave.{13}
-m00450	{16}Dina{14}{n}...You too, Rowel...{13}{n}Very well.{12}{n}Though it is a rather dangerous lesson...{13}{n}{1C:0}{n}Mother... thank you.{13}{n}{1C:1}{n}Your Majesty, I may not look like much, but I'll go with him.{13}
-m00451	{16}Dina{14}{n}With a strong man like you beside him, I can rest easy.{13}{n}I am sorry to trouble you, but please take care of Atlas.{13}{n}{1C:0}{n}We'll join Father in no time, so don't worry.{13}
-m00452	{1C:1}{n}Hey, by "dragon" you mean one of those?{13}{n}{1C:0}{n}Yes, the kind they say live only in Soldis.{13}{n}{1C:1}{n}And we get to ride it?{13}{n}{1C:0}{n}Probably.{13}
-m00453	I've wanted to ride it for ages, but they never let me.{13}{n}{1C:1}{n}Seriously? This is going to be great!{13}{n}Let's get going. Wonleek, right?{13}
+m00442	{16}Dina{14}{n}Atlas, thank goodness...{13}{n}A monster came out of the dragon egg, so I was worried how you were faring.{13}
+m00443	{16}Dina{14}{n}And who might this be...?{13}{n}{1C:0}{n}Oh, I'm sorry, Mother. I won't be traveling alone...{13}{n}{1C:1}{n}Ah, greetings, Your Majesty. The name's Rando.{13}
+m00444	{16}Dina{14}{n}No, no, I'd never be angry.{13}{n}This journey has many aims, but finding comrades you can trust was one of them.{13}{n}Mr. Rando, please take good care of Atlas.{13}
+m00445	{1C:0}{n}Mother, how are things here?{13}{n}{16}Dina{14}{n}Cruz was... attacked.{13}{n}{1C:0}{n}Just as I feared... Selis was attacked in Ranura too, so I hurried back.{13}
+m00446	What has become of Father?{13}{n}{16}Dina{14}{n}His Majesty rode off on a dragon, bound for Wonleek.{13}{n}This upheaval may be happening all over the world, so he'll look into it and plan a response.{13}
+m00447	{1C:0}{n}I see... on a dragon...{13}{n}Mother, I'm going too.{13}{n}{16}Dina{14}{n}Atlas!? What are you saying?{13}{n}{1C:0}{n}I want to investigate what's happening in this world, together with Father.{13}
+m00448	{16}Dina{14}{n}Such danger, no, I won't allow it. Just when you've come home safe and sound.{13}{n}{1C:0}{n}I understand now. Seeing Lord Elion...{13}{n}When monsters appeared in Ranura, Lord Elion thought first of his people's safety.{13}
+m00449	It's the same for Father. Right now he must be thinking not only of his own people but of everyone in the world.{13}{n}{16}Tutor Rauel{14}{n}Prince Atlas!! What splendid words!! This old man is overjoyed.{12}{n}Lady Dina, I, Rauel, beg you as well. Please, grant the prince your leave.{13}
+m00450	{16}Dina{14}{n}...Even Rauel...{13}{n}Very well. It's a rather perilous lesson, but...{13}{n}{1C:0}{n}Mother... thank you.{13}{n}{1C:1}{n}Your Majesty, I may not be much, but I'll go along with him.{13}
+m00451	{16}Dina{14}{n}With a sturdy fellow like you along, I feel at ease.{13}{n}Sorry to trouble you, but please look after Atlas.{13}{n}{1C:0}{n}I'll join up with Father soon, so there's no need to worry.{13}
+m00452	{1C:1}{n}Hey, is that thing a dragon?{13}{n}{1C:0}{n}Yeah, the kind they say only live in Soldis.{13}{n}{1C:1}{n}Can we ride it?{13}{n}{1C:0}{n}Probably.{13}
+m00453	Probably. I've always wanted to ride one, but they'd never let me.{13}{n}{1C:1}{n}No way, this is amazing!! Let's hurry up, it's Wonleek, right?{13}
 m00454	{16}Soldier{14}{n}Terrible news, Your Highness!{13}
 m00455	{16}Soldier{14}{n}The monsters are suddenly multiplying.{13}
 m00456	{1C:0}{n}What!? What do you mean?{13}
-m00457	{16}Soldier{14}{n}There are more than twice as many as before.{13}
-m00458	{16}Master Thief Gale{14}{n}Monsters, you say?{12}{n}Since when have those been about?{13}
-m00459	{1C:0}{n}Since you went underground, Gale, or so I'm told.{13}{n}{16}Master Thief Gale{14}{n}I see, so that was it. That explains what they were saying...{13}{n}{1C:0}{n}Do you know something?{13}
-m00460	{16}Master Thief Gale{14}{n}A while back the Guards were going on about sending out monsters and whatnot.{13}{n}But I was taking a quiet stroll through their castle at the time, and I had no leisure to listen...{13}{n}Well, slip Captain Naresa a little something again and he'll tell me that much.{12}{n}I'd best be off at once.{13}
-m00461	{1C:0}{n}Gale, I'm coming with you.{13}{n}{16}Master Thief Gale{14}{n}No, things go smoother when I work alone.{12}{n}I'm still in the trade, you know.{13}{n}{1C:0}{n}All right.{13}{n}But we'll go underground as well and see what the Resistance can tell us.{13}
-m00462	We'll come to Izu's mansion afterward.{13}{n}{16}Master Thief Gale{14}{n}Aye, that will do nicely. I'll have wormed the news out of Captain Naresa by then.{13}{n}{18}Master Thief Gale used a Warp Wing.{14}{13}
-m00463	{1C:0}{n}All right, everyone, let's go underground.{13}{n}{1C:2}{n}Um, Atlas.{13}
-m00464	I really must go and look for Freya...{13}{n}{1C:0}{n}That's right.{13}{n}Finding Freya was what you set out to do in the first place.{13}{n}Then you can stay here until Father is feeling better.{13}
-m00465	{1C:2}{n}But I can't just sit still.{13}{n}I want to speak with King Selios too, so I promise I'll come back.{13}{n}{1C:1}{n}Honestly, what a willful young lady.{13}{n}Atlas, leave her to me.{13}{n}I'll go along with her.{13}
-m00466	{1C:0}{n}Then I've nothing to worry about.{12}{n}What about you, Cindy?{13}{n}{1C:3}{n}Cindy stay here.{13}{n}{1C:0}{n}Huh!?{13}{n}{1C:3}{n}Know this man.{13}{n}{1C:2}{n}Then the person you knew, Cindy, the one who looks like Atlas...{13}{n}was King Selios?{13}
-m00467	{1C:3}{n}Cindy not know.{13}{n}{1C:1}{n}What a handful you are.{12}{n}Listen, Cindy. Maybe you do know the King,{13}{n}but it was the Guards who left him in this state.{13}{n}{1C:3}{n}Cindy hate Guards.{12}{n}Take revenge.{13}
-m00468	{1C:1}{n}That's right. Glad you get it.{13}{n}You're getting quicker on the uptake, aren't you?{13}
-m00469	So we split up from here. Don't overdo it, Atlas.{13}
-m00470	{1C:0}{n}Thanks, Lando. Keep Flora safe.{13}{n}{1C:1}{n}Sure, leave it to me. Now then, my lady, where shall we go first?{13}{n}{1C:2}{n}Lando, don't tease me.{13}{n}{1C:1}{n}Then how about Ranula?{13}{n}{18}Lando used a Warp Wing.{14}{13}
-m00471	{16}Queen Dina{14}{n}Atlas, Lord Gale has told me most of it.{13}{n}When they heard, His Majesty and the others went underground to help.{13}{n}{1C:0}{n}I see... But surely Father and the others haven't fully recovered?{13}
-m00472	{16}Queen Dina{14}{n}No...{13}{n}But those three will not listen to a word I say.{12}{n}They set out at once.{13}{n}Atlas, and all of you, his companions.{13}{n}Please save the people suffering underground as soon as you can.{13}
-m00473	{16}Soldier{14}{n}Oh, is something the matter, Your Highness?{13}{n}By order of King Selios, no one may touch the chests in the dungeon.{13}{n}They hold a great many weapons and the like, kept for a time of need.{13}
-m00474	{16}Soldier{14}{n}I never dreamed we would actually use the weapons in those chests.{13}{n}To think such a thing could happen...{13}
-m00475	{16}Soldier{14}{n}I never dreamed we would actually use the weapons in those chests.{13}
-m00476	To think such a thing could happen...{13}
-m00477	{16}Soldier{14}{n}I never dreamed we would actually use the weapons in those chests.{13}{n}But everything is all right now, isn't it?{12}
-m00478	{16}Soldier{14}{n}I never dreamed we would actually use the weapons in those chests.{13}
-m00479	{16}Soldier{14}{n}Whenever I make my rounds down here, I find myself thinking...{13}{n}we gather all these weapons, and I doubt we will ever use them.{13}{n}I mean no disrespect to King Selios, but I believe this peace of ours will go on and on.{13}{n}So what reason would we ever have to use weapons?{13}{n}What does Your Highness think?{13}
-m00480	{16}Soldier{14}{n}Ah, Your Highness. The time has come at last to use the weapons kept here.{13}{n}When I made my rounds down here, I thought we would never use them, however many we gathered.{13}{n}But King Selios knew better, as always.{13}
-m00481	{16}Soldier{14}{n}King Selios has ordered me not to let Your Highness take any treasure from this room.{13}{n}For my own part, I would like to help with your journey somehow...{13}
-m00482	{16}Soldier{14}{n}King Selios has ordered me not to let Your Highness take any treasure from this room.{13}
-m00483	{16}Soldier{14}{n}King Selios has ordered me not to let Your Highness take any treasure from this room.{13}{n}I hear it is to be presented to you at your coronation.{12}
+m00457	{16}Soldier{14}{n}There's more than double as many as before.{13}
+m00458	{16}Master Thief Gale{14}{n}Monsters? Since when have they been showing up?{13}
+m00459	{1C:0}{n}I hear it was after Gale went down into the underworld.{13}{n}{16}Master Thief Gale{14}{n}I see, so that was it. That's why he said such things...{13}{n}{1C:0}{n}Do you know something?{13}
+m00460	{16}Master Thief Gale{14}{n}A while back, a Guard was going on about monsters appearing and whatnot.{13}{n}But at the time I was sneaking a stroll through the castle, so I had no time to listen...{13}{n}Well, if I do Captain Naresa another favor, she'll surely tell me that much.{13}{n}I'd best go at once.{13}
+m00461	{1C:0}{n}Gale. I'll come with you.{13}{n}{16}Master Thief Gale{14}{n}No, it's handier if I go alone.{12}{n}I'm still in the game, you know.{13}{n}{1C:0}{n}All right.{13}{n}But we'll go down to the underworld too and ask the Resistance all sorts of things.{13}
+m00462	We'll come to the Izu mansion later.{13}{n}{16}Master Thief Gale{14}{n}Aye, that's good. I'll get what info I can out of Captain Naresa by then.{13}{n}{18}Gale the Bandit King used Warp Wing.{14}{13}
+m00463	{1C:0}{n}Come, everyone, let's go to the underworld.{13}{n}{1C:2}{n}Um, Atlas.{13}
+m00464	I really must go and look for Freya...{13}{n}{1C:0}{n}That's right.{13}{n}Finding Lady Freya was your purpose all along, wasn't it.{13}{n}Then you can stay here until my father gets better.{13}
+m00465	{1C:2}{n}But I can't just sit still. I want to speak with Lord Selios too, so I'll surely come back.{13}{n}{1C:1}{n}What a willful young lady. Atlas, leave this girl to me. I'll go along with her.{13}
+m00466	{1C:0}{n}That puts me at ease. What about Cindy?{13}{n}{1C:3}{n}Cindy stay here.{13}{n}{1C:0}{n}Huh!?{13}{n}{1C:3}{n}Cindy know this man.{13}{n}{1C:2}{n}Then the one Cindy knew who looks like Lord Atlas... was Lord Selios?{13}
+m00467	{1C:3}{n}Cindy, I don't know.{13}{n}{1C:1}{n}What a troublesome one.{12}{n}Cindy, even if you know the King, it was the Guards who put the King in this state.{13}{n}{1C:3}{n}Cindy hate Guards.{12}{n}Take revenge.{13}
+m00468	{1C:1}{n}That's right, good that you get it. Looks like you're catching on better and better.{13}
+m00469	Then we go our separate ways from here. Atlas, don't overdo it.{13}
+m00470	{1C:0}{n}Thanks, Rando. Watch over Flora for me.{13}{n}{1C:1}{n}Yeah, leave it to me. So, my lady, where shall we head first?{13}{n}{1C:2}{n}Rando, don't tease me.{13}{n}{1C:1}{n}Then how about we go to Ranura?{13}{n}{18}Rando used a Warp Wing.{14}{13}
+m00471	{16}Queen Dina{14}{n}Atlas, I've heard the gist of it from Lord Gale.{13}{n}When he told us, His Majesty and the others set off to help in the underground.{13}{n}{1C:0}{n}I see... But haven't your father and the others not yet fully recovered?{13}
+m00472	{16}Queen Dina{14}{n}Yes... But no matter what I say, those people simply won't listen.{13}{n}They left right away.{13}{n}Atlas, and all your friends. Please hurry and save the people suffering in the underground.{13}
+m00473	{16}Soldier{14}{n}Oh? What is it, my prince?{13}{n}The chest in the dungeon may not be touched by anyone, by order of His Majesty King Selios.{13}{n}The chest holds many weapons and the like, stored away in case of emergency.{13}
+m00474	{16}Soldier{14}{n}I never dreamed we'd actually use the weapons in the chest. To think this would happen...{13}
+m00475	{16}Soldier{14}{n}I never dreamed you'd actually use the weapons from the treasure chests.{13}
+m00476	To think something like this would happen...{13}
+m00477	{16}Soldier{14}{n}I never imagined you'd use a weapon from the treasure chests! But you're all right now, aren't you?{12}
+m00478	{16}Soldier{14}{n}I never dreamed you'd actually use the weapons from the treasure chests.{13}
+m00479	{16}Soldier{14}{n}Whenever I make my rounds here, I always find myself thinking...{13}{n}Even if we gather this many weapons, we'll never use them anyway, I reckon.{13}{n}I don't mean to speak ill of King Selios, but I believe this peace will last forever.{13}{n}So there's no reason to use weapons, is there? What do you think, my prince?{13}
+m00480	{16}Soldier{14}{n}So it's come to this, my prince. At last the time to use these weapons has arrived.{13}{n}On my rounds I always thought gathering so many weapons was pointless, we'd never use them. But King Selios knew best after all.{13}
+m00481	{16}Soldier{14}{n}King Selios ordered me not to let you take the treasures from this room, my prince.{13}{n}Personally, I'd like to help with your journey somehow, my prince, but...{13}
+m00482	{16}Soldier{14}{n}King Selios ordered me not to let you take the treasures from this room, my prince.{13}
+m00483	{16}Soldier{14}{n}King Selios told me not to let you carry off the treasures in this room, my prince.{13}{n}They say these are to be handed over to you during the coronation ceremony.{12}
 m00484	{16}Soldier{1A}{n}Ah, Your Highness. What brings you to the armory?{12}
 m00485	Cape Cave
-m00486	{16}Soldier{14}{n}Ah, Your Highness. What brings you to the armory?
+m00486	{16}Soldier{14}{n}So, my prince, what brings you to the armory?
 m00487	{01}{08}Deposit{n}{01}Withdraw
-m00488	{0C}Forgive me, Your Highness, but I cannot hold any more for you.{12}
-m00489	{n}What shall I keep for you?
-m00490	{0C}I am not holding anything of Your Highness's.{12}
-m00491	{0C}Your Highness, it seems you cannot carry any more...{12}
+m00488	{0C}I'm sorry, my prince, but I can't hold any more for you.{12}
+m00489	{n}What shall I hold for you?
+m00490	{0C}I'm not holding anything of yours, my prince.{12}
+m00491	{0C}My prince, it seems you can't carry any more items...{12}
 m00492	{n}What shall I hand you?
-m00493	{0C}If there is anything else, please come by at any time.{12}
+m00493	{0C}If you need anything else, come by any time.{12}
 m00494	{01}Buy{n}{01}Sell
 m00495	{1C:8} opened the chest.{13}{n}Inside was {1D}.
 m00496	{0C}It was carrying {1D}.

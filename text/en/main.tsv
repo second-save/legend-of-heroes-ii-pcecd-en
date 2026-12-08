@@ -1,21 +1,21 @@
 sA000	Nothing
 sA001	Knife
-sA002	Small Sword
+sA002	Short Sword
 sA003	Bronze Sword
 sA004	Iron Sword
-sA005	Iron Ball Club
-sA006	Mighty Spear
-sA007	Deadly Sword
+sA005	Iron Mace
+sA006	Champion Spear
+sA007	Lethal Sword
 sA008	Earth Axe
-sA009	Warrior's Sword
+sA009	Warrior Sword
 sA010	Hero's Sword
-sA011	Knight's Spear
-sA012	Smiting Sword
+sA011	Knight Spear
+sA012	Breaker Sword
 sA013	Force Sword
-sA014	Sword of Justice
+sA014	Justice Sword
 sA015	Dragon Sword
-sA016	Holy Sun Sword
-sA017	Cloth Tunic
+sA016	Solar Blade
+sA017	Cloth Robe
 sA018	Leather Armor
 sA019	Iron Armor
 sA020	Steel Armor
@@ -27,18 +27,18 @@ sA025	Dragon Armor
 sA026	Leather Shield
 sA027	Iron Shield
 sA028	Steel Shield
-sA029	Peerless Shield
+sA029	Aegis Shield
 sA030	Ancient Shield
 sA031	Force Shield
-sA032	Shield of Hope
+sA032	Hope Shield
 sA033	Dragon Shield
 sA034	Flame Spear
 sA035	Recovery Armor
-sA036	Staff of Light
+sA036	Light Staff
 sA037	Thunder Staff
 sA039	Disaster Charm
 sA040	Ticket
-sA041	Warrior's Flute
+sA041	Warrior Flute
 sA042	Mushroom King
 sA043	Moonshine
 sA044	Explosive
@@ -59,14 +59,14 @@ sA058	Bisna Fruit
 sA059	Opna Ring
 sA060	Tyut Ring
 sA061	Quick Ring
-sA062	Lucky Ring
+sA062	Luck Ring
 sA063	Spell Ring
 sA064	Restona Mushroom
 sA065	Holy Staff
 sA066	Elixir
 sA067	Ice Staff
 sA068	Magic Ring
-sA069	Sage's Ring
+sA069	Sage Ring
 sA070	Sleep Mushroom
 sA074	Ho Staff
 sA075	Leaf Staff
@@ -78,12 +78,12 @@ sA082	Tear of Gilmore
 sA083	Star of Gilmore
 sA084	Aful Pass
 sA085	Izu Pass
-sA086	Cubera Pass
+sA086	Kubera Pass
 sA087	Wil Pass
-sA088	Dragon's Tear
+sA088	Dragon Tear
 sA089	Silver Plate
-sA090	Staff Fragment
-sA091	Broadsword
+sA090	Staff Shard
+sA091	Broad Sword
 sA092	Chain Mail
 sA093	Gold Plate
 sA094	Gilmore Rainbow
@@ -98,7 +98,7 @@ sA103	Freya's Smile
 sA104	Converter Key
 sB000	Flam
 sB001	Igna
-sB002	Hyul
+sB002	Hur
 sB003	Sactus
 sB004	Papepia
 sB005	Puazo
@@ -107,15 +107,15 @@ sB007	Silento
 sB008	Obis
 sB009	Danam
 sB010	Hebetal
-sB011	Stol
+sB011	Stall
 sB012	Bramna
-sB013	Hyudna
+sB013	Hydna
 sB014	MG14
 sB015	MG15
 sB016	Impas
 sB017	Tyut
 sB018	Sera
-sB019	Silence
+sB019	Sailes
 sB020	Repark
 sB021	Ent
 sB022	MG22
@@ -130,33 +130,33 @@ sB030	Joshua
 sB031	Bis
 sC000	Elasta
 sC001	Ludia
-sC002	Curs
-sC003	Belga
+sC002	Cruz
+sC003	Berga
 sC004	Neria
 sC005	Rondo
 sC006	Ralfa
 sC007	Silica
 sC008	Maskoon
-sC009	Riesel
+sC009	Liesel
 sC010	Yord
 sC011	Seris
 sC012	Nash
-sC013	Sele
+sC013	Sere
 sC014	Suel
 sC015	Amda
 sC016	Sedal
-sC017	Boad Shipping
+sC017	Board Shipping
 sC018	Rudra
-sC019	Kaul
-sC020	Bazunoon
-sC021	Richelle
-sC022	Nasur
+sC019	Caul
+sC020	Baznoon
+sC021	Rishell
+sC022	Nasool
 sC023	Faeto
 sC024	Corcus
 sC025	Ishta
 sC026	Aful
 sC027	Izu
-sC028	Cubera
+sC028	Kubera
 sC029	Pros
 sC030	Wil
 sC031	Bern
@@ -179,14 +179,14 @@ sC047	Ishta - Izu
 sC048	Ishta - Aful
 sC049	Aful - Castle
 sC050	Izu - Castle
-sC051	Cubera - Castle
-sC052	Cubera - Pros
+sC051	Kubera - Castle
+sC052	Kubera - Pros
 sC053	Wil - Castle
 sC054	Wil - Bern
-sC055	Cubera - Wil
-sC056	Farlayne
+sC055	Kubera - Wil
+sC056	Farleyn
 sC057	Wonleek
-sC058	Ranula
+sC058	Ranura
 sC059	Soldis
 sC060	Moreston
 sC061	Dragon's Egg
@@ -209,9 +209,9 @@ sC077	Main Wing 5F
 sC078	Main Wing 6F
 sC079	Main Wing 7F
 sC080	Great Hall
-sC081	Izu - Cubera
+sC081	Izu - Kubera
 sD000	Atlas
-sD001	Lando
+sD001	Rando
 sD002	Flora
 sD003	Cindy
 sE000	ON

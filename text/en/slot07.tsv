@@ -1,72 +1,72 @@
 m01807	Moreston
-m01808	{10:0}Port of Nasur{11:30}
+m01808	{10:0}Port of Nasool{11:30}
 m01809	{10:0}Faeto Village{11:30}
 m01810	{10:0}Town of Corcus{11:30}
 m01811	{10:0}Wolf's Mouth{11:30}
 m01812	{10:0}Mouth of the Abyss{11:30}
-m01813	Richelle Port
-m01814	{16}Old Man{14}{n}This ship goes to the Port of Rudra. If you are coming, come aboard quickly.{13}
-m01815	{16}Child{14}{n}My father and mother both keep shops.{13}{n}But they are right next door, so I'm not lonely.{13}
-m01816	{16}Old Man{14}{n}The town of Seris was attacked,{13}{n}so we fled here, where our daughter has her home.{12}{n}Most of those who fled are having a hard time of it,{13}{n}yet here we are with a roof over our heads. We are truly thankful.{13}
-m01817	{16}Old Man{14}{n}The town of Seris was attacked,{13}{n}so we fled here, where our daughter has her home.{13}
-m01818	{16}Man{14}{n}This is the house of my sister and her husband.{13}{n}They keep an item shop and a spell shop out front, so do buy something.{13}
-m01819	{16}Woman{14}{n}There is a Dragon's Egg between here and the town of Nasur,{13}{n}and monsters are pouring out of it.{13}{n}If you are going to Nasur, you had better be careful.{13}
-m01820	{16}Woman{14}{n}There is a Dragon's Egg between this town and Nasur,{13}{n}so it is no longer easy to get there.{13}
-m01821	{16}Woman{14}{n}The priestess Barbara is a wonder, isn't she?{13}{n}But whatever has become of King Selios and the others?{13}
-m01822	{16}Woman{14}{n}From what I hear, the one who beat the monsters{13}{n}was the prince of Farlayne.{13}
-m01823	{16}Woman{14}{n}They say most of the towns near a Dragon's Egg have been wiped out.{13}{n}Are we safe here, I wonder?{13}
-m01824	{16}Woman{14}{n}They say King Selios and the other heroes{13}{n}have set out to deal with the monsters.{13}{n}Now we can rest easy.{13}
-m01825	{16}Woman{14}{n}They say King Selios and the other heroes{13}{n}have set out to deal with the monsters.{13}
+m01813	Port Rishell
+m01814	{16}Old Man{14}{n}This ship sails to Rudra Port. If you're boarding, do it quick.{13}
+m01815	{16}Child{14}{n}My mom and dad both run shops.{13}{n}But they're right next door, so I don't get lonely.{13}
+m01816	{16}Old Man{14}{n}The town of Seris was attacked, so we fled here, to this town where our daughter lives.{13}{n}Most of the folk who fled are struggling, but we were lucky to have a place to take us in. We're truly grateful.{13}
+m01817	{16}Old Man{14}{n}The town of Seris was attacked, so we fled here, to this town where our daughter lives.{13}
+m01818	{16}Man{14}{n}This is my sister and her husband's house. They run an item shop and spell shop out front, so buy something, won't you?{13}
+m01819	{16}Woman{14}{n}There's a dragon egg between here and the town of Nasool, and loads of monsters come out of it.{13}{n}If you're headed to Nasool, you'd best be careful.{13}
+m01820	{16}Woman{14}{n}There's a dragon egg between this town and Nasool, so it's not easy to get there anymore.{13}
+m01821	{16}Woman{14}{n}Priestess Barbara is amazing, isn't she? But I wonder whatever became of Lord Selios and the others?{13}
+m01822	{16}Woman{14}{n}Word is, the one who slew that monster was the prince of Farleyn, you know.{13}
+m01823	{16}Woman{14}{n}Nearly all the towns close to the dragon egg are gone now... I wonder if this place is safe?{13}
+m01824	{16}Woman{14}{n}They say King Selios and the other heroes have set out to hunt the monsters down.{13}{n}Now we can rest easy.{13}
+m01825	{16}Woman{14}{n}They say King Selios and the other heroes have set out to hunt the monsters down.{13}
 m01826	Now we can rest easy.{13}
-m01827	The monsters have stopped coming out of the Dragon's Eggs in Soldis and Moreston, and that must be their doing too.{13}
-m01828	{16}Woman{14}{n}They say those monsters were sent by Freya,{13}{n}but what on earth did they come to do?{13}
-m01829	{16}Old Man{14}{n}I have worked hard and honestly since I was young,{13}{n}and never managed to save a single coin.{13}
+m01827	The monsters stopped pouring from the dragon eggs in Soldis and Moreston thanks to them too, surely.{13}
+m01828	{16}Woman{14}{n}They say that monster was Lady Freya's messenger, but what on earth did it come here to do?{13}
+m01829	{16}Old Man{14}{n}I've worked hard and honest since I was young, plugging away, yet I never saved a bit of money.{13}
 m01830	{16}Man{14}{n}Welcome. Need a ticket? They are 100 Gold each,{13}
 m01831	but you don't seem to have enough money.{13}
-m01832	Well? Will you buy a ticket?
-m01833	Stop making fun of me. I have plenty to do, you know.{13}
-m01834	Much obliged!{13}
+m01832	Well? Buy a ticket?
+m01833	Quit teasing me. I've got all sorts of things to keep me busy too.{13}
+m01834	Thanks, come again!{13}
 m01835	{16}Spell Seller{14}{n}Welcome. This is the spell shop.{13}
 m01836	{0C}Oh dear. You can't carry any more.{13}
-m01837	{n}What will you buy?
+m01837	{n}What will you sell me?
 m01838	{n}{1D}? Thank you very much.{13}
-m01839	{n}Please come again.{13}
-m01840	{16}Old Man{14}{n}Your ticket, if you please.
-m01841	You seem to have no ticket.{13}
-m01842	We sail shortly. Be quick about it.{13}
-m01843	{13}{n}Have a good voyage.{13}
-m01844	Port of Nasur
-m01845	{16}Man{14}{n}I have to go all the way to Soldis now.{13}{n}Will I make it back in one piece, I wonder?{13}
-m01846	{16}Man{14}{n}I heard this when I was in Soldis:{13}{n}King Selios and the others have gone off to fight the monsters.{13}{n}And riding on a dragon's back, at that. How about that for style?{13}
-m01847	{16}Man{14}{n}I heard this when I was in Soldis:{13}{n}King Selios and the others have gone off to fight the monsters.{13}{n}And riding on a dragon's back, at that. How about that for style?{13}
-m01848	{16}Man{14}{n}I heard this when I was in Soldis:{13}{n}it seems the priestess Barbara stopped the monsters.{13}
-m01849	{16}Man{14}{n}It looks as though the thieves are gathering to rebuild Fangus.{13}
-m01850	{16}Man{14}{n}The Fangus lot often come as far as this town, to practice picking pockets, they say.{13}{n}You had better watch out.{13}
-m01851	{16}Woman{14}{n}Moreston had a town of thieves called Fangus,{13}{n}but I hear the monsters attacked it.{12}{n}Where can the thieves have gone?{13}
-m01852	{16}Woman{14}{n}Moreston had a town of thieves called Fangus,{13}{n}but I hear the monsters attacked it.{13}
-m01853	Where can the thieves have gone?{13}
-m01854	{16}Woman{14}{n}But the monsters are gone,{13}{n}and still nobody has seen any sign of the thieves, they say.{13}
-m01855	{16}Woman{14}{n}The other day I saw the master thief Gale running about with an armful of weapons.{13}{n}What on earth is he up to?{13}
-m01856	{16}Woman{14}{n}The chief of the Fangus thieves is a very old man, they say,{13}{n}but still as lively as ever.{13}{n}In his youth he was known the world over as the master thief Gale.{13}
-m01857	{16}Annie{14}{n}Oh, Cindy, what is it?{13}{n}{1C:3}{n}Cindy go together.{13}{n}{16}Annie{14}{n}What, you are travelling with these people now?{13}{n}I see... What a shame, just when we had become friends.{13}{n}Well then, take care on your journey.{13}{n}{1C:3}{n}Cindy all right.{13}
-m01858	{16}Annie{14}{n}My grandfather is the headman of Faeto.{13}{n}He lives alone and gets lonely, I think, so he is forever bringing perfect strangers home.{13}
-m01859	Just lately he brought home someone called Cindy and has been looking after them,{13}{n}and Cindy seems to have taken a liking to me too.{13}{n}If you ever go to Faeto, do give my love to my grandfather and Cindy.{13}
-m01860	{16}Annie{14}{n}Cindy, you look well.{13}{n}Do go and see my grandfather now and then.{13}
-m01861	{16}Annie{14}{n}Do go and see my grandfather now and then.{13}
-m01862	{16}Annie{14}{n}Oh, Cindy, what is it?{13}{n}{1C:3}{n}Cindy go together.{13}
+m01839	{n}Come again.{13}
+m01840	{16}Old Man{14}{n}Your ticket, please.
+m01841	You don't seem to have a ticket.{13}
+m01842	We leave soon. Better hurry.{13}
+m01843	{13}{n}Have a safe trip.{13}
+m01844	Port of Nasool
+m01845	{16}Man{14}{n}I've gotta head all the way to Soldis now. Wonder if I'll make it back safe.{13}
+m01846	{16}Man{14}{n}When I went to Soldis I heard that King Selios and the others set out to go slay monsters.{13}{n}And they say he rode off on a dragon's back. Pretty cool, huh?{13}
+m01847	{16}Man{14}{n}When I went to Soldis I heard that King Selios and the others set out to go slay monsters.{13}{n}And they say he rode off on a dragon's back. Pretty cool, huh?{13}
+m01848	{16}Man{14}{n}When I went to Soldis, I heard that Priestess Barbara was the one who stopped the monsters.{13}
+m01849	{16}Man{14}{n}Looks like the bandits are gathering to rebuild Fangus.{13}
+m01850	{16}Man{14}{n}The Fungus crowd often come to this town to train as pickpockets. Better watch yourself.{13}
+m01851	{16}Woman{14}{n}There was a bandit town called Fungus near Moreston, but they say monsters attacked it.{13}{n}I wonder where on earth the bandits went?{13}
+m01852	{16}Woman{14}{n}There was a bandit town called Fungus near Moreston, but they say monsters attacked it.{13}
+m01853	I wonder where on earth the bandits went?{13}
+m01854	{16}Woman{14}{n}But even now the monsters are gone, they say no one has seen the bandits at all.{13}
+m01855	{16}Woman{14}{n}The other day I saw Gale the Bandit King running around with a whole load of weapons.{13}{n}What on earth is he planning to do?{13}
+m01856	{16}Woman{14}{n}The boss of the Fangus bandits is supposed to be quite old, but they say he's still really spry.{13}{n}In his youth he roamed the whole world, called Gale the Bandit King, they say.{13}
+m01857	{16}Annie{14}{n}Oh, Cindy, what's wrong?{13}{n}{1C:3}{n}Cindy's with you.{13}{n}{16}Annie{14}{n}Wha-? These{13}{n}folks{13}{n}you've set off traveling with? I see... What a shame, just when you'd grown so close.{13}{n}Well then, take care on your journey.{13}{n}{1C:3}{n}Cindy, are you all right?{13}
+m01858	{16}Annie{14}{n}My grandpa is the elder of Faeto village.{13}{n}He lives alone and gets lonely, so he's always bringing total strangers home.{13}
+m01859	Lately he took in someone named Cindy and is looking after her. And Cindy's grown fond of me too, it seems.{13}{n}If you ever go to Faeto, please give my best to Grandpa and Cindy.{13}
+m01860	{16}Annie{14}{n}Cindy, you look well, huh?{13}{n}Go visit your grandpa once in a while, okay?{13}
+m01861	{16}Annie{14}{n}Drop in on Grandpa now and then, okay?{13}
+m01862	{16}Annie{14}{n}Oh, Cindy, what's wrong?{13}{n}{1C:3}{n}Cindy's with you.{13}
 m01863	{16}Annie{14}{n}What, you are travelling with these people now?{13}
 m01864	{16}Annie{14}{n}What, you are travelling with this person now?{13}
-m01865	I see... What a shame, just when we had become friends.{13}{n}Well then, take care on your journey.{13}{n}{1C:3}{n}Cindy all right.{13}
-m01866	{16}Annie{14}{n}What, you are travelling with these people now?{13}{n}I see... What a shame, just when we had become friends.{13}{n}Well then, take care on your journey.{13}{n}{1C:3}{n}Cindy all right.{13}
-m01867	{16}Annie{14}{n}Oh, I don't see Cindy with you. Has something happened?{13}
+m01865	I see... What a shame, just when we had become friends.{13}{n}Well then, take care on your journey.{13}{n}{1C:3}{n}Cindy, are you all right?{13}
+m01866	{16}Annie{14}{n}Wha-? These{13}{n}folks{13}{n}you've set off traveling with? I see... What a shame, just when you'd grown so close.{13}{n}Well then, take care on your journey.{13}{n}{1C:3}{n}Cindy, are you all right?{13}
+m01867	{16}Annie{14}{n}Oh, Cindy doesn't seem to be here. What happened?{13}
 m01868	{16}Shady Dealer{14}{n}Heh heh heh. Something you want?
 m01869	{0C}Looks like you can't carry any more.{13}
-m01870	{n}Which do you want to buy?
+m01870	{n}Which one you wanna buy?
 m01871	{n}{1D}, eh? Much obliged.{13}
-m01872	{n}Which do you want to sell?
+m01872	{n}Which one you wanna sell?
 m01873	{0C}I'll give you {1E} Gold for {1D}. That suit you?
-m01874	{n}No? Pity.{12}
-m01875	{n}Much obliged.
+m01874	{n}I see. Too bad.{12}
+m01875	{n}Thanks.
 m01876	{n}Come again.{12}
 m01877	{10:0}{1C:0}{n}{11:10}{10:3}Whoa,{11:20}{n}look at{11:10} the muscles on him.{11:10}
 m01878	{10:0}{1C:2}{n}{10:3}My,{11:20} yes!{11:40}{n}He looks so strong{11:8}{n}and dependable.{11:50}
@@ -77,32 +77,32 @@ m01882	{10:0}{16}Drake{1A}{n}{10:3}Ow, ow!{11:20} That hurts...{n}{11:10}
 m01883	{10:3}H-here, I'll give it back, so let go of me.{11:100}
 m01884	{10:0}{1C:0}{n}{10:3}He's really something.{11:15}
 m01885	{10:0}{1C:1}{n}{10:3}Hmph.{11:20}{n}If I got serious, I'd twist him round my little finger.{11:30}
-m01886	{10:0}{1C:2}{n}{10:3}Oh,{11:3} Lando, really.{11:8}
+m01886	{10:0}{1C:2}{n}{10:3}Oh,{11:3} Rando, really.{11:8}
 m01887	{10:0}{1C:1}{n}{10:3}Wh-what is it,{11:15} young lady?{11:30}{n}You look like you've got something to say.{11:20}
 m01888	{10:0}{1C:2}{n}{10:3}I'm sorry.{11:30}
-m01889	{10:4}It is only{11:25} that I don't believe I have ever seen you get serious, Lando...{11:10}
-m01890	{10:0}{1C:0}{n}{10:3}Flora got the better of you there.{11:15}{n}You lose, Lando.{11:20}
+m01889	{10:4}It is only{11:25} that I don't believe I have ever seen you get serious, Rando...{11:10}
+m01890	{10:0}{1C:0}{n}{10:3}Flora got the better of you there.{11:15}{n}You lose, Rando.{11:20}
 m01891	{10:3}Come on,{11:20}{n}enough of this.{11:10}{n}Let's go and look for my father and the others.{11:30}
 m01892	{16}Drake{1A}{n}Urgh, damn it... M-my men... my own men, I tell you...{13}
 m01893	{16}Drake{1A}{n}Ow, that hurts... I'm an injured man, so don't go bumping into me.{13}
 m01894	Faeto Village
-m01895	{16}Headman{14}{n}I am the headman of the village of Faeto.{13}{n}My granddaughter Annie is away in Nasur, and I am lonely without her.{13}
-m01896	{16}Headman{14}{n}You look like travellers. Did you happen to see Cindy in Nasur?{13}{n}Cindy went to visit my granddaughter and is late coming back, so I am worried.{13}
-m01897	{16}Headman{14}{n}Cindy, I shall be lonely again without you,{13}{n}but look after yourself.{13}
-m01898	{16}Headman{14}{n}Cindy, has nothing come back to you yet?{12}{n}Keep your spirits up.{13}
-m01899	{16}Headman{14}{n}Where is Cindy?{13}{n}So Cindy remembered what was forgotten and has gone off somewhere.{13}
-m01900	{16}Old Man{14}{n}You have not seen my grandson, have you?{13}{n}It is good that he is lively, but he is more than I can manage.{13}
-m01901	{16}Old Man{14}{n}This village of Faeto is known as the village of the retired.{13}{n}The young have all gone off to the towns, and only we old folk are left.{13}
-m01902	{16}Old Woman{14}{n}If you go to the town of Corcus,{13}{n}have a word with my friend, old Zira.{13}{n}She knows all the old tales, and you will learn a good deal.{13}
-m01903	{16}Old Woman{14}{n}They say Fangus, the town of thieves, was crushed by the monsters.{13}{n}Where can the thieves have fled?{12}{n}No town would be glad to see them...{13}
-m01904	{16}Old Woman{14}{n}They say Fangus, the town of thieves, was crushed by the monsters,{13}{n}but where can the thieves have fled?{13}
-m01905	{16}Old Woman{14}{n}They say the thieves have been gathering around Fangus of late.{13}{n}What a nuisance they are.{13}
-m01906	{16}Child{14}{n}I'm playing tag with Grandpa,{13}{n}but it's no fun at all.{13}
-m01907	{16}Woman{14}{n}I came from Corcus with my little brother.{13}{n}We ought to visit our grandparents now and then, or it would be hard on them.{13}
-m01908	{16}Woman{14}{n}I came from Corcus with my little brother.{13}
-m01909	We ought to visit our grandparents now and then, or it would be hard on them.{13}
-m01910	We have been here quite a while, but my brother never wants to go home, so I have decided to stay until he tires of it.{13}
-m01911	{16}Woman{14}{n}I came from Corcus with my little brother.{13}{n}We have been here quite a while, but my brother never wants to go home, so I have decided to stay until he tires of it.{13}
+m01895	{16}Headman{14}{n}I'm the elder of Faeto village. My granddaughter Annie's off in Nasool, so it gets a mite lonely here.{13}
+m01896	{16}Headman{14}{n}You folks look like travelers. You didn't happen to see Cindy over in Nasool, did you?{13}{n}She went to visit my granddaughter, but she's late coming back, so I'm worried.{13}
+m01897	{16}Headman{14}{n}Cindy, it'll be lonely again once you're gone, but mind you take care of yourself.{13}
+m01898	{16}Headman{14}{n}Cindy, haven't you remembered something? Keep your spirits up now.{13}
+m01899	{16}Headman{14}{n}Where is Cindy?{13}{n}She remembered something she'd forgotten and went off somewhere.{13}
+m01900	{16}Old Man{14}{n}You haven't seen my grandchild, have you? It's good to have energy, but she's more than I can handle.{13}
+m01901	{16}Old Man{14}{n}This village of Faeto is known as the village of retirees.{13}{n}All the young folk went off to the towns, so now it's nothing but us old ones left.{13}
+m01902	{16}Old Woman{14}{n}If you go to the town of Corcus, you ought to have a word with my friend, old Zira.{13}{n}That old woman knows all the old legends well, so you'll learn a thing or two.{13}
+m01903	{16}Old Woman{14}{n}They say the bandit town of Fungus got crushed by a monster.{13}{n}Where did the bandits flee to? No town would welcome them in, that's for sure...{13}
+m01904	{16}Old Woman{14}{n}They say the bandit town Fangus was crushed by a monster. I wonder where the bandits fled to.{13}
+m01905	{16}Old Woman{14}{n}Lately bandits have been gathering around Fungus, they say. A real nuisance, those ones.{13}
+m01906	{16}Child{14}{n}I'm playing tag with Grandpa, but it's no fun at all.{13}
+m01907	{16}Woman{14}{n}I brought my little brother and came from Corcus. It'd be sad not to visit the old folks once in a while, right?{13}
+m01908	{16}Woman{14}{n}I came from Corx with my little brother.{13}
+m01909	Every now and then we've got to visit the grandparents, or it'd be too sad for them.{13}
+m01910	We've been here a good while, but my brother won't go home, so I've decided we'll stay till he gets tired of it.{13}
+m01911	{16}Woman{14}{n}I came from Corcus with my little brother.{13}{n}We've been here a good while, but my brother won't go home, so we're staying till he's had enough.{13}
 m01912	{10:0}{16}Man{14}{n}{10:2}Y... you...{11:20}
 m01913	{10:0}{1C:1}{n}{10:4}Stop it,{11:10} you iron-masked lout!{11:50}
 m01914	{10:4}I'm the one who made fun of you.{11:30} Atlas had nothing to do with it!{11:20}
@@ -118,7 +118,7 @@ m01923	{10:0}{16}Headman{14}{n}{10:3}Cindy{11:28}{n}seems to have lost all memor
 m01924	{10:3}and remembers nothing{11:30} but the name.{11:60}
 m01925	{10:3}The other day{11:27} Cindy wandered into this village,{11:20}{n}so I am looking after him at my house.{11:31}
 m01926	{10:0}{1C:1}{n}{10:3}I can't make this guy out.{11:30}
-m01927	{10:0}{1C:2}{n}{10:3}Lando,{11:20}{n}you must not say such rude things.{11:30}
+m01927	{10:0}{1C:2}{n}{10:3}Rando,{11:20}{n}you must not say such rude things.{11:30}
 m01928	{10:3}And{11:30} as for the name,{11:30}{n}it suits him very well.{11:10} It's sweet.{11:50}
 m01929	{10:0}{1C:1}{n}{10:3}Tell me,{11:10} young lady.{11:20}
 m01930	{10:3}Just suppose{11:10}{n}my name{11:30} was Flora. What would you think?{11:38}
@@ -152,100 +152,100 @@ m01957	{10:0}{16}Headman{14}{n}{10:3}Thank you very much.{11:60}
 m01958	{10:3}Cindy,{11:20}{n}I shall be lonely{11:10}{n}without you,{11:20}
 m01959	{10:3}but if your heart is so set on it,{11:20} there is no help for it.{11:20}{n}{11:30}Look{11:30} after yourself.{11:30}
 m01960	{18}Cindy joined the party.{14}
-m01961	Town of Corcus
-m01962	{16}Aide{14}{n}In all Iselhasa, only Moreston is a republic.{13}{n}For my part, I have served as aide to President Hans for twenty years.{13}
-m01963	{16}Aide{14}{n}Until now I thought our soldiers quite dependable.{13}{n}But I see only too well that, as the President says, we must be far stricter with them.{13}
-m01964	{16}Official{14}{n}Restoring the Crystal Tower takes all sorts of paperwork.{13}{n}Oh, so busy, so busy.{13}
-m01965	{16}Official{14}{n}Sending the soldiers out takes all sorts of paperwork.{13}{n}Oh, so busy, so busy.{13}
-m01966	{16}Official{14}{n}Stepping up the soldiers' training takes all sorts of paperwork.{13}{n}Oh, so busy, so busy.{13}
-m01967	{16}Official{14}{n}Phew... Office work wears a man out.{13}{n}I have to sit here in a daze all day long.{13}{n}I must have been sitting in a daze like this for twenty years now.{13}
-m01968	{16}Official{14}{n}President Hans really listens to what the people have to say. He is a very good president.{13}{n}That is why he has held the office for close to twenty years.{13}
-m01969	{16}Official{14}{n}President Hans really listens to what the people have to say. He is a very good president.{13}
-m01970	{16}Woman{14}{n}I heard a rumor that the evil god the heroes destroyed long ago has risen again.{13}{n}Can it be true?{13}
-m01971	{16}Zira{14}{n}Hmmm! Travellers, are you? Then I shall tell you a fine tale.{13}{n}Long ago the goddess Freya rescued our ancestors from the dark power of the evil god and led them to this land.{13}{n}She gave them speech, and taught them much wisdom.{13}{n}Freya is the great mother of all humankind.{13}{n}Well? Were you moved?{13}
-m01972	{16}Girl{14}{n}My grandmother knows ever so many old tales.{13}{n}Thanks to her, I have learned all sorts of them myself.{13}
-m01973	{16}Woman{14}{n}When I was a child,{13}{n}there was a time when monsters roamed about, just as they do now.{13}{n}{16}Woman{14}{n}King Selios and his companions put things right then, I am told.{13}{n}I do hope they will do the same this time.{13}
-m01974	{16}Woman{14}{n}Listen, listen.{13}{n}King Selios and the others came here riding on a dragon.{13}{n}Then they got back on the dragon and flew away,{13}{n}and I am sure they went to fight the monsters.{13}{n}What a relief. If we hold out a little longer, there will be peace again.{13}
-m01975	{16}Woman{14}{n}Listen, listen.{13}{n}They say King Selios and the others have gone to fight the monsters.{13}{n}What a relief. If we hold out a little longer, there will be peace again.{13}
-m01976	{16}Woman{14}{n}What a relief that we have peace again.{13}{n}But they say only Soldis and Moreston are at peace.{13}{n}Poor things. I do hope the whole world has peace soon.{13}
-m01977	{1C:2}{n}I think this lady and I would get along.{13}{n}{1C:1}{n}Leave it, young lady. This is no time for that.{13}{n}{1C:2}{n}I'm sorry... But my one wish is for everyone in the world to be happy.{13}{n}{1C:1}{n}Yeah, yeah, I know. I've heard that a few hundred times already.{13}
-m01978	{16}Woman{14}{n}What a relief that we have peace again.{13}
-m01979	{16}Soldier{14}{n}In the great earthquake long ago, a tower with a long history, the Crystal Tower, came down.{13}{n}The President means to restore it somehow, it seems.{13}
-m01980	{16}Soldier{14}{n}The thieves who had fled to the Wolf's Mouth{13}{n}are trying to rebuild the town of Fangus, I hear.{13}
-m01981	{16}Soldier{14}{n}Where can the thieves of Fangus have gone?{13}{n}There were so many of them...{13}
-m01982	{16}Soldier{14}{n}The thieves of Fangus had fled to the Wolf's Mouth. I was the one who found them.{13}
-m01983	{16}Soldier{14}{n}They say our training is to be made harder,{13}{n}but it is hard enough as it is.{13}
-m01984	{16}Hans{14}{n}Ah, Prince Atlas. The thieves had fled deep into the Wolf's Mouth.{13}{n}We questioned them there, but none of them knew anything.{13}{n}I only hope King Selios is safe.{13}
-m01985	{16}Hans{14}{n}Ah, Prince Atlas. I hear you have learned where King Selios is...{13}{n}We were of no use to you at all, and I am ashamed of it.{13}
-m01986	{16}Hans{14}{n}When I think of the other day,{13}{n}I feel we must train our soldiers far harder from now on.{13}
-m01987	{16}Hans{14}{n}King Selios and the others were here the other day.{13}{n}There is to be a great announcement soon,{13}{n}and it has to do with their disappearance, I am told.{13}
+m01961	Corcus Town
+m01962	{16}Aide{14}{n}Moleston is the only place in all Iselharsa that has a republic.{13}{n}By the way, for twenty whole years I've served President Hans{13}{n}as his aide.{13}
+m01963	{16}Aide{14}{n}Up to now I'd thought our nation's soldiers were quite reliable.{13}{n}But just as the President says, I keenly feel we must be far stricter.{13}
+m01964	{16}Official{14}{n}Restoring the Crystal Tower takes all sorts of paperwork. Ah, so busy, so busy.{13}
+m01965	{16}Official{14}{n}Deploying the soldiers takes all sorts of paperwork. Ah, so busy, so busy.{13}
+m01966	{16}Official{14}{n}Stepping up the soldiers' training takes all sorts of paperwork, you know. Oh, so busy, so busy!{13}
+m01967	{16}Official{14}{n}Phew... Desk work wears you out too. I've got to sit here spacing out all day long, after all.{13}{n}I've been loafing around like this for close to 20 years now, I reckon.{13}
+m01968	{16}Official{14}{n}President Hans listens to the people's voice with real care. He's a very good president.{13}{n}That's why he's served as president for nearly twenty years now.{13}
+m01969	{16}Official{14}{n}President Hans is a fine president who truly takes the people's voices to heart.{13}
+m01970	{16}Woman{14}{n}I heard a rumor the evil god the heroes destroyed long ago has come back. I wonder if it's true.{13}
+m01971	{16}Zira{14}{n}Hrmmm. You lot are travelers, aren't you? Let me tell you a good tale.{13}{n}Long ago, the goddess Freya saved our ancestors from the evil god's dark power and led them to this land.{13}{n}And she gave our ancestors language, and granted them much wisdom.{13}{n}Lady Freya is the great mother of all us humans.{13}{n}Well? Are you moved?{13}
+m01972	{16}Girl{14}{n}My grandma knows lots of old tales.{13}{n}Thanks to her, I've learned all sorts of stories too.{13}
+m01973	{16}Woman{14}{n}When I was a child, monsters roamed about back then, just like now.{13}{n}{16}Woman{14}{n}Lord Selios and the others sorted it out somehow that time. I wonder if they'll do it again this time too.{13}
+m01974	{16}Woman{14}{n}Hey, hey, listen! Lord Selios and the others came here riding a dragon!{13}{n}After that they flew off again on the dragon, but I bet they went to go slay the monsters.{13}{n}Oh, I'm so glad. If we just hold on a little longer, peace will return.{13}
+m01975	{16}Woman{14}{n}Hey, hey, listen! I heard Lord Selios and the others went off to slay the monsters.{13}{n}Oh, how wonderful! Just a little more patience and peace will return.{13}
+m01976	{16}Woman{14}{n}Oh, how wonderful, peace returning! But it seems only Soldis and Moreston are at peace.{13}{n}Poor things. Won't the whole world find peace soon?{13}
+m01977	{1C:2}{n}This fellow seems like a kindred spirit of mine.{13}{n}{1C:1}{n}Cut it out, miss. This is no time for that kind of talk.{13}{n}{1C:2}{n}I'm sorry... But for everyone in the world to be happy is my dearest wish.{13}{n}{1C:1}{n}Yeah, yeah, I get it, I get it. I've heard that story hundreds of times already.{13}
+m01978	{16}Woman{14}{n}Oh, I'm so glad. Peace has returned again.{13}
+m01979	{16}Soldier{14}{n}Long ago, a great earthquake toppled the Crystal Tower, a tower rich in history.{13}{n}The president seems to be trying to find some way to restore it.{13}
+m01980	{16}Soldier{14}{n}They say the bandits who fled to Wolf's Maw are trying to rebuild the town of Fungus.{13}
+m01981	{16}Soldier{14}{n}Where did the bandits of Fungus go off to? There were so many of them...{13}
+m01982	{16}Soldier{14}{n}The bandits in Fungus had fled to the Wolf's Mouth. I'm the one who hunted them down.{13}
+m01983	{16}Soldier{14}{n}They say the training's getting stricter from now, but it's already pretty strict even now.{13}
+m01984	{16}Hans{14}{n}Well, well, Prince Atlas. The bandits had fled deep into the Wolf's Mouth.{13}{n}We asked around there, but no one had any idea. I only hope King Selios is safe.{13}
+m01985	{16}Hans{14}{n}Ah, Prince Atlas. It seems King Selios' whereabouts have been found...{13}{n}We could be of no help at all. It is shameful beyond words.{13}
+m01986	{16}Hans{14}{n}After what happened the other day, I feel we must step up the soldiers' training from now on.{13}
+m01987	{16}Hans{14}{n}Lord Selios and his party came here just the other day.{13}{n}They say a big announcement is coming soon, and that it has to do with Lord Selios and his party going missing.{13}
 m01988	{16}Spell Seller{14}{n}Welcome.{13}
-m01989	{0C}Oh, you can't carry any more.{13}
-m01990	{n}What are you looking for?
-m01991	{n}Please come again.{13}
+m01989	{0C}Sir, you can't carry any more.{13}
+m01990	{n}What would you like?
+m01991	{n}Come again!{13}
 m01992	{16}Hans{14}{n}
-m01993	Oh, Prince Atlas. What brings you here this time?{13}
-m01994	I am Hans, the President. And who might you be?{13}
-m01995	{1C:0}{n}How do you do. I am Atlas, prince of the Kingdom of Farlayne.{13}{n}{16}Hans{14}{n}What, the son of King Selios! It is an honor to meet you.{13}
-m01996	But what brings you here in such dangerous times?{13}
-m01997	{1C:0}{n}I heard that my father was on his way here...{13}{n}{16}Hans{14}{n}Yes, King Selios did come here, but...{13}{n}{1C:1}{n}Yeah, yeah, I know. We've just missed him again, right?{13}
-m01998	{16}Hans{14}{n}Well, yes...{13}{n}The fact is, there is a man named Gale, a childhood friend of mine whom King Selios also knows.{13}{n}Gale is the grandson of the chief of the Fangus thieves,{13}{n}and one of those same heroes.{13}{n}So King Selios said he would go and see him too, and set out,{13}
+m01993	Oh, if it isn't Prince Atlas. What brings you here this time?{13}
+m01994	I am President Hans. And who might you be?{13}
+m01995	{1C:0}{n}A pleasure. I am Atlas, prince of the Kingdom of Farleyn.{13}{n}{16}Hans{14}{n}What? King Selios's son? It is an honor to meet you.{13}
+m01996	But what brings you here, in such danger?{13}
+m01997	{1C:0}{n}I heard my father was headed this way...{13}{n}{16}Hans{14}{n}Yes, King Selios did indeed come by...{13}{n}{1C:1}{n}Ah, I know, I know. You'll say we missed each other again, right?{13}
+m01998	{16}Hans{14}{n}Well, yes...{13}{n}The truth is, I have a childhood friend named Gale who also knew King Selios.{13}{n}Gale is grandson of the Fungus bandit chief, but he is also one of the famed heroes.{13}{n}So King Selios said he would go meet him too and set out, but we've had no word from him since.{13}
 m01999	and since then, however long we wait, there has been no word.{13}{n}The thieves might be able to tell us something,{13}{n}but Fangus was attacked by monsters, and no one knows where they are either.{13}{n}I am worried too, so I have my soldiers searching for any trace,{13}
 m02000	but so far, of neither...{13}{n}{1C:0}{n}I see... Father...{13}{n}{16}Hans{14}{n}
-m02001	I expect the thieves are hiding somewhere...{13}
-m02002	{1C:0}{n}Has my father not come here?{13}
+m02001	The bandits are probably hiding somewhere...{13}
+m02002	{1C:0}{n}Has my father come here?{13}
 m02003	{16}Hans{14}{n}No.{n}
-m02004	Is King Selios on his way here?{13}
-m02005	{1C:1}{n}Looks like getting ahead of him is no good either.{13}{n}Let's give up and go back to Soldis.{13}
+m02004	Lord Selios is coming here?{13}
+m02005	{1C:1}{n}Looks like getting ahead of him won't work. Let's give up and head back to Soldis.{13}
 m02006	Wolf's Mouth
 m02007	{1C:8} and the others read the stone tablet.{13}{n}"Do not touch the treasure in this room.{n}Master Thief Gale"{13}
 m02008	{1C:8} and the others read the stone tablet.{13}{n}"Do not run in this corridor.{n}Master Thief Gale"{13}
 m02009	{18}The door will not open.{14}{13}
-m02010	{16}Drake{14}{n}Wh-what is it, you lot? Want that box stopped again?{13}{n}It's a bother, but it's for Gale III. I'll do it.{13}{n}I'll go on ahead, so hurry up.{13}
-m02011	{16}Drake{14}{n}Wh-what is it, you lot? Want that box stopped again?{13}{n}It's a bother, but it's for Gale III. I'll do it.{13}{n}Oh, all right, I'll do it.{13}{n}I'll go on ahead, so hurry up.{13}
-m02012	{16}Thief{14}{n}Who are you lot? I'm surprised you got this far.{13}{n}But all you'll get in a place like this is your pockets picked.{13}{n}Go home before something nasty happens to you.{13}
-m02013	{16}Thief{14}{n}Where can Master Thief Gale have gone?{13}{n}After that great earthquake he said "I'm off for a walk," same as always, and that was the last we saw of him.{13}{n}He's not the man to be done in by monsters...{13}
-m02014	{16}Thief{14}{n}Where can Master Thief Gale have gone?{13}{n}After that great earthquake he said "I'm off for a walk," same as always, and that was the last we saw of him.{13}
-m02015	{16}Thief{14}{n}Master Thief Gale came back the other day.{13}{n}But he soon said "I'm off for a walk," same as always, and out he went again.{13}
-m02016	{16}Thief{14}{n}Gale III is one of the heroes who brought down the evil god, you know.{13}{n}Maybe that's why he swears he'll never take over from Master Thief Gale,{13}{n}and the two of them are always quarrelling.{13}
-m02017	Eh? He's out just now.{13}{n}Someone turned up who said he was an old friend, they went off together, and that's the last we saw.{13}{n}He was talking to that Drake before he left, so ask him. He might know something.{13}
-m02018	{16}Thief{14}{n}Gale III is one of the heroes, you know.{13}{n}So he says he won't take over from Master Thief Gale,{13}{n}and the two of them are always quarrelling.{13}
-m02019	{16}Thief{14}{n}Drake's man hasn't been back for a while. Got himself caught, maybe.{13}{n}Come to think of it, Drake's been acting odd lately too.{13}{n}What's up with those two?{13}
-m02020	{16}Thief{14}{n}Drake's man hasn't been back for ages. What's happened to him?{13}
-m02021	{16}Thief{14}{n}Try as hard as you like, this door is made never to open.{13}{n}The man who built it says so, so there's no mistake.{12}{n}Don't waste your time.{13}
-m02022	{16}Thief{14}{n}That Drake, ever since his man went missing,{13}{n}he's gone right off his head.{13}{n}He always looks scared, and he goes off somewhere every day.{13}{n}What on earth has got into him?{13}
-m02023	{16}Thief{14}{n}I thought Drake was grieving because his man is gone,{13}{n}but it doesn't look like that.{12}{n}He seems scared of something, and he goes off somewhere every day.{13}{n}What on earth is he up to?{13}
-m02024	{16}Thief{14}{n}That Drake goes off somewhere every day.{13}{n}What on earth is he up to?{13}
-m02025	{16}Drake{14}{n}Wh-what is it, you lot? Leave me alone.{13}
-m02026	{1C:3}{n}You took money.{13}{n}{16}Drake{14}{n}Gah! Y-you're the one who picked a fight with me in Nasur...{13}{n}{1C:1}{n}What are you talking about? It was the other way round. You tried to steal Cindy's money.{13}
-m02027	{1C:0}{n}Never mind that. There is something I want to ask you.{13}{n}{16}Drake{14}{n}Wh-what? I don't know anything.{13}{n}{1C:0}{n}Do you know where Gale III has gone?{13}{n}{16}Drake{14}{n}I told you, I don't know anything.{13}
-m02028	{1C:1}{n}You do know Gale III and the others went out and never came back.{13}{n}{16}Drake{14}{n}Well now, I've no idea what you mean.{13}{n}{1C:1}{n}I see. That's clear enough.{13}{n}I'm quick on the uptake, so I don't mind.{13}{n}But Cindy here won't follow unless you explain a bit more.{13}
-m02029	Right, Cindy?{13}{n}{18}Cindy glared hard into Drake's face.{14}{13}{n}{16}Drake{14}{n}Urk... A-all right. I'll talk, so spare me.{13}{n}Gale III went into a cave west of here called the Mouth of the Abyss.{13}{n}{1C:0}{n}A cave? Why would he go there?{13}
-m02030	{16}Drake{14}{n}Ahh, there's no help for it. I'll tell you everything.{13}{n}The Mouth of the Abyss is a hole the last great earthquake opened up, and monsters came out of it.{13}{n}{1C:0}{n}So it was not only the Dragon's Eggs.{13}{n}{16}Drake{14}{n}Right. But that was before they started coming out of the Dragon's Eggs.{13}
-m02031	And there were only five of them then.{13}{n}It was just me and my man at the time,{13}{n}but the monsters were slow and looked weak, so we jumped them, meaning to finish them off.{13}{n}We had done for four of them in no time{13}{n}when there was a great noise from the last one, and my man fell down and never moved again.{13}
-m02032	I saw that, thought I'd be next, got scared and ran.{13}{n}Even when I knew the monster wasn't coming after me, I was scared, so scared...{13}{n}When I think that a whole crowd of its kind might come out of that hole...{13}{n}I didn't want anyone to know about this,{13}
+m02010	{16}Drake{14}{n}W-what is it, you lot? Want me to stop that box again?{13}{n}It's a pain, but it's for Lord Gale III. Fine, I'll do it.{13}{n}I'm going on ahead, so hurry up!{13}
+m02011	{16}Drake{14}{n}W-what is it, you lot? Want me to stop that box again?{13}{n}It's a pain, but it's for Lord Gale III. Fine, I'll do it.{13}{n}I'm going on ahead, so hurry up!{13}
+m02012	{16}Thief{14}{n}What's this? You again? Surprised you made it this far.{13}{n}But come to a place like this and all you'll get is your money picked. Head home before something nasty happens.{13}
+m02013	{16}Thief{14}{n}Where could Gale the Bandit King have run off to?{13}{n}After that great quake, like always he said "off for a walk" and headed out. That was the last of him.{13}{n}No way a guy like him gets done in by monsters...{13}
+m02014	{16}Thief{14}{n}Where could Gale the Bandit King have run off to?{13}{n}After that great quake, like always he said "off for a walk" and headed out. That was the last of him.{13}
+m02015	{16}Thief{14}{n}Gale the Bandit King came back the other day.{13}{n}But right away, same as always, he said "goin' for a walk" and headed out again.{13}
+m02016	{16}Thief{14}{n}Lord Gale III is one of the heroes who defeated the evil god, you know.{13}{n}Maybe that's why he's always quarreling, saying he'll never succeed Lord Gale the Bandit King.{13}
+m02017	Oh, he's out right now. Some fellow claiming to be an old friend came by, and he left with him and hasn't been back.{13}{n}Before that he was talking with that Drake fellow, so if you ask him, maybe he knows something.{13}
+m02018	{16}Thief{14}{n}Lord Gale III is one of the heroes, you know.{13}{n}That's why he's always picking fights, saying he won't take up the name of Gale the Bandit King.{13}
+m02019	{16}Thief{14}{n}Drake's henchman hasn't come back for a while now... Wonder if he got caught.{13}{n}Come to think of it, Drake's been acting strange lately too. What's up with those guys?{13}
+m02020	{16}Thief{14}{n}Drake's henchman still hasn't come back. I wonder what happened to him.{13}
+m02021	{16}Thief{14}{n}No matter how hard you try, this door will never, ever open.{13}{n}The guy who built it says so, so no mistake. Quit wasting your time.{13}
+m02022	{16}Thief{14}{n}That Drake -- ever since his henchman vanished, he's gone completely off his head.{13}{n}He always looks scared, and every day he goes off somewhere. What on earth's gotten into him?{13}
+m02023	{16}Thief{14}{n}Thought Drake was sad his henchman vanished, but doesn't seem so.{13}{n}He seems scared of something, heading out somewhere every day. What on earth is he up to?{13}
+m02024	{16}Thief{14}{n}That Drake heads off somewhere every single day.{13}{n}Just what is he up to?{13}
+m02025	{16}Drake{14}{n}Wh-what do you want? Just leave me alone, will ya.{13}
+m02026	{1C:3}{n}You! You took my money!{13}{n}{16}Drake{14}{n}Gah! Y-you're the one who picked a fight with me back in Nasool...{13}{n}{1C:1}{n}What're you on about? It's the other way round -- you tried to steal money from Cindy!{13}
+m02027	{1C:0}{n}Never mind that. There's something I want to ask you.{13}{n}{16}Drake{14}{n}Wh-what? I don't know anything.{13}{n}{1C:0}{n}You know where Gale III went?{13}{n}{16}Drake{14}{n}Like I said, I don't know a thing!{13}
+m02028	{1C:1}{n}You know Gale III and his men went off and never came back, right?{13}{n}{16}Drake{14}{n}Beats me what you're talking about.{13}{n}{1C:1}{n}I see. Got it now.{13}{n}I'm an easygoing guy, so I don't mind. But Cindy here won't buy it unless you spell things out a little more clearly.{13}
+m02029	Right, Cindy?{13}{n}{18}Cindy fixed Drake with a hard, steady glare.{14}{13}{n}{16}Drake{14}{n}Ugh... a-all right! I'll talk, just spare me!{13}{n}Lord Gale III went into a cave to the west of here, the one called the Abyss Mouth.{13}{n}{1C:0}{n}A cave? Why'd he go somewhere like that?{13}
+m02030	{16}Drake{14}{n}Aah, fine, fine. I'll tell you everything.{13}{n}The Abyss Mouth is a hole that opened in the recent earthquake, and Monster came crawling out of it.{13}{n}{1C:0}{n}So it wasn't just dragon eggs?{13}{n}{16}Drake{14}{n}Yeah, but that was before they started hatching from dragon eggs.{13}
+m02031	And back then there were only five of them.{13}{n}It was just me and my henchman then. The Monster moved slow and looked weak, so I jumped in to wipe them out.{13}{n}I took out four in no time, but then a huge noise came from the last one, and my henchman dropped and stopped moving.{13}
+m02032	When I saw that, I figured I was next. I got scared and ran for it.{13}{n}Even once I knew the Monster wasn't coming after me, I was scared out of my wits...{13}{n}Just thinking a whole swarm of Monster might come pouring out of that hole...{13}
 m02033	but I thought it would be too late once its kind came out, so I told Gale III the whole story.{13}{n}Master Thief Gale was already missing by then, you see.{13}{n}Then Gale III brought out an ancient box called the Puazo Box{13}{n}and told me to set it at the Mouth of the Abyss.{13}{n}It gives off a poison mist all round it, and that has kept the monsters from coming out.{13}
-m02034	{1C:0}{n}And Gale III and the others have never come out of that hole...{13}{n}{16}Drake{14}{n}Yeah, that's about it.{13}{n}It's been on my mind, but I didn't have the nerve to go in alone...{13}{n}{1C:0}{n}Right. We'll go into that hole too.{13}{n}{16}Drake{14}{n}A-are you lot serious?{13}{n}{1C:1}{n}'Course we are.{13}
-m02035	{16}Drake{14}{n}So you'll look for Gale III?{13}{n}Then I'll stop the Puazo Box in that cave for you. I'll go on ahead, so follow me.{13}
-m02036	{16}Drake{14}{n}Want that box stopped again?{13}{n}What a bother you are. All right, wait a moment.{13}
+m02034	{1C:0}{n}And so Gale III and his men still haven't come out of that hole...{13}{n}{16}Drake{14}{n}Yeah, that's how it is. I've been worried too, but I never had the guts to go in alone...{13}{n}{1C:0}{n}All right. Let's go into that hole too.{13}{n}{16}Drake{14}{n}Y-you're serious?{13}{n}{1C:1}{n}You bet we are.{13}
+m02035	{16}Drake{14}{n}I see. So you'll go look for Lord Gale III?{13}{n}Then I'll stop the Puazo Box in that cave. I'll go on ahead, so come after me.{13}
+m02036	{16}Drake{14}{n}You want me to stop that box again? What a pain you lot are. Fine, wait a sec.{13}
 m02037	{16}Gale III{14}{n}
-m02038	Who the hell are you?{12}{n}Hm, could you be Selios's...?{13}{n}{1C:0}{n}Yes, I am Atlas.{13}{n}{16}Gale III{14}{n}I see, Selios's brat.{13}{n}Takes me back. Twenty years gone since then, eh.{13}{n}So, what are you here for?{n}
-m02039	It's crawling with monsters out there.{13}{n}Better get back to Farlayne before you get hurt.{13}
-m02040	{16}Thief{14}{n}Gale II goes by the name of Ralph.{13}{n}He's turned archaeologist, with an assistant and all.{12}{n}Haven't seen him lately either. Where has he got to?{13}
-m02041	{16}Thief{14}{n}This treasure is the thing Master Gale prizes most, so nobody gets to touch it.{13}{n}Between you and me, they say there's a Silver Flute inside.{13}
-m02042	Mouth of Abyss
-m02043	{16}Drake{14}{n}Get in quick while the poison mist is gone.{13}{n}It comes back after a little while, so watch yourselves.{13}
-m02044	{16}Drake{14}{n}Whoa!? How come you're on that side... Oh, never mind.{13}
-m02045	{1C:2}{n}Oh, wait a moment.{13}{n}{1C:0}{n}My body is starting to go numb.{13}{n}{1C:1}{n}That's the Puazo poison. It's dangerous, so let's turn back.{13}
-m02046	{1C:1}{n}Nothing for it but to fetch Drake again and have him stop the Puazo Box.{13}
-m02047	{1C:1}{n}Any longer in here and we'll pass out. It's dangerous, so let's turn back.{13}
+m02038	What the? Who the heck are you?{12}{n}Hm? Don't tell me... Selios's kid?{13}{n}{1C:0}{n}Yes. I'm Atlas.{13}{n}{16}Gale III{14}{n}So you're Selios's brat, huh. Brings back memories... 20 whole years have gone by since then.{13}{n}So, what'd you come here for?{n}
+m02039	It's crawling with Monster out there. Better head back to Farleyn before you get hurt.{13}
+m02040	{16}Thief{14}{n}Gale II goes by the name Ralph and has become an archaeologist. He's even got an assistant.{13}{n}I haven't seen him around lately either. Where could he have gone?{13}
+m02041	{16}Thief{14}{n}This treasure is Gale the Bandit King's most prized possession, so I can't let anyone touch it.{13}{n}Just between us, they say there's a silver flute inside this thing.{13}
+m02042	Abyss Mouth
+m02043	{16}Drake{14}{n}Get inside quick, while the poison mist is gone.{13}{n}The mist comes back after a bit, so be careful.{13}
+m02044	{16}Drake{14}{n}Huh!? Why from over there... Ah, whatever.{13}
+m02045	{1C:2}{n}Oh, hold on a sec.{13}{n}{1C:0}{n}My body's going numb...{13}{n}{1C:1}{n}This is the same poison as Puazo. It's dangerous, let's turn back.{13}
+m02046	{1C:1}{n}We'll have to bring Drake back again to stop the Puazo.{13}
+m02047	{1C:1}{n}Stay any longer and we'll pass out. Too dangerous, let's turn back.{13}
 m02048	{1C:3}{n}Call Drake.{13}
-m02049	{1C:3}{n}Puazo Box. Pass out.{12}{n}Use Warp.{13}
-m02050	{1C:1}{n}The Puazo Box is up ahead, so go any further and we'll pass out.{13}{n}If we're leaving, let's use a Warp Wing.{13}
+m02049	{1C:3}{n}Puazo box: pass out.{12}{n}Use Warp.{13}
+m02050	{1C:1}{n}There's a Puazo box ahead, so go any further and we'll pass out.{13}{n}If we're heading out, let's use a Warp Wing.{13}
 m02051	{10:0}{16}Guard{14}{n}{10:3}Hmph.{11:30} So it was{11:10}{n}worth keeping watch{11:10}{n}here after all.{11:30}
 m02052	{10:0}{16}Guard{14}{n}{10:3}Yes.{11:30} These look weaker than the last lot,{11:20} so we won't need the sleep mushroom.{11:30}
 m02053	{10:0}{16}Guard{14}{n}{10:3}Right.{11:30} Get them!{11:30}
-m02054	Chapter 1: The Abyss Opens{n}{n}        The End{12}
+m02054	Chapter 1: The Open Abyss The End{12}
 m02055	A Lemming Plus and a Splasher appeared!{12}
 m02056	A Lemming Plus appeared!{12}
 m02057	Lemming Plus A
@@ -314,7 +314,7 @@ m02119	{1B} is losing height.{12}{n}
 m02120	Bacara B
 m02121	An Igna Envoy and a Barreto appeared!{12}
 m02122	Barreto
-m02123	{16}{1B}{1A} cast Silence!{n}
+m02123	{16}{1B}{1A} cast Sailes!{n}
 m02124	With the last of its strength, {16}Barreto{1A} cast Res on {07}!{12}{n}
 m02125	Igna Envoy A
 m02126	{1B} gripped its staff.{12}{n}

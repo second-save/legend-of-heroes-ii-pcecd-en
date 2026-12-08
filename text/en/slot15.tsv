@@ -1,30 +1,30 @@
 m03505	Resolve Stairs
 m03506	Hall of Resolve
-m03507	{16}Garby{14}{n}Do not worry about me. Go and make the dream of all these years come true.{13}
-m03508	{16}Leicia{14}{n}How did you come to be here?{13}{n}I know. You used that Warp Wing thing again.{13}
-m03509	{10:0}{16}Garby{14}{n}{10:3}So you came,{11:20} foolish Resistance{11:20}{n}who defy His Imperial Majesty.{11:40}
+m03507	{16}Garvey{14}{n}Don't worry about me. Go make your long-held dream come true.{13}
+m03508	{16}Leisha{14}{n}Why are you all here?{13}{n}I get it. You used that Warp Wing thing again, didn't you?{13}
+m03509	{10:0}{16}Garvey{14}{n}{10:3}So you came,{11:20} foolish Resistance{11:20}{n}who defy His Imperial Majesty.{11:40}
 m03510	{10:3}My mission{11:30}{n}is to guard His Majesty.{11:80}
 m03511	{10:3}Past this point{11:5}{n}no one shall go.{11:30}
-m03512	{10:0}{16}Garby{14}{n}{10:3}Wh-{11:30}what!?{n}{10:3}That tune...{11:20}
+m03512	{10:0}{16}Garvey{14}{n}{10:3}Wh-{11:30}what!?{n}{10:3}That tune...{11:20}
 m03513	{10:3}M-{11:20}my body...
-m03514	{10:0}{16}Leicia{14}{n}{10:3}Father!?{11:60}
+m03514	{10:0}{16}Leisha{14}{n}{10:3}Father!?{11:60}
 m03515	{10:3}It is you, Father!{11:40}
-m03516	{10:0}{16}Garby{14}{n}{10:3}Oh, Leicia!{11:30}{n}What was I{n}doing{11:10} here?{11:65}
+m03516	{10:0}{16}Garvey{14}{n}{10:3}Oh, Leisha!{11:30}{n}What was I{n}doing{11:10} here?{11:65}
 m03517	{10:2}The Guards{11:25} caught me,{11:30}{n}took me to the castle,{11:40} and did{n}something to me on a strange{11:5}{n}{10:3}table. That much I remember...{11:5}
-m03518	{10:0}{1C:0}{n}{10:3}Garby,{11:30} you have{11:30}{n}only been{11:40} unconscious{n}ever since.{11:50}
-m03519	{10:0}{16}Leicia{14}{n}{10:3}Atlas...{11:10}
-m03520	{10:0}{16}Garby{14}{n}{10:3}By the way,{11:30}{n}has the{11:5} last battle{11:5}{n}begun at last?{11:20}
-m03521	{10:0}{16}Leicia{14}{n}{10:3}Yes.{11:30}
+m03518	{10:0}{1C:0}{n}{10:3}Garvey,{11:30} you have{11:30}{n}only been{11:40} unconscious{n}ever since.{11:50}
+m03519	{10:0}{16}Leisha{14}{n}{10:3}Atlas...{11:10}
+m03520	{10:0}{16}Garvey{14}{n}{10:3}By the way,{11:30}{n}has the{11:5} last battle{11:5}{n}begun at last?{11:20}
+m03521	{10:0}{16}Leisha{14}{n}{10:3}Yes.{11:30}
 m03522	{10:3}At last{n}we have found someone{n}fit to lead us.{11:40}
 m03523	{10:3}The rest can wait.{11:20}{n}Father,{11:15} will you{n}wait for us here?{11:35}
 m03524	{10:3}We want to bring the Emperor{n}down before he gains his power.{11:20}
-m03525	{10:0}{16}Garby{14}{n}{10:3}Of course.{11:40}{n}Never mind me.{11:40}{n}Go and bring him down.{11:90}
+m03525	{10:0}{16}Garvey{14}{n}{10:3}Of course.{11:40}{n}Never mind me.{11:40}{n}Go and bring him down.{11:90}
 m03526	{10:0}{1C:1}{n}{10:3}Right,{11:30} let's get after{n}the Emperor, quick.{11:20}
 m03527	{10:0}{1C:0}{n}{10:5}Wait a moment.{11:25}
 m03528	{10:3}The Emperor{11:60} will be stronger{n}than any enemy{11:40} we have{n}fought until now.{11:80}
 m03529	{10:3}I cannot{11:50} put you{n}in any more danger.{11:90}
 m03530	{10:3}From here{11:50}{n}I go on alone.{11:40}{n}All of you,{11:10} wait{n}for me here.{11:5}
-m03531	{10:0}{16}Leicia{14}{n}{10:3}What are you saying?{11:25}
+m03531	{10:0}{16}Leisha{14}{n}{10:3}What are you saying?{11:25}
 m03532	{10:3}I am going, whatever you say.{11:30}{n}This is{n}our own fight.{11:25}
 m03533	{10:0}{1C:2}{n}{10:3}And I{11:25}{n}must go too,{11:15}{n}for Freya's sake.{11:15}
 m03534	{10:0}{1C:1}{n}{10:3}Hey, Atlas.{11:30}
@@ -33,7 +33,7 @@ m03536	{10:0}{1C:3}{n}{10:2}Cindy{11:10} strong.{11:30}{n}Beat{11:10} Emperor.{1
 m03537	{10:0}{1C:0}{n}{10:3}I see{11:8}.{11:8}.{11:8}.{n}Everyone,{11:60} thank you.{11:10}
 m03538	{10:0}{1C:1}{n}{10:3}Come on, if we don't hurry{11:30}{n}the Emperor will get away.{11:10}
 m03539	{10:0}{1C:0}{n}{10:3}Right.{11:20}{n}Then{11:15} we all go together!{11:60}
-m03540	{1C:1}{n}Hey, Atlas. Where do you think you're going?{13}{n}You're not planning to run away, are you?{13}
+m03540	{1C:1}{n}Hey Atlas. Where do you think you're going?{13}{n}Don't tell me you're planning to run?{13}
 m03541	Waking Bridge
 m03542	{10:0}{1C:0}{n}{10:4}Ah!{11:20} Cindy!{11:10}
 m03543	{10:0}{1C:2}{n}{10:4}Cindy!{11:20}
@@ -42,19 +42,19 @@ m03545	{10:0}{1C:0}{n}{10:5}Cindy......{11:25}
 m03546	{10:4}Watch us!{11:30}{n}We will{11:15} bring the Emperor{11:10} down!{11:35}
 m03547	{10:0}{1C:1}{n}{10:4}Yeah...{11:25}{n}He's not getting away{11:40}{n}with this.{11:30}
 m03548	{10:0}{1C:2}{n}{10:3}Even I{11:30}{n}cannot{11:20} forgive him now.{11:90}
-m03549	{10:0}{16}Leicia{14}{n}{10:4}Everyone, hurry!{11:30}{n}There is no time!{11:30}
+m03549	{10:0}{16}Leisha{14}{n}{10:4}Everyone, hurry!{11:30}{n}There is no time!{11:30}
 m03550	{10:4}Even as we stand here,{n}the Emperor is gaining{n}still more power...{11:10}
-m03551	{10:0}{1C:0}{n}{10:3}L-{11:10}Leicia,{11:20}{n}are you all right?{11:10}
-m03552	{10:0}{16}Leicia{14}{n}{10:3}Yes,{11:20} as you see.{11:15}{n}Not so much as a scratch.{11:65}
+m03551	{10:0}{1C:0}{n}{10:3}L-{11:10}Leisha,{11:20}{n}are you all right?{11:10}
+m03552	{10:0}{16}Leisha{14}{n}{10:3}Yes,{11:20} as you see.{11:15}{n}Not so much as a scratch.{11:65}
 m03553	{10:3}But I do not think I can go{n}any farther than this.{11:20}{n}It galls me, but...{11:5}
-m03554	{10:0}{1C:0}{n}{10:3}Leicia!{11:10}{n}{10:3}Leave{11:5} the Emperor{n}to us.{11:30}
+m03554	{10:0}{1C:0}{n}{10:3}Leisha!{11:10}{n}{10:3}Leave{11:5} the Emperor{n}to us.{11:30}
 m03555	{10:3}You{11:20} stay close{n}by your father.{11:10}
-m03556	{10:0}{16}Leicia{14}{n}{10:3}Yes,{11:20} I will.{11:50}
+m03556	{10:0}{16}Leisha{14}{n}{10:3}Yes,{11:20} I will.{11:50}
 m03557	{10:3}Atlas...{11:20}
 m03558	{10:3}Come back safe.{11:20}
-m03559	{10:0}{1C:0}{n}{10:3}Thank you, Leicia.{11:40}{n}I will come back, I promise.{11:60}
+m03559	{10:0}{1C:0}{n}{10:3}Thank you, Leisha.{11:40}{n}I will come back, I promise.{11:60}
 m03560	Throne Room
-m03561	{16}Emperor Godwin II{14}{n}Come at me from wherever you please.{13}
+m03561	{16}Emperor Godwin II{14}{n}Come at me from wherever you like.{13}
 m03562	{10:0}{16}Emperor Godwin II{14}{n}{10:1}Ha ha ha ha!{11:150}
 m03563	{10:2}I am Godwin II,{11:20}{n}Emperor{11:10} of the great{11:50}{n}Fargesta Empire.{11:90}
 m03564	{10:2}That the likes of you{11:20} came{n}as far as this{11:65}{n}deserves some praise.{11:75}
@@ -70,27 +70,27 @@ m03573	{10:3}So that{11:5} dragon{n}was Cindy.{11:20}
 m03574	{10:0}{1C:1}{n}{10:3}My old man's doing.{11:50}{n}He was studying{n}a spell of transformation.{11:35}
 m03575	{10:0}{1C:0}{n}{10:3}Cindy.{11:20}{n}You will{11:20}{n}fight beside us?{11:40}
 m03576	{10:0}{1C:0}{n}{10:3}Right!{11:30} Everyone,{11:30} here we go.{11:60}
-m03577	Town of Elasta
+m03577	Elasta Town
 m03578	{16}Maid{14}{n}Today I shall do my very best and make a feast for the celebration.{13}
 m03579	{16}Maid{14}{n}Prince Atlas! The King is waiting for you. Please hurry to the castle.{13}
 m03580	{16}Maid{14}{n}A safe journey, Your Highness.{13}
 m03581	{16}Soldier{1A}{n}Thanks to you, Your Highness, peace has come back to this world. Thank you, truly.{13}
 m03582	{16}Soldier{14}{n}Prince Atlas, are you ready to go?{13}
 m03583	{16}Baker{14}{n}Why, Prince Atlas. Some lovely bread has just come out of the oven.{13}{n}That I can work as a baker, as I always wished, I owe to you, Your Highness.{13}
-m03584	{16}Shopkeeper{14}{n}Your Highness, if you play about here, old Rowel will be along.{13}
-m03585	{16}Parker{14}{n}Your Highness, Master Rowel told me to stop up that hole of yours, so I did.{13}{n}Ah, it's only a bit of hay stuffed in, so say the word and you can get through any time.{13}
-m03586	{16}Rowel{14}{n}Then, my prince, let us be off to the castle.{13}{n}{18}Rowel used a Warp Wing.{14}{13}
-m03587	{16}Man{14}{n}Ah, Your Highness, welcome. This is a secret from everyone, mind...{13}{n}Last night that stubborn old Rowel was standing at the grave, crying.{13}{n}He must be so very glad this day has come...{13}
+m03584	{16}Shopkeeper{14}{n}Your Highness, if you play about here, old Rauel will be along.{13}
+m03585	{16}Parker{14}{n}Your Highness, Master Rauel told me to stop up that hole of yours, so I did.{13}{n}Ah, it's only a bit of hay stuffed in, so say the word and you can get through any time.{13}
+m03586	{16}Rauel{14}{n}Then, my prince, let us be off to the castle.{13}{n}{18}Rauel used a Warp Wing.{14}{13}
+m03587	{16}Man{14}{n}Ah, Your Highness, welcome. This is a secret from everyone, mind...{13}{n}Last night that stubborn old Rauel was standing at the grave, crying.{13}{n}He must be so very glad this day has come...{13}
 m03588	{16}Man{14}{n}No more monsters about, and no more earthquakes.{13}{n}Ah, peace is a fine thing.{13}
 m03589	{16}Child{14}{n}Oh, it's the Prince.{12}{n}Hey, when you are king, make me one of your men, promise?{13}
 m03590	{16}Woman{14}{n}Good morning. Today is the coronation at last, Your Highness.{13}{n}How fine you have grown, Prince Atlas... You are the very image of King Selios twenty years ago.{13}
-m03591	{1C:1}{n}Hey, Atlas. Coronation day at last.{13}{n}{1C:0}{n}Lando!{13}{n}{1C:1}{n}I'm really glad I got to travel with you.{13}{n}However bad things got, with you there we'd pull through! I always believed that.{13}{n}Keep at it as our leader from now on, King Atlas!{13}
-m03592	{1C:0}{n}Stop it, Lando. "King Atlas"...{13}{n}{1C:1}{n}Just for today, let me call you King Atlas.{13}{n}And I'll do what little I can to help, so everyone can live a happier life!{13}{n}Don't worry, come tomorrow we'll be the same as ever. Come on, let's go.{13}
+m03591	{1C:1}{n}Hey, Atlas. Coronation day at last.{13}{n}{1C:0}{n}Rando!!{13}{n}{1C:1}{n}I'm really glad I got to travel with you.{13}{n}However bad things got, with you there we'd pull through! I always believed that.{13}{n}Keep at it as our leader from now on, King Atlas!{13}
+m03592	{1C:0}{n}Stop it, Rando. "King Atlas"...{13}{n}{1C:1}{n}Just for today, let me call you King Atlas.{13}{n}And I'll do what little I can to help, so everyone can live a happier life!{13}{n}Don't worry, come tomorrow we'll be the same as ever. Come on, let's go.{13}
 m03593	{1C:1}{n}Come on, let's get going! Everyone's waiting!{13}
 m03594	Good morning, Prince Atlas. It is time you were awake.{12}
 m03595	Today is the day of the coronation at the castle. Come, please get yourself ready.{13}
 m03596	{16}Holy Robe{18} equipped.{n}{16}Holy Cloak{14} equipped.{1A}
-m03597	{16}Rowel{14}{n}Oh, Prince Atlas! So the day has come at last.{13}{n}In so short a time you have grown so strong I hardly know you, my prince.{13}{n}I have no words left.{13}{n}{1C:0}{n}Rowel, I have given you a great deal of worry.{13}
-m03598	{16}Rowel{14}{n}Not at all.{13}{n}To watch over you as you grow is my duty, and my joy in life.{13}{n}Come, come, the King is waiting.{13}{n}I shall wait at the way out of the village. When you are ready, we set off.{13}
+m03597	{16}Rauel{14}{n}Oh, Prince Atlas! So the day has come at last.{13}{n}In so short a time you have grown so strong I hardly know you, my prince.{13}{n}I have no words left.{13}{n}{1C:0}{n}Rauel, I have given you a great deal of worry.{13}
+m03598	{16}Rauel{14}{n}Not at all.{13}{n}To watch over you as you grow is my duty, and my joy in life.{13}{n}Come, come, the King is waiting.{13}{n}I shall wait at the way out of the village. When you are ready, we set off.{13}
 m03599	And please, no wandering off on the way.{13}
 m03600	Hall of Resolve
