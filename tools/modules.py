@@ -14,6 +14,7 @@ from lz import decode
 
 ISO = Path(__file__).resolve().parents[1] / "work" / "t02.iso"
 SLOT = 128 * 2048
+MARK = bytes(range(16))
 
 
 def slot_base(n):
@@ -28,19 +29,20 @@ def text_table(d, n):
     t = d[b + 12] * 0x2000 + (d[b + 13] | d[b + 14] << 8)
     if not 0x20 <= t < SLOT - 2:
         return None
-    # entries run up to the first block; 0000 = no block
-    ptrs, lowest, o = [], SLOT, t
-    while o < lowest and o < t + 0x400:
+    # The table ends at the first block that follows it (town modules), or at the bytes 00 01 .. 0F that
+    # follow it in the other modules (their blocks are not in table order and may sit before the table).
+    # 0000 and a pointer to the table itself = no block.
+    lowest = SLOT
+    ptrs, o = [], t
+    while o < lowest and o < t + 0x400 and d[b + o:b + o + 16] != MARK:
         p = d[b + o] | d[b + o + 1] << 8
-        if p:
-            if p <= t:
-                return None
+        if p > t:
             lowest = min(lowest, p)
         ptrs.append(p)
         o += 2
-    if o != lowest:
+    if (o != lowest and d[b + o:b + o + 16] != MARK) or len([p for p in ptrs if p]) < 2:
         return None
-    return [(i, p) for i, p in enumerate(ptrs) if p]
+    return [(i, p) for i, p in enumerate(ptrs) if p and p != t]
 
 
 def resources(d, n):
@@ -65,7 +67,7 @@ def blocks(d, n):
     if not tab:
         return []
     b = slot_base(n)
-    starts = sorted(set(p for _, p in tab) | set(resources(d, n)))
+    starts = sorted(set(p for _, p in tab) | set(resources(d, n)))  # resource 4 = the table itself, a bound too
     out = []
     for i, p in tab:
         if any(o[1] == p for o in out):
