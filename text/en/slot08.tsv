@@ -1,0 +1,112 @@
+m02133	Iselhasa
+m02134	{10:0}Boad Shipping{11:30}
+m02135	{16}Guide{14}{n}Ladies and gentlemen, thank you{13}{n}very much for joining Gina Sightseeing Tours today.{13}{n}Our ship will shortly be entering the Archipelago.{13}{n}As you can see,{13}{n}the Archipelago takes its name from the many islands, large and small, gathered here.{13}
+m02136	{16}Guide{14}{n}Ladies and gentlemen, please look to your right. Rastaban is coming into view.{13}{n}As you know, Rastaban is famed as the birthplace of spells.{13}{n}It is said that long ago the sages studied their spells here.{13}{n}Today, we are told, they have moved to a village called Silica, in Wonleek.{13}
+m02137	{16}Guide{14}{n}Now, ladies and gentlemen, we are drawing near{13}{n}to Balazus Island, where Nilkid lies.{13}{n}Twenty years ago the evil god Agnija appeared here at Nilkid{13}{n}and plunged the whole world into chaos.{13}{n}Four brave heroes, King Selios foremost among them, faced Agnija here,{13}{n}and this is remembered as the place where they won back our peace.{13}
+m02138	{16}Guide{14}{n}Ladies and gentlemen, we shall stop the ship here, so please take your time looking at this historic place.{13}
+m02139	{16}Guide{14}{n}Ladies and gentlemen, our ship is now nearing the Kingdom of Ranula.{13}{n}We shall shortly arrive at Suel.{12}{n}Please make ready to go ashore.{13}{n}Thank you very much for travelling with Gina Sightseeing Tours today.{13}
+m02140	Boad Shipping
+m02141	{16}Gina{14}{n}Wh-what is this slime man?{13}{n}He's disgusting, so keep him away from me.{13}
+m02142	{16}Gina{14}{n}Don't you ever bring a slime man here again.{13}
+m02143	{16}Gina{14}{n}Have you lot been to Suel?{13}{n}I've started something called Gina Sightseeing Tours, so do go and try it.{13}
+m02144	{16}Boad{14}{n}
+m02145	I've had a good word with Gina, so don't you worry.{13}{n}Still, to think a tough one like her can't stand slimes!{12}{n}Ha ha ha, what a laugh.{13}
+m02146	I've got all sorts of troubles on my hands.{13}{n}There are only three ferry routes, right?{13}{n}So I get complaints from all over about how awkward it is.{13}{n}But the fewer the routes, the more I make, see?{12}{n}That's why I never added any.{13}{n}But a new ship will be ready soon, so I'm thinking of adding routes next year or so.{13}
+m02147	{1C:0}{n}Boad, I have a favor to ask.{13}{n}{16}Boad{14}{n}Oh? What is it?{13}{n}{1C:0}{n}I would like you to take us to Soldis by ship.{13}{n}{16}Boad{14}{n}Why go to the trouble of a ship?{13}{n}{1C:0}{n}This girl can't go through the formalities for leaving the country.{13}{n}{16}Boad{14}{n}Leaving without the formalities? Sounds like there's a story behind this.{13}
+m02148	{1C:0}{n}Her name is Flora. She is Lord Gerald's daughter, but she has run away from home.{13}{n}{1C:2}{n}I have not run away from home. I am only going to help Freya.{13}{n}{18}And Flora began once more to tell the story of her dream.{14}{13}{n}{16}Boad{14}{n}Come on, no need to spin me a yarn like that. I get it.{13}{n}Just kids, and look at you! Not bad at all.{13}{n}If that's how it is, you should have said so straight out. Right, we're off. Follow me.{13}
+m02149	Got hold of some liquor, have you?{13}
+m02150	{1C:0}{n}Boad, I have a favor to ask.{13}{n}{16}Boad{14}{n}What now? What is it this time?{13}{n}{1C:0}{n}I want some explosives.{13}{n}{16}Boad{14}{n}Explosives? Honestly, like father, like son...{13}{n}Well,{n}
+m02151	I've got explosives enough to rot,{13}{n}but one bottle of liquor for one explosive, that's been the rule since way back.{13}{n}Bring me a rare liquor and I'll trade, but I've tasted most of what there is,{13}{n}so you'll have a job finding one.{13}{n}No hard feelings, eh? I can't go breaking a rule as old as that.{13}
+m02152	Hey, that's an odd thing you lot have got there.{13}{n}{1C:0}{n}Boad, we'll give you this. Could we have some explosives for it?{13}
+m02153	{16}Moonshine{18} handed over.{1A}
+m02154	{16}Boad{14}{n}Well, I'm amazed.{13}{n}I only said "bring me liquor" as a joke, and you really went and brought some.{13}{n}And a rare one like this, that even I have never set eyes on.{13}
+m02155	Let's have a little taste, then.{13}{n}Pwah! Mmm, that's got a kick!{12}{n}Best pick-me-up there is. Where did you find this stuff?{13}{n}{1C:0}{n}I can't tell you just now. I'll bring you more if you like.{13}{n}{16}Boad{14}{n}Stingy, aren't you? Oh well. Anyway, it was explosives you wanted, right?{13}
+m02156	Take them from where the weapons are kept, over on the right.{13}
+m02157	If you want more explosives, I'll trade you for liquor.{13}
+m02158	Oh, after more explosives?{12}
+m02159	{0C}{16}Moonshine{18} handed over.{1A}
+m02160	{0C}Right. I've taken quite a liking to that liquor.{13}{n}If you want more explosives, I'll trade you.{13}
+m02161	Well, if it isn't you lot. You look well.{13}
+m02162	{16}Sailor{14}{n}The boss's wife, Gina, comes from Moreston.{13}{n}And slimes, well, you only get those in Farlayne or Wonleek.{13}{n}So that was the first slime she'd ever seen, it seems.{13}
+m02163	{16}Sailor{14}{n}There are lots of Dragon's Eggs around this Archipelago,{13}{n}but can't the monsters cross the sea?{13}
+m02164	{16}Sailor{14}{n}I heard the monsters are gone. Is it true?{13}{n}It never touched us here, so I wouldn't know.{13}
+m02165	{16}Sailor{14}{n}Gina says she'll make her money from the sightseeing tours and the inns.{13}
+m02166	{16}Sailor{14}{n}Hey, it was you, wasn't it? The one who made the slime.{13}{n}Where did you learn a spell like that?{12}{n}Teach it to me too.{13}
+m02167	{16}Sailor{14}{n}What on earth happened, I wonder? Strange business, that's for sure.{13}{n}Hm? Oh, I'm surprised all right, but we're safe here, so it's nothing to do with us.{13}
+m02168	{16}Sailor{14}{n}Gina was saying she'll bring back the Traveller's Inn chain.{13}{n}And that went out of fashion and folded ages ago.{13}
+m02169	{16}Sailor{14}{n}Gina has started sightseeing trips on our newest ship.{13}{n}They leave from Suel, so go along if you fancy it.{13}
+m02170	{16}Sailor{14}{n}Ahh, nothing to do.{12}{n}Those were the days...{13}{n}Drinking, gambling, raiding the ferr...{13}{n}Whoops, careful, careful.{13}
+m02171	{16}Sailor{14}{n}Gina's a scary one.{13}{n}Looking at her puts me in mind of the boss's old mother.{13}
+m02172	{16}Sailor{14}{n}Gina's got a good head on her.{13}{n}Looking at her puts me in mind of the boss's old mother.{13}
+m02173	{16}Sailor{14}{n}Wh-what? We're not gambling here.{13}{n}We're hard at work, we are.{13}{n}Look, we're planning a new ship. Faster than what we've got, and it'll carry a lot more people.{13}
+m02174	{16}Sailor{14}{n}The new ship is finished at last.{13}{n}Faster than the old ones, and it carries a lot more people.{13}
+m02175	{16}Sailor{14}{n}Whoa, careful there. This place is packed with explosives.{13}{n}Eh? What are they for? You shouldn't need to ask.{13}
+m02176	{16}Sailor{14}{n}What, explosives?
+m02177	Don't be so greedy. Your hands are full.{13}
+m02178	Here you go. Don't go using it in here.{13}
+m02179	{16}Explosive{18} received.{1A}
+m02180	{16}Sailor{14}{n}There are lots of unusual jewels in here.{12}{n}The boss collects them.{13}
+m02181	{16}Jigo{14}{n}Ow, that hurts... The boss and Gina both gave me a proper thrashing.{13}
+m02182	{10:0}{16}Gina{14}{n}{10:3}Honestly, what a slowcoach.{11:15}{n}{10:4}Come on, you,{11:10} get over here!{11:15}
+m02183	{10:0}{16}Boad{14}{n}{10:3}Don't rush me so,{11:20} Gina.{11:40}
+m02184	{10:0}{16}Gina{14}{n}{10:4}There, how about that?{11:20}{n}{10:3}This is the one I meant.{11:30}
+m02185	{10:0}{16}Boad{14}{n}{10:4}Wha-!?{11:60}{n}Your gold mine...{11:30} is him?{11:50}
+m02186	{10:3}What's the good{11:15}{n}of bringing me a kid?{11:5}
+m02187	{10:0}{16}Gina{14}{n}{10:4}What are you talking about?{11:20}{n}Listen.{11:10} This one{11:5}{n}is the prince of Farlayne.{11:30}
+m02188	{10:4}We make Farlayne{11:5}{n}pay us a ransom for him.{11:10}{n}Got it?{11:10}
+m02189	{10:0}{16}Boad{14}{n}{10:3}F-{11:10}Farlayne!?{11:10}{n}Gina,{11:10} that's bad.{11:20}
+m02190	{10:3}Farlayne means he's that Selios's boy.{11:5}{12}{n}{10:4}Do you realize that?{11:30}
+m02191	{10:0}{16}Gina{14}{n}{10:4}Why are you always like this?{11:5}{n}Scared of Selios, are you?{11:35}
+m02192	{10:0}{16}Boad{14}{n}{10:3}...I'm not scared.{11:40}{n}It's just that, back in the day, him and me...
+m02193	{10:0}{16}Gina{14}{n}{10:4}How long are you going to stand there mumbling?{11:18}
+m02194	{10:4}If there's one thing I can't stand, it's ditherers and dimwits.{11:10}{12}{n}{10:4}Come on, we're going!
+m02195	{10:0}{1C:0}{n}{10:3}Hey,{11:5} get me out of...{n}{10:0}{16}Boad{14}{n}{10:2}Shh!{11:10} Keep quiet.{11:35}
+m02196	{10:2}Listen.{11:15} No{11:5} shouting.{11:30}{n}{10:4}Follow me.{11:5}{n}{10:3}We're getting you out.{11:20}
+m02197	{10:0}{1C:0}{n}{10:3}What!?{11:5}{n}{10:3}You're letting me go?{11:30}
+m02198	{10:0}{16}Boad{14}{n}{10:2}Yeah...{11:5} Selios and me,{n}{10:3}we had some dealings once...{11:10}{n}{10:3}We're no strangers.{11:20}
+m02199	{10:4}I'll explain later.{11:10} Let's go.{11:90}
+m02200	{10:0}{16}Gina{14}{n}{11:20}{10:4}Hold it!{11:15}
+m02201	{10:0}{16}Gina{14}{n}{10:3}I thought something was funny.{11:35}
+m02202	{10:4}What do you think you're doing with that kid?{11:25}
+m02203	{10:0}{16}Boad{14}{n}{10:4}W-wait a moment, Gina.{11:30}{n}{10:3}Hear me out too.{11:30}
+m02204	{10:0}{16}Gina{14}{n}{10:4}Oh, I'll hear you out all you {10:4}like.{11:10} Once you've handed him over.{11:30}
+m02205	{10:0}{1C:1}{n}{10:3}Hey, you lot!{11:10}
+m02206	{n}{10:3}How about you let Atlas go?{11:20}
+m02207	{10:0}{16}Gina{14}{n}{10:4}Wh-who are you!?{n}{10:4}H-how did you sneak in here?{11:30}
+m02208	{10:4}Can't drop your guard for a second, can you?{11:60}
+m02209	{10:4}Hey, you lot!{11:20} Take {10:4}{1A}the pair of them and throw them {10:4}in the cell.{11:10}
+m02210	{10:0}{1C:1}{n}{10:3}Hold it.{11:20}{n}{10:2}I'm warning you: make me get serious {10:3}and you'll regret it.{11:40}
+m02211	{10:0}{16}Gina{14}{n}{10:4}Hmph.{11:15} Who does he think he's {10:3}impressing,{11:10} this old man?{11:25}{n}{10:4}Come on,{11:6} you lot,{11:6} get on with it.{11:20}
+m02212	{10:0}{1C:1}{n}{11:20}{10:3}O-{11:10}old man!?{11:30}{12}{n}{10:2}Why, you...{11:5}{11:5} Take this!{11:65}
+m02213	{10:0}{1C:1}{n}{10:20}{10:3}Oh, no!{11:60}{n}{10:3}I've done it again.{11:30}
+m02214	{10:0}{16}Gina{14}{n}{10:4}Wh-what is that!?{11:10}{n}{10:4}It's d-{11:8}disgusting.{11:30}
+m02215	{10:0}{16}Boad{14}{n}{10:3}Right, now's our chance.{11:10} Come on, quick!{11:90}
+m02216	{16}Sailor{14}{n}Between you and me,{13}{n}our boss used to be right under Gina's thumb.{13}{n}But after that business, he gave her a proper talking-to.{13}{n}That's our Chief for you, I thought.{13}{n}Oh, mind you, "Chief" is just our nickname for the boss.{13}
+m02217	{16}Sailor{14}{n}Ever since that slime business, our Chief carries himself like a man who matters.{13}{n}Oh, mind you, "Chief" is just our nickname for the boss.{13}
+m02218	{10:0}{16}Boad{14}{n}{10:3}Hey, Jigo!{11:40}{n}{10:3}You were in on it with Gina, weren't you?{11:30}
+m02219	{10:0}{16}Jigo{14}{n}{10:3}S-{11:5}sorry,{11:10} Ch-chie... {10:3}{11:15}b-boss.{11:80}
+m02220	{10:0}{16}Boad{14}{n}{10:3}We did you a bad turn.{11:30}{n}{10:3}Gina{11:10} loses all sense {10:3}when there's money in it.{11:30}
+m02221	{10:3}I'll have{11:5} a good{11:10} long word with her {10:3}later, so forgive her.{11:20}
+m02222	{10:0}{1C:0}{n}{10:3}No,{11:8} it's all right now.{11:30}{n}{10:3}But{11:6} you and my father...{11:40}
+m02223	{10:0}{16}Boad{14}{n}{10:3}Yeah.{11:60} Long ago,{11:30} over some small matter, {10:3}I had him brought here {10:3}once.{11:40}
+m02224	{10:3}Still,{11:10} father and son,{11:10} both hauled off {10:3}to a place like this.{11:20} Blood {10:3}will tell, eh?{11:80}
+m02225	{10:3}Well, anyway,{11:16}{n}that's how we {10:3}met,{11:10}{n}and a lot happened after.{11:70}
+m02226	{10:3}What's more,{11:10} it was your old man {10:3}who set me up {10:3}with Boad Shipping.{11:30}
+m02227	{10:2}These days I'm trusted to run every ferry {10:3}in the world...{11:60}
+m02228	{10:3}If I'd never met your {10:3}old man,{11:10} I'd still be a pirate, {10:3}I reckon.{11:90}
+m02229	{10:3}Never mind that.{11:25} You there.{11:30}{n}{10:3}How did you{11:15} get {10:3}here?{11:20}{n}{10:3}I'm amazed{11:10} you found the place.{11:60}
+m02230	{10:0}{1C:1}{n}{10:3}Hm?{11:30} Me?{11:30}
+m02231	{10:3}When I{11:8} woke up, that {10:3}dimwit there came back,{11:4}{n}{10:3}so I asked him{11:8} ever so nicely{11:8} {10:3}to show me the way.{11:40}
+m02232	{10:0}{16}Boad{14}{n}{10:3}I see...{11:40} Hey, Jigo!{11:35}
+m02233	{10:0}{16}Jigo{14}{n}{10:3}Y-{11:15}yes, boss.{11:35}
+m02234	{10:0}{16}Boad{14}{n}{10:3}See these two safely to Suel.{11:20}
+m02235	{10:3}You understand?{11:20}{n}{10:3}They are my honored{11:8} guests!{11:50}
+m02236	{10:3}Listen, Jigo.{11:20}{n}{10:3}Once you've dropped them, come straight back.{11:20}{n}{10:3}I want{11:10} a word with you.{11:50}
+m02237	{10:0}{16}Jigo{14}{n}{10:3}Y-{11:25}yes, boss.{11:55}
+m02238	{10:0}{16}Boad{14}{n}{10:3}Right,{11:10} he'll take you to Suel,{11:10}{n}{10:3}so get aboard this ship.{11:40}
+m02239	{10:0}{1C:0}{n}{10:3}Yes.{11:10} Thank you.{11:45}
+m02240	{10:0}{16}Boad{14}{n}{10:3}Next time{11:5}{n}come and stay a {10:3}while.{11:20}{n}{10:3}I'll treat you to some seerus.{11:60}
+m02241	{1C:0}{n}By the way, Lando.{13}{n}{1C:1}{n}Mm? What?{13}{n}{1C:0}{n}That slime just now. What was it?{13}{n}{1C:1}{n}Tch. Oh, all right, I'll tell you.{13}{n}My old man and I were working on a Transform spell.{13}
+m02242	One day we had a huge row, and I was so mad I tried to singe his head with Flam.{13}{n}And then, I don't know why, a red slime popped out.{13}{n}Nasty piece of work it was, too. In no time it had spread all over Wonleek.{13}{n}I tried all sorts of things to put it right,{13}{n}but they multiplied as fast as I could kill them, and there was no end to it.{13}
+m02243	In the end I got sick of it and was thinking of making myself scarce till it blew over, and that's when I met you.{13}{n}You said you were going to travel the world, so I figured if I tagged along with you,{13}{n}it would be a good way to kill time.{13}{n}{1C:0}{n}Hm, so that's how it was. But no slime came out when you rescued me in Rondo.{13}{n}{1C:1}{n}That's the funny part.{13}
+m02244	I know it comes out when I cast Flam, but it doesn't happen all that often.{13}{n}{1C:0}{n}How odd...{13}{n}{1C:1}{n}Ah, who cares about that?{13}{n}What matters is, today's the eve of the Dragon Festival. Once we're in Suel, let's head straight to Seris and eat till we burst.{13}
