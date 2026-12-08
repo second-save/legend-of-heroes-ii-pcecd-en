@@ -21,6 +21,9 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | シンディ | Cindy | ? |
 | スコット | Scott | weaponsmith in Ludia |
 | アロン長老 | Elder Aron | ? elder of Curs |
+| ロー | Rho | ? travelled with Selios in the first game; rough speech, calls Atlas "pipsqueak" |
+| ピート | Pete | foreman of Belga Mine |
+| フレイア | Freya | goddess |
 
 ## Places
 | Japanese | English | Note |
