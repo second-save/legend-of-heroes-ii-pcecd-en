@@ -30,7 +30,17 @@ BANKS 4
         jmp pair
 
 .ORGA $73FB                 ; free (FF) to the end of the bank
-pair:   lda $F9
+pair:   lda $2C0B           ; font mode 2 (code 06: numbers) draws the game's own narrow glyphs and only comes
+        and #$03            ; here for a character that set lacks (the spaces that pad a number): a blank,
+        cmp #$02            ; as a Shift-JIS space for the caller's font fetch, and no pairing
+        bne +
+        lda #$81
+        sta $F9
+        lda #$40
+        sta $F8
+        clc
+        rts
++       lda $F9
         pha
         jsr NEXTBYTE
         cmp #$20

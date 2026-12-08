@@ -1,10 +1,10 @@
 i6A6258	{!1682868b89}{!1501}{01}Warp Wing{n}{!1501}{!011a}{n}{!1501}{01}Bisna Fruit{n}{!1501}{!011a}{!1581}
-i6A630C	{!168286878f}{01}Magic{!0d01}Use{!0d01}Equip{!0d01}Discard{!0d01}Status{!0d01}Other{!0d01}Leader
+i6A630C	{!168286878f}{01}Magic{!0d01}Use{!0d01}Equip{!0d01}Drop{!0d01}Status{!0d01}Other{!0d01}Leader
 i6A633C	{!1882868789}{01}Save{!0d01}Load{!0d01}System{n}{01}Tactics
 i6A635F	{!1682868783}{!1582}Magic{14}
 i6A636C	{!1682868783}{!1582}Use{14}
 i6A6378	{!1682868783}{!1582}Equip{14}
-i6A6385	{!1682868783}{!1582}Discard{14}
+i6A6385	{!1682868783}{!1582}Drop{14}
 i6A6392	{!1682868783}{!1582}Status{14}
 i6A639E	{!1682868783}{!1582}Leader{14}
 i6A63AE	{0C}Who will learn the spell?
