@@ -62,3 +62,67 @@ m02729	{16}Sammy{14}{n}Old man!{13}{n}{16}Morgan{14}{n}A spot like that is nothi
 m02730	{16}Morgan{14}{n}How is that, Sammy?{13}{n}{16}Sammy{14}{n}Wow, that's my master for you. Amazing.{13}{n}{16}Morgan{14}{n}Now, young ones, go and rescue your comrades.{13}
 m02731	{16}Guard{14}{n}Who are you? How did you get in here? The Resistance, I'll be bound.{13}
 m02732	{16}Man{14}{n}What is this? Are you saying you will get us out?{13}
+m02733	{16}Man{14}{n}You saved us, comrade.{12}{n}That Warrior's Flute is not just for show, I see.{13}
+m02734	{16}Man{14}{n}Oh, thank you.{12}{n}How can I ever thank you enough?{13}
+m02735	{16}Man{14}{n}This is not a trap, is it?{13}{n}You would not be the Emperor's men, would you?{13}
+m02736	{16}Old Man{14}{n}I am most thankful. Now I can help everyone in the work again.{13}
+m02737	{16}Old Man{14}{n}Thank you for getting us out, young one.{13}{n}I shall lead everyone to Cubera.{13}
+m02738	{16}Master of Joshua{14}{n}When you enter a Dragon's Egg, you will find a console.{13}{n}At the very back of it there should be a silver lever.{13}{n}First move that lever to the side marked "LOCAL", to free the Dragon's Egg from Freya's control.{13}{n}Then press the red button at the upper left, and the Dragon's Egg should stop accepting monsters sent to it.{13}
+m02739	Touch no button other than the ones I have named, whatever you do. Is that understood?{13}
+m02740	{16}Master of Histora{14}{n}Only a few know that we Masters exist.{13}{n}And what each Master knew could be taught only to the other Masters and their apprentices.{13}
+m02741	But to stop the Emperor's plan, the people underground,{13}{n}the Resistance above all, will have to be taught our history.{13}{n}Before that, you must put a stop to the sending of monsters.{13}{n}We too shall help in every way we can.{13}
+m02742	{10:0}{16}Man in Blue Cloak{14}{n}{10:3}And what if it is!{11:30}
+m02743	{10:3}Why should I{11:30}{n}have to give a thought{n}to the likes of them!?{11:50}
+m02744	{10:3}You know as well as I{n}what they did!{11:20}{n}{11:50}
+m02745	{10:0}{16}Nearer Old Man{14}{n}{10:3}Was that not{11:30} because they knew{n}nothing{n}about us?{11:30}
+m02746	{10:0}{16}Farther Old Man{14}{n}{10:3}And{11:40} they are not all{n}as savage as that,{n}are they,{11:5} Flood?{11:40}
+m02747	{10:2}That was an accident.{11:20}
+m02748	{10:0}{16}Flood{14}{n}{10:3}I have heard enough of that talk.{11:50}
+m02749	{10:3}What matters{11:20}{n}is the Master of Freya.{11:10}{n}Where is{11:10} the Master?{11:40}
+m02750	{10:0}{16}Nearer Old Man{14}{n}{10:3}The three Masters, of Freya,{11:25}{n}Biora{11:20}{n}and Technica,{11:25}
+m02751	{10:3}were taken to the castle.{11:30}{n}For his plan,{11:30} the Emperor{n}seems to need all five of us.{11:70}
+m02752	{10:3}We too,{11:30} I am told, must go{n}to the castle before long.{11:30}
+m02753	{10:0}{16}Farther Old Man{14}{n}{10:2}Flood,{11:30}{n}calm yourself and listen.{11:50}
+m02754	{10:2}Unless the five of us{n}and you, Flood,{11:10} lend the Emperor{n}our strength,{11:20} his plan{n}cannot be carried out.{11:50}
+m02755	{10:2}Break with him{n}while you still can, Flood.{11:80}
+m02756	{10:0}{16}Flood{14}{n}{10:3}Why must{n}you all be{11:10} so hard-{n}headed!{11:50}
+m02757	{10:3}The apprentice you treated{n}as your own child{11:30} was left like that,{n}and still{11:30} you feel nothing?{11:50}
+m02758	{10:3}I came{11:40} all this way to win you over{11:30}{n}and have you return to your old ranks,{11:30}{n}{11:60}
+m02759	{10:3}and like this{11:40}{n}there is nothing to talk about.{11:60}
+m02760	{10:3}His Imperial Majesty{11:50} understood{n}how I feel.{11:50}
+m02761	{10:0}{16}Nearer Old Man{14}{n}{10:3}That is{n}nothing but a show.{11:40}
+m02762	{10:3}The Emperor{11:30}{n}{10:3}behaves so{11:20}{n}only to make use of your power.{11:30}
+m02763	{10:4}Open your eyes,{11:20}{n}Flood, and soon.{11:40}
+m02764	{10:3}And{11:30}{n}stop helping the Emperor.{11:40}
+m02765	{10:0}{16}Flood{14}{n}{10:3}I see.{11:60} Now I{n}understand{11:10} very{11:10} well what you think.{11:70}
+m02766	{10:3}If you mean to defy His Majesty,{11:70}{n}you will spend{11:30} the rest of your lives{n}in this camp.{11:80}{n}Good day.{11:27}
+m02767	{10:0}{1C:2}{n}{10:3}Was that man{11:30} speaking{n}of Freya?{11:30}
+m02768	{10:0}{1C:0}{n}{10:3}Hmm.{11:30} He did say{n}"Freya," but...{11:30}
+m02769	{10:0}{1C:1}{n}{10:3}Could just be{n}someone with the same name.{11:50}
+m02770	{10:0}{1C:3}{n}{10:3}Cindy{11:40} not know.{11:30}
+m02771	{10:0}{1C:2}{n}{10:3}Perhaps those people{11:30} know{n}Freya too.{11:30}
+m02772	{10:0}{1C:0}{n}{10:3}Anyway,{11:20} let's go and see,{n}without being seen.{11:40}
+m02773	{1C:0}{n}Can we get this open?{13}{n}{1C:1}{n}Sure we can. Leave it to me.{13}
+m02774	{1C:1}{n}Ah, no good. Right, Cindy, go!{13}{n}{1C:3}{n}Cindy break.{13}
+m02775	{1C:1}{n}That's our Cindy.{13}
+m02776	{1C:2}{n}What? I could never do such a thing.{13}
+m02777	{16}Nearer Old Man{14}{n}What is the meaning of this?{13}{n}{1C:0}{n}You spoke just now of "Freya,"{13}{n}Who did you mean?{13}{n}{16}Nearer Old Man{14}{n}Freya... That is nothing you need to know.{13}
+m02778	{1C:2}{n}We heard that someone here is able to make monsters.{13}{n}Please, tell us. People are suffering because of the monsters.{13}{n}{16}Farther Old Man{14}{n}Suffering because of monsters? Can it be that you are from the surface...?{13}
+m02779	{1C:0}{n}Yes. We have come from the surface.{13}{n}You are the first people we have met in this world who know of it.{13}{n}How is it that you know about the surface?{13}{n}{16}Farther Old Man{14}{n}Because our ancestors once lived there.{13}{n}Long before your ancestors were born, ours had built a very advanced civilization.{13}
+m02780	But that civilization was destroyed in an instant by the evil god Agnija, and it perished.{13}{n}A few people, however, were able to take refuge below ground, as Freya directed.{13}{n}They chose to live underground until the surface was fit to live on again.{13}{n}Those were our ancestors.{13}{n}{1C:1}{n}Is that for real!?{13}
+m02781	Then how come you never came up, when we've been living up there just fine?{13}{n}{16}Farther Old Man{14}{n}That is...{12}{n}The moment...{12}{n}We let the moment pass.{13}{n}{16}Nearer Old Man{14}{n}Say no more than that.{13}{n}{1C:0}{n}On the surface, monsters are coming out of the Dragon's Eggs, and we are in trouble.{13}{n}Please tell us how to stop them.{13}{n}{16}Nearer Old Man{14}{n}Dragon's Eggs? Do you know of them?{13}
+m02782	{16}Farther Old Man{14}{n}He must mean those Shelters.{13}{n}{16}Nearer Old Man{14}{n}I see. So that is where the monsters are coming out.{13}{n}Listen well, all of you.{13}{n}There are five in all who hold rank such as ours,{13}{n}and each had charge of a field of his own.{13}{n}I am called the Master of Joshua, and I have charge of the artificial satellite Joshua.{13}{n}{1C:0}{n}"Artificial satellite"?{13}{n}{1C:1}{n}Some title of Lord Joshua's, I bet.{13}
+m02783	{16}Farther Old Man{14}{n}I am the Master of Histora. Or rather, I was.{13}{n}I had charge of our history, from before our ancestors perished.{13}{n}{16}Master of Joshua{14}{n}Now, to the matter in hand.{13}{n}The monsters must be being made with the power of Freya.{13}
+m02784	{1C:2}{n}Why? Why would Freya make monsters?{13}{n}{16}Master of Histora{14}{n}Ah... Now I remember!{13}{n}They worship Freya as a goddess.{13}{n}{16}Master of Joshua{14}{n}Ought we to tell them how things really are?{13}{n}{16}Master of Histora{14}{n}No, it is too soon. In any case, we had better tell them about the Shelters.{13}
+m02785	{16}Master of Joshua{14}{n}In any case, a young man named Flood, who was apprentice to the Master of Freya,{13}{n}is making the monsters.{13}{n}To put a stop to it, you would have to go deep into the castle.{13}{n}But if you are able to enter the Dragon's Eggs, they can also be set so that no monsters are sent to them.{13}
+m02786	{1C:2}{n}We can enter with this Dragon's Tear. Please come with us and stop them.{13}{n}{16}Master of Histora{14}{n}No, you had better go by yourselves.{13}{n}We should only be a burden to you.{12}{n}The surface is best left to you alone.{13}{n}{16}Master of Joshua{14}{n}Just so.{13}{n}We shall tell you how to shut off the sending, so do it with your own hands.{13}{n}{16}Leicia{14}{n}Hmm, so that is how it is...{13}{n}I am sorry, but I heard every word.{13}
+m02787	{16}Leicia{14}{n}Leave these people to me,{13}{n}and do something about the monsters.{13}{n}And let me say one more thing.{13}{n}If you go on striking down Guards as openly as this, the Emperor will soon hear of it.{13}{n}We have plans of our own, so would you try not to make such a show of yourselves?{13}{n}{1C:0}{n}Yes, Leicia. I am sorry.{13}
+m02788	{16}Leicia{14}{n}You go and stop the sending. I shall see to things here.{13}
+m02789	{10:0}{1C:1}{n}{10:3}Hey,{11:20} look at that.{11:30}
+m02790	{10:0}{1C:2}{n}{10:3}It is the Masters.{11:30}
+m02791	{10:0}{1C:3}{n}{10:3}Masters.{11:25} Save.{11:10}
+m02792	{10:0}{1C:0}{n}{10:3}Shh!{11:10} Quiet.{11:25}
+m02793	{10:0}{16}Digens{14}{n}{10:2}Ha ha ha ha!{11:70}{n}You must be well pleased.{11:50}
+m02794	{10:2}You are to meet your end{11:20}{n}by a weapon of your own making.{11:60}{n}You should thank{11:30} His Imperial Majesty.{11:70}
+m02795	{10:2}Good.{11:80} Begin the final adjustments.{11:25}
+m02796	{10:0}{1C:0}{n}{10:3}Stop!{11:15}
