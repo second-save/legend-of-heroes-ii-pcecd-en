@@ -1,0 +1,58 @@
+m01807	Republic of Moreston
+m01808	{10:0}Port of Nasur{11:30}
+m01809	{10:0}Faeto Village{11:30}
+m01810	{10:0}Town of Corcus{11:30}
+m01811	{10:0}Wolf's Mouth{11:30}
+m01812	{10:0}Mouth of the Abyss{11:30}
+m01813	Port of Richelle
+m01814	{16}Old Man{14}{n}This ship goes to the Port of Rudra. If you are coming, come aboard quickly.{13}
+m01815	{16}Child{14}{n}My father and mother both keep shops.{13}{n}But they are right next door, so I'm not lonely.{13}
+m01816	{16}Old Man{14}{n}The town of Seris was attacked,{13}{n}so we fled here, where our daughter has her home.{12}{n}Most of those who fled are having a hard time of it,{13}{n}yet here we are with a roof over our heads. We are truly thankful.{13}
+m01817	{16}Old Man{14}{n}The town of Seris was attacked,{13}{n}so we fled here, where our daughter has her home.{13}
+m01818	{16}Man{14}{n}This is the house of my sister and her husband.{13}{n}They keep an item shop and a spell shop out front, so do buy something.{13}
+m01819	{16}Woman{14}{n}There is a Dragon's Egg between here and the town of Nasur,{13}{n}and monsters are pouring out of it.{13}{n}If you are going to Nasur, you had better be careful.{13}
+m01820	{16}Woman{14}{n}There is a Dragon's Egg between this town and Nasur,{13}{n}so it is no longer easy to get there.{13}
+m01821	{16}Woman{14}{n}The priestess Barbara is a wonder, isn't she?{13}{n}But whatever has become of King Selios and the others?{13}
+m01822	{16}Woman{14}{n}From what I hear, the one who beat the monsters{13}{n}was the prince of Farlayne.{13}
+m01823	{16}Woman{14}{n}They say most of the towns near a Dragon's Egg have been wiped out.{13}{n}Are we safe here, I wonder?{13}
+m01824	{16}Woman{14}{n}They say King Selios and the other heroes{13}{n}have set out to deal with the monsters.{13}{n}Now we can rest easy.{13}
+m01825	{16}Woman{14}{n}They say King Selios and the other heroes{13}{n}have set out to deal with the monsters.{13}
+m01826	Now we can rest easy.{13}
+m01827	The monsters have stopped coming out of the Dragon's Eggs in Soldis and Moreston, and that must be their doing too.{13}
+m01828	{16}Woman{14}{n}They say those monsters were sent by Freya,{13}{n}but what on earth did they come to do?{13}
+m01829	{16}Old Man{14}{n}I have worked hard and honestly since I was young,{13}{n}and never managed to save a single coin.{13}
+m01830	{16}Man{14}{n}Welcome. Need a ticket? They are 100 Gold each,{13}
+m01831	but you don't seem to have enough money.{13}
+m01832	Well? Will you buy a ticket?
+m01833	Stop making fun of me. I have plenty to do, you know.{13}
+m01834	Much obliged!{13}
+m01835	{16}Spell Seller{14}{n}Welcome. This is the spell shop.{13}
+m01836	{0C}Oh dear. You can't carry any more.{13}
+m01837	{n}What will you buy?
+m01838	{n}{1D}? Thank you very much.{13}
+m01839	{n}Please come again.{13}
+m01840	{16}Old Man{14}{n}Your ticket, if you please.
+m01841	You seem to have no ticket.{13}
+m01842	We sail shortly. Be quick about it.{13}
+m01843	{13}{n}Have a good voyage.{13}
+m01844	Port of Nasur
+m01845	{16}Man{14}{n}I have to go all the way to Soldis now.{13}{n}Will I make it back in one piece, I wonder?{13}
+m01846	{16}Man{14}{n}I heard this when I was in Soldis:{13}{n}King Selios and the others have gone off to fight the monsters.{13}{n}And riding on a dragon's back, at that. How about that for style?{13}
+m01847	{16}Man{14}{n}I heard this when I was in Soldis:{13}{n}King Selios and the others have gone off to fight the monsters.{13}{n}And riding on a dragon's back, at that. How about that for style?{13}
+m01848	{16}Man{14}{n}I heard this when I was in Soldis:{13}{n}it seems the priestess Barbara stopped the monsters.{13}
+m01849	{16}Man{14}{n}It looks as though the thieves are gathering to rebuild Fangus.{13}
+m01850	{16}Man{14}{n}The Fangus lot often come as far as this town, to practice picking pockets, they say.{13}{n}You had better watch out.{13}
+m01851	{16}Woman{14}{n}Moreston had a town of thieves called Fangus,{13}{n}but I hear the monsters attacked it.{12}{n}Where can the thieves have gone?{13}
+m01852	{16}Woman{14}{n}Moreston had a town of thieves called Fangus,{13}{n}but I hear the monsters attacked it.{13}
+m01853	Where can the thieves have gone?{13}
+m01854	{16}Woman{14}{n}But the monsters are gone,{13}{n}and still nobody has seen any sign of the thieves, they say.{13}
+m01855	{16}Woman{14}{n}The other day I saw the master thief Gale running about with an armful of weapons.{13}{n}What on earth is he up to?{13}
+m01856	{16}Woman{14}{n}The chief of the Fangus thieves is a very old man, they say,{13}{n}but still as lively as ever.{13}{n}In his youth he was known the world over as the master thief Gale.{13}
+m01857	{16}Annie{14}{n}Oh, Cindy, what is it?{13}{n}{1C:3}{n}Cindy go together.{13}{n}{16}Annie{14}{n}What, you are travelling with these people now?{13}{n}I see... What a shame, just when we had become friends.{13}{n}Well then, take care on your journey.{13}{n}{1C:3}{n}Cindy all right.{13}
+m01858	{16}Annie{14}{n}My grandfather is the headman of Faeto.{13}{n}He lives alone and gets lonely, I think, so he is forever bringing perfect strangers home.{13}
+m01859	Just lately he brought home someone called Cindy and has been looking after them,{13}{n}and Cindy seems to have taken a liking to me too.{13}{n}If you ever go to Faeto, do give my love to my grandfather and Cindy.{13}
+m01860	{16}Annie{14}{n}Cindy, you look well.{13}{n}Do go and see my grandfather now and then.{13}
+m01861	{16}Annie{14}{n}Do go and see my grandfather now and then.{13}
+m01862	{16}Annie{14}{n}Oh, Cindy, what is it?{13}{n}{1C:3}{n}Cindy go together.{13}
+m01863	{16}Annie{14}{n}What, you are travelling with these people now?{13}
+m01864	{16}Annie{14}{n}What, you are travelling with this person now?{13}
