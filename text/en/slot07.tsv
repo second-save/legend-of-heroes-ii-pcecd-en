@@ -230,3 +230,97 @@ m02035	{16}Drake{14}{n}So you'll look for Gale III?{13}{n}Then I'll stop the Pua
 m02036	{16}Drake{14}{n}Want that box stopped again?{13}{n}What a bother you are. All right, wait a moment.{13}
 m02037	{16}Gale III{14}{n}
 m02038	Who the hell are you?{12}{n}Hm, could you be Selios's...?{13}{n}{1C:0}{n}Yes, I am Atlas.{13}{n}{16}Gale III{14}{n}I see, Selios's brat.{13}{n}Takes me back. Twenty years gone since then, eh.{13}{n}So, what are you here for?{n}
+m02039	It's crawling with monsters out there.{13}{n}Better get back to Farlayne before you get hurt.{13}
+m02040	{16}Thief{14}{n}Gale II goes by the name of Ralph.{13}{n}He's turned archaeologist, with an assistant and all.{12}{n}Haven't seen him lately either. Where has he got to?{13}
+m02041	{16}Thief{14}{n}This treasure is the thing Master Gale prizes most, so nobody gets to touch it.{13}{n}Between you and me, they say there's a Silver Flute inside.{13}
+m02042	Mouth of the Abyss
+m02043	{16}Drake{14}{n}Get in quick while the poison mist is gone.{13}{n}It comes back after a little while, so watch yourselves.{13}
+m02044	{16}Drake{14}{n}Whoa!? How come you're on that side... Oh, never mind.{13}
+m02045	{1C:2}{n}Oh, wait a moment.{13}{n}{1C:0}{n}My body is starting to go numb.{13}{n}{1C:1}{n}That's the Puazo poison. It's dangerous, so let's turn back.{13}
+m02046	{1C:1}{n}Nothing for it but to fetch Drake again and have him stop the Puazo Box.{13}
+m02047	{1C:1}{n}Any longer in here and we'll pass out. It's dangerous, so let's turn back.{13}
+m02048	{1C:3}{n}Call Drake.{13}
+m02049	{1C:3}{n}Puazo Box. Pass out.{12}{n}Use Warp.{13}
+m02050	{1C:1}{n}The Puazo Box is up ahead, so go any further and we'll pass out.{13}{n}If we're leaving, let's use a Warp Wing.{13}
+m02051	{10:0}{16}Guard{14}{n}{10:3}Hmph.{11:30} So it was{11:10}{n}worth keeping watch{11:10}{n}here after all.{11:30}
+m02052	{10:0}{16}Guard{14}{n}{10:3}Yes.{11:30} These look weaker than the last lot,{11:20} so we won't need the sleep mushroom.{11:30}
+m02053	{10:0}{16}Guard{14}{n}{10:3}Right.{11:30} Get them!{11:30}
+m02054	Chapter 1: The Abyss Opens{n}{n}        The End{12}
+m02055	A Lemming Plus and a Splasher appeared!{12}
+m02056	A Lemming Plus appeared!{12}
+m02057	Lemming Plus A
+m02058	{1B} is running all about.{12}{n}
+m02059	{1B} bites!{n}
+m02060	{1B} brought its claws down!{n}
+m02061	Splasher
+m02062	{1B} dives to attack!{n}
+m02063	Lemming Plus B
+m02064	Lemming Plus C
+m02065	A Splasher appeared!{12}
+m02066	Splasher A
+m02067	Splasher B
+m02068	Splasher C
+m02069	A Tortoise Man and a Lizard Man appeared!{12}
+m02070	{07}'s armor broke!{12}{n}
+m02071	Tortoise Man A
+m02072	{1B} attacks in a rage!{n}
+m02073	{07} handed its shield to {16}Lizard Man{1A}.{12}{n}
+m02074	{16}Lizard Man{1A}'s Defense rose by 5!{12}{n}
+m02075	Lizard Man
+m02076	The club in {1B}'s hands changed into a sword!{12}{n}
+m02077	Tortoise Man B
+m02078	A Cold-Blood Turtle and a Gold appeared!{12}
+m02079	A Cold-Blood Turtle appeared!{12}
+m02080	{07} bounced the spell back!{n}
+m02081	Cold-Blood Turtle A
+m02082	{1B} charges bodily!{n}
+m02083	Cold-Blood Turtle B
+m02084	Cold-Blood Turtle C
+m02085	Gold
+m02086	A Venom Slug appeared!{12}
+m02087	Venom Slug A
+m02088	{1B} spat its body fluid!{n}
+m02089	Venom Slug B
+m02090	A Venom Slug and a Tops appeared!{12}
+m02091	Tops A
+m02092	{1B} beat its unseen wings.{n}
+m02093	Venom Slug
+m02094	Tops B
+m02095	A Wood Man and a Birtara appeared!{12}
+m02096	A Wood Man appeared!{12}
+m02097	Wood Man A
+m02098	Wood Man
+m02099	Wood Man B
+m02100	Wood Man C
+m02101	Birtara A
+m02102	{1B} grieves over its fallen friend.{n}
+m02103	Its feelings got through, and {16}Birtara B{1A} came back to life!{12}{n}
+m02104	{1B} stood on one leg.{n}
+m02105	But nothing happened.{12}
+m02106	Birtara B
+m02107	Its feelings got through, and {16}Birtara A{1A} came back to life!{12}{n}
+m02108	A Sabon appeared!{12}
+m02109	Sabon A
+m02110	But the spell failed!{n}
+m02111	Sabon B
+m02112	A Bacara appeared!{12}
+m02113	Bacara A
+m02114	{1B}'s hump is swelling up.{n}
+m02115	{1B} floated into the air.{12}{n}
+m02116	{1B} charges!{n}
+m02117	{1B} is still floating.{12}{n}
+m02118	{1B} rode an updraft and vanished.{12}{n}
+m02119	{1B} is losing height.{12}{n}
+m02120	Bacara B
+m02121	An Igna Envoy and a Barreto appeared!{12}
+m02122	Barreto
+m02123	{16}{1B}{1A} cast Silence!{n}
+m02124	With the last of its strength, {16}Barreto{1A} cast Res on {07}!{12}{n}
+m02125	Igna Envoy A
+m02126	{1B} gripped its staff.{12}{n}
+m02127	Igna Envoy B
+m02128	A Grog Guard appeared!{12}
+m02129	Grog Guard A
+m02130	{1B}'s eyes flashed!{12}{n}
+m02131	{1B} used the {16}Thunder Staff{1A}!{n}It has the effect of Igna.{12}{n}
+m02132	Grog Guard B

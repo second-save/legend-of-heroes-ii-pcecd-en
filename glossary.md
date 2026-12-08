@@ -124,6 +124,11 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | インパス / あやつりの笛 | Impass (spell) / Puppet Flute |
 | ドラゴンシリーズ / ドラゴンの布 | the Dragon set / dragon cloth |
 | 商人 | Merchant |
+| 補佐官 / 役人 / 娘 / 盗賊 / ガード | Aide / Official / Girl / Thief / Guard |
+| ゲイル２世 (ラルフ) | Gale II (Ralph), archaeologist |
+| プアゾの箱 / 銀の笛 / 眠りタケ / いかづちの杖 | Puazo Box (? poison-mist box) / Silver Flute / sleep mushroom / Thunder Staff |
+| Monsters, Moreston (unchecked) | Lemming Plus, Splasher, Tortoise Man, Lizard Man, Cold-Blood Turtle, Gold, Venom Slug, Tops, Wood Man, Birtara, Sabon, Bacara, Igna Envoy, Barreto, Grog Guard |
+| Chapter card | "Chapter 1: The Abyss Opens" + "The End" (as m00017) |
 | イグナ | Igna (spell) |
 | ランケアの親書 | Letter for Lankea (handed to Elion) |
 | 前夜祭 | eve of the festival / eve-of-festival feast |

@@ -54,8 +54,11 @@ Updated 2026-12-08.
 - **Slot 06 (Soldis) is fully translated**: 195 messages in `text/en/slot06.tsv`, 9,531 bytes of 14,523.
   Not read in the emulator. Total so far: 1,799 of 8,697 messages (slots 03-06).
 
+- **Slot 07 (Moreston, end of chapter 1) is fully translated**: 326 messages in `text/en/slot07.tsv`.
+  Not read in the emulator. Total so far: 2,125 of 8,697 messages (slots 03-07).
+
 ## Next, in order
-0. Next module, slot 07 (`awk -F'\t' '$3 ~ /^07:/' text/jp/messages.tsv > work/slot07.tsv`),
+0. Next module, slot 08 (`awk -F'\t' '$3 ~ /^08:/' text/jp/messages.tsv > work/slot08.tsv`),
    in batches of about 30 messages (read, translate, build, commit), glossary first.
    Then 05, 06... (messages first seen per slot are listed in docs/status history: 04=480, 05=541, 07=326,
    09=328, 16=898 name lists and battle text...).
