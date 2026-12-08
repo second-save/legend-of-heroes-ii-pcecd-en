@@ -65,9 +65,14 @@ def chunks(words=()):
     return out
 
 
+# Data changed in place. The save row (inline string i73676F) gets its chapter mark from this table, two bytes
+# written at $6777: prologue, chapters 1-4, final chapter (twice). Two letters make one cell.
+DATA = [(0x73, 0x6761, b"PrC1C2C3C4C5C5", "序１２３４終終".encode("shift_jis"))]
+
+
 def apply(iso, words=()):
     written = []
-    for bank, addr, data, orig in chunks(words):
+    for bank, addr, data, orig in chunks(words) + DATA:
         for base in (MAIN, MAIN + MIRROR):
             o = base + (bank - 0x68) * 0x2000 + addr - 0x6000
             want = orig if orig is not None else b"\xFF" * len(data)

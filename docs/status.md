@@ -166,9 +166,29 @@ Updated 2026-12-08.
   `run` 9400-9419, `run+select` 9420-9430, `TM2_SAVE` at 9610. `tools/run_emu.sh ""` boots the ORIGINAL
   disc: pass the build's .cue.
 
+- **On-screen pass** (2026-12-09, `work/emu/s9*`, `b2`, `l1`, `sv2`-`sv4`). Seen and correct: the Maskoon
+  shop (opens on contact; Buy/Sell, price list, a purchase, a sale quote with Yes/No), an item used in
+  battle, a level-up, Other > Save and Load, the title's Continue screen. Found and fixed there:
+  - A line with an item or name inserted at runtime broke in mid-word: `en.wrap` now counts the letters an
+    insert code can print (`en.INSERT`: name 12, party name 5, item 16, number 5). Such lines now break
+    early rather than late ("Torch will fetch / 3 Gold. Is that all / right?").
+  - The level-up lines were Japanese: a third print call, `JSR $4ED1`, was unknown to `tools/inline.py`
+    (ten strings, all in bank `$6F`). No other routine prints inline strings (checked every `JSR x / BIT y`).
+  - The build re-wrapped the main program's menu strings at 28 letters, which broke the Continue screen:
+    they now go through `en.fit` (left as written; a string that places its own cursor is never wrapped).
+  - The save row showed the prologue's kanji as its chapter mark: the table at bank `$73` `$6761` now
+    holds "Pr", "C1"-"C4", "C5" (`patch_engine.DATA`), and i73676F is written in raw bytes because the game
+    writes the mark at byte 8 of that string. The item names for the four letters were over 16 letters.
+  - Harness: `tools/menustate.sh` remakes `work/emu/menu.mss`; run it after EVERY build (a state keeps the
+    old word dictionary and prints wrong words). `warp.sh` takes `wait:n` in WALK. Gold: poke `$E9A1` while
+    in the field (bank `$87` is at MPR7 only then; with the debug menu open the poke is lost). Debug LVL
+    (down, i) levels the party up at once. `warp.sh 34` (Cape Cave) then `WALK="down:200 left:90"` meets
+    a battle near frame 10920. In the command menu the cursor stays where it was last.
+
 ## Next, in order
-0. Check on screen: a shop, an item use in battle, a level-up, the load screen, a chapter-end card (i73676F
-   writes the chapter digit at a fixed offset), the runtime-joined lines listed above, later towns by WARP.
+0. Check on screen: the runtime-joined lines listed above (spell guide m00754-m00763, Guard m03073, the
+   damage pair m02321/m02322), later towns by WARP, a battle won to the end (EP and Gold lines after the
+   wrap change), game over, the chapter title cards.
 1. Walk a town, a shop and a battle on the all-marker build: find boxes that are not the 28-column dialogue
    window (status panel names, shop lists, battle lines) and measure their widths. The chapter title (block 01
    of town modules) is one line across the top of the screen.

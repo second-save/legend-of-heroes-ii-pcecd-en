@@ -48,7 +48,7 @@ i6F6CDA	{n}{!1389} is asleep.{!120d}
 i6F6CEC	{n}{!1389} woke up.{!120d}
 i6F6CFE	{n}The poison is working on{n}{!1389}.{!120d}
 i6F6D16	{n}{!1389} is paralyzed!{!120d}
-i6F6D2E	{n}Poison has spread all through{n}{!1389}!{!120d}
+i6F6D2E	{n}Poison has spread through{n}{!1389}!{!120d}
 i6F754A	{!1582}self{14} targeted,
 i6F7555	 targeted,
 i6F7558	{1A} takes hold.{n}
@@ -121,7 +121,7 @@ i7165B7	{!18858e9083}{!1584}No data{!1219}
 i7165D3	{!18858e9083}{!1584}Data is corrupted{!1219}
 i716C77	Debug Village
 i716C82	 Book
-i73676F	{!1585}L{!141a} Ch{=8277} {1A}{!02ac}{1B}{!1585}h{!141b}{!1585}m{14}
+i73676F	{!15854c141a200404}{=8277} {1A}{!02ac}{1B}{!1585}h{!141b}{!1585}m{14}
 i736790	{!1584}Empty{14}
 i73679A	{!0384}{!028a}Legend of Heroes II: choose a file{n}{!038a}{01}1:{!0d0d}{!0390}{01}2:{!0d0d}{!0396}{01}3:{!0d0d}{!039c}{01}4:{!0d0d}{!03a2}{01}5:{!0d0d}{!03a8}{01}*:{08}Start a new adventure.
 i7368DD	{!1585}Backup memory has room for{n}{1B} more new files.{14}

@@ -56,16 +56,31 @@ def encode(s, sub=None):
     return b"".join(b if code or not sub else sub(b) for code, b in pieces(s))
 
 
-def wrap(s, width=COLS):
-    lines = []
-    for para in s.split("{n}"):
-        cur, n = "", 0
-        for word in re.findall(r"(?:\{[^}]*\}|[^ {])+| +", para):
-            w = len(TAG.sub("", word)) + sum(INSERT.get(t[:2], 0) for t in re.findall(r"\{(1[B-E])", word))
+# a line break: {n}, or a raw code run with a newline byte in it ({!0d0d}, {!120d}, {!0d01})
+BREAK = re.compile(r"(\{n\}|\{!(?:[0-9a-f]{2})*0d(?:[0-9a-f]{2})*\})")
+
+
+def fit(s, width=COLS):
+    """A main-program string: left exactly as written (its spaces lay out a menu) unless a line is too long."""
+    lines = re.split(BREAK, s)[::2]
+    if re.search(r"\{!0[23]", s):       # it places its own cursor (codes 02, 03): a screen, not the dialogue window
+        return s
+    return s if all(len(TAG.sub("", line)) <= width for line in lines) else wrap(s, width, {})
+
+
+def wrap(s, width=COLS, inserts=INSERT):
+    """inserts={} for the main program's own strings: there {1B} is a number and the boxes are laid out by
+    hand. A raw code that ends in a newline ({!0d0d}, {!120d}) starts a line like {n} does."""
+    out, done = [], 0
+    paras = re.split(BREAK, s)
+    for k in range(0, len(paras), 2):
+        lines, cur, n = [], "", 0
+        for word in re.findall(r"(?:\{[^}]*\}|[^ {])+| +", paras[k]):
+            w = len(TAG.sub("", word)) + sum(inserts.get(t[:2], 0) for t in re.findall(r"\{(1[B-E])", word))
             if word.isspace():
                 # spaces that open a paragraph are deliberate (" Book" after a spell name); those left over
                 # from a wrap are not
-                if (cur or not lines) and n + w <= width:
+                if (cur or not done + len(lines)) and n + w <= width:
                     cur, n = cur + word, n + w
                 continue
             if n + w > width and cur.strip():
@@ -73,4 +88,6 @@ def wrap(s, width=COLS):
                 cur, n = "", 0
             cur, n = cur + word, n + w
         lines.append(cur.rstrip())
-    return "{n}".join(lines)
+        done += len(lines)
+        out.append("{n}".join(lines) + "".join(paras[k + 1:k + 2]))
+    return "".join(out)

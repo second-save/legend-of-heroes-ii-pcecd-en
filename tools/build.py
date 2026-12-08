@@ -57,7 +57,7 @@ def english():
             if text and mid[0] == "d":      # chapter demos: own printer and line width (tools/demos.py)
                 DEMO[mid] = text
             elif text:
-                wrapped[mid] = en.wrap(text)
+                wrapped[mid] = en.wrap(text) if mid[0] == "m" else en.fit(text)
     words = dictionary.train(b for mid, t in wrapped.items() if mid[0] == "m"
                              for code, b in en.pieces(t) if not code)
     sub = dictionary.sub(words)
