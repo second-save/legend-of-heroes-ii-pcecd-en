@@ -1,0 +1,78 @@
+m03427	Prologue, Ch. 1 Battle Test
+m03428	Town of Elasta
+m03429	{01}000     {01}001     {01}002     {01}003     {01}004{n}{01}005     {01}006     {01}007     {01}008     {01}009{n}{01}010     {01}011     {01}012     {01}013     {01}014{n}{01}015     {01}016     {01}017     {01}018     {01}019{n}{01}020     {01}021     {01}022     {01}023     {01}024{n}{01}025     {01}026     {01}027     {01}028     {01}029
+m03430	{0C}Add Lando to the party?{n}{01}Yes {01}No
+m03431	{0C}Add Flora to the party?{n}{01}Yes {01}No
+m03432	{0C}Add Cindy to the party?{n}{01}Yes {01}No
+m03433	{0C}Power up Atlas?{n}{01}Yes {01}No
+m03434	{0C}Power up Lando?{n}{01}Yes {01}No
+m03435	{0C}Power up Flora?{n}{01}Yes {01}No
+m03436	{0C}Power up Cindy?{n}{01}Yes {01}No
+m03437	{01}Warning {01}Peace   {01}Slime   {01}Castle  {01}SfcTown{n}{01}Surface {01}Undergr {01}Battle  {01}UCastle {01}UCastl2{n}{01}UTown   {01}Ruins   {01}Ship    {01}Boss    {01}Throne  {n}{01}Godwin  {01}Ch0Demo {01}Selios  {01}Uty     {01}OP1{n}{01}OP2     {01}END     {01}STF
+m03438	{01}Prol 1  {01}Prol 2  {01}Prol 3  {01}Prol 4{n}{01}Ch1-1   {01}Ch1-2   {01}Ch1-3   {01}Ch1-4{n}{01}Ch2-1   {01}Ch2-2   {01}Ch2-3   {01}Ch2-4{n}{01}Ch3-1   {01}Ch3-2   {01}Ch3-3   {01}Ch3-4{n}{01}Ch4-1   {01}Ch4-2   {01}Ch4-3   {01}Ch4-4{n}{01}Final 1 {01}Final 2 {01}Final 3 {01}Final 4
+m03439	Right after the start, Atlas alone{12}
+m03440	After receiving the Holy set{12}
+m03441	After Lando joins{12}
+m03442	After selling the Holy set{12}
+m03443	First half of chapter 1{12}
+m03444	Just before rescuing Flora{12}
+m03445	After Cindy joins{12}
+m03446	End of chapter 1 (before the Grog Guard battle){12}
+m03447	Chapters 2-3 Battle Test
+m03448	{01}200     {01}201     {01}202     {01}203     {01}204{n}{01}205     {01}206     {01}207     {01}208     {01}209{n}{01}210     {01}211     {01}212     {01}213     {01}214{n}{01}215     {01}216     {01}217     {01}218     {01}219{n}{01}220     {01}221     {01}222     {01}223     {01}224{n}{01}225     {01}226     {01}227     {01}228     {01}229
+m03449	Chapter 2, after beating the Grog Guard{12}
+m03450	Around when Izu opens up{12}
+m03451	Around when most of chapter 2 can be walked{12}
+m03452	Before the battle with Daris{12}
+m03453	First half of chapter 3, as far as Lake Sapia.{12}
+m03454	Middle of chapter 3, about the first visit to the Pros camp.{12}
+m03455	Second half of chapter 3, after Pros is freed{12}
+m03456	End of chapter 3, before the battle with Ganoa{12}
+m03457	Chapter 4 Battle Test
+m03458	{01}400     {01}401     {01}402     {01}403     {01}404{n}{01}405     {01}406     {01}407     {01}408     {01}409{n}{01}410     {01}411     {01}412     {01}413     {01}414{n}{01}415     {01}416     {01}417     {01}418     {01}419
+m03459	When captured at Grostos Castle.{12}
+m03460	The Resistance captured again.{12}
+m03461	Before the battle with Kazazoom{12}
+m03462	Before the battle with Digens.{12}
+m03463	Final Chapter Battle Test
+m03464	{01}500     {01}501     {01}502     {01}503     {01}504{n}{01}505     {01}506     {01}507     {01}508     {01}509{n}{01}510     {01}511     {01}512     {01}513     {01}514{n}{01}515     {01}516     {01}600     {01}601     {01}602
+m03465	Right after the final chapter starts{12}
+m03466	Middle of the final chapter...{12}
+m03467	Before the battle with Godwin...
+m03468	Final form... the ultimate!!{12}
+m03469	The battle with Emperor Godwin II begins!{12}{n}
+m03470	{0C}
+m03471	{1B} beat its great wings!{n}
+m03472	{1B} breathed fire!{n}
+m03473	Godwin II
+m03474	{1B} loosed a wave that tore the air!{n}
+m03475	{10:0}{0C}{16}Godwin II{1A}{n}{n}{10:2}You put up{11:10}{n}quite a fight.{n}{11:60}{n}It is time{11:20} I fought{11:20} in earnest.{n}{11:30}
+m03476	But because of {1D}, no damage can be dealt!{12}{n}
+m03477	But {1D} can deal no damage!{12}{n}
+m03478	{1B}'s chest glowed!{n}
+m03479	{1B} attacks again and again!{n}
+m03480	Even I....
+m03481	Uguoooooh!
+m03482	{0C}{16}Emperor Godwin II{1A}{n}{10:2}Ha ha ha ha ha!{11:50}{n}Now learn{11:30}{n}what my true power{11:45} is!{11:30}{n}
+m03483	{0C}{16}Emperor Godwin II{1A}{n}I-impossible... Mere flesh and blood, like you...
+m03484	Garby appeared!{12}
+m03485	{16}Leicia{1A} used {16}Moonshine{1A} on {07}.{12}{n}
+m03486	{0C}{16}Leicia{1A}{n}We are nearly there, so no whining. Keep going!{12}{n}
+m03487	Leicia
+m03488	{16}Leicia{1A} appeared!{13}
+m03489	{10:0}{16}Leicia{1A}{n}{10:3}Atlas,{11:30} sorry to keep you.{11:35}{n}{10:4}This is the sword{n}the Masters made{11:5} for you.{11:45}
+m03490	{10:0}Leicia held out{n}the {16}Holy Sword of the Sun{1A}.{n}
+m03491	{16}Holy Sword of the Sun{1A} received.{11:73}
+m03492	{0C}{10:0}{16}Leicia{1A}{n}{10:3}Now,{11:40} let us fight{11:7} together!{11:33}{n}
+m03493	{1B} used {16}Moonshine{1A} on {07}.{12}{n}
+m03494	{0C}{1B} attacks!{n}
+m03495	Garby
+m03496	{1B} attacks three times!{12}{n}
+m03497	{1B} attacks twice!{12}{n}
+m03498	{1B} breathed fire!{n}
+m03499	The Black Knights appeared!{12}
+m03500	Black Knight A
+m03501	{16}The Black Knights{1A} raised a barrier.{12}{n}
+m03502	{1B} raised a barrier.{12}{n}
+m03503	{1B} swung its sword!{n}
+m03504	Black Knight B
