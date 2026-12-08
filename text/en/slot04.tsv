@@ -310,3 +310,61 @@ m00855	{10:0}{1C:0}{n}{10:3}I have{11:25} something to do there.{11:10}
 m00856	{10:0}{1C:1}{n}{10:3}Something to do?{11:30}{n}Like what?{11:14} Come on, tell me.{11:37}
 m00857	{10:0}{1C:0}{n}{10:3}Well, that's...{11:30}
 m00858	{10:0}{1C:1}{n}{10:3}Hey, hey,{11:30}{n}so you're{11:7} a prince?{11:30}
+m00859	{10:0}{1C:0}{n}{10:3}H-{11:8}how do you{10:8} know that!?{11:25}
+m00860	{10:0}{1C:1}{n}{10:3}You're carrying letters{11:5} around the world on your own, right?{11:22}
+m00861	{10:3}It took some doing, but I got it out of the gatekeeper.{11:50}
+m00862	{10:3}I've been thinking of taking a trip myself.{11:30}
+m00863	{10:3}How about it?{11:30}{n}{10:6}Let's go together.{11:18}
+m00864	{10:0}{1C:0}{n}{10:3}I can't.{11:20}
+m00865	{10:3}Father told me to go alone, without an escort.{11:18}
+m00866	{10:0}{1C:1}{n}{10:3}He'd never find out.{11:37}
+m00867	{10:3}Oh!?{11:20}
+m00868	{10:3}I've got it!{11:42}
+m00869	{10:3}You can't take an escort, right?{11:40} Well, I was{11:10} never{11:5} an escort, was I?{11:25}
+m00870	A {11:10}com{11:10}pan{11:10}i{11:10}on.{11:35}
+m00871	{10:3}A travelling companion,{11:30} that's me.{11:20} Right?{11:20}
+m00872	{10:3}Besides,{11:25}{n}if you travel alone{11:10}{n}and some creeps pick on you again,{11:20}{n}what then?{11:30}
+m00873	{10:3}Now,{11:8}{n}with me around you'd be safe.{11:30}{n}I may not{11:20} look it,{11:20}{n}but I'm a spellcaster.{11:20}
+m00874	{10:0}{1C:0}{n}{10:3}A spellcaster?{11:40} With that build?{11:40}{n}The spellcasters I know are...{11:12}
+m00875	{10:0}{1C:1}{n}{10:3}Skinny{11:11} and feeble, is that what you mean?{11:30}
+m00876	{10:3}That kind of prejudice{11:20}{n}is what I hate most.{11:30}
+m00877	{10:3}So{11:20} while I studied my spells,{11:50}{n}I worked on my body too.{11:50}{n}Here, look{11:10} at these muscles.{11:20}
+m00878	{10:3}I could easily pass for a swordsman, couldn't I?{11:30}
+m00879	{10:3}Well,{11:15} no use standing here talking all day.{11:30}{n}Come on, let's go,{11:18} Prince!{11:20}
+m00880	{10:0}{1C:0}{n}{10:3}You're so pushy...{11:25}{n}Then,{11:10} as your travelling companion,{11:20}{n}let me say one thing.{11:25}
+m00881	{10:0}{1C:1}{n}{10:0}Hm!?{10:3}{11:20} What?{11:25}
+m00882	{10:0}{1C:0}{n}{10:3}I'm Atlas,{11:10} a boy who lives in the town of Ludia.{11:15}
+m00883	{10:6}I'm no prince.{11:30}
+m00884	{10:0}{1C:1}{n}{10:3}Right, of course. My mistake.{11:35}{n}Then let's go, Atlas.{11:10}
+m00885	{18}Lando joined the party.{14}{11:65}
+m00886	{10:0}{1C:1}{n}{10:3}By the way,{11:15} Atlas,{11:17}{n}can't you do something about that musty old gear?{11:35}
+m00887	{10:3}Those are antiques.{11:30}
+m00888	{10:4}Why not just sell the lot and be done with it?{11:20}
+m00889	Riesel Castle
+m00890	{16}Drant{14}{n}Where do you think you are!{12}{n}This is no place for bumpkins.{13}{n}Get out, and be quick about it!{13}
+m00891	{16}Drant{14}{n}Well, well, if it isn't Your Highness.{13}{n}When I succeed to the title, I hope I may count on your goodwill.{13}
+m00892	{16}Laurence{14}{n}What is it? I am a busy man.{13}{n}I have no time to bother with commoners like you.{13}
+m00893	{16}Laurence{14}{n}I am a very busy man,{13}{n}but for Your Highness I have all the time in the world.{13}
+m00894	{16}Marcey{14}{n}What is it? Looking for Lord Jeston?{13}{n}I regret to say I am not Lord Jeston.{13}{n}People are forever mistaking me for him. Such a nuisance. Ho ho ho ho.{13}
+m00895	{16}Marcey{14}{n}Why, Your Highness.{13}{n}Did Lord Jeston happen to say anything about me?{13}{n}It is settled that I am to succeed him, you see. Ho ho ho ho.{13}
+m00896	{16}Roel{14}{n}A castle never changes. So many people about, I can never feel at ease.{13}{n}Living alone suits me better after all.{13}
+m00897	{16}Roel{14}{n}Ah, you must be Prince Atlas.{13}{n}You look very like King Selios in his youth.{13}
+m00898	{16}Soldier{14}{n}That plague of red slimes may have been a sign that the great earthquake was coming, don't you think?{13}
+m00899	{16}Soldier{14}{n}So that plague of red slimes was a sign that the monsters were coming.{13}
+m00900	{16}Soldier{14}{n}Your Highness, what has become of King Selios since then?{13}
+m00901	Far from dwindling, the monsters have only grown in number.{13}
+m00902	{16}Soldier{14}{n}Rumor has it those monsters came because the goddess Freya was angered.{13}{n}I find that a little hard to believe...{13}
+m00903	{16}Soldier{14}{n}My old granny used to say{13}{n}that great earthquake was a sign the Dragon's Egg was about to hatch.{13}
+m00904	She was not wrong, it seems, but who would have thought monsters would come out?{13}
+m00905	{16}Soldier{14}{n}My old granny used to say{13}{n}that since the Dragon's Egg did not hatch in the great earthquake long ago,{13}{n}a far bigger one would come some day, and then it would.{13}
+m00906	{16}Soldier{14}{n}Our country's ship is now on its way to Jagri with a load of convicts.{13}{n}Jagri is the north of Wonleek, a place of exile hemmed in by rough seas and steep mountains.{13}{n}The nations run it together, and the convicts have built settlements and live there.{13}
+m00907	{16}Soldier{14}{n}Our country's ship is now on its way to Jagri with a load of convicts.{13}{n}There was a Dragon's Egg there too, as I recall. What has become of it, I wonder?{13}
+m00908	{16}Soldier{14}{n}The ship that went to Jagri has come back with a great many convicts.{13}{n}It seems monsters have appeared in numbers over there as well.{13}
+m00909	{16}Soldier{14}{n}Our country's ship has gone to Jagri to take back the convicts we were sheltering.{13}
+m00910	{16}Soldier{14}{n}Master Roel has long been Lord Jeston's adviser,{13}{n}and lived in a lone house northwest of the castle.{13}{n}But the earthquake the other day brought the house down.{13}{n}Badly hurt, he somehow crawled out of the wreckage and made his way here.{13}
+m00911	{16}Soldier{14}{n}Master Roel has long been Lord Jeston's adviser.{13}
+m00912	{16}Soldier{14}{n}Beyond here is the way down to the dungeon,{13}{n}but we sent the convicts to Jagri the other day, so you will find nobody inside.{13}
+m00913	{16}Soldier{14}{n}Beyond here is the way down to the dungeon.{13}{n}I worry that, under cover of all this commotion,{13}{n}more and more people will be up to no good.{13}
+m00914	{16}Soldier{14}{n}Beyond here is the way down to the dungeon.{13}{n}We have sheltered the convicts from Jagri down there, and the noise is unbearable.{13}
+m00915	{16}Soldier{14}{n}Beyond here is the way down to the dungeon.{13}{n}Now that the convicts sheltered from Jagri have gone,{13}{n}it is empty once again.{13}
+m00916	{16}Soldier{14}{n}The gentlemen in these three rooms are the candidates to succeed Lord Jeston.{13}
