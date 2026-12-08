@@ -101,9 +101,14 @@ Updated 2026-12-08.
 - **Debug tool = the game's own menu**: docs/re "Debug menu". `work/emu/battle_keys.txt` + the mash in
   `work/emu/d14` reach a battle from a cold boot (about 14,700 frames).
 
+- **Chapter demos are in English** (2026-12-08): `tools/demos.py` + `text/en/demo.tsv` (117 strings in slots
+  2F 32 35 38 3B; docs/re "Chapter demos"). Seen on screen: all of 2F and the first 11 pages of 3B, through
+  the `OPENING=` test build. 32, 35, 38 and the rest of 3B are only checked by the encoder (36 letters, 4 lines).
+  Not seen through the real story path (chapter card, then demo).
+
 ## Next, in order
-0. Chapter demos (slots 20-3E, header `78 64 F5`): about 9.8 KB of plain Shift-JIS narration, own printer.
-   Find its printer and font call, extract with pointers, make half-width English work there, translate.
+0. Slot 29 (ending narration and staff roll, lines ended by `0D`, engine with EX_GETFNT at `$749D`): not
+   extracted. Ask the user: credits in Japanese or English.
    Then check on screen: a shop, a spell cast and an item use in battle (the joined pieces in
    `text/en/inline.tsv` i6F7583, i707881...), the save and load screens (i73676F writes the chapter digit at a
    fixed offset), a chapter-end card, the runtime-joined lines listed above.

@@ -13,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import check_rom
+import demos
 import dictionary
 import disc
 import en
@@ -25,6 +26,7 @@ import textcodec
 
 FILLER = os.environ.get("FILLER") or (
     "The quick brown fox jumps over the lazy dog. 0123456789 Pack my box with five dozen liquor jugs!")
+DEMO = {}       # id -> English of the chapter demos, filled by english()
 LEAD = re.compile(r"^(?:\{[^}]*\})*")
 TAIL = re.compile(r"(?:\{[^}]*\})*$")
 
@@ -52,7 +54,9 @@ def english():
     for f in sorted((ROOT / "text" / "en").glob("*.tsv")):
         for line in f.read_text(encoding="utf-8").splitlines():
             mid, _, text = line.partition("\t")
-            if text:
+            if text and mid[0] == "d":      # chapter demos: own printer and line width (tools/demos.py)
+                DEMO[mid] = text
+            elif text:
                 wrapped[mid] = en.wrap(text)
     words = dictionary.train(b for mid, t in wrapped.items() if mid[0] == "m"
                              for code, b in en.pieces(t) if not code)
@@ -92,6 +96,8 @@ def build(marker=()):
     else:
         main_strings(iso, {k: v for k, v in main.items() if k[0] == "s"})
         inline.insert(iso, {k: v for k, v in main.items() if k[0] == "i"})
+        if not os.environ.get("JPDEMO"):    # debug: JPDEMO=1 leaves the demos Japanese, to compare timing
+            demos.insert(iso, DEMO)
         for slot, new in sorted(by_slot.items()):
             old, size, room = modules.rebuild(iso, slot, new)
             print("slot %02X text: %d -> %d bytes (room %d), %d messages" % (slot, old, size, room, len(new)))
@@ -105,11 +111,17 @@ def build(marker=()):
                 continue
             print("slot %02X text: %d -> %d bytes (room %d, filler %d)" % (slot, old, size, room, len(filler)))
             break
+    out = ROOT / "build"
+    swap = os.environ.get("OPENING")
+    if swap:  # debug: OPENING=3B plays that chapter demo (3 slots) where a new game plays the opening (slot 2C)
+        a, b = modules.slot_base(int(swap, 16)), modules.slot_base(0x2C)
+        iso[b:b + 3 * modules.SLOT] = iso[a:a + 3 * modules.SLOT]
+        out = ROOT / "work" / "build-demo"
     for slot in range(0x60):  # second copy
         a = modules.slot_base(slot)
         b = a + patch_engine.MIRROR
         iso[b:b + modules.SLOT] = iso[a:a + modules.SLOT]
-    cue, changed = disc.build(bytes(iso), ROOT / "build", orig)
+    cue, changed = disc.build(bytes(iso), out, orig)
     print("built %s (%d sectors changed)" % (cue, changed))
     return cue
 

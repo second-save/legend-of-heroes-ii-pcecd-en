@@ -119,8 +119,32 @@ All LBAs below are data-track LBAs = sector numbers in `work/t02.iso` (track 2 w
 - Font mode 2 (code `06`, set by every number) draws the game's own narrow glyphs (bank `$6C` `$6513`, 123
   codes listed at `$6A33`); a code that set lacks goes through `$69C0`: the English `pair` hook answers with
   a blank there.
-- Slots with header `78 64 F5` (20 23 26 29 2C 2F 32 35 38 3B 3E) are the chapter demos; their narration
-  is plain Shift-JIS with its own codes (`17`/`18` name, `01` newline, `0C n` wait, `00` end). Not extracted.
+- Slots with header `78 64 F5` (20 23 26 29 2C 2F 32 35 38 3B 3E) are standalone programs loaded at `$4000`
+  (file offset = address - `$4000`), three slots each (code, then data). See "Chapter demos".
+
+## Chapter demos (`tools/demos.py`, `tools/asm/demo.s`)
+- 2F 32 35 38 3B = the voiced interludes that open chapters 1-4 and the final chapter: 118 strings. Same
+  engine in all five (`$5000`-`$5FFF` identical). 29 = ending and staff roll (another engine, lines ended by
+  `0D`, not extracted). 20 23 26 2C 3E hold no text of this game (2C is what debug mode plays as "opening").
+- Printer `$56F5`, called as `JSR $56F5 / BIT string`. Every character is two bytes read into `$F9`/`$F8`;
+  codes below 20: `00` end (waits for a button), `01` newline, `02`/`03` end variants, `04`/`05` page waits,
+  `07` clear, `09 a16` jump, `0A a16` call, `0B a16` machine code, `0C n` wait n frames (voice timing),
+  `0D`-`14` colours 0-7, `15 n` letter delay / `16` restore, `17`/`18` speaker name on/off. Window: 18 cells
+  x 4 lines (`$6E`/`$6F`), auto-wrap at 18.
+- Glyphs: `$5C32` = `LDA #1 / STA $FF / JSR $E060` (System Card EX_GETFNT, 12x12, buffer at `($FA)`: 16 rows x
+  2 bytes, left-aligned). English: the JSR goes to a routine in the slot's biggest FF run that builds the
+  cell from two ASCII letters when `$F9` < 80 (same 6x12 font as the dialogue), so a string is pairs of
+  letters, 36 per line. `demos.encode` pads odd runs (or passes the space across a code).
+- Strings that grow move to the FF run or to the old place of another moved string; `BIT` operands updated.
+  Slot 3B has 1.2 KB left, the others over 7 KB.
+- How the game starts one: script command at bank `$6E` `$73DB` (program number from the script): normally
+  it stores the chapter index in `$26E2` and restarts program 01 (chapter card, save), which then runs the
+  demo; with bit 5 of `$86` set it runs the program at once through `$40D5` (A = slot).
+- **Seeing one from a cold boot**: `OPENING=3B python3 -X utf8 tools/build.py` writes `work/build-demo/` with
+  that demo copied over slots 2C-2E; with bit 5 of `$86` set (`TM2_POKE` from `work/emu/demo_pokes.txt`), New
+  Game plays it (`TM2_KEYS="900-905:run;1100-1105:i;1400-1405:run;1700-1705:run"`, text from frame 1700;
+  `TM2_MASH="i:1900-40000:160"` turns the pages). `JPDEMO=1` keeps the Japanese for comparison. Launched this
+  way 3B shows a white text band and pauses of about 8,000 frames between some pages, in Japanese too.
 
 ## Emulator recipes
 - `work/emu/start.mss`: new game, first dialogue of the first town (frame 7990 of
