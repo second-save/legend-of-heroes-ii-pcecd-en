@@ -60,6 +60,19 @@ All LBAs below are data-track LBAs = sector numbers in `work/t02.iso` (track 2 w
 - Not yet covered: slots 1E-7F (most start with `JMP`s too but fail the table check: other layouts, battle,
   cutscenes), the main program's own strings (slot 01: menus, items, names), plain Shift-JIS narration.
 
+## Space and memory (measured 2026-12-08; `tools/freespace.py`)
+- A program's first 0x50 sectors (160 KB) are resident at banks `$73`-`$86`; sectors beyond 0x50 are read into
+  ADPCM RAM (`$3A8A` -> `AD_READ $E033`): sound, not program. The main program keeps banks `$68`-`$72`.
+- The last entry of a text table points at the end of the text (zeros follow): it is an end mark, not a block.
+  `modules.blocks` still returns it; `extract.py` drops it as non-text.
+- Town modules (slots 02-15) have only 2.5-8 KB of zeros after their text (slot 03: 5.7 KB after 22.3 KB of
+  compressed text, and it already uses 0x4E of its 0x50 resident sectors). Dungeon-type modules have 7-65 KB.
+- The game's LZSS packs English prose to about 70% (Japanese blocks: 74%). English at roughly twice the
+  characters would need ~35 KB in slot 03 against ~28 KB available. **So plain re-insertion will not fit the
+  towns.** Options, to settle in the engine spike: a larger LZ window (zlib reaches 43% on the same sample; the
+  decoder is ~100 bytes at `$5796`-`$57F0`, its ring is 256 bytes at `$E000` in bank `$87`), dictionary or
+  pair codes in the printer (bytes `80-9F`/`E0-FF` are free in English), growing a module to the full 0x50 sectors.
+
 ## Emulator recipes
 - `work/emu/start.mss`: new game, first dialogue of the first town (frame 7990 of
   `TM2_KEYS="900-905:run;1100-1105:i" TM2_MASH="i:1300-7400:30"`).

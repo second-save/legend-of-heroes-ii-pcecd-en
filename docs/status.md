@@ -22,11 +22,9 @@ Updated 2026-12-08.
 - LZSS compressor (`lz.encode`): roundtrips, same size as the original, 33/51 blocks byte-identical.
 
 ## Next (phase 1, in order)
-1. **Space and memory budget** (decides the engine design): English will be roughly +30% compressed per town
-   module; slot 03 has ~3 KB between its last text block (0xD37D) and the next resource (0xE000). Find out:
-   how much of a module is resident (`$3A6B` loads 0x50 sectors at bank `$73`; `$3A8A` puts the rest where?),
-   whether text table + blocks can move to the module's end (resource 4's bank byte gives reach), and whether
-   dictionary/pair codes in the printer (bytes `80-9F`, `E0-FF` are free in English) are needed.
+1. Space budget measured (docs/re "Space and memory"): English will not fit the town modules with the stock
+   compression. Engine spike must pick: larger LZ window (find 4 KB of free RAM for the ring: look at bank `$87`
+   and work RAM `$2000`-`$3FFF` use), printer dictionary codes, or both. Prototype on slot 03.
 2. Main program strings (slot 01: menus, items, spells, names) and the plain Shift-JIS narration (slot 3B etc.).
 3. Name the `E3-E6 xx` pairs seen inside dialogue; what blocks 01-13 of the shared set are (items? battle?).
 4. Graphics-text survey (title already shows "New Game / Continue" in English).
