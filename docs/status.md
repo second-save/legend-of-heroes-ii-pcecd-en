@@ -110,10 +110,18 @@ Updated 2026-12-08.
   page to the Falcom / Hudson logos through `OPENING=29` (`work/emu/v9`). Default taken without the user:
   see docs/decisions.md (romanised names, 15 unconfirmed readings).
 
+- **More screens seen** (2026-12-08, `work/emu/x2`-`x11`): the debug MAGIC list ("Flam Book"...), learning a
+  spell, a spell cast in battle ("Atlas: Slime A targeted, / cast Flam. / 26 damage to Slime A!": correct but
+  stiff; the game fixes the order name, target phrase, line break, verb, and the target phrase can be empty),
+  the command menu (button II in the field), Other > Save and the save list ("1 L01 Elasta").
+  Found and fixed there: `en.wrap` dropped the space that opens a joined piece (" Book", " targeted,",
+  " cast"); the spell-learned line broke before the spell name.
+  `work/emu/magic_battle_keys2.txt` = cold boot, learn Flam by the debug menu, walk to a battle (starts near
+  frame 16590, command box at 17060); `work/emu/x7/battle.mss` = that battle's start.
+
 ## Next, in order
-0. Check on screen: a shop, a spell cast and an item use in battle (the joined pieces in
-   `text/en/inline.tsv` i6F7583, i707881...), the save and load screens (i73676F writes the chapter digit at a
-   fixed offset), a chapter-end card, the runtime-joined lines listed above.
+0. Check on screen: a shop, an item use in battle, a level-up, the load screen, a chapter-end card (i73676F
+   writes the chapter digit at a fixed offset), the runtime-joined lines listed above, later towns by WARP.
 1. Walk a town, a shop and a battle on the all-marker build: find boxes that are not the 28-column dialogue
    window (status panel names, shop lists, battle lines) and measure their widths. The chapter title (block 01
    of town modules) is one line across the top of the screen.
