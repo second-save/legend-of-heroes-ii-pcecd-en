@@ -195,28 +195,28 @@ m02516	{16}Leicia{14}{n}You knew about it?{13}{n}We slip into the castle by this
 m02517	{16}Harvey{14}{n}Those Guards...{13}{n}Are they standing in my way there because they have found out about my secret place?{13}
 m02518	{1C:1}{n}Hey, old-timer. I hear you used to be a liquor seller.{13}{n}{16}Harvey{14}{n}Oh, yes, I was.{13}{n}Those were good days. I did not have to make it in hiding as I do now.{13}{n}{1C:0}{n}In hiding!?{13}{n}{16}Harvey{14}{n}Oh! Oh dear, now I have done it. You will keep that from the Guards, won't you?{13}
 m02519	{1C:1}{n}For nothing?{13}{n}{1C:0}{n}Lando!{13}{n}{1C:2}{n}Lando, do leave him alone.{13}{n}{1C:1}{n}It's fine.{13}{n}Look, old-timer, I'm after some liquor. Couldn't you let me have a bottle?{13}
-m02520	{16}Harvey{14}{n}Now that is a pity. I have not one bottle of good liquor left.{13}{n}Only lately, my secret place, where the King of Mushrooms grows that I make it from,{13}{n}seems to have become known to the Guards.{13}{n}Whenever I go, there is a Guard watching the entrance, so I cannot get in to gather what I need.{13}
-m02521	I make my liquor from nothing but the King of Mushrooms, so of late I have made no good liquor at all.{13}{n}What I had made and put by is all gone too.{13}{n}For want of better I tried making some from the mushrooms that grow hereabouts, but it is poor stuff.{13}{n}So there it is. I am sorry, but you must give up the idea.{13}
-m02522	{1C:0}{n}Then if we fetched this King of Mushrooms, would you make some for us?{13}{n}{16}Harvey{14}{n}I do not mind, but have you friends among the Guards?{13}{n}There is a Guard watching the entrance to my secret place.{13}
+m02520	{16}Harvey{14}{n}Now that is a pity. I have not one bottle of good liquor left.{13}{n}Only lately, my secret place, where the Mushroom King grows that I make it from,{13}{n}seems to have become known to the Guards.{13}{n}Whenever I go, there is a Guard watching the entrance, so I cannot get in to gather what I need.{13}
+m02521	I make my liquor from nothing but the Mushroom King, so of late I have made no good liquor at all.{13}{n}What I had made and put by is all gone too.{13}{n}For want of better I tried making some from the mushrooms that grow hereabouts, but it is poor stuff.{13}{n}So there it is. I am sorry, but you must give up the idea.{13}
+m02522	{1C:0}{n}Then if we fetched this Mushroom King, would you make some for us?{13}{n}{16}Harvey{14}{n}I do not mind, but have you friends among the Guards?{13}{n}There is a Guard watching the entrance to my secret place.{13}
 m02523	{1C:1}{n}Never mind that. Just tell us where this secret place is, and we'll have it for you in no time.{13}{n}{16}Harvey{14}{n}Hmm...{13}
 m02524	Not a word to anyone.{13}{n}Leave here and head toward Ishta, and you come to a crossroads.{13}{n}Go a long, long way east from there and you reach the Tower of Anes,{12}{n}and the very bottom of that tower is my secret place.{13}
 m02525	{16}Harvey{14}{n}Not a word to anyone.{13}{n}Leave here and head toward Ishta, and you come to a crossroads.{13}{n}A long, long way east from there is my secret place.{13}
-m02526	{16}Harvey{14}{n}Well? Did you find the King of Mushrooms?{13}{n}{1C:1}{n}Take a look. This is the one, right?{13}
-m02527	{16}Harvey{14}{n}Oh, what a splendid mushroom.{13}{n}So the King of Mushrooms really does grow only in my secret place.{13}{n}Very well. You may take the liquor from that chest there.{13}
-m02528	{1C:1}{n}Why, you old geezer! It was sitting there all along!{13}{n}{16}Harvey{14}{n}No, I only said I had no good liquor left.{13}{n}Of the bad, I still had some.{13}{n}That was not made from the King of Mushrooms, which is the only reason I do not care for it.{13}{n}The likes of you would never taste the fine difference.{13}{n}Take it and welcome.{13}
+m02526	{16}Harvey{14}{n}Well? Did you find the Mushroom King?{13}{n}{1C:1}{n}Take a look. This is the one, right?{13}
+m02527	{16}Harvey{14}{n}Oh, what a splendid mushroom.{13}{n}So the Mushroom King really does grow only in my secret place.{13}{n}Very well. You may take the liquor from that chest there.{13}
+m02528	{1C:1}{n}Why, you old geezer! It was sitting there all along!{13}{n}{16}Harvey{14}{n}No, I only said I had no good liquor left.{13}{n}Of the bad, I still had some.{13}{n}That was not made from the Mushroom King, which is the only reason I do not care for it.{13}{n}The likes of you would never taste the fine difference.{13}{n}Take it and welcome.{13}
 m02529	{16}Harvey{14}{n}Take it from that chest. And not a word about the liquor.{13}
-m02530	{16}Harvey{14}{n}You are giving me the King of Mushrooms?{n}
+m02530	{16}Harvey{14}{n}You are giving me the Mushroom King?{n}
 m02531	Good, good. Now I can make good liquor again and have it ready.{13}
 m02532	{1C:1}{n}What, you old geezer! No liquor for us?{13}{n}{16}Harvey{14}{n}Do not be so greedy.{13}{n}You still have some of my liquor, have you not?{13}{n}I will not have anyone keep a taste like this all to himself.{13}
 m02533	Well then, take the Moonshine from that chest there.{13}
 m02534	{16}Harvey{14}{n}
-m02535	Liquor makes the world go round.{13}{n}Bring me the King of Mushrooms again and I will trade you liquor for it.{13}
+m02535	Liquor makes the world go round.{13}{n}Bring me the Mushroom King again and I will trade you liquor for it.{13}
 m02536	{16}Harvey{14}{n}Oh, welcome.{13}{n}Would you care for some Moonshine? 50000 Gold a bottle.{13}
 m02537	Will you buy the Moonshine?
 m02538	Thanks to you I have made a great deal of Moonshine, so I have gone into business.{13}
 m02539	Oh, you seem to be short of money.{13}{n}This is business, so no money, no liquor.{13}
 m02540	Do not be so greedy. Your hands are full.{13}
-m02541	{16}King of Mushrooms{18} handed over.{1A}
+m02541	{16}Mushroom King{18} handed over.{1A}
 m02542	Town of Izu
 m02543	{16}Man{14}{n}Th-the Warrior's Flute! You are most welcome here.{13}{n}I am keeping watch so that no monsters get into this town.{13}
 m02544	{16}Man{14}{n}They say that in Ishta even people with no part in the Resistance were taken.{13}{n}When I heard that, I lost all wish to defy the Emperor.{13}
@@ -316,7 +316,7 @@ m02637	Who are you? This place is closed by order of His Imperial Majesty.{13}{n
 m02638	{1C:1}{n}Whatever. Just let us in for a moment, will you?{13}{n}{16}Guard{14}{n}Hm? You there, what do you think you are doing?{13}
 m02639	This is what happens to those who defy me!{13}
 m02640	{1C:8} found {1D}.
-m02641	{1C:3}{n}Shut door.{13}{n}{1C:0}{n}What? What did you say?{13}{n}{1C:3}{n}Monsters come out.{13}{n}{1C:1}{n}Hey, Cindy. We're here for the King of Mushrooms.{13}{n}Forget the monsters.{13}{n}{1C:2}{n}Lando, it is unkind to speak to Cindy like that.{13}{n}{1C:1}{n}It's fine. Come on, let's go!{13}
+m02641	{1C:3}{n}Shut door.{13}{n}{1C:0}{n}What? What did you say?{13}{n}{1C:3}{n}Monsters come out.{13}{n}{1C:1}{n}Hey, Cindy. We're here for the Mushroom King.{13}{n}Forget the monsters.{13}{n}{1C:2}{n}Lando, it is unkind to speak to Cindy like that.{13}{n}{1C:1}{n}It's fine. Come on, let's go!{13}
 m02642	A Monster Fish appeared!{12}
 m02643	{n}{07}'s strange bubble burst.
 m02644	Monster Fish A
