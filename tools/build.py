@@ -16,6 +16,7 @@ import check_rom
 import disc
 import en
 import extract
+import inline
 import mainstrings
 import modules
 import patch_engine
@@ -55,7 +56,8 @@ def english():
         slot, block, index, mid = line.split("\t")
         if mid in en_text:
             out.setdefault(int(slot, 16), {})[(int(block, 16), int(index, 16))] = en_text[mid]
-    return out, {k: v for k, v in en_text.items() if k.startswith("s")}  # s... = main program strings
+    # sA000.. = main program lists (text/jp/main.tsv); i6A630C.. = inline strings (text/jp/inline.tsv)
+    return out, {k: v for k, v in en_text.items() if k[0] in "si"}
 
 
 def main_strings(iso, new):
@@ -73,9 +75,15 @@ def build(marker=()):
     patch_engine.apply(iso)
     if marker:
         main_strings(iso, {i: en.encode(i[1:]) for i, m in mainstrings.ids(orig) if m})
+        # inline strings: codes kept, each run of text becomes the string's address (as many letters as fit)
+        inline.insert(iso, {
+            sid: b"".join(sid[3:].encode()[:2 * len(textcodec.decode(b, tab))] if t else b
+                          for t, b in inline.parts(orig, inline._off(bank, addr)))
+            for sid, (bank, addr, _) in inline.strings(orig).items()})
     else:
         by_slot, main = english()
-        main_strings(iso, main)
+        main_strings(iso, {k: v for k, v in main.items() if k[0] == "s"})
+        inline.insert(iso, {k: v for k, v in main.items() if k[0] == "i"})
         for slot, new in sorted(by_slot.items()):
             old, size, room = modules.rebuild(iso, slot, new)
             print("slot %02X text: %d -> %d bytes (room %d), %d messages" % (slot, old, size, room, len(new)))

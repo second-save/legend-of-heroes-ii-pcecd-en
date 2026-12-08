@@ -21,15 +21,18 @@ Updated 2026-12-08.
 - `build.py --marker all` builds and boots through the opening (`work/emu/m2`). The dialogue window scrolls by
   itself past 4 lines, so English needs no page breaks, only 28-column wrapping (`en.wrap`).
 - `build.py` (no arguments) inserts `text/en/*.tsv` (id, English) wherever `text/jp/where.tsv` uses the id.
-- Main program strings located (bank `$71`, six indexed lists, 248 strings; docs/re): not extracted to
-  `text/jp/` yet, no inserter yet.
+- Main program text is under control (cold-boot marker build, `work/emu/m4`): the six string lists
+  (`tools/mainstrings.py` -> `text/jp/main.tsv`, 248 strings: items, names...) and the 155 strings inside the
+  code (`tools/inline.py` -> `text/jp/inline.tsv`: command menu, SAVE/LOAD, prompts). `build.py` inserts ids
+  `sA000..` and `i6A630C..` from `text/en/*.tsv`; a string that grows moves to filler in its bank.
+  Seen: command menu box = 8 letters, item list = 16 letters; code `06` switches to a larger font (drop it).
 
 ## Next, in order
 1. Walk a town, a shop and a battle on the all-marker build: find boxes that are not the 28-column dialogue
    window (status panel names, shop lists, battle lines) and measure their widths. The chapter title (block 01
    of town modules) is one line across the top of the screen.
-2. Inserter for the main program's string lists; the plain Shift-JIS narration (slot 3B etc.) is not extracted.
-   Name the `E3-E6 xx` pairs seen inside dialogue.
+2. The plain Shift-JIS narration (slot 3B etc.) is not extracted. Name the `E3-E6 xx` pairs seen inside
+   dialogue. Strings in modules outside the text tables (shop, battle code) not searched.
 3. Non-town modules have no filler after their text: `modules.rebuild` asserts when English grows there. Needs
    blocks placed in other free runs (check at runtime that the run is really unused).
 4. Phase 2 debug tool: `$67B3` (bank `$69`) loads the program in A (`$26F3` = current program); position and
