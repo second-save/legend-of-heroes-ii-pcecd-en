@@ -110,3 +110,81 @@ m02241	{1C:0}{n}By the way, Lando.{13}{n}{1C:1}{n}Mm? What?{13}{n}{1C:0}{n}That 
 m02242	One day we had a huge row, and I was so mad I tried to singe his head with Flam.{13}{n}And then, I don't know why, a red slime popped out.{13}{n}Nasty piece of work it was, too. In no time it had spread all over Wonleek.{13}{n}I tried all sorts of things to put it right,{13}{n}but they multiplied as fast as I could kill them, and there was no end to it.{13}
 m02243	In the end I got sick of it and was thinking of making myself scarce till it blew over, and that's when I met you.{13}{n}You said you were going to travel the world, so I figured if I tagged along with you,{13}{n}it would be a good way to kill time.{13}{n}{1C:0}{n}Hm, so that's how it was. But no slime came out when you rescued me in Rondo.{13}{n}{1C:1}{n}That's the funny part.{13}
 m02244	I know it comes out when I cast Flam, but it doesn't happen all that often.{13}{n}{1C:0}{n}How odd...{13}{n}{1C:1}{n}Ah, who cares about that?{13}{n}What matters is, today's the eve of the Dragon Festival. Once we're in Suel, let's head straight to Seris and eat till we burst.{13}
+m02245	Dragon's Egg
+m02246	{10:0}{1C:0}{n}{10:3}So this is what{11:40}{n}the inside of a Dragon's Egg is like.{11:17}
+m02247	{10:0}{1C:1}{n}{10:3}Monsters{n}swarming out{n}all over the place,
+m02248	{10:3}and we can't do a thing. It makes me sick.{11:20}
+m02249	{10:0}{1C:2}{n}{10:3}I think I understand{11:20} just how Barbara must feel.{11:20}
+m02250	{10:0}{1C:0}{n}{10:3}You are quite right.{11:27}
+m02251	{10:0}{1C:1}{n}{10:3}Damn it, this gets my goat.{11:20}
+m02252	{10:4}That's it.{11:20} I can't stand it.{11:17}{n}I'm going to fiddle with it and see.{11:2}
+m02253	{10:0}{1C:0}{n}{10:4}Lando, stop!{11:30}
+m02254	{10:0}{1C:1}{n}{10:4}Huh!?{11:25} I think that might{n}actually have worked...{11:5}
+m02255	{10:0}{1C:0}{n}{10:4}That can't be.{11:10}
+m02256	{10:0}{1C:2}{n}{10:3}But{11:30} it does seem to be true.{11:30}
+m02257	{10:0}{1C:3}{n}{10:3}Monsters.{11:40} Not come out.{11:20}
+m02258	{10:0}{1C:0}{n}{10:3}Lando,{11:20}{n}{10:4}what you did,{11:25} can you do it again?{11:25}
+m02259	{10:0}{1C:1}{n}{10:3}'Course I can't. I was just poking at random.{11:35}
+m02260	{10:3}But let's try it in the other places too.{11:5}
+m02261	{10:0}{1C:0}{n}{10:4}Wait a moment!{11:50}
+m02262	{10:0}{1C:1}{n}{10:3}Aw,{11:10} no good after all.{11:50}
+m02263	{10:0}{1C:3}{n}{10:3}Lando.{11:30} Close.{11:30}{n}Little more.{11:40}
+m02264	{10:0}{1C:1}{n}{10:3}See!?{11:4} Right,{11:5} Cindy?{11:25}{n}I nearly had it.{11:30}
+m02265	{10:0}{1C:0}{n}{10:4}It was never going to be that easy.{11:34}
+m02266	{10:3}Come on.{11:10} No more{n}dangerous games.{11:18}{n}{10:4}Barbara herself{11:8}{n}told us as much.{11:30}
+m02267	{10:0}{16}Ganoa{14}{n}{10:3}So you have shown yourselves.{11:60}{n}Fools who{11:10} would hinder{11:10} His Imperial{11:13}{n}Majesty's plan.{11:85}
+m02268	{10:3}Now learn to fear what I have become{11:30} since I was rebuilt.{11:30}
+m02269	Ganoa appeared!{12}
+m02270	Ganoa
+m02271	{1B} is wielding flames.{n}
+m02272	Royal Tomb
+m02273	{18}The door is locked.{14}{13}
+m02274	{10:4}Eeeeeeek!{11:30}
+m02275	{1C:2}{n}{10:4}Oh! You there!{11:30}{n}H-help me, please!{11:15}
+m02276	{1C:0}{n}{10:4}What is it?{11:15}{n}What has happened?{11:10}
+m02277	{1C:2}{n}{10:4}A monster is chasing me.{11:15}
+m02278	{10:4}Please,{11:5} help me!{11:30}
+m02279	{1C:1}{n}{10:4}Right!{11:10} Leave it to us.{11:40}
+m02280	{16}Puldarm{14}{n}{10:4}You scum.{11:30}{10:3} How dare you walk{11:20}{n}into my lair uninvited...{11:30}{n}You will not{11:10} leave alive!{11:20}
+m02281	{1C:0}{n}Are you hurt?{13}{n}{1C:2}{n}No, nothing to speak of.{13}{n}But thank you so very much for saving me.{13}{n}{1C:0}{n}Not at all. We came here to look for you in the first place.{13}
+m02282	{1C:2}{n}What!? How did you know I was here?{13}{n}{1C:0}{n}A soldier happened to find your Warp Wing.{13}
+m02283	Why did you come into such a dangerous place all alone?{13}{n}{1C:2}{n}The truth is...{12}{n}No, I cannot tell you after all.{13}
+m02284	{1C:1}{n}Aha, I get it, young lady.{13}{n}You've been up to something bad, haven't you?{13}{n}{1C:2}{n}No. I would never do such a thing.{13}
+m02285	{1C:0}{n}Lando! She would hardly have done anything bad.{13}
+m02286	{1C:1}{n}So she's just run away from home.{13}{n}{1C:2}{n}Perhaps it is running away, but...{13}
+m02287	{1C:0}{n}You have a reason, don't you? Will you tell us, if you don't mind?{13}{n}{1C:2}{n}Oh, but... you would only laugh at me...{13}
+m02288	{1C:0}{n}We would not.{13}{n}If a girl like you runs away from home, there must be good reason for it.{13}{n}{1C:2}{n}I came to look for Freya.{13}
+m02289	{1C:1}{n}Huh!? You what?{13}{n}{1C:2}{n}The goddess Freya is calling me.{13}
+m02290	{1C:1}{n}Hey, young lady, do you hear what you're saying?{13}{n}{1C:2}{n}Yes, I do. I know how strange it sounds,{13}{n}but she is calling me.{13}{n}{1C:0}{n}How do you know?{13}
+m02291	{1C:2}{n}When monsters attacked Nash, my family fled to our villa in Sele.{13}
+m02292	And that night Freya appeared and stood gazing at me.{13}{n}I spoke to her, but she stayed silent and gave no answer.{13}{n}Yet her face was so very sad, and she seemed to want to tell me something.{13}
+m02293	{1C:1}{n}Listen, young lady. That's what we call a dream.{13}{n}{1C:2}{n}I thought so too when I woke.{13}{n}But after that Freya appeared to me every night.{13}{n}And then I understood. Freya is asking me for help.{13}
+m02294	{1C:1}{n}Hmm... But look, young lady.{13}{n}Freya's a goddess.{12}{n}Why would she come asking for help?{12}{n}And do you even know where Freya is?{13}
+m02295	{1C:2}{n}Well... I do not know.{13}{n}I found myself inside this cave before I knew what I was doing.{13}
+m02296	But it does not seem to be here. Somewhere much farther off, or perhaps nearer...{13}{n}{1C:1}{n}Oh, come on... You can't tell roughly where?{13}
+m02297	{1C:2}{n}Well, I only wish I could tell...{13}{n}{1C:1}{n}We can't go looking on that.{13}{n}{1C:2}{n}No...{13}{n}But I am sure Freya will appear again and tell me.{13}
+m02298	{1C:1}{n}After what just happened to you, you still mean to go wandering about?{13}{n}It's not just here. Monsters are swarming out of the Dragon's Eggs and all.{13}{n}Better go home before something nasty happens to you, young lady.{13}
+m02299	{1C:2}{n}Thank you for the warning.{13}{n}But I must go to Freya, whatever happens.{13}
+m02300	{1C:1}{n}Good grief, what a handful this young lady is.{13}{n}{1C:0}{n}Oh, let it be, Lando.{13}{n}It was thanks to her that we got into the castle in Seris.{12}{n}Come with us to the Kingdom of Soldis.{13}{n}My father should be at Bazunoon Castle.{13}
+m02301	We will tell him about your dream and ask whether it gives him any clue.{13}{n}{1C:2}{n}Truly!? Thank you so much.{13}
+m02302	{18}Flora joined the party.{14}
+m02303	{13}{n}Um, this is hard to say...{13}{n}It seems my father has had a word with the soldiers at the border{13}{n}to make sure I cannot leave Ranula.{13}
+m02304	{1C:1}{n}See that, Atlas? Now we're in for trouble.{13}{n}I told you we should have left it alone.{13}{n}{1C:0}{n}Oh, let it be. There must be a way.{13}{n}More to the point, Queen Sonia was worried about you.{12}{n}We must hurry back to Yord and set her mind at rest...{13}
+m02305	A Rinko appeared!{12}
+m02306	Rinko A
+m02307	Rinko B
+m02308	Rinko C
+m02309	A Bijo appeared!{12}
+m02310	Bijo A
+m02311	Bijo B
+m02312	Bijo C
+m02313	{1B} is pleased with itself.{n}
+m02314	The Bijo applaud and sing {1B}'s praises.{n}
+m02315	{1B} is blushing.{n}
+m02316	Puldarm appeared!{12}{n}
+m02317	{07} has a concussion!{12}
+m02318	Puldarm
+m02319	{1B} is concussed and cannot move.{12}{n}
+m02320	{0C}{1B}{n}Fools! I cannot move, and still you cannot hurt me...{12}{n}I will finish you off at once!{n}{n}{12}
+m02321	{0C}{1B}{n}Damn! While I could not move you dealt{n}
+m02322	 damage...{12}{n}I will pay it back double!{12}{n}

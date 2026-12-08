@@ -128,6 +128,12 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | ゲイル２世 (ラルフ) | Gale II (Ralph), archaeologist |
 | プアゾの箱 / 銀の笛 / 眠りタケ / いかづちの杖 | Puazo Box (? poison-mist box) / Silver Flute / sleep mushroom / Thunder Staff |
 | Monsters, Moreston (unchecked) | Lemming Plus, Splasher, Tortoise Man, Lizard Man, Cold-Blood Turtle, Gold, Venom Slug, Tops, Wood Man, Birtara, Sabon, Bacara, Igna Envoy, Barreto, Grog Guard |
+| ガイド / 社長 / 親分 | Guide / the boss / "Chief" (sailors' nickname for Boad) |
+| 多島海 / ジーナ観光ツアー / 旅人の宿チェーン | the Archipelago / Gina Sightseeing Tours / Traveller's Inn chain |
+| ニルキド / バルアズス島 | Nilkid / Balazus Island (? where Agnija appeared) |
+| 密造酒 / バクヤク / スライム男 | Moonshine / Explosive ("explosives") / slime man |
+| ギャノア / プルダーム / 皇帝陛下 | Ganoa / Puldarm (? bosses) / His Imperial Majesty |
+| Monsters, slot 08 (unchecked) | Rinko, Bijo |
 | Chapter card | "Chapter 1: The Abyss Opens" + "The End" (as m00017) |
 | イグナ | Igna (spell) |
 | ランケアの親書 | Letter for Lankea (handed to Elion) |

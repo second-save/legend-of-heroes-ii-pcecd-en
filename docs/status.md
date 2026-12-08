@@ -57,8 +57,12 @@ Updated 2026-12-08.
 - **Slot 07 (Moreston, end of chapter 1) is fully translated**: 326 messages in `text/en/slot07.tsv`.
   Not read in the emulator. Total so far: 2,125 of 8,697 messages (slots 03-07).
 
+- **Slot 08 (Boad Shipping, Dragon's Egg, Royal Tomb) is fully translated**: 190 messages in
+  `text/en/slot08.tsv`. Not read in the emulator. Total so far: 2,315 of 8,697 messages (slots 03-08).
+  m02321 + m02322 are joined at runtime, probably around a damage number: check in battle.
+
 ## Next, in order
-0. Next module, slot 08 (`awk -F'\t' '$3 ~ /^08:/' text/jp/messages.tsv > work/slot08.tsv`),
+0. Next module, slot 09 (`awk -F'\t' '$3 ~ /^09:/' text/jp/messages.tsv > work/slot09.tsv`),
    in batches of about 30 messages (read, translate, build, commit), glossary first.
    Then 05, 06... (messages first seen per slot are listed in docs/status history: 04=480, 05=541, 07=326,
    09=328, 16=898 name lists and battle text...).
