@@ -10,10 +10,10 @@ K="$((s+20))-$((s+24)):i"; f=$((s+100)); i=0
 while [ $i -lt "$N" ]; do K="$K;$f-$((f+5)):down"; f=$((f+14)); i=$((i+1)); done
 K="$K;$((f+20))-$((f+25)):i"; w=$((f+700))
 if [ -n "$WALK" ]; then  # WALK="down:120 left:80 i i ii": hold a direction n frames, or press a button and wait
-  for s in $(echo $WALK); do
-    case $s in
-      *:*) K="$K;$w-$((w+${s#*:})):${s%%:*}"; w=$((w+${s#*:}+10));;
-      *) K="$K;$w-$((w+4)):$s"; w=$((w+110));;
+  for t in $(echo $WALK); do
+    case $t in
+      *:*) K="$K;$w-$((w+${t#*:})):${t%%:*}"; w=$((w+${t#*:}+10));;
+      *) K="$K;$w-$((w+4)):$t"; w=$((w+110));;
     esac
   done
 else
