@@ -15,15 +15,22 @@ Updated 2026-12-08.
 
 - Text codec (`tools/textcodec.py`): one-byte tables and control codes; all 15,461 block messages roundtrip.
 
+- All module types parse (92 slots; tables end at the first block or at the bytes `00 01 .. 0F`).
+- `tools/extract.py` -> `text/jp/` (ignored by git: it is the game's script): **8,584 distinct messages**,
+  ~590k characters with tags, used in 137,510 places (every dungeon-type module carries the same ~2,059 shared
+  messages). 284 non-dialogue blocks skipped (event scripts, block 06).
+- LZSS compressor (`lz.encode`): roundtrips, same size as the original, 33/51 blocks byte-identical.
+
 ## Next (phase 1, in order)
-1. Cover the slots `tools/modules.py` rejects (1E-7F): find their text tables (same decoder? `$7EFA` raw mode?).
-2. Tell dialogue blocks from the non-text last block of each module (event script?) and name the `E3-E6 xx`
-   pairs seen inside dialogue; check which slots are chapter variants of the same town (duplicate messages).
-3. Main program strings (slot 01: menus, items, spells, names) and the plain Shift-JIS narration (slot 3B etc.).
-4. LZSS compressor + roundtrip test (decode -> encode -> decode equal; fits the slot).
-5. Extract everything to `text/`; count the script.
-6. Graphics-text survey (title already shows "New Game / Continue" in English).
-7. Free space: slots are 128 sectors, the size table byte must grow with a program; both disc copies get patched.
+1. **Space and memory budget** (decides the engine design): English will be roughly +30% compressed per town
+   module; slot 03 has ~3 KB between its last text block (0xD37D) and the next resource (0xE000). Find out:
+   how much of a module is resident (`$3A6B` loads 0x50 sectors at bank `$73`; `$3A8A` puts the rest where?),
+   whether text table + blocks can move to the module's end (resource 4's bank byte gives reach), and whether
+   dictionary/pair codes in the printer (bytes `80-9F`, `E0-FF` are free in English) are needed.
+2. Main program strings (slot 01: menus, items, spells, names) and the plain Shift-JIS narration (slot 3B etc.).
+3. Name the `E3-E6 xx` pairs seen inside dialogue; what blocks 01-13 of the shared set are (items? battle?).
+4. Graphics-text survey (title already shows "New Game / Continue" in English).
+5. Both disc copies get patched; the size table byte must grow with a program.
 
 ## Then
 Phase 2 debug tool (warp by program number looks feasible: `$3A6B` takes the program in A), phase 3 identity build.

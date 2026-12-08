@@ -9,6 +9,72 @@ first; the byte holding a pair is read when its first nibble is needed. The ring
 stop: a byte value that ends the output (the game stops a message at 00); n: an output length instead."""
 
 
+def tokens(data, newest=False):
+    """Greedy parse: a list of literal ints and (ring position, length) matches.
+
+    newest=False (oldest ring position wins a tie) reproduces 33 of 51 original blocks of slots 03-04 byte for
+    byte; both orders give the same size."""
+    ring = bytearray(256)
+    w = 0xEF
+    out, i, n = [], 0, len(data)
+    while i < n:
+        best_len, best_pos = 0, 0
+        # candidates: every ring start position; a match may run into bytes it is itself writing
+        order = range(1, 257) if newest else range(256, 0, -1)
+        for back in order:
+            pos = (w - back) & 0xFF
+            length = 0
+            while length < 17 and i + length < n:
+                src = (pos + length) & 0xFF
+                dist = (src - w) & 0xFF
+                b = data[i + dist] if dist < length else ring[src]
+                if b != data[i + length]:
+                    break
+                length += 1
+            if length > best_len:
+                best_len, best_pos = length, pos
+                if length == 17:
+                    break
+        if best_len >= 2:
+            out.append((best_pos, best_len))
+            step = best_len
+        else:
+            out.append(data[i])
+            step = 1
+        for k in range(step):
+            ring[w] = data[i + k]
+            w = (w + 1) & 0xFF
+        i += step
+    return out
+
+
+def pack(toks):
+    """Serialize tokens: flag bytes (MSB first, 1 = literal), match = position byte, lengths as shared nibbles."""
+    out = bytearray()
+    lens = [t[1] - 2 for t in toks if isinstance(t, tuple)]
+    m = 0  # index of the next match
+    for g in range(0, len(toks), 8):
+        group = toks[g:g + 8]
+        flags = 0
+        for k, t in enumerate(group):
+            if not isinstance(t, tuple):
+                flags |= 0x80 >> k
+        out.append(flags)
+        for t in group:
+            if isinstance(t, tuple):
+                out.append(t[0])
+                if m % 2 == 0:
+                    out.append(lens[m] << 4 | (lens[m + 1] if m + 1 < len(lens) else 0))
+                m += 1
+            else:
+                out.append(t)
+    return bytes(out)
+
+
+def encode(data, newest=False):
+    return pack(tokens(data, newest))
+
+
 def decode(d, p, stop=None, n=None, end=None):
     """end: a source offset; decoding stops once the source pointer reaches it (a block's next neighbour)."""
     ring = bytearray(256)

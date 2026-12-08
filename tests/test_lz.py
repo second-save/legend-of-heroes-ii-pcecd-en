@@ -20,4 +20,12 @@ assert msgs[0x3B].startswith(bytes.fromhex("1033bababc70d7b8ca")), msgs[0x3B][:1
 # the game's source pointer ($31/$32) after that message was $9AF9 (logged with tools/lua/execlog.lua)
 n = sum(len(m) + 1 for m in msgs[:0x3C])
 assert decode(d, base, n=n)[1] - base == 0x9AF9 - 0x9251
+# compressor: decode(encode(x)) == x, and no larger than the original stream
+from lz import encode
+
+raw = out[:n]
+enc = encode(raw)
+assert decode(enc, 0, n=len(raw))[0] == raw
+assert len(enc) <= 0x9AF9 - 0x9251, len(enc)
+assert encode(b"") == b"" and decode(encode(b"\x00" * 40), 0, n=40)[0] == b"\x00" * 40
 print("test_lz ok")
