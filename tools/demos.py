@@ -250,6 +250,28 @@ def insert_ending(iso, text):
     iso[base(END_SLOT):base(END_SLOT) + 0xC000] = seg
 
 
+# ---- slot 14: System Card and backup RAM warnings ---------------------------------------------------------
+# Four messages of 2 lines x 15 full-width characters (60 bytes each, FF FF after the 1st, 3rd and 4th).
+# Kept full-width: this screen asks the System Card for every glyph and has no code of its own to spare.
+SYS_SLOT = 0x14
+SYS = {     # slot offset: (first two characters of the original, English lines)
+    0x12C3: ("　　", ("System Card 3.0", "or later needed")),
+    0x1301: ("　シ", ("Wrong System", "Card version")),
+    0x133D: ("　バ", ("Backup RAM is", "full...")),
+    0x137B: ("　バ", ("Backup RAM not", "initialized")),
+}
+WIDE = {c: c + 0xFEE0 for c in range(0x21, 0x7F)} | {0x20: 0x3000}
+
+
+def insert_system(iso):
+    for off, (head, lines) in SYS.items():
+        o = base(SYS_SLOT) + off
+        assert iso[o:o + 4].decode("cp932") == head, "slot 14 message at %X is not where it was" % off
+        new = "".join(ln.ljust(15) for ln in lines).translate(WIDE).encode("cp932")
+        assert len(new) == 60 and all(len(ln) <= 15 for ln in lines)
+        iso[o:o + 60] = new
+
+
 def main():
     iso = (ROOT / "work/t02.iso").read_bytes()
     (ROOT / "text/jp/ending.txt").write_text(ending_text(iso[base(END_SLOT):base(END_SLOT) + 0xC000]), encoding="utf-8")
