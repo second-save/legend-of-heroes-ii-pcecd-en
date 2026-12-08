@@ -240,3 +240,59 @@ m01265	{10:0}{1C:1}{n}{10:3}Vulgar!?{11:50}{n}Why, you dirty old...{11:10}
 m01266	{10:0}{1C:0}{n}{10:8}Lando!{11:52}
 m01267	{10:3}Gerald,{11:10} we have business at Seris Castle,{11:30}{n}but the soldiers will not listen{11:20}{n}or let us in.{11:20}
 m01268	{10:0}{16}Gerald{14}{n}{10:3}Naturally!{11:30} Vulgar louts like you,{11:8} let into the castle at a time like this? Never!{11:32}
+m01269	{10:0}{1C:0}{n}{10:3}Could you not{11:5} use your influence to arrange it?{11:10}
+m01270	{10:0}{16}Gerald{14}{n}{10:4}Don't talk nonsense!{11:30}
+m01271	{10:4}Why should I{11:5}{n}trouble myself over the likes of you?{11:30}
+m01272	{10:0}{1C:2}{n}{10:3}Father,{11:25} please don't say that.{11:10} Do help them.{11:33}
+m01273	{10:3}These gentlemen{11:20} are certainly not bad people.{11:30}{n}I ask it{11:20} of you too.{11:20}
+m01274	{10:0}{16}Gerald{14}{n}{10:3}Ohh,{11:20}{n}my darling Flora.{11:30}
+m01275	{10:3}If you say so, I have no choice.{11:30}{n}{10:3}I shall have Charlie take them.{11:30}
+m01276	{10:3}Will you show these two to the door{11:20} and fetch Charlie for me?{11:30}
+m01277	{10:0}{1C:2}{n}{10:3}Yes, Father.{11:40}
+m01278	{10:3}Father.{11:40}
+m01279	{10:0}{16}Gerald{14}{n}{10:3}What is it?{11:30}{n}
+m01280	{10:0}{1C:2}{n}{10:3}Thank you.{11:30}
+m01281	{10:0}{16}Gerald{14}{n}{10:3}. . . . . . . . . .{n}
+m01282	{10:0}{18}Gerald has turned bright red.{14}{11:70}
+m01283	{10:0}{16}Gerald{14}{n}{10:3}Ah,{11:5} Flora.{11:25}{12}{n}If they try anything,{11:10}{n}scream at once.{11:20}
+m01284	{10:3}Do you hear?{11:105}
+m01285	{10:0}{1C:2}{n}{10:3}Charlie,{11:15}{n}Father is calling for you.{11:30}
+m01286	{10:3}Please wait a moment.{11:10}
+m01287	{10:0}{1C:0}{n}{10:3}Thank you.{11:10} You saved us.{11:20}
+m01288	{10:0}{1C:2}{n}{10:3}Not at all.{11:10}{n}If you are pleased,{11:20}{n}then so am I.{11:20}
+m01289	{10:0}{1C:2}{n}{10:3}Oh, here he comes.{11:40}{n}Well then, gentlemen.{11:20}
+m01290	{10:3}Charlie here will show you to the castle.{11:40}{n}Do take care...{11:30}
+m01291	{1C:2}{n}Oh, hello. Were you able to get into the castle?{13}
+m01292	{1C:0}{n}Thanks to you, we were. Thank you.{13}{n}{1C:2}{n}Oh, I am so glad. It makes me happy to have been of use.{13}
+m01293	{10:0}{1C:2}{n}{10:3}How do you do?{11:40}{n}You must be{11:10} Father's guests.{11:50}{n}{10:4}I am{11:30} his daughter,{11:5} Flora.{11:70}
+m01294	{10:0}{1C:2}{n}{10:3}Father{11:15} will be having his nap{11:15}{n}after his meal.{11:60}
+m01295	{10:3}Once Father{11:30} falls asleep,{11:25} he does not wake until he is hungry.{11:30}
+m01296	{1C:2}{n}Father will be having his nap after his meal.{13}
+m01297	Once Father falls asleep, he does not wake until he is hungry.{13}
+m01298	{16}Jenny{14}{n}I am the young lady's governess.{13}{n}She is so clever that there is hardly anything left for me to teach her.{13}
+m01299	{16}Housemaid{14}{n}Every single morning the young lady prays to Freya{13}{n}that people all over the world may live in happiness.{12}{n}What a kind heart she has.{13}
+m01300	{10:0}{1C:0}{n}{10:3}We need to speak with Gerald,{11:10}
+m01301	{10:3}but he is asleep{11:5} and nothing will wake him.{11:15}
+m01302	{10:0}{1C:2}{n}{10:3}Father{11:15} is always like that{11:10}{n}after a meal.{11:35}
+m01303	{10:3}Once he falls asleep,{11:10}{n}he simply will not wake.{11:30}
+m01304	{10:3}But{11:30} when I go to him,{11:20} he wakes at once.{11:15}{n}Isn't that strange?{11:10}
+m01305	{10:0}{1C:1}{n}{10:3}Nothing strange about it.{11:30}{n}He's just a dirty old man.{11:20}
+m01306	{10:0}{1C:2}{n}{10:3}Oh?{11:10} Dirty?{11:22}{n}
+m01307	{10:3}What do you{11:15} mean by "dirty"?
+m01308	{10:0}{1C:1}{n}{10:3}Well, you see...
+m01309	{10:0}{1C:0}{n}{10:3}It's nothing.{11:12}{n}Never mind him.{11:25}
+m01310	{10:3}More to the point,{11:15}{n}{10:3}we need to speak with your father.{11:10} Could you help us somehow?{11:25}
+m01311	{10:0}{1C:2}{n}{10:3}You seem to be in a great hurry.{11:35}
+m01312	{10:3}Then{11:7} I shall wake him for you.{11:10}{n}Please come with me.{11:10}
+m01313	Liston's Mansion
+m01314	Sele Village
+m01315	{16}Man{14}{n}Me an' the wife look after Lord Gerald's villa, we do.{13}
+m01316	Hardly ever comes here, an' he keeps a great big villa like this.{13}{n}I can't make out what rich folk are thinkin'.{13}
+m01317	This is Lord Gerald's villa.{13}{n}It is so-o big that cleaning it takes the whole day.{13}
+m01318	The housemaids are cleaning the villa now, so they say I needn't do it for a while.{13}
+m01319	{16}Man{14}{n}This place is smaller than the old mansion,{13}{n}so everyone is glad the work is lighter.{13}
+m01320	{16}Man{14}{n}The young lady has suddenly disappeared.{13}{n}The master says she was kidnapped, but can that be true?{13}
+m01321	{16}Man{14}{n}Miss Flora, I am relieved to see you looking well.{13}{n}So it wasn't a kidnapping after all.{13}
+m01322	{16}Man{14}{n}The young lady still hasn't come home. Is she all right, I wonder?{13}
+m01323	{16}Man{14}{n}Since we come here, there ain't no work left for me.{13}
+m01324	{16}Man{14}{n}I got to go fishin' soon. Don't you get in my way.{13}

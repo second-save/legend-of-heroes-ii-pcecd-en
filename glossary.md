@@ -46,6 +46,9 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | ソニア / チャールズ王子 / ポウエル | Sonia / Prince Charles / Powell | ? Elion's wife ("Queen Sonia" from soldiers), their son, their minister |
 | ヨシュア | Joshua | ? servant of Freya, reached through the Dragon's Eggs |
 | 司祭 バーバラ | Priestess Barbara | old woman's speech; humble before Atlas |
+| チャーリー / ジェニー | Charlie / Jenny | Gerald's steward (comb-over) / Flora's governess |
+| ジェラルド夫人 | Gerald's Wife | Gerald = mayor of Nash, newly rich; "Lord Gerald" from servants and soldiers; calls Flora "my darling Flora"; Lando calls him "dirty old man" |
+| リストン | Liston | ? dead noble, haunted mansion in Nash |
 | ギャリー | Garry | ? old man from Seris who lives for the festival |
 | ロエル | Roel | ? Jeston's adviser ("Master Roel") |
 | ボブ | Bob | repairman in Rondo ("Bob the Repairman") |
