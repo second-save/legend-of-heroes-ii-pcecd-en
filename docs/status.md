@@ -185,6 +185,25 @@ Updated 2026-12-08.
     (down, i) levels the party up at once. `warp.sh 34` (Cape Cave) then `WALK="down:200 left:90"` meets
     a battle near frame 10920. In the command menu the cursor stays where it was last.
 
+- **v0.9 (beta) released** (2026-12-09) at `second-save/legend-of-heroes-ii-pcecd-en`, on the user's say-so:
+  `tools/release.py 0.9` -> `release/Legend_of_Heroes_II_EN_v0.9.zip` (xdelta of Track 02 + README.txt from
+  `docs/PATCHING.txt`; notes from `docs/release_notes.md`). It packages the build in `build/` and does not
+  rebuild: the QA gate only passes on the exact build the tour ran on.
+  - Visual QA: `tools/tour.sh` warps to the 47 entries of the debug list (the list stops at Throne Room;
+    list C's other 35 names are not warp targets), full-size sheets in `work/qa/tour`, brief in
+    `docs/visual-qa-brief.md`. Three rounds (`work/qa_round1`, `work/qa_round2`, `work/qa`); the third: 203
+    sheets, 200 ok, 3 settled in `verdicts/recheck_1.tsv`.
+  - Found and fixed by it: the place panel holds **12** letters (a 13th cell is drawn over its border; long
+    names go short or bare there only), ports are "Port X", spaced `!!`/`!?`, a wrong shop prompt (m01837),
+    one name per place (Abyss Mouth, Ludia Town), no one-word last line (`en.wrap`), and the printer now
+    redraws a half cell in the colour of its first drawing (`halfwidth.s` "Colour": a yellow name's last
+    letter used to turn white). Bank `$6C` has about 3 free bytes left after that.
+  - Checked on the original disc (`work/emu/jp_open`): its dialogue box also fills four lines, so the
+    continue arrow on the border of a full box is the game's own.
+  - Not done: no tour of the Japanese disc to compare; no leftover-Japanese scan of the final track; the
+    tour is the prologue party walking about, so story scenes, later-chapter battles, game over and the
+    chapter cards are still unseen; monster names over 12 letters may overflow a battle line; no CHD.
+
 ## Next, in order
 0. Check on screen: the runtime-joined lines listed above (spell guide m00754-m00763, Guard m03073, the
    damage pair m02321/m02322), later towns by WARP, game over, the chapter title cards. (A battle won to
