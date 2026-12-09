@@ -18,7 +18,7 @@ COLS = 28   # 14 cells of 12 px in the dialogue window (measured: docs/re/README
 TAG = re.compile(r"\{[^}]*\}")
 # Letters a code can print at runtime, for wrapping: a fighter's name, a party member's name (list D), an item
 # (list A, 16 letters), a number. Seen without it: "Explosive, then. Thank you v / ery much."
-INSERT = {"1B": 12, "1C": 5, "1D": 16, "1E": 5}
+INSERT = {"1B": 15, "07": 15, "1C": 5, "1D": 16, "1E": 5}   # 1B, 07: the longest monster name is 15
 
 
 def pieces(s):
@@ -76,7 +76,7 @@ def wrap(s, width=COLS, inserts=INSERT):
     for k in range(0, len(paras), 2):
         lines, cur, n = [], "", 0
         for word in re.findall(r"(?:\{[^}]*\}|[^ {])+| +", paras[k]):
-            w = len(TAG.sub("", word)) + sum(inserts.get(t[:2], 0) for t in re.findall(r"\{(1[B-E])", word))
+            w = len(TAG.sub("", word)) + sum(inserts.get(t[:2], 0) for t in re.findall(r"\{(1[B-E]|07)", word))
             if word.isspace():
                 # spaces that open a paragraph are deliberate (" Book" after a spell name); those left over
                 # from a wrap are not
@@ -90,7 +90,7 @@ def wrap(s, width=COLS, inserts=INSERT):
         lines.append(cur.rstrip())
         # no one-word last line ("...Is that all / right?"): the word before it comes down too, when it fits
         head, _, tail = lines[-2].rpartition(" ") if len(lines) > 1 else ("", "", "")
-        if head.strip() and lines[-1] and " " not in lines[-1] and not re.search(r"\{1[B-E]", tail + lines[-1]) \
+        if head.strip() and lines[-1] and " " not in lines[-1] and not re.search(r"\{(1[B-E]|07)", tail + lines[-1]) \
                 and len(TAG.sub("", tail + lines[-1])) < width:
             lines[-2:] = [head.rstrip(), tail + " " + lines[-1]]
         done += len(lines)

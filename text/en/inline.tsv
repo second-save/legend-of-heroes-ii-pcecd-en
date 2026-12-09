@@ -21,7 +21,7 @@ i6F6000	{!1891868785}{01}Tactics{!0d01}{08}Run
 i6F6016	{!1891868789}{01}Tactics{!0d01}{08}Run{!0d01} Win{!0d01} Lose
 i6F603A	{0C}{!1389}{n}  {01}Fight   {01}Magic   {01}Guard{n}  {01}Use     {01}Weapon  {01}Auto{n}  {01}Status  {01}Run
 i6F6073	{0C}{!1388} fled!{!120d}
-i6F6081	{0C}{!1388}'s party ran away!{!120d}
+i6F6081	{0C}{!1388}'s party{n}ran away!{!120d}
 i6F6091	{0C}{!1389}{n}braced to defend.{!120d}
 i6F60A4	{0C}The battle is won!{12}
 i6F60E6	{0C}{!1389} levels up!
@@ -43,11 +43,11 @@ i6F621C	{n}{!1585}{1B}{14} EP gained.{n}
 i6F6233	{!1585}{1B}{14} Gold received.{!120d}
 i6F66EB	{!1389} came to.{!120d}
 i6F6CB2	{n}{!1389} is confused!{!120d}
-i6F6CC8	{n}{!1389} snapped out of it.{!120d}
+i6F6CC8	{n}{!1389}{n}snapped out of it.{!120d}
 i6F6CDA	{n}{!1389} is asleep.{!120d}
 i6F6CEC	{n}{!1389} woke up.{!120d}
 i6F6CFE	{n}The poison is working on{n}{!1389}.{!120d}
-i6F6D16	{n}{!1389} is paralyzed!{!120d}
+i6F6D16	{n}{!1389}{n}is paralyzed!{!120d}
 i6F6D2E	{n}Poison has spread through{n}{!1389}!{!120d}
 i6F754A	{!1582}self{14} targeted,
 i6F7555	 targeted,
@@ -55,8 +55,8 @@ i6F7558	{1A} takes hold.{n}
 i6F7567	But nothing happened.{!120d}
 i6F7583	{0C}{!1389}: {!1a0d}used {1A}.{!120d}
 i6F7596	{0C}{!1389}: {!1a0d}cast {1A}.{!120d}
-i6F75A9	{!1389}'s spells are sealed.{!120d}
-i706000	{1B} damage to {!1389}!
+i6F75A9	{!1389}'s spells{n}are sealed.{!120d}
+i706000	{!1389}: {1B} damage!
 i7069A4	A critical hit!{n}
 i7069B2	A crushing blow!{n}
 i7069C7	{!1389} attacks!{!120d}
@@ -72,7 +72,7 @@ i706AAA	But {!1389}'s HP{n}was not restored.
 i706ACA	{!1389}'s HP{n}was not restored.
 i706AE3	But nothing happened.
 i706AFC	{!1389} fainted!{!1110}
-i706B13	{!1389} was defeated!{!1110}
+i706B13	{!1389} is defeated!{!1110}
 i706B20	{0C}{!1382}'s debug info... here it is.{n}Now, Mr. Akazawa, take a look.{!120d}Right now the A register is [{1B}], own code is [{1B}], target code is [{1B}].{!120d}
 i706B9E	{!1382}{n}is a debug weight.{!120d}
 i706BDA	Base Strength{1B}
@@ -87,28 +87,28 @@ i707881	{0C}{!1501}{!1389}
 i707889	, facing {!1389},{n}
 i70788F	, facing {!1502}inward{!1501},{n}
 i70789F	 cast {1A}.{n}
-i7078AA	{!1389}'s spells are sealed!{!120d}
-i7078C8	{!1389} recovered {1B} HP.
-i7078E0	Drained {1B} HP from {!1389}!
+i7078AA	{!1389}'s spells{n}are sealed!{!120d}
+i7078C8	{!1389}{n}recovered {1B} HP.
+i7078E0	Drained {1B} HP from{n}{!1389}!
 i7078F5	{!1389}{n}was poisoned!
 i70790C	{!1389} fell{n}
 i707912	even deeper
 i70791B	asleep!
 i70792D	{!1389}'s{n}spells were sealed!
-i707946	{!1389}'s Defense fell by{!0d1b}.
-i70795D	{!1389}'s Speed fell by{!0d1b}.
-i707976	{!1389}'s Luck fell by{!0d1b}.
-i70798F	{!1389}'s Luck rose by{!0d1b}.
-i7079A8	{!1389}'s Wisdom fell by{!0d1b}.
-i7079C1	{!1389}'s Attack rose by{!0d1b}.
-i7079D8	{!1389}'s Defense rose by{!0d1b}.
-i7079EF	{!1389}'s Speed rose by{!0d1b}.
+i707946	{!1389}'s Defense{n}fell by {1B}.
+i70795D	{!1389}'s Speed{n}fell by {1B}.
+i707976	{!1389}'s Luck{n}fell by {1B}.
+i70798F	{!1389}'s Luck{n}rose by {1B}.
+i7079A8	{!1389}'s Wisdom{n}fell by {1B}.
+i7079C1	{!1389}'s Attack{n}rose by {1B}.
+i7079D8	{!1389}'s Defense{n}rose by {1B}.
+i7079EF	{!1389}'s Speed{n}rose by {1B}.
 i707A08	All spells were sealed!
-i707A24	{!1389}'s Magic rose by{!0d1b}.
+i707A24	{!1389}'s Magic{n}rose by {1B}.
 i707A3D	{!1389} came to.{!120d}
 i707A4E	{!1389} is confused!
-i707A5E	{!1389} was wrapped in light.
-i707A71	{!1389} bounced the spell back!
+i707A5E	{!1389}{n}was wrapped in light.
+i707A71	{!1389}{n}bounced the spell back!
 i707A8C	{!1389}'s spells are{n}already sealed.{!120d}
 i707AAE	{!1389} is already{n}poisoned.{!120d}
 i707B2E	But nothing happened.{12}

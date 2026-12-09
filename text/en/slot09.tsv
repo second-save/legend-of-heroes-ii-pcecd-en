@@ -158,7 +158,7 @@ m02479	{16}Leader{14}{n}Ah, Atlas my boy. Word has come that the current of Lake
 m02480	{16}Leisha{14}{n}Oh, what's the matter?{13}{n}{1C:0}{n}I was wondering if there's some way to get into the castle...{13}{n}{16}Leisha{14}{n}There is a way... but you can't get in from Aful.{12}{n}Head south from here and there's a town called Izu. Some folks there can get in and out of the castle, I hear.{13}
 m02481	So if you can just reach Izu, I bet someone will lend a hand.{13}{n}But on the way from here to Izu, a huge boulder has fallen and blocks the path.{13}{n}We can't contact our comrades in Izu or other regions either, so we'd love to do something about it, but{13}
 m02482	{16}Leisha{14}{n}It's not that we've done nothing, but{13}
-m02483	but the rock is too big, and there is nothing to be done.{13}{n}If only we had explosives,{13}{n}but anything that might serve as a weapon in the slightest was taken from us...{13}
+m02483	the rock is too big, and there is nothing to be done.{13}{n}If only we had explosives,{13}{n}but anything that might serve as a weapon in the slightest was taken from us...{13}
 m02484	{16}Leisha{14}{n}The leader said he'd leave rescuing your father up to you yourselves.{13}{n}That worked out well. Good luck.{13}
 m02485	Aful Village
 m02486	{16}Harvey{14}{n}Hey now, there's something important in there. Don't touch it.{13}

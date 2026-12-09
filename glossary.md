@@ -127,7 +127,7 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | 補佐官 / 役人 / 娘 / 盗賊 / ガード | Aide / Official / Girl / Thief / Guard |
 | ゲイル２世 (ラルフ) | Gale II (Ralph), archaeologist |
 | プアゾの箱 / 銀の笛 / 眠りタケ / いかづちの杖 | Puazo Box (? poison-mist box) / Silver Flute / sleep mushroom / Thunder Staff |
-| Monsters, Moreston (unchecked) | Lemming Plus, Splasher, Tortoise Man, Lizard Man, Cold-Blood Turtle, Gold, Venom Slug, Tops, Wood Man, Birtara, Sabon, Bacara, Igna Envoy, Barreto, Grog Guard |
+| Monsters, Moreston (unchecked) | Lemming Plus, Splasher, Tortoise Man, Lizard Man, Cold Turtle, Gold, Venom Slug, Tops, Wood Man, Birtara, Sabon, Bacara, Igna Envoy, Barreto, Grog Guard |
 | ガイド / 社長 / 親分 | Guide / the boss / "Chief" (sailors' nickname for Board) |
 | 多島海 / ジーナ観光ツアー / 旅人の宿チェーン | the Archipelago / Gina Sightseeing Tours / Traveller's Inn chain |
 | ニルキド / バルアズス島 | Nilgid / Balazus Island (? where Agnija appeared) |
@@ -142,15 +142,15 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 | Monsters, slot 09 (unchecked) | Monster Fish, Guard, Zakon, Sound Weaver, High Doll, Dadarka, Actos |
 | Slot 0A names (unchecked) | Kubera Village, Bern (second camp), Pros Camp, Morgan (tunnel digger) / Sammy (his apprentice, calls him "old man"), Ralph (= Gale II) / Pom (his apprentice, says "Professor"), Flood (フラッド, apprentice of the Master of Freya, makes the monsters), Digens, Kazazoom (bosses) |
 | マスター titles | Master of Joshua / Histra / Freya / Biora / Technica; before they are named: "Nearer Old Man", "Farther Old Man", "Man in Blue Cloak". The Masters say plain "Freya" (a system, not a goddess to them); 人工衛星 = artificial satellite; シェルター = Shelter (their word for a Dragon's Egg) |
-| Monsters, slot 0A (unchecked) | De Octo, Branna, Red Rat, Morngar, Land Jellyfish, Long Arge, Danki, Gorikyu, Zoriard, Drast, Newt, Newt Honey, Dark Gas, Poison Guard, Drast Ghost; items Bis Mushroom, Healing Mushroom |
+| Monsters, slot 0A (unchecked) | De Octo, Branna, Red Rat, Morngar, Land Jelly, Long Arge, Danki, Gorikyu, Zoriard, Drast, Newt, Newt Honey, Dark Gas, Poison Guard, Drast Ghost; items Bis Mushroom, Healing Mushroom |
 | Slot 0B names (unchecked) | Town of Wil, Bern Camp, Nesa Border (ネサの辺土; "Nesa Borderland" split in the 14-letter warp list), Wil Tower of Life, Kelly (Resistance, Wil); 運のよさ = Luck |
-| Monsters, slot 0B (unchecked) | Gans, G-Head, Shellman (甲殻亜人), Drown, Ebyun, Hologna, Bramna Queen, Bodyguard, Puppet Warrior, Wabba, Hyuges, Grol |
+| Monsters, slot 0B (unchecked) | Gans, G-Head, Shellman (甲殻亜人), Drown, Ebyun, Hologna, Bramna Queen, Bodyguard, Puppet Guard, Wabba, Hyuges, Grol |
 | Slots 0C-0D names (unchecked) | Town of Yuisis, Annex 1F / 2F / B1, Torture Room, Energy Converter, Freya Room, Technica room, Courtyard; Emperor Godwin II, Daris ("Lord Daris", torturer, boss); items Breaker Sword (撃破のつるぎ), Silver Plate, Wil Pass; 生産階級 = the producing class |
 | Monsters, slot 0D (unchecked) | Slash Soldier, Wormed, Demon Cannon, Buffer, Fanx, Riegel, Floating King, Poison Ore, Dorner, Biored, Metal Steam (Hammer Axe) |
 | Slot 0E names (unchecked) | Main Wing 1F-7F (本館), Technica Room / Joshua Room / Biora Room, Great Hall, Lava Furnace; Garvey (Resistance man made into a monster); 電磁ビーム = electromagnetic beam (Rando: "electro-thingy beam"); cutscene labels Atlas / Rando / Flora / Cindy / King Selios |
-| Monsters, slot 0E (unchecked) | Silent Lord, Red Fang Warrior, Zanoh, Stripes, Sea King Knight, Yuarn, Domy |
-| Chapter cards so far | 1 The Abyss Opens, 2 The Fate of the Heroes, 3 The Dragon's Egg, 4 The Ruler of Darkness |
-| Chapter card | "Chapter 1: The Abyss Opens" + "The End" (as m00017) |
+| Monsters, slot 0E (unchecked) | Silent Lord, Red Fang, Zanoh, Stripes, Sea King Knight, Yuarn, Domy |
+| Chapter cards so far | 1 The Open Abyss, 2 Where Heroes Went, 3 The Dragon's Egg, 4 The Dark Ruler, Final: Prayer and Hope (Alammo's titles, as in text/en) |
+| Chapter card | "Chapter 1: The Open Abyss" + "The End" (as m00017) |
 | イグナ | Igna (spell) |
 | ランケアの親書 | Letter for Lankea (handed to Elion) |
 | 前夜祭 | eve of the festival / eve-of-festival feast |

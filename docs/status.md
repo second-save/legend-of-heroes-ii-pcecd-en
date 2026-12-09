@@ -204,10 +204,27 @@ Updated 2026-12-08.
     tour is the prologue party walking about, so story scenes, later-chapter battles, game over and the
     chapter cards are still unseen; monster names over 12 letters may overflow a battle line; no CHD.
 
+- **After v0.9, not released** (2026-12-09; committed locally, not pushed). The build in `build/` is this
+  one, so the QA gate fails until a new tour and review (`tools/tour.sh`, then `qa_gate.py`).
+  - Battle lines are safe for a 15-letter name: every main-program line with a name keeps at most 13 other
+    letters on the name's line (`text/en/inline.tsv`: "Slime A: 11 damage!", stat lines "X's Defense / fell
+    by 5.", "is defeated!"). The number is right-aligned in a 4-wide field, hence the gap after the colon.
+    Four monsters renamed to fit 15 with their A/B letter: Cold Turtle, Land Jelly, Puppet Guard, Red Fang.
+    `en.INSERT`: a name code (`1B`, `07`) counts 15 in module messages. Seen: `work/emu/c2`, `k44`, `k46`.
+  - The runtime-joined pieces were read against the Japanese (all 239, list made by a scratch script):
+    fixed the Guard's exit line (m03073: "This is the exit to" + region + "."), a doubled "but" (m02483),
+    m01676, m01351/m01352. The spell guide (m00754-m00763), the damage pair and the spat-spell pair read
+    correctly on paper; none of these was seen on screen.
+  - Leftover scan (`jp_left.py --sjis --orig` on the main program, `0x41000`-`0x60FFF`): 18 short runs, all
+    old copies of strings the build moved (dead bytes) or debug text.
+  - Game over was seen in the tour: "X fainted!", "X was routed.", then "Back to last town / Back before
+    battle". Chapter titles are consistent across `text/en` (The Open Abyss, Where Heroes Went, The Dragon's
+    Egg, The Dark Ruler, Prayer and Hope); the cards themselves are still unseen.
+
 ## Next, in order
-0. Check on screen: the runtime-joined lines listed above (spell guide m00754-m00763, Guard m03073, the
-   damage pair m02321/m02322), later towns by WARP, game over, the chapter title cards. (A battle won to
-   the end was seen after the wrap change: `work/emu/b3`, victory, EP and Gold lines.)
+0. v0.9.1: run the tour on the current build, have it reviewed, then release if the user says so.
+   Still unseen on screen: the chapter cards and demos through the real story path, story scenes past the
+   prologue, the runtime-joined lines.
 1. Walk a town, a shop and a battle on the all-marker build: find boxes that are not the 28-column dialogue
    window (status panel names, shop lists, battle lines) and measure their widths. The chapter title (block 01
    of town modules) is one line across the top of the screen.

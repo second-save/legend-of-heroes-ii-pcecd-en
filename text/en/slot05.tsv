@@ -322,8 +322,8 @@ m01347	Ohh
 m01348	W-why, you!! You've gone and carried off my sweet Flora!!{13}{n}{1C:2}{n}It's not what you think, Father.{13}{n}{16}Gerald{14}{n}What, it's not? I see...{n}
 m01349	You saved my precious Flora?{13}{n}Then I'll give you any reward you like. What would you want?{13}{n}{1C:0}{n}That's not it either, Mr. Gerald.{13}{n}{16}Gerald{14}{n}What, you want no reward? Admirable. Never forget that attitude.{13}
 m01350	{1C:2}{n}Father, please listen. I want to go with these people,{n}
-m01351	to go to Soldis.{13}
-m01352	to travel.{13}
+m01351	all the way to Soldis.{13}
+m01352	on their travels.{13}
 m01353	{16}Gerald{14}{n}Still on about that? I said no, and no means no.{13}{n}{1C:1}{n}Ugh, what a pain. Let's just leave him behind and go.{13}{n}{1C:0}{n}That'd be too cruel to Flora. Let's run off together.{13}{n}{16}Gerald{14}{n}
 m01354	Hey, wait, you lot. Don't kidnap my sweet Flora.{13}
 m01355	{16}Gerald{14}{n}W-what are you saying!!{13}{n}Travel with such vulgar folk and you'll turn vulgar yourself.{13}
