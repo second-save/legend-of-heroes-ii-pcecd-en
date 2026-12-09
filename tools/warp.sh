@@ -23,6 +23,6 @@ else
   done
 fi
 rm -rf "$O"
-TM2_FRAMES=$w TM2_EVERY=30 TM2_LOAD="$s:$ST" TM2_KEYS="$K" \
+TM2_FRAMES=$w TM2_EVERY=${EVERY:-30} TM2_LOAD="$s:$ST" TM2_KEYS="$K" \
   tools/run_emu.sh "$PWD/build/Dragon Slayer - The Legend of Heroes II (Japan).cue" "$O" >/dev/null
 python3 ~/.claude/skills/translate-retro-game/scripts/sheet.py "$O" --from $((f+300)) --changed 0.02 --out "$O/t.png" | tail -3 | cut -c1-200

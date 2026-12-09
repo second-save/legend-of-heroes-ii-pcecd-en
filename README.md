@@ -3,6 +3,13 @@
 Unofficial English fan translation of **Dragon Slayer: The Legend of Heroes II** (ドラゴンスレイヤー英雄伝説II, PC Engine
 Super CD-ROM², Nihon Falcom / Hudson Soft, 1992): the English text and the tools that build the patch.
 
+![A conversation in Liesel, in English](docs/img/dialogue.gif)
+
+| | |
+|---|---|
+| ![Title screen](docs/img/title.png) | ![Dialogue](docs/img/dialogue.png) |
+| ![Shop](docs/img/shop.png) | ![Battle](docs/img/battle.png) |
+
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository
 holds no game data: you need your own dump of the Japanese disc.
 
