@@ -8,7 +8,7 @@ holds no game data: you need your own dump of the Japanese disc.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. A savestate helps most.
 
-**This is a beta (v0.9).** All the text is in English, but most of the game has only been checked by tools and by
+**This is a beta (v0.9.1).** All the text is in English, but most of the game has only been checked by tools and by
 warping around with the game's debug menu, not played from start to finish.
 
 ## Translation status
@@ -31,7 +31,6 @@ warping around with the game's debug menu, not played from start to finish.
 - Spell lines in battle read stiffly ("Atlas: Slime A targeted, cast Flam."): the game fixes the word order.
 - The save list marks chapters as `Pr`, `C1` to `C5`.
 - The place panel holds 12 letters, so some places show a short name there ("Grostos" for Grostos Castle).
-- Monster names longer than 12 letters may overflow a battle line (not seen on screen).
 - Some staff-roll name readings are unconfirmed (`docs/decisions.md`).
 
 ## Patching
@@ -71,7 +70,7 @@ refuses any other dump).
     python3 tools/bin2iso.py "rom/Dragon Slayer - The Legend of Heroes II (Japan) (Track 02).bin" work/t02.iso 231
     python3 -X utf8 tools/extract.py       # the Japanese text -> text/jp/ (not in this repository)
     python3 -X utf8 tools/build.py         # -> build/Dragon Slayer - The Legend of Heroes II (Japan).cue
-    python3 -X utf8 tools/release.py 0.9   # -> release/ (needs the visual-QA sheets of that build)
+    python3 -X utf8 tools/release.py 0.9.1   # -> release/ (needs the visual-QA sheets of that build)
 
 ## Credits
 

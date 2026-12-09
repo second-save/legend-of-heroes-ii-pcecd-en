@@ -204,7 +204,9 @@ Updated 2026-12-08.
     tour is the prologue party walking about, so story scenes, later-chapter battles, game over and the
     chapter cards are still unseen; monster names over 12 letters may overflow a battle line; no CHD.
 
-- **After v0.9, not released** (2026-12-09; committed locally, not pushed). The build in `build/` is this
+- **v0.9.1, released 2026-12-09** (pre-release; round four: 201 sheets, all ok; patched Track 02 SHA-1
+  76b8960f8ca0200490d0578d23f78372cf413c72). Left as is: the panel reads "Town of Izu"/"Town of Wil" where other
+  towns read "X Town"; "A Domy appeared!" for a pair; a monster name can break across two lines of the encounter line. The build in `build/` is this
   one, so the QA gate fails until a new tour and review (`tools/tour.sh`, then `qa_gate.py`).
   - Battle lines are safe for a 15-letter name: every main-program line with a name keeps at most 13 other
     letters on the name's line (`text/en/inline.tsv`: "Slime A: 11 damage!", stat lines "X's Defense / fell
@@ -222,7 +224,7 @@ Updated 2026-12-08.
     Egg, The Dark Ruler, Prayer and Hope); the cards themselves are still unseen.
 
 ## Next, in order
-0. v0.9.1: run the tour on the current build, have it reviewed, then release if the user says so.
+0. (done: v0.9.1 released.)
    Still unseen on screen: the chapter cards and demos through the real story path, story scenes past the
    prologue, the runtime-joined lines.
 1. Walk a town, a shop and a battle on the all-marker build: find boxes that are not the 28-column dialogue
