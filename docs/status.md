@@ -206,8 +206,7 @@ Updated 2026-12-08.
 
 - **v0.9.1, released 2026-12-09** (pre-release; round four: 201 sheets, all ok; patched Track 02 SHA-1
   76b8960f8ca0200490d0578d23f78372cf413c72). Left as is: the panel reads "Town of Izu"/"Town of Wil" where other
-  towns read "X Town"; "A Domy appeared!" for a pair; a monster name can break across two lines of the encounter line. The build in `build/` is this
-  one, so the QA gate fails until a new tour and review (`tools/tour.sh`, then `qa_gate.py`).
+  towns read "X Town"; "A Domy appeared!" for a pair; a monster name can break across two lines of the encounter line. The build in `build/` is this one.
   - Battle lines are safe for a 15-letter name: every main-program line with a name keeps at most 13 other
     letters on the name's line (`text/en/inline.tsv`: "Slime A: 11 damage!", stat lines "X's Defense / fell
     by 5.", "is defeated!"). The number is right-aligned in a 4-wide field, hence the gap after the colon.
