@@ -154,7 +154,48 @@ All LBAs below are data-track LBAs = sector numbers in `work/t02.iso` (track 2 w
   `TM2_MASH="i:1900-40000:160"` turns the pages). `JPDEMO=1` keeps the Japanese for comparison. Launched this
   way 3B shows a white text band and pauses of about 8,000 frames between some pages, in Japanese too.
 
-## Emulator recipes
+## Opening subtitles (`demos.insert_opening`, `tools/asm/opening.s`, `text/en/opening.txt`)
+- Slot 20 plays the voiced opening (copyright, title, pictures; also the attract loop at boot). Voice and music
+  are CD track 21 (CD_PLAY at `$5518`; the BIOS call takes ~124 frames to seek and returns when the track
+  plays). No text on screen in the original; the narration differs from the PC-98 opening text.
+- Transcript: whisper.cpp large-v3 over track 21 (`work/op/`, not in git); times from silero VAD
+  (`whisper-vad-speech-segments --vad-min-silence-duration-ms 150 --vad-speech-pad-ms 0`).
+- Program: main loop `$4013`, once a frame, ends `JSR $4037` at `$401C` (hooked: `frame`). Its IRQ1 (`$403C`)
+  keeps the VDC register select in `$F7`, never touches MAWR, bumps `$2F` every vblank, uploads the 512-colour
+  buffer `$2BBB` when bit 2 of `$38` is set. Sprite builder `$4AF0` writes SAT entries from `$30DC` (0 by
+  default) and DMAs the SAT every frame.
+- Display: both halves of the 64x64 BAT hold pictures (double buffer, scroll X 0/256), so text is sprites:
+  n cells of 16x16 at SAT entries 4..3+n while a line is up (`$30DC` = 4+n, back to 0 when it ends: the builder
+  stops when the 64 entries run out, the ending's dragon uses 48, and it clears what it leaves behind).
+  Entries 0-3 stay zero: the scenes of this engine show VRAM `$7F00-$7F0F` (SAT entries 0-3, tile 2032) as a
+  blank background tile. Palette 10, y = 64+204. 20 aligned 64-word VRAM
+  blocks are never non-zero nor referenced by the BAT through the opening (checked at 13 frames, f1950-10400);
+  16 are used (list in opening.s). One line of at most 40 letters, drawn once per line with an outline.
+- Measured sync in Mesen (CD player sector vs frame): line 1 shows at 19.19 s into the track, f8000 = 100.20 s.
+- `tools/lua/borrowcheck.lua` (draw `$6600` to `$4037`, f1-10000 from boot): no tile the subtitle code wrote is
+  shown by the scene.
+
+## Ending voice subtitles (`demos.insert_ending_voice`, `tools/asm/ending.s`, `text/en/ending_voice.txt`)
+- Slot 26 is the voiced start of the ending (about 5 min, CD track 23, CD_PLAY at `$5589`); slot 29's ending
+  text follows it. Same engine as slot 20 (identical to `$54E5`: `$401C` hook, IRQ, palette buffer, `$30DC`).
+  48 lines, one colour per speaker (`demos.COLOURS`), our translation after Alammo's PC-98 `ENDING` lines.
+- No room for the opening's approach: the program image fills card RAM and bank `$86`; free RAM is only `$9C8A`
+  (374 bytes: code) and `$9E98` (344: variables and the rest of the code). The lines are pre-rendered by the
+  build (`demos.render`, same look as opening.s) into 20 sectors in slot 20's unused tail (`EV_LBA`); `play`
+  loads them with AD_TRANS to ADPCM `$6000` (the scene uses ADPCM `$0000-$49FF`, never plays it), then
+  AD_READ (`_dh` = `$FF`: to VRAM) copies a record (frame, cells, colour, ADPCM address, per cell VRAM block,
+  pattern, column) and each cell's planes 0-1; planes 2-3 are cleared by the CPU.
+- VRAM: no block stays free for the whole scene, so each line borrows its own. `tools/lua/vramuse.lua` (run on a
+  build without these subtitles, f1600-19800) logs per 16-word tile the frames it is written and shown (whole
+  BAT: the scene changes the scroll mid-frame, so the end-of-frame scroll is not what was shown; and shown
+  sprites); `tools/asm/ending_vram.txt` keeps it. `demos.ending_plan` picks, per line, blocks neither written
+  nor shown from 60 frames before to 60 after the line whose next use is a write. Frames count from CD_PLAY's
+  return (f1779 in that run; the scene's own VRAM timeline is anchored there too: with our AD_TRANS before
+  CD_PLAY it returns at f1822 and every use moves by the same 43 frames).
+- Checks (Mesen, slot 26 launched in place: `TM2_POKE="$(cat work/emu/demo_pokes.txt)" TM2_SETA="3AE7:2C:26"
+  TM2_KEYS="900-905:run;1100-1105:i;1400-1405:run;1700-1705:run"`): borrowcheck (`BC_ON` = `show`, `BC_OFF` =
+  `fetch`) finds only tile 2032, which the code keeps zero; f12000 = 170.11 s into the track for 170.13 s of
+  frames since CD_PLAY returned.
 - `work/emu/start.mss`: new game, first dialogue of the first town (frame 7990 of
   `TM2_KEYS="900-905:run;1100-1105:i" TM2_MASH="i:1300-7400:30"`).
 - CD reads: `TM2_TRACE=E009` (zp columns = `_al _ah _bl _bh _cl _ch _dl _dh`; record = `_cl _ch _dl`).

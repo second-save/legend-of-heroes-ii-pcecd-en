@@ -121,9 +121,25 @@ Updated 2026-12-08.
 
 - Slot 14 (System Card version and backup RAM warnings) is in English, full-width, same 2 x 15 layout
   (`demos.insert_system`). Not seen on screen: it needs a wrong card or a full backup RAM.
-- Graphics-text survey so far: title screen and logos are already Latin; the opening after New Game is
-  pictures with voiced narration and no text on screen (`work/emu/v2`), so it stays untranslated unless
-  subtitles are added (not planned). Not looked at: game over, chapter-end cards.
+- Graphics-text survey so far: title screen and logos are already Latin. Not looked at: game over,
+  chapter-end cards.
+- **Voiced opening subtitled** (2026-12-10, after a user report): 35 English lines (`text/en/opening.txt`, our
+  own translation of a whisper transcript; the PC-98 opening text is different) shown as sprites in slot 20,
+  timed to CD track 21 (docs/re "Opening subtitles"). Checked in Mesen through the whole opening
+  (`work/emu/opf`), in the attract loop and RUN out of it to a clean title screen (`work/emu/opa`). Not checked:
+  real hardware, a native listener for the transcript (ソニー heard as Sonia, デュナム spelled Dunam).
+- Voice survey (2026-12-10, silero VAD over every audio source): of the CD tracks only 21 (opening, done) and
+  23 hold speech. **Track 23 = slot 26, the voiced start of the ending** (Freya's farewell, then Flora, Atlas,
+  Lando; PC-98 ids ENDING:0-~60), 5 min, no text on screen in the original. The ADPCM slots 80-10D are voice
+  clips of in-game dialogue (shown in text boxes, `{10:n}` codes) and of the chapter demos (which print their
+  text).
+- **Voiced ending subtitled** (2026-12-10): 48 lines in `text/en/ending_voice.txt` (start, end, speaker, text;
+  our translation after Alammo's PC-98 ENDING lines, transcript in `work/op/t23.txt`), one colour per speaker,
+  pre-rendered and streamed through ADPCM RAM into VRAM blocks the scene leaves idle around each line
+  (docs/re "Ending voice subtitles"). Checked in Mesen with slot 26 launched in place, not from a real
+  playthrough save. The opening got the same SAT fix (entries 0-3 kept zero, reserve only while a line is up).
+  Not checked: real hardware, a native listener; the VRAM plan is measured on one Mesen run, so a different
+  CD timing on hardware could shift the scene against the measurement (60-frame margins around each line).
 
 - **Long messages** (2026-12-08): the game's print buffer is 256 bytes (`$30E5`-`$31E4`) and 116 English
   messages are longer once the dictionary words are expanded (up to 423). The game answered with its own
@@ -222,8 +238,12 @@ Updated 2026-12-08.
     battle". Chapter titles are consistent across `text/en` (The Open Abyss, Where Heroes Went, The Dragon's
     Egg, The Dark Ruler, Prayer and Hope); the cards themselves are still unseen.
 
+- **v0.9.2, released 2026-12-11** (pre-release): the opening and ending voice subtitles; patched Track 02 SHA-1
+  ba8478aa5786d58f2fa5ed5a9cf1032ebc7ba6d3. The QA tour was not re-run: it does not reach slots 20/26, which
+  changed (checked in Mesen instead, see above). The build in `build/` is this one.
+
 ## Next, in order
-0. (done: v0.9.1 released.)
+0. (done: v0.9.2 released.)
    Still unseen on screen: the chapter cards and demos through the real story path, story scenes past the
    prologue, the runtime-joined lines.
 1. Walk a town, a shop and a battle on the all-marker build: find boxes that are not the 28-column dialogue

@@ -102,6 +102,8 @@ def build(marker=()):
             ending = ROOT / "text" / "en" / "ending.txt"
             if ending.is_file():
                 demos.insert_ending(iso, ending.read_text(encoding="utf-8"))
+            demos.insert_opening(iso, (ROOT / "text" / "en" / "opening.txt").read_text(encoding="utf-8"))
+            demos.insert_ending_voice(iso, (ROOT / "text" / "en" / "ending_voice.txt").read_text(encoding="utf-8"))
         for slot, new in sorted(by_slot.items()):
             old, size, room = modules.rebuild(iso, slot, new)
             print("slot %02X text: %d -> %d bytes (room %d), %d messages" % (slot, old, size, room, len(new)))

@@ -117,7 +117,7 @@ def encode(text):
     return bytes(out)
 
 
-def engine(org, ending=False):
+def engine(org, ending=False, src="demo.s", end="glyph_end", defs={}):
     """(the glyph routine + font assembled at org, symbols) from tools/asm/demo.s; ending adds `pair`"""
     import os
     import subprocess
@@ -126,16 +126,18 @@ def engine(org, ending=False):
     with tempfile.TemporaryDirectory() as t:
         obj, link, out = (os.path.join(t, n) for n in ("a.o", "a.link", "a.bin"))
         subprocess.run(["wla-huc6280", "-D", "ORG=%d" % org] + (["-D", "ENDING=1"] if ending else [])
-                       + ["-o", obj, "demo.s"], cwd=HERE / "asm", check=True)
+                       + [a for k, v in defs.items() for a in ("-D", "%s=%d" % (k, v))]
+                       + ["-o", obj, src], cwd=HERE / "asm", check=True)
         Path(link).write_text(f"[objects]\n{obj}\n")
         subprocess.run(["wlalink", "-S", "-r", link, out], check=True, capture_output=True)
         binary = bytearray(Path(out).read_bytes())
         sym = {p[1]: int(p[0].split(":")[1], 16) for p in
                (line.split() for line in Path(out[:-4] + ".sym").read_text().splitlines())
                if len(p) == 2 and ":" in p[0]}
-    f = sym["font"] - 0x4000
-    binary[f:f + 96 * 16] = font.table()
-    return bytes(binary[org - 0x4000:sym["glyph_end"] - 0x4000]), sym
+    if "font" in sym:
+        f = sym["font"] - 0x4000
+        binary[f:f + 96 * 16] = font.table()
+    return bytes(binary[org - 0x4000:sym[end] - 0x4000]), sym
 
 
 def insert(iso, en):
@@ -248,6 +250,171 @@ def insert_ending(iso, text):
     seg[o:o + len(new)] = new
     print("ending: %d -> %d bytes" % (len(old), len(new)))
     iso[base(END_SLOT):base(END_SLOT) + 0xC000] = seg
+
+
+# ---- slot 20: subtitles of the voiced opening (tools/asm/opening.s) ---------------------------------------
+OP_SLOT, OP_PLAY, OP_FRAME = 0x20, 0x5518, 0x401C
+FPS = 59.826        # PC Engine frames per second
+def opening_line(text):
+    """-> x of the first letter, first sprite cell, cells, ASCII, 0 (one centred line of 6 px letters)"""
+    assert len(text) <= 40 and all(0x20 <= ord(c) < 0x7F for c in text), text
+    x = (256 - 6 * len(text)) // 2
+    c0, c1 = (x - 1) // 16, (x + 6 * len(text)) // 16     # the outline takes a pixel on each side
+    return bytes([x, c0, c1 - c0 + 1]) + text.encode() + b"\0"
+
+
+def timed(text):
+    """lines "start s <tab> end s <tab> ... <tab> English" -> [(frame since CD_PLAY, columns after the times, or
+    None = hide)]: shown from 0.1 s before the voice to 0.6 s after it or the next line"""
+    rows = [ln.split("\t") for ln in text.splitlines() if ln and ln[0] != "#"]
+    ev = []
+    for k, (start, stop, *rest) in enumerate(rows):
+        on, off = round((float(start) - 0.1) * FPS), round((float(stop) + 0.6) * FPS)
+        nxt = round((float(rows[k + 1][0]) - 0.1) * FPS) if k + 1 < len(rows) else 1 << 16
+        assert not ev or on > ev[-1][0], rest
+        ev.append((on, rest))
+        if off < nxt:
+            ev.append((off, None))
+    return ev
+
+
+def opening_events(text):
+    """text/en/opening.txt (start s, end s, English) -> [(frame since CD_PLAY, line or None = hide)]"""
+    return [(f, r and r[-1]) for f, r in timed(text)]
+
+
+def insert_opening(iso, text):
+    seg = bytearray(iso[base(OP_SLOT):base(OP_SLOT) + 0xC000])
+    assert seg[OP_PLAY - 0x4000:OP_PLAY - 0x3FFD] == bytes.fromhex("2012e0")
+    assert seg[OP_FRAME - 0x4000:OP_FRAME - 0x3FFD] == bytes.fromhex("203740")
+    a, n = max(((m.start(), m.end() - m.start()) for m in re.finditer(rb"\xff{64,}", bytes(seg[:0x6000]))),
+               key=lambda r: r[1])
+    code, sym = engine(0x4000 + a, src="opening.s", end="strings")
+    code = bytearray(code)      # the font is in (engine fills `font`)
+    ev = opening_events(text)
+    assert len(ev) < 128
+    at = sym["strings"]
+    for k, (frame, line) in enumerate(ev):
+        ptr = 0
+        if line:
+            s = opening_line(line)
+            code += s
+            ptr, at = at, at + len(s)
+        for name, val in (("evlo", frame & 255), ("evhi", frame >> 8), ("txlo", ptr & 255), ("txhi", ptr >> 8)):
+            code[sym[name] - 0x4000 - a + k] = val
+    assert len(code) <= n, "opening subtitles: %d bytes, room %d" % (len(code), n)
+    seg[a:a + len(code)] = code
+    seg[OP_PLAY - 0x3FFF:OP_PLAY - 0x3FFD] = sym["play"].to_bytes(2, "little")
+    seg[OP_FRAME - 0x3FFF:OP_FRAME - 0x3FFD] = sym["frame"].to_bytes(2, "little")
+    print("opening: %d lines, %d of %d bytes" % (sum(1 for e in ev if e[1]), len(code), n))
+    iso[base(OP_SLOT):base(OP_SLOT) + 0xC000] = seg
+
+
+# ---- slot 26: subtitles of the voiced start of the ending (tools/asm/ending.s) ------------------------------
+# The scene fills RAM and VRAM: lines are pre-rendered here, stored in the unused tail of slot 20 and copied to
+# ADPCM RAM before the track plays; each line's sprite cells go to VRAM blocks measured idle while it shows.
+END_VOICE, EV_PLAY, EV_CODE, EV_DATA = 0x26, 0x5589, 0x9C8A, 0x9E98   # FF runs of the image: 374 and 344 bytes
+EV_LBA = 2 + 0x20 * 128 + 80        # slot 20 reads only its first 53 sectors
+EV_P0 = 1779                        # frame CD_PLAY returned in the measurement (tools/asm/ending_vram.txt)
+EV_MARGIN = 60                      # frames a block must stay idle before and after its line
+COLOURS = {"A": 0x1FF, "F": 0x1ED, "S": 0x1AF, "Y": 0x17F, "L": 0x1FC}   # 9-bit GRB per speaker
+
+
+def render(text):
+    """one line -> (first column, [cell: planes 0-1, 64 bytes as VRAM words low byte first]), like opening.s draws
+    it: letters on rows 2-13, colour 1; colour 2 = the 8 pixels around them"""
+    import font
+    glyphs = font.table()
+    x, c0, n = opening_line(text)[:3]
+    ink = [0] * 18                  # rows -1..16, bit 255 = pixel 0
+    for i, ch in enumerate(text):
+        g = glyphs[(ord(ch) - 0x20) * 16:]
+        for r in range(12):
+            ink[r + 3] |= g[r] << (248 - x - 6 * i)
+    full = (1 << 256) - 1
+    halo = [(v | v << 1 | v >> 1) & full for v in ink]
+    edge = [(halo[r - 1] | halo[r] | halo[r + 1]) & ~ink[r] & full for r in range(1, 17)]
+    ink = ink[1:17]
+    cells = []
+    for c in range(c0, c0 + n):
+        words = [(row >> (240 - 16 * c)) & 0xFFFF for row in ink + edge]
+        cells.append(b"".join(w.to_bytes(2, "little") for w in words))
+    return c0, cells
+
+
+def ending_plan(text):
+    """-> [(frame, speaker, line or None, [VRAM block of each cell])]: the 4 tiles of a block must be neither
+    written nor shown from EV_MARGIN frames before the line to EV_MARGIN after it, and their next use must be
+    a write (the scene shows some tiles long after loading them)"""
+    runs = {}                       # tile -> [(first, last, kind)]
+    for ln in (HERE / "asm" / "ending_vram.txt").read_text().splitlines():
+        t, _, rest = ln.partition(" W ")
+        w, _, s = rest.partition("S")
+        runs[int(t)] = sorted([(*map(int, x.split("-")), "W") for x in w.split()]
+                              + [(*map(int, x.split("-")), "S") for x in s.split()])
+    ev = timed(text)
+    plan = []
+    for k, (frame, row) in enumerate(ev):
+        if not row:
+            plan.append((frame, None, None, []))
+            continue
+        who, line = row
+        a = EV_P0 + frame
+        z = EV_P0 + (ev[k + 1][0] if k + 1 < len(ev) else frame + 600)
+        def idle(b):        # frames free around [a, z], -1 if unusable (BAT = blocks 0-63, SAT = 508-511)
+            if b < 64 or b >= 508:
+                return -1
+            gap = 1 << 16
+            for t in range(4 * b, 4 * b + 4):
+                r = runs[t]
+                if any(x[1] >= a and x[0] <= z for x in r):
+                    return -1
+                later = [x for x in r if x[0] > z]
+                if later and later[0][2] != "W":
+                    return -1
+                gap = min(gap, min((a - x[1] for x in r if x[1] < a), default=a),
+                          later[0][0] - z if later else 1 << 16)
+            return gap
+        n = opening_line(line)[2]
+        best = sorted(range(512), key=idle, reverse=True)[:n]
+        assert idle(best[-1]) >= EV_MARGIN, "ending line %r: not enough idle VRAM" % line
+        plan.append((frame, who, line, sorted(best)))
+    return plan
+
+
+def insert_ending_voice(iso, text):
+    seg = bytearray(iso[base(END_VOICE):base(END_VOICE) + 0xC000])
+    assert seg[EV_PLAY - 0x4000:EV_PLAY - 0x3FFD] == bytes.fromhex("2012e0")
+    assert seg[OP_FRAME - 0x4000:OP_FRAME - 0x3FFD] == bytes.fromhex("203740")
+    assert seg[EV_CODE - 0x4000:0x9E00 - 0x4000] == b"\xff" * (0x9E00 - EV_CODE)
+    assert seg[EV_DATA - 0x4000:0x9FF0 - 0x4000] == b"\xff" * (0x9FF0 - EV_DATA)
+    plan = ending_plan(text)
+    plan.append((0xFFFF, None, None, []))
+    head = sum(7 + 5 * len(p[3]) for p in plan) + 5 * 16   # the last fetch reads a whole record's room
+    blob, cells = bytearray(), b""
+    for frame, who, line, blocks in plan:
+        col, data = render(line) if line else (0, [])
+        a, colour = 0x6000 + head + len(cells), COLOURS.get(who, 0)
+        blob += bytes([frame & 255, frame >> 8, len(data), colour & 255, colour >> 8, a & 255, a >> 8])
+        for k, b in enumerate(blocks):
+            blob += bytes([b * 64 & 255, b * 64 >> 8, b * 2 & 255, b * 2 >> 8, col + k])
+        cells += b"".join(data)
+    blob += bytes(head - len(blob)) + cells
+    sectors = -(-len(blob) // 2048)
+    assert 0x6000 + len(blob) <= 0x10000, "ending subtitles: %d bytes, ADPCM room 40960" % len(blob)
+    o = EV_LBA * 2048
+    assert not iso[o:o + sectors * 2048].strip(b"\0"), "slot 20 tail is not blank"
+    iso[o:o + len(blob)] = blob
+    code, sym = engine(EV_CODE, src="ending.s", end="data_end",
+                       defs={"DATA": EV_DATA, "LBA": EV_LBA, "SECTORS": sectors})
+    assert sym["code_end"] <= 0x9E00 and sym["data_end"] <= 0x9FF0, (hex(sym["code_end"]), hex(sym["data_end"]))
+    seg[EV_CODE - 0x4000:sym["code_end"] - 0x4000] = code[:sym["code_end"] - EV_CODE]
+    seg[EV_DATA - 0x4000:sym["data_end"] - 0x4000] = code[EV_DATA - EV_CODE:]
+    seg[EV_PLAY - 0x3FFF:EV_PLAY - 0x3FFD] = sym["play"].to_bytes(2, "little")
+    seg[OP_FRAME - 0x3FFF:OP_FRAME - 0x3FFD] = sym["frame"].to_bytes(2, "little")
+    print("ending voice: %d lines, %d sectors, code %d + %d bytes" % (
+        sum(1 for p in plan if p[2]), sectors, sym["code_end"] - EV_CODE, sym["data_end"] - EV_DATA))
+    iso[base(END_VOICE):base(END_VOICE) + 0xC000] = seg
 
 
 # ---- slot 14: System Card and backup RAM warnings ---------------------------------------------------------

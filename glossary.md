@@ -16,6 +16,7 @@ honorifics (Prince, Sir, Master...). "?" = spelling not checked against a Falcom
 |---|---|---|
 | アトラス | Atlas | hero, prince of Farleyn |
 | セリオス | Selios | his father, hero of the first game |
+| デュナム | Dunam | ? one of the four heroes of the first game; heard only in the voiced opening |
 | ラウエル | Rauel | ? the prince's old tutor |
 | パーカー | Parker | gardener |
 | シンディ | Cindy | ? |

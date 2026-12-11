@@ -32,6 +32,23 @@ page = 0
 for ln in (ROOT / "text/en/ending.txt").read_text(encoding="utf-8")[:-1].split("\n"):
     demos.ending_line(ln, page)
     page += ln == "/*"
+assert demos.opening_line("Hi") == bytes([122, 7, 2]) + b"Hi\0"          # centred: pixels 121-134
+assert demos.opening_line("x" * 40)[:3] == bytes([8, 0, 16])            # the widest line takes all 16 cells
+ev = demos.opening_events((ROOT / "text/en/opening.txt").read_text(encoding="utf-8"))
+for line in (e[1] for e in ev if e[1]):
+    demos.opening_line(line)
+assert len(ev) < 128 and all(a[0] < b[0] for a, b in zip(ev, ev[1:])) and ev[-1][1] is None
+c0, cells = demos.render("Hi")
+assert c0 == 7 and len(cells) == 2 and all(len(c) == 64 for c in cells)
+for c in cells:     # letters (plane 0) and outline (plane 1) never overlap, and both are drawn
+    assert not any(c[i] & c[i + 32] for i in range(32))
+assert any(any(c[:32]) for c in cells) and any(any(c[32:]) for c in cells)
+plan = demos.ending_plan((ROOT / "text/en/ending_voice.txt").read_text(encoding="utf-8"))
+assert all(a[0] < b[0] for a, b in zip(plan, plan[1:])) and plan[-1][2] is None
+for frame, who, line, blocks in plan:
+    if line:
+        assert who in demos.COLOURS and len(blocks) == demos.opening_line(line)[2]
+        assert len(set(blocks)) == len(blocks) and all(64 <= b < 508 for b in blocks)
 iso = ROOT / "work/t02.iso"
 if not iso.is_file():
     print("test_demos: no work/t02.iso, disc part skipped")

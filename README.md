@@ -15,7 +15,7 @@ holds no game data: you need your own dump of the Japanese disc.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. A savestate helps most.
 
-**This is a beta (v0.9.1).** All the text is in English, but most of the game has only been checked by tools and by
+**This is a beta (v0.9.2).** All the text is in English, but most of the game has only been checked by tools and by
 warping around with the game's debug menu, not played from start to finish.
 
 ## Translation status
@@ -28,7 +28,8 @@ warping around with the game's debug menu, not played from start to finish.
 | Ending and staff roll | English, names romanised given name first |
 | System Card and backup RAM warnings | English |
 | Title screen and logos | Already in Latin letters in the original |
-| Voices and the voiced opening pictures | Japanese, no subtitles |
+| Voiced opening and voiced start of the ending | Japanese voice, English subtitles |
+| Voiced lines in story scenes | Japanese voice; the same words are in the English text box |
 | Game over and chapter-end cards | Not checked |
 
 ## Known issues

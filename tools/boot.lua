@@ -140,6 +140,20 @@ if nfrom then
   end, emu.callbackType.exec, 0x388C, 0x388C)
 end
 
+--   TM2_SETA="40D5:2C:26"  the first time the CPU reaches $40D5 with A = $2C, make A $26 (this game: New Game with
+--   bit 5 of $86 set runs program A through $40D5, so this plays any standalone program from its own slot)
+local sat, sfrom, sto = (os.getenv("TM2_SETA") or ""):match("(%x+):(%x+):(%x+)")
+if sat then
+  sat = tonumber(sat, 16)
+  local ref
+  ref = emu.addMemoryCallback(function()
+    if emu.getState()["cpu.a"] == tonumber(sfrom, 16) then
+      emu.setState({ ["cpu.a"] = tonumber(sto, 16) })
+      emu.removeMemoryCallback(ref, emu.callbackType.exec, sat, sat)
+    end
+  end, emu.callbackType.exec, sat, sat)
+end
+
 --   TM2_RES="245=20,246=21"  warp: when the game opens resource id 0x245 (zp $97/$98, swapped at $4FF7 in the lookup
 --   $4FEE of resident bank $69; ids < $200 and >= $200 take different paths after it), open 0x20 instead (ids = module header entries; 0x402 = debug world DEVMAP0: 20,21,22,3F)
 local remap = {}

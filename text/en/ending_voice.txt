@@ -1,0 +1,51 @@
+# Subtitles of the voiced start of the ending (slot 26, CD track 23). start/end = seconds into the track
+# (silero VAD; docs/re/README.md "Ending subtitles"), speaker (colour: A Atlas, F Flora, S Selios, Y Freya,
+# L Leisha), one line of at most 40 letters. Our translation, after Alammo's PC-98 English where the lines match.
+20.08	21.55	F	Say, Lord Atlas...
+23.09	26.72	F	Drake and Flood were truly good men,
+27.36	30.05	F	so why did something so sad happen?
+31.10	33.50	A	Maybe no one was to blame.
+35.17	37.66	A	It began with a small misunderstanding.
+39.10	42.50	A	But the misunderstanding bred hatred,
+43.23	45.63	A	until they ended up hurting each other.
+47.10	50.59	A	Maybe people really are foolish.
+52.19	55.20	A	That reminds me, my father once told me
+57.12	60.99	A	Agnija came to destroy foolish mankind.
+63.26	63.84	F	Agnija said that?
+66.18	66.53	A	Yes.
+67.68	68.58	A	But Flora,
+70.11	72.38	A	in the end, Agnija also said this:
+75.10	76.90	A	'I leave the future to mankind.'
+79.26	81.12	F	So we must do our best
+81.50	83.78	F	to make the future a better one.
+85.18	85.50	A	Yes.
+86.62	90.88	A	We still have so much to learn.
+92.10	95.30	A	Maybe people are foolish creatures,
+97.12	101.02	A	but that means our potential is great.
+103.14	106.24	A	Flora, will you keep helping me?
+108.13	109.41	F	I shall be glad to help.
+115.20	118.21	S	Conflict always starts with small rifts.
+119.04	121.73	S	Atlas, take it to heart.
+138.19	140.05	Y	Thank you, Atlas.
+141.73	144.00	Y	Now justice has been upheld.
+146.18	149.89	Y	To you, this machine is a box of woe.
+151.46	154.85	Y	You no longer need almighty power.
+157.18	158.94	Y	Farewell, Atlas.
+161.12	165.86	Y	I will halt all my functions and sleep.
+168.13	170.40	Y	But this is not goodbye.
+173.09	175.46	Y	My name is Freya.
+177.15	178.94	Y	I am always by your side.
+181.12	184.13	Y	When you sow seeds with a prayer,
+186.34	190.18	Y	when you brave the unknown and set sail,
+192.45	195.94	Y	when you paint dreams with one you love,
+198.14	201.25	Y	I am always with you.
+210.11	211.10	A	Goddess Freya,
+213.38	214.43	A	please grant us strength,
+216.10	217.92	A	so that all may live in peace,
+219.10	221.47	A	so that all may be happier than now.
+222.48	225.42	A	Please watch over us.
+269.26	270.00	L	I have high hopes for you.
+271.26	273.44	L	You will surely make a fine leader.
+275.14	276.22	A	Thank you, Leisha.
+278.14	282.02	A	Surface and underground folk will meet.
+282.78	284.38	A	A new world is about to begin.

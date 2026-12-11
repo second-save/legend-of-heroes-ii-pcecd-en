@@ -1,0 +1,37 @@
+# Subtitles of the voiced opening (slot 20, CD track 21). start/end = seconds into the track (silero VAD over the
+# track, see docs/re/README.md "Opening subtitles"); one line of at most 40 letters each.
+19.30	20.67	The heroes of legend:
+21.31	24.74	Selios, Dunam, Gale and Sonia.
+26.11	27.87	Through the deeds of these four,
+28.26	29.95	Agnija, God of Destruction, fell,
+30.46	31.81	and to the world of Iselharsa
+32.10	33.60	peace came once more.
+37.18	38.88	Selios married Dina
+39.20	41.06	and took the throne of Farleyn.
+43.14	45.60	In time, Selios and Dina were blessed
+45.92	47.74	with a long-awaited prince.
+49.09	51.07	The prince was named Atlas.
+51.42	54.80	Cherished by his parents and his people,
+54.80	56.26	he grew up strong and healthy.
+60.26	61.73	The years flew by,
+62.11	65.41	and Atlas's 16th birthday drew near.
+67.14	68.58	Shining golden hair,
+68.86	70.37	eyes full of curiosity,
+71.39	72.42	and above all,
+72.80	74.43	an honest heart like his father's.
+76.13	80.03	Guarded by a great sun, King Selios,
+80.67	83.55	and a little sun, Prince Atlas,
+84.10	85.89	Farleyn grew ever more prosperous.
+89.18	89.86	Then one day,
+90.34	93.38	a great quake struck all of Iselharsa.
+95.17	96.13	The earth split open,
+96.48	97.47	buildings crumbled,
+98.37	100.61	people fled in terror and confusion.
+104.13	106.88	But led by Selios and the other kings,
+107.36	109.76	the people slowly regained their calm
+110.05	111.68	and threw themselves into rebuilding.
+113.12	116.22	Once more, hope shone in their hearts.
+118.18	123.52	But it was only the prelude to disaster,
+123.97	125.70	and not one of them knew it.
+129.12	131.14	Dark clouds creep over Iselharsa.
+133.12	136.42	Now, a new legend is about to begin.
