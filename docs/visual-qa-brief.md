@@ -49,6 +49,11 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
   it (a "!" or an apostrophe) takes the name's colour: `ok`. A name with a letter in the wrong colour is an `issue`.
 - The build avoids a one-word last line where the line above can give up a word; one that remains because
   nothing fits, or because the text has a fixed line break, is `ok` with a note.
+- A cursor box (warp list, battle commands, spells, game over, menus) is fixed-width and its text sits flush on
+  the left edge: the original disc does the same (round 5 compare), so it is `ok`.
+- Known, deferred (round 5): the place-name pop-up on entering a place (fixed box) shows the English flush left,
+  while the original centres it with space padding. Mark it `ok` with "known pop-up alignment" until it is fixed;
+  anything else wrong in a pop-up (clipped, wrong name) is still an `issue`.
 
 ## Verdicts
 Write your verdict file once you have read every sheet, one line per id in the chunk:

@@ -247,8 +247,17 @@ Updated 2026-12-08.
   6-line box scrolled, so the menu showed lone "e" rows and lost its top rows. `sE003` is now "Never";
   `tests/test_build.py` asserts list E stays within 8 letters. Seen in Mesen: before `work/emu/tac0`, after
   `work/emu/tac1` (all six rows) and `tac2` (toggling Heal Magic to Use and Auto Battle to ON redraws cleanly).
-  Patched Track 02 SHA-1 2c2470e5b648101c78f6b3dc266f7686f1ebe59f. QA tour not re-run (only a main-program string
-  changed); `release.py 0.9.3` not run yet.
+  Patched Track 02 SHA-1 2c2470e5b648101c78f6b3dc266f7686f1ebe59f.
+  - QA round five (2026-12-26) on this exact build: `tools/tour.sh`, 201 sheets in `work/qa` (round four moved to
+    `work/qa_round4`), four reviewers: 191 ok, 10 issues, settled in `verdicts/recheck_1.tsv`. Six were cursor
+    text flush left in its box, which the original does too (warp list compared on the Japanese disc): ok. Four
+    (w35_sheet_3, w36_sheet_3, w37_sheet_2, w38_sheet_2) are the place-name pop-ups: the English sits flush
+    left in a fixed box (up to ~28 px empty on the right) while the original centres it with `{$A0}` padding.
+    Present since v0.9, accepted as a known cosmetic for this hotfix, NOT fixed. Fix: left-pad the 31 pure
+    `{10:0}...{11:30}` pop-up strings in `text/en` to centre in the ~15-letter box (measure the box first);
+    the same strings still say "Port of Neria/Rondo/Yord" where the rest says "Port X".
+  - `release.py 0.9.3` passed: `release/Legend_of_Heroes_II_EN_v0.9.3.zip` (SHA-1
+    d22c6a0bd3dd505a3baa4c13b34a41b98f688c25). Not published.
 
 ## Next, in order
 0. (done: v0.9.2 released.)
