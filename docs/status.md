@@ -242,6 +242,14 @@ Updated 2026-12-08.
   ba8478aa5786d58f2fa5ed5a9cf1032ebc7ba6d3. The QA tour was not re-run: it does not reach slots 20/26, which
   changed (checked in Mesen instead, see above). The build in `build/` is this one.
 
+- **v0.9.3, built 2026-12-26, NOT released** (issue #1, "Tactics menu is broken"): Other > Tactics prints list E's
+  values (`sE000`-`sE007`) in an 8-letter field; "Don't use" (9) wrapped its last letter onto a new line and the
+  6-line box scrolled, so the menu showed lone "e" rows and lost its top rows. `sE003` is now "Never";
+  `tests/test_build.py` asserts list E stays within 8 letters. Seen in Mesen: before `work/emu/tac0`, after
+  `work/emu/tac1` (all six rows) and `tac2` (toggling Heal Magic to Use and Auto Battle to ON redraws cleanly).
+  Patched Track 02 SHA-1 2c2470e5b648101c78f6b3dc266f7686f1ebe59f. QA tour not re-run (only a main-program string
+  changed); `release.py 0.9.3` not run yet.
+
 ## Next, in order
 0. (done: v0.9.2 released.)
    Still unseen on screen: the chapter cards and demos through the real story path, story scenes past the

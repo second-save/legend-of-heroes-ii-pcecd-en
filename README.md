@@ -15,7 +15,7 @@ holds no game data: you need your own dump of the Japanese disc.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. A savestate helps most.
 
-**This is a beta (v0.9.2).** All the text is in English, but most of the game has only been checked by tools and by
+**This is a beta (v0.9.3).** All the text is in English, but most of the game has only been checked by tools and by
 warping around with the game's debug menu, not played from start to finish.
 
 ## Translation status

@@ -36,6 +36,10 @@ p = t[(1 + k) * 2] | t[(1 + k) * 2 + 1] << 8
 assert t[p - 0x7100:p - 0x7100 + 10] == b" monsters\x00" and len(t) == dictionary.AREA
 assert dictionary.sub([]) is None and en.encode("{1F:4D}and", dictionary.sub([b"Mand"])) == b"\x1f\x4dand"
 
+# Other > Tactics prints list E's values (sE000-sE007) in an 8-letter field: a 9th letter wraps and scrolls the menu
+rows = dict(l.split("\t", 1) for l in (ROOT / "text/en/main.tsv").read_text().splitlines() if l.startswith("sE"))
+assert all(len(rows["sE%03d" % k].strip()) <= 8 for k in range(8)), rows
+
 if not modules.ISO.is_file():
     print("test_build: no work/t02.iso, disc part skipped")
     sys.exit(0)
